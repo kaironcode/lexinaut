@@ -1,0 +1,350 @@
+id: descartes
+name: René Descartes
+fullName: René Descartes
+born: 1596
+died: 1650
+group: early-modern
+wiki: René Descartes
+sep: descartes
+tradition: Rationalism; Cartesianism
+lived: |
+  Born in 1596 in La Haye in Touraine, France (now Descartes), and educated at the Jesuit college of La Flèche. He took a law degree at Poitiers, then joined the army of Maurice of Nassau in the Netherlands and later served in Bavaria, where on the night of 10 November 1619 he had a series of dreams that he took as a calling to found a new science. From 1628 he lived mostly in the Dutch Republic, moving house often. He withdrew his treatise The World after Galileo's condemnation in 1633, and published the Discourse on Method (1637), Meditations on First Philosophy (1641), Principles of Philosophy (1644) and The Passions of the Soul (1649). In 1649 he accepted an invitation from Queen Christina of Sweden to Stockholm, where he died of pneumonia in February 1650.
+giveaways:
+- descartes
+- cartesian
+- cogito
+- meditations
+- la flèche
+- discourse on method
+overview: |
+  René Descartes is often called the father of modern philosophy. A mathematician who invented analytic geometry and a natural philosopher who
+  explained the world mechanically, he wanted to rebuild knowledge on foundations as certain as those of mathematics.
+
+  His method was to doubt everything that could possibly be doubted: the senses, the existence of the physical world, even mathematics, which an
+  all-powerful deceiver might make us get wrong. One thing survived this doubt. While doubting, I am thinking, and if I am thinking, I exist. From
+  this first certainty, "I think, therefore I am", Descartes tried to rebuild knowledge: proving the existence of a perfect God who would not deceive
+  us, and thereby vindicating clear and distinct ideas and the existence of the material world.
+
+  The picture of reality that resulted was dualist. There are two kinds of created substance: mind, whose essence is thinking and which has no
+  extension, and body, whose essence is extension in length, breadth and depth and which does not think. The physical world, including animal and
+  human bodies, is a vast machine to be explained by the shapes, sizes and motions of its parts. The mind is something else entirely, though
+  closely united with its body.
+
+  Descartes's dualism, his foundationalist method and his emphasis on the first-person standpoint shaped the agenda of philosophy for centuries.
+  Rationalists such as Spinoza and Leibniz developed and transformed his system; empiricists such as Locke and Hume reacted against it; and the
+  mind–body problem he posed remains central to philosophy of mind.
+quotes:
+- text: I think, therefore I am.
+  source: Discourse on the Method, Part Four (tr. Cottingham, Stoothoff and Murdoch)
+- text: Good sense is the best distributed thing in the world.
+  source: Discourse on the Method, Part One (tr. Cottingham, Stoothoff and Murdoch)
+- text: It is not enough to have a good mind; the main thing is to use it well.
+  source: Discourse on the Method, Part One (tr. Cottingham, Stoothoff and Murdoch)
+concepts:
+- id: method-of-doubt
+  title: The evil demon
+  linkName: Cartesian doubt
+  wiki: Cartesian doubt
+  distractors:
+  - montaigne
+  - sextus-empiricus
+  - al-ghazali
+  prompt: |
+    A seventeenth-century mathematician resolved, once in his life, to demolish everything he believed and start again from the foundations. Rather than
+    check his beliefs one by one, he would attack the principles on which they rested, and reject anything open to the slightest doubt, as if it were
+    plainly false.
+
+    The senses sometimes deceive, so they cannot be fully trusted. But surely I cannot doubt that I am sitting here by the fire in my dressing gown? Yet I
+    have often dreamed exactly such things, and there are no sure signs by which to distinguish waking from sleep. Perhaps even then, the truths of
+    arithmetic hold: two and three make five, asleep or awake.
+
+    Then he went further. Suppose there is a malicious demon of the utmost power and cunning who has employed all his energies to deceive me. The sky,
+    the earth, colours, shapes and sounds might be nothing but delusions of dreams he has devised to ensnare my judgement. Is anything left that I cannot doubt?
+  statement:
+    text: |
+      I will suppose therefore that not God, who is supremely good and the source of truth, but rather some malicious demon of the utmost power and cunning has employed all his energies in order to deceive me. I shall think that the sky, the air, the earth, colours, shapes, sounds and all external things are merely the delusions of dreams which he has devised to ensnare my judgement.
+    source: Meditations on First Philosophy, First Meditation (tr. John Cottingham)
+  meaning: |
+    Descartes's method of doubt is a systematic procedure for finding a certain foundation for knowledge. Rather than examining each belief separately, he
+    examines the sources of belief, and rejects as if false anything that can be doubted at all. Doubt here is a tool, not a conclusion: he aims to
+    discover what survives it.
+
+    The First Meditation proceeds in stages. The argument from illusion shows that the senses sometimes deceive about small or distant things. The dream
+    argument shows that we have no certain marks to distinguish waking experience from dreaming, so that even beliefs about our own bodies and
+    surroundings could be false. Mathematical truths seem to survive this, since they hold whether we dream or not. But the hypothesis of a deceiving God,
+    or of an evil demon, raises the possibility that even our most evident judgements are mistaken.
+
+    The method is "hyperbolic", deliberately exaggerated. Descartes does not think that we really are deceived by a demon, but by imagining the worst case
+    he can identify beliefs that are absolutely certain, beginning with the existence of the thinking self.
+  interpretations: |
+    Descartes's demon became the ancestor of modern sceptical scenarios, such as Hilary Putnam's "brain in a vat" and the simulation hypothesis. Many
+    philosophers think Descartes raised sceptical doubts more powerfully than he answered them.
+
+    Critics have asked whether the method is coherent: if all reasoning is doubtful, how can Descartes reason his way out of doubt? This leads to the
+    problem of the "Cartesian circle", raised by Antoine Arnauld. Others question whether radical doubt is even possible, as Peirce and Wittgenstein did,
+    arguing that doubt requires a background of beliefs held fixed.
+
+    Historians, such as Richard Popkin, have placed the method in the context of a sceptical crisis triggered by the revival of ancient Pyrrhonism. The debate has never really ended.
+  context: |
+    The method of doubt opens the Meditations and prepares the way for the cogito in the Second Meditation, the proofs of God's existence in the Third and
+    Fifth, and the proof of the external world in the Sixth. It is the destructive phase of a constructive project.
+
+    It also has a practical side, set out in the Discourse on Method. While doubting in theory, Descartes adopted a provisional morality: to obey the laws
+    and customs of his country, to be resolute in action, and to change his desires rather than the world. Doubt was to be confined to the search for
+    truth.
+  contrast: |
+    Sextus Empiricus and the ancient Pyrrhonists used doubt to suspend judgement and achieve tranquillity, without hoping to reach certainty; Descartes used
+    doubt to reach certainty. Montaigne's "What do I know?" expressed a lived scepticism that Descartes wanted to overcome.
+
+    Al-Ghazali, in his autobiography, had described doubting the senses and reason, and even the possibility that waking life is a dream, before finding
+    certainty through divine light, a striking parallel to Descartes's path. Descartes was the first to use doubt deliberately as a method for building a system of certain knowledge.
+  quotes:
+  - text: Some malicious demon of the utmost power and cunning has employed all his energies in order to deceive me.
+    source: Meditations on First Philosophy, First Meditation (tr. John Cottingham)
+  - text: I see plainly that there are never any sure signs by means of which being awake can be distinguished from being asleep.
+    source: Meditations on First Philosophy, First Meditation (tr. John Cottingham)
+- id: cogito
+  title: I think, therefore I am
+  linkName: Cogito, ergo sum
+  wiki: Cogito, ergo sum
+  distractors:
+  - augustine
+  - avicenna
+  - kant
+  prompt: |
+    A philosopher had resolved to doubt everything: the existence of the world, of his body, even the truths of mathematics, supposing a powerful deceiver
+    who tricks him at every turn. Was there anything left at all?
+
+    He paused over the deceiver himself. Let him deceive me as much as he can, he reasoned; he will never bring it about that I am nothing so long as I
+    think that I am something. Even if every belief I have is false, the very act of being deceived, of doubting, of thinking, shows that I exist. I
+    cannot coherently think that I am not thinking.
+
+    So, after considering everything very thoroughly, he concluded that the proposition "I am, I exist" is necessarily true whenever it is put forward by
+    him or conceived in his mind. Here at last was a point as firm and immovable as the one Archimedes asked for in order to move the whole earth.
+  statement:
+    text: |
+      But there is a deceiver of supreme power and cunning who is deliberately and constantly deceiving me. In that case I too undoubtedly exist, if he is deceiving me; and let him deceive me as much as he can, he will never bring it about that I am nothing so long as I think that I am something. So ... I must finally conclude that this proposition, I am, I exist, is necessarily true whenever it is put forward by me or conceived in my mind.
+    source: Meditations on First Philosophy, Second Meditation (tr. John Cottingham)
+  meaning: |
+    The cogito is Descartes's first certainty, the foundation from which he rebuilds knowledge. In the Discourse on Method he wrote "I think, therefore I
+    am" (je pense, donc je suis); in the Principles of Philosophy the Latin "cogito, ergo sum"; in the Meditations he says simply that "I am, I exist" is
+    necessarily true whenever I think it.
+
+    The certainty is immune to doubt because doubting is itself a form of thinking. Even if I am dreaming or deceived about everything else, I cannot be
+    deceived about the fact that I am thinking, and thinking requires a thinker. "Thinking" here includes doubting, understanding, affirming, denying,
+    willing, imagining and having sensory experiences, considered just as experiences.
+
+    Descartes then asks what this "I" is. He cannot yet be sure he has a body, so he concludes that he knows himself only as a thinking thing (res cogitans).
+    The cogito thus leads directly to his account of the mind as a substance whose essence is thought, distinct from the body. Mind is better known than body.
+  interpretations: |
+    Philosophers have debated whether the cogito is an inference, a syllogism with a hidden premise that whatever thinks exists, or an immediate intuition.
+    Descartes himself said it is grasped by a simple intuition of the mind, though critics found this unclear. Jaakko Hintikka argued that it is a
+    "performative" truth, made certain by the very act of thinking it.
+
+    Others question what the cogito really proves. Lichtenberg suggested that Descartes was entitled only to "there is thinking", not "I think", since the
+    existence of a persisting self is not given in experience. Nietzsche and later critics argued that the grammar of language smuggles in the subject.
+
+    The cogito became the emblem of the modern turn to the first-person standpoint, celebrated by Husserl and criticised by Heidegger and Wittgenstein.
+  context: |
+    The cogito is the Archimedean point of Descartes's philosophy. From it he derives the criterion of clear and distinct perception, since the cogito is
+    certain because it is clearly and distinctly perceived; then the existence of God, as the cause of his idea of perfection; and finally the existence
+    of the external world.
+
+    It also founds his dualism. Because he can be certain of his existence as a thinking thing while doubting the existence of his body, he concludes in the
+    Sixth Meditation that mind and body are really distinct substances.
+  contrast: |
+    Augustine had argued, against sceptics, "if I am mistaken, I exist" (si fallor, sum), an anticipation that Descartes's contemporaries noticed. Avicenna's
+    "flying man" thought experiment argued that a person suspended in the air without any sensations would still be aware of his own existence.
+
+    Kant later argued that the "I think" must be able to accompany all my representations, but denied that it gives knowledge of the self as a substance, a
+    critique of what he called the paralogisms of rational psychology. Descartes made it the foundation of a system.
+  quotes:
+  - text: I am, I exist, is necessarily true whenever it is put forward by me or conceived in my mind.
+    source: Meditations on First Philosophy, Second Meditation (tr. John Cottingham)
+  - text: I think, therefore I am.
+    source: Discourse on the Method, Part Four (tr. Cottingham, Stoothoff and Murdoch)
+- id: dualism
+  title: Mind and body as two substances
+  linkName: Mind–body dualism
+  wiki: Mind–body dualism
+  distractors:
+  - plato
+  - spinoza
+  - ryle
+  prompt: |
+    A seventeenth-century philosopher noticed an odd asymmetry. He could doubt that he had a body, imagining that his limbs and the whole physical world
+    were illusions. But he could not doubt that he was thinking. What he was, then, seemed to be something whose whole nature is to think, and which does
+    not need any place or depend on any material thing in order to exist.
+
+    Body, on the other hand, he understood clearly as something extended in length, breadth and depth, divisible into parts, which does not think at all.
+    Since he could clearly understand the one without the other, and since God can make whatever we clearly understand, the two must be really distinct:
+    the mind could exist without the body.
+
+    Yet he was forced to admit that he is not lodged in his body like a pilot in a ship. When the body is hurt he feels pain, not merely notices damage, and
+    when it needs food he feels hunger. Mind and body are somehow intimately united, mixed together so that they form one thing.
+  statement:
+    text: |
+      On the one hand I have a clear and distinct idea of myself, in so far as I am simply a thinking, non-extended thing; and on the other hand I have a distinct idea of body, in so far as this is simply an extended, non-thinking thing. And accordingly, it is certain that I am really distinct from my body, and can exist without it.
+    source: Meditations on First Philosophy, Sixth Meditation (tr. John Cottingham)
+  meaning: |
+    Descartes's dualism holds that there are two fundamentally different kinds of created substance. Mind (res cogitans) is thinking substance: its essence
+    is thought, in all its forms, and it has no extension, shape or location. Body (res extensa) is extended substance: its essence is extension in three
+    dimensions, and all its properties are modes of extension, such as shape, size and motion. Neither can be explained in terms of the other.
+
+    His main argument, in the Sixth Meditation, is that he can clearly and distinctly conceive of himself as a thinking thing without a body, and of body
+    without thought; since God can bring about whatever we clearly conceive, mind and body can exist apart and are therefore distinct substances. He also
+    argued that the mind is indivisible while the body is divisible.
+
+    Dualism made possible a fully mechanical physics, in which bodies, including animal and human bodies, are explained like machines, while preserving a
+    place for the immaterial soul. But it raised the problem of how mind and body interact. Descartes held that they are united in a human being and
+    interact through the pineal gland in the brain, a claim that satisfied few.
+  interpretations: |
+    Princess Elisabeth of Bohemia, in a famous correspondence, pressed Descartes on how an unextended mind could move an extended body, since motion seems
+    to require contact. Descartes replied that the union of mind and body is a primitive notion known through the senses rather than the intellect, an
+    answer many find evasive.
+
+    Later philosophers proposed alternatives: Malebranche's occasionalism, Leibniz's pre-established harmony and Spinoza's dual-aspect monism. In the
+    twentieth century, Gilbert Ryle mocked Cartesian dualism as "the dogma of the Ghost in the Machine", and most philosophers of mind became physicalists.
+
+    Some contemporary philosophers, such as David Chalmers, have revived arguments resembling Descartes's conceivability argument in support of property
+    dualism about consciousness. The problem he posed is still unsolved. Few accept it fully.
+  context: |
+    Dualism follows from the cogito, which reveals the self as a thinking thing, and from Descartes's physics, which reduces body to extension. It supports
+    his view that animals, lacking minds, are complex automata, and his hope for an immortal soul, since the destruction of the body does not entail the
+    destruction of the mind.
+
+    In The Passions of the Soul, written for Elisabeth, Descartes explored the union of mind and body in detail, explaining emotions as effects of bodily
+    "animal spirits" on the soul and offering advice on how to master them.
+  contrast: |
+    Plato had argued in the Phaedo that the soul is distinct from the body and imprisoned in it, but his soul is a principle of life, not just of thought.
+    Aristotle saw the soul as the form of the living body, inseparable from it.
+
+    Spinoza rejected two substances and held that thought and extension are two attributes of one substance, God or nature. Gilbert Ryle argued that the
+    Cartesian picture rests on a category mistake about the concept of mind. The mind–body problem remains his legacy.
+  quotes:
+  - text: It is certain that I am really distinct from my body, and can exist without it.
+    source: Meditations on First Philosophy, Sixth Meditation (tr. John Cottingham)
+  - text: I am not merely present in my body as a sailor is present in a ship, but I am very closely joined and, as it were, intermingled with
+      it.
+    source: Meditations on First Philosophy, Sixth Meditation (tr. John Cottingham)
+- id: wax
+  title: The piece of wax
+  linkName: Wax argument
+  wiki: Wax argument
+  distractors:
+  - locke
+  - berkeley
+  - plato
+  prompt: |
+    Consider, a philosopher suggested, a piece of wax freshly taken from the honeycomb. It has not yet lost the taste of the honey; it keeps some of the
+    scent of the flowers; its colour, shape and size are plain to see; it is hard, cold and easy to handle, and if you rap it with your knuckle it makes a
+    sound. Everything we could want for knowing a body distinctly seems to be there.
+
+    Now bring it near the fire. The taste disappears, the smell goes away, the colour changes, the shape is lost, the size increases, it becomes liquid and
+    hot, you can hardly touch it, and it no longer makes a sound when struck. Every quality we perceived through the senses has changed. Yet everyone admits
+    that the same wax remains.
+
+    What, then, did we know in the wax? Not anything grasped by sight, touch or taste, nor even by imagination, which cannot follow all its possible
+    changes. We grasp it, he concluded, by the mind alone.
+  statement:
+    text: |
+      So what was it in the wax that I understood with such distinctness? Evidently none of the features which I arrived at by means of the senses; for whatever came under taste, smell, sight, touch or hearing has now altered, yet the wax remains. ... The perception I have of it is a case not of vision or touch or imagination ... but of purely mental scrutiny.
+    source: Meditations on First Philosophy, Second Meditation (tr. John Cottingham)
+  meaning: |
+    The wax argument, in the Second Meditation, aims to show that we know bodies through the intellect rather than through the senses or imagination. All
+    the sensory qualities of the wax, its taste, smell, colour, texture and sound, change when it is heated, yet we judge that the same wax remains. So our
+    knowledge of the wax cannot consist in those sensory qualities.
+
+    Nor does the imagination grasp it. What remains constant is that the wax is something extended, flexible and changeable, capable of countless shapes, more
+    than the imagination could ever picture. Only the understanding can grasp this, by a "purely mental scrutiny". Even when we seem to see the wax, we are
+    really judging.
+
+    Descartes draws a further lesson. If I know the wax by thinking about it, then I know my own mind even more clearly, since every act of perceiving the wax
+    is also evidence that I exist and think. The mind is better known than the body, contrary to common opinion. Self-knowledge comes first. The intellect leads.
+  interpretations: |
+    Commentators read the wax argument as a key step in Descartes's rationalism, showing that the essence of matter, extension, is grasped by the intellect,
+    not the senses. It prepares the doctrine of the Fifth and Sixth Meditations that the true nature of body is what mathematics describes.
+
+    Critics such as Pierre Gassendi objected that our concept of the wax is built up from sensory experiences of its changes, so that the senses remain the
+    source of our knowledge. Empiricists later argued that the "substance" Descartes finds in the wax is an unknowable something, as Locke put it, or an
+    empty idea, as Berkeley and Hume claimed.
+
+    Some recent interpreters connect the argument with debates about perceptual judgement and the role of concepts in perception.
+  context: |
+    The wax passage comes after the cogito in the Second Meditation, whose title is "The nature of the human mind, and how it is better known than the body".
+    It reinforces the turn inward: the mind is the first and best-known thing, and even knowledge of bodies depends on its judgement.
+
+    It also supports Descartes's mechanical physics, in which sensory qualities such as colour and taste are not properties of bodies themselves but effects in
+    the mind, while the true properties of bodies are geometrical: extension, shape and motion.
+  contrast: |
+    Locke distinguished primary qualities, such as extension and shape, which really belong to bodies, from secondary qualities, such as colour, which are
+    powers to produce ideas in us, a distinction close to Descartes's. But Locke traced all ideas to experience.
+
+    Berkeley argued that even extension and shape are ideas in the mind, so that the material substance Descartes found in the wax does not exist. Plato had
+    also held that the intellect grasps realities that the senses only shadow. Descartes's lesson is that understanding, not sensation, reveals what a body really is.
+  quotes:
+  - text: Whatever came under taste, smell, sight, touch or hearing has now altered, yet the wax remains.
+    source: Meditations on First Philosophy, Second Meditation (tr. John Cottingham)
+  - text: I now know that even bodies are not strictly perceived by the senses or the faculty of imagination but by the intellect alone.
+    source: Meditations on First Philosophy, Second Meditation (tr. John Cottingham)
+- id: method-rules
+  title: Rules for directing the mind
+  linkName: Discourse on the Method
+  wiki: Discourse on the Method
+  distractors:
+  - bacon
+  - leibniz
+  - aristotle
+  prompt: |
+    A young soldier spent a winter shut alone in a stove-heated room in Germany, thinking. He reflected that buildings designed by a single architect are
+    usually more beautiful and better ordered than those patched together by many hands, and that the same might be true of knowledge. The sciences he had
+    learned at school were a confusion of opinions built up over centuries.
+
+    So he resolved to follow a few simple rules instead of the many precepts of logic. First, to accept nothing as true that he did not know evidently to be
+    so, avoiding hasty judgement and prejudice. Second, to divide each difficulty into as many parts as possible. Third, to direct his thoughts in order,
+    beginning with the simplest and easiest objects and rising step by step to the most complex. Fourth, to make enumerations so complete and reviews so
+    general that he could be sure of leaving nothing out.
+
+    Those long chains of simple reasoning used by geometers, he thought, showed that all things that fall within human knowledge are linked in the same way.
+  statement:
+    text: |
+      The first was never to accept anything as true if I did not have evident knowledge of its truth ... The second, to divide each of the difficulties I examined into as many parts as possible ... The third, to direct my thoughts in an orderly manner, by beginning with the simplest and most easily known objects ... And the last, throughout to make enumerations so complete, and reviews so comprehensive, that I could be sure of leaving nothing out.
+    source: Discourse on the Method, Part Two (tr. Cottingham, Stoothoff and Murdoch)
+  meaning: |
+    Descartes's method, set out in Part Two of the Discourse on the Method, consists of four rules modelled on mathematical reasoning. The rule of evidence
+    requires accepting only what is presented to the mind so clearly and distinctly that there is no occasion to doubt it. The rule of analysis requires
+    dividing problems into their simplest parts. The rule of synthesis requires proceeding in order from the simplest to the most complex. The rule of
+    enumeration requires reviewing every step to make sure nothing is omitted.
+
+    Behind the rules lies Descartes's conviction that human knowledge forms a unified whole, like a tree whose roots are metaphysics, whose trunk is physics
+    and whose branches are medicine, mechanics and morals. Just as geometers derive complex theorems from simple axioms, the philosopher can build the
+    whole of science on simple, certain intuitions linked by careful deduction.
+
+    The method also stresses intellectual autonomy. Good sense, or reason, is equally distributed among people; what matters is to use it well, relying on
+    one's own judgement rather than on authority, tradition or custom.
+  interpretations: |
+    Descartes's method has been seen as the charter of modern rationalism and of the ideal of a unified, deductive science. His success in applying it to
+    mathematics, creating analytic geometry, which was published as an appendix to the Discourse, gave it great prestige.
+
+    Critics have argued that the rules are too vague to guide actual research: "accept only what is evident" tells us little about how to recognise
+    evidence. Leibniz remarked that the rules resembled the advice of a chemist who says: take what you need, do what you should, and you will get what you
+    want. Others, from Vico to Pascal, objected that not all knowledge can be modelled on geometry.
+
+    Scholars also stress that Descartes valued experiments in physics more than his rationalist image suggests, and that the method evolved over his career.
+  context: |
+    The rules were developed in Descartes's unfinished Rules for the Direction of the Mind (written around 1628) and summarised in the Discourse on the Method
+    of 1637, which served as a preface to three scientific essays: the Optics, the Meteorology and the Geometry. The Discourse is also partly an
+    intellectual autobiography, written in French for a general reader.
+
+    The method of doubt in the Meditations can be seen as an application of the first rule at its most radical: accepting nothing that is not evident
+    means first rejecting everything that could be doubted.
+  contrast: |
+    Bacon also proposed a new method to replace Aristotelian logic, but his was inductive and experimental, rising from particulars, whereas Descartes's
+    was deductive and modelled on geometry. Aristotle's logic, which both rejected, centred on the syllogism.
+
+    Leibniz admired Descartes but sought a more precise method, a universal calculus of reasoning that would allow disputes to be settled by calculation. Pascal, a scientist and mathematician himself, distinguished the spirit of geometry from the spirit of finesse, insisting that many truths of human life are grasped intuitively rather than deduced. Vico, in the eighteenth century, argued that history and human affairs require a different method from mathematics.
+  quotes:
+  - text: Never to accept anything as true if I did not have evident knowledge of its truth.
+    source: Discourse on the Method, Part Two (tr. Cottingham, Stoothoff and Murdoch)
+  - text: To divide each of the difficulties I examined into as many parts as possible and as may be required in order to resolve them better.
+    source: Discourse on the Method, Part Two (tr. Cottingham, Stoothoff and Murdoch)

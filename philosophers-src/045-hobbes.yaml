@@ -1,0 +1,351 @@
+id: hobbes
+name: Thomas Hobbes
+fullName: Thomas Hobbes of Malmesbury
+born: 1588
+died: 1679
+group: early-modern
+wiki: Thomas Hobbes
+sep: hobbes-moral
+tradition: Social contract theory; materialism; political absolutism
+lived: |
+  Born in 1588 in Westport, near Malmesbury in Wiltshire, reportedly prematurely when his mother heard of the approaching Spanish Armada; he later said that fear and he were born twins. He studied at Magdalen Hall, Oxford, and spent most of his life as tutor and secretary to the Cavendish family, Earls of Devonshire, travelling in Europe, where he met Galileo and joined Marin Mersenne's circle in Paris. Fearing persecution as a royalist on the eve of the English Civil War, he fled to Paris in 1640, where he tutored the future Charles II and wrote Leviathan (1651). He returned to England in 1651, made his peace with the Commonwealth, and after the Restoration received a royal pension. He died at Hardwick Hall in 1679, aged ninety-one.
+giveaways:
+- hobbes
+- hobbesian
+- leviathan
+- malmesbury
+- de cive
+- commonwealth
+overview: |
+  Thomas Hobbes was the founder of modern political philosophy in English and one of the most systematic materialists of the seventeenth century.
+  Living through the English Civil War, he set out to show, with the rigour of geometry, why people should obey a strong sovereign and what
+  happens when they do not.
+
+  His starting point was a mechanistic picture of nature and of human beings. Everything that exists is matter in motion; thoughts, sensations
+  and passions are motions in the body. Human beings are driven by appetites and aversions, above all by a restless desire for power to secure
+  future goods, and by fear of violent death.
+
+  Imagine, Hobbes argued, people living without any government. Since they are roughly equal in strength and wit, and compete for scarce goods,
+  security and reputation, they would fall into a war of every man against every man, in which life would be solitary, poor, nasty, brutish and
+  short. Reason shows them a way out: the laws of nature, which command seeking peace. But peace requires a power able to enforce agreements. So
+  people covenant with one another to transfer their right of self-government to a sovereign, a person or assembly whose will counts as the will
+  of all. This artificial person, the commonwealth, is the "Leviathan", a mortal god.
+
+  Hobbes argued that sovereignty must be undivided and very nearly absolute, and that subjects owe obedience as long as the sovereign protects
+  them. His work scandalised royalists and churchmen alike, but his method of grounding authority in the consent of individuals, his theory of
+  the state as an artificial person and his realism about human motives shaped all later social contract theory.
+quotes:
+- text: And the life of man, solitary, poor, nasty, brutish, and short.
+  source: Leviathan, ch. 13 (1651)
+- text: Covenants, without the sword, are but words, and of no strength to secure a man at all.
+  source: Leviathan, ch. 17 (1651)
+- text: I put for a general inclination of all mankind a perpetual and restless desire of power after power, that ceaseth only in death.
+  source: Leviathan, ch. 11 (1651)
+concepts:
+- id: state-of-nature
+  title: The war of all against all
+  linkName: state of nature
+  wiki: State of nature
+  distractors:
+  - locke
+  - rousseau
+  - thucydides
+  prompt: |
+    A seventeenth-century philosopher, writing while his country tore itself apart in civil war, asked his readers to perform a thought experiment.
+    Imagine human beings as they would be without any government, with no power above them to keep them in awe. What would their lives be like?
+
+    He began from two observations. People are roughly equal: even the weakest can kill the strongest by cunning or by joining with others. And they
+    want the same things, which cannot all be shared. So they compete for gain, they distrust one another and strike first for safety, and they quarrel
+    over reputation and slights. Each must anticipate attack by attacking.
+
+    In such a condition, he concluded, there would be no agriculture, no navigation, no building, no knowledge of the earth, no arts, no letters, no
+    society, and, worst of all, continual fear and danger of violent death. If anyone doubts this, he added, let him consider why he locks his doors at
+    night and his chests even within his own house.
+  statement:
+    text: |
+      Hereby it is manifest that during the time men live without a common power to keep them all in awe, they are in that condition which is called war; and such a war as is of every man against every man. ... And the life of man, solitary, poor, nasty, brutish, and short.
+    source: Leviathan, ch. 13 (1651)
+  meaning: |
+    Hobbes's state of nature is the condition of human beings without a common power, that is, without government. He argues that this condition would
+    be a war of all against all. War, he notes, consists not only in actual fighting but in a known disposition to fight, as foul weather consists not in a
+    shower but in an inclination to rain over many days.
+
+    He gives three principal causes of quarrel: competition, which makes people invade for gain; diffidence, or mutual distrust, which makes them invade
+    for safety; and glory, which makes them invade for reputation. Because people are roughly equal in their ability to harm one another, no one is safe,
+    and the rational strategy is to strike first.
+
+    In this condition, nothing can be unjust. Where there is no common power there is no law, and where there is no law no injustice; force and fraud are
+    the cardinal virtues. There is no property, no "mine and thine", only what each can take and keep. Hobbes does not claim that the whole world was ever
+    in this state, but he points to the relations between sovereign states, to civil wars and to some peoples of America as examples.
+  interpretations: |
+    Game theorists have read the state of nature as a version of the prisoner's dilemma: each individual does best for himself by attacking or defecting,
+    but all would do better by cooperating. On this reading, Hobbes showed why rational individuals need an enforcer to escape a bad equilibrium.
+
+    Others stress the role of passions, especially fear and the desire for glory, rather than pure rational calculation. Some critics argue that Hobbes
+    projected the competitive individualism of an emerging market society back onto human nature, as C. B. Macpherson claimed.
+
+    Rousseau objected that Hobbes described not natural man but civilised man with his acquired vices. Anthropologists continue to debate how violent
+    societies without states actually were. The question remains open. Evidence is mixed.
+  context: |
+    The state of nature is the foundation of Hobbes's argument for absolute sovereignty. Its horrors explain why rational people would accept almost any
+    government rather than return to it, and why rebellion is so dangerous: civil war returns people to the state of nature. The account depends on his
+    mechanistic psychology, in which humans are driven by appetites and fears.
+
+    It also reflects his historical situation. Hobbes wrote Leviathan in exile in Paris during and after the English Civil War, in which he saw the
+    collapse of authority and the violence it unleashed, and his translation of Thucydides had already shown him how civil strife destroys cities.
+  contrast: |
+    Locke described a state of nature governed by a natural law that reason teaches, in which people have property and rights, and which becomes a state
+    of war only when someone violates these rights. Rousseau imagined natural man as solitary, peaceful and compassionate, corrupted only later by society.
+
+    Thucydides, whose History Hobbes translated, had described the civil war at Corcyra, where the collapse of order led to murder and treachery, a model
+    for Hobbes's picture of life without a common power. Hobbes's version is the bleakest of the three.
+  quotes:
+  - text: Such a war as is of every man against every man.
+    source: Leviathan, ch. 13 (1651)
+  - text: Where there is no common power, there is no law; where no law, no injustice.
+    source: Leviathan, ch. 13 (1651)
+- id: leviathan
+  title: The sovereign as artificial person
+  linkName: social contract
+  wiki: Social contract
+  distractors:
+  - locke
+  - rousseau
+  - bodin
+  prompt: |
+    How can people escape a condition of universal fear? A philosopher of the English Civil War answered that they must create, by agreement, a power
+    greater than any of them. Each person agrees with every other to give up his right of governing himself to one person or one assembly, on condition
+    that the others do the same. Their many wills are reduced to one.
+
+    The result is a new kind of being, an artificial person, whose actions count as the actions of everyone who agreed to it. Its strength is made of
+    all their strengths; its judgement of right and wrong is their judgement. He compared it to a giant whose body is composed of countless small human
+    figures, crowned and bearing a sword and a crozier, and he named it after the great sea monster of the Book of Job.
+
+    This mortal god, he wrote, gives people peace and defence. Its power must be undivided and unquestioned, because a divided sovereignty soon dissolves
+    into civil war.
+  statement:
+    text: |
+      This is more than consent, or concord; it is a real unity of them all in one and the same person, made by covenant of every man with every man ... This done, the multitude so united in one person is called a COMMONWEALTH; in Latin, CIVITAS. This is the generation of that great LEVIATHAN, or rather, to speak more reverently, of that mortal god to which we owe, under the immortal God, our peace and defence.
+    source: Leviathan, ch. 17 (1651)
+  meaning: |
+    For Hobbes, the commonwealth is created by a covenant among individuals, each agreeing with all the others to authorise a sovereign, whether a monarch
+    or an assembly, to act on their behalf. The sovereign is not party to the contract and so cannot break it. Its actions are authorised by every
+    subject, who is therefore the author of whatever the sovereign does.
+
+    The sovereign's powers are extensive. It makes the laws, judges disputes, decides on war and peace, appoints officials, controls the teaching of doctrines
+    and even determines what counts as property and what religious opinions may be publicly taught. These powers cannot be divided, since a divided power
+    would leave no final judge and would return people to conflict.
+
+    Subjects keep only a few rights, above all the right to defend their own lives, which cannot be transferred. If the sovereign can no longer protect
+    them, the obligation of obedience ends. Hobbes thus grounds absolute authority in individual consent and rational self-interest, not in divine right. Authority comes from below, but once created it is supreme.
+  interpretations: |
+    Hobbes has been read as a defender of absolute monarchy, but also as a founder of liberalism, because he based the state on the consent and interests
+    of individuals and denied any natural hierarchy among them. His idea of the state as an artificial person, distinct from both ruler and people, became
+    central to modern theories of sovereignty, as Quentin Skinner has shown.
+
+    Critics argue that rational people would never hand over such unlimited power, and that Hobbes's sovereign is itself a source of danger. Locke replied that
+    people who fear polecats and foxes would hardly choose to be devoured by lions.
+
+    Others note that his doctrine that obedience depends on protection allowed him to accept Cromwell's government, which angered royalists.
+  context: |
+    The theory of the sovereign follows from the state of nature and the laws of nature: since the laws of nature bind only when others obey them too, an
+    enforcer is needed to make covenants secure. Hobbes's psychology of fear and power explains why people both need and accept such a power.
+
+    Leviathan's famous frontispiece, engraved by Abraham Bosse, shows the sovereign towering over a landscape, his body made of hundreds of tiny subjects,
+    holding a sword and a bishop's crozier to symbolise civil and religious authority. Half the book argues that the sovereign must control religion too.
+  contrast: |
+    Jean Bodin had already defined sovereignty as absolute and perpetual power, but grounded it in tradition and divine law rather than in a contract among
+    individuals. Locke's social contract creates a government limited by natural rights, which the people may resist if it betrays its trust.
+
+    Rousseau's social contract creates a sovereign general will in which each citizen participates, so that by obeying the law each obeys himself; Hobbes's
+    subjects authorise a sovereign who stands above them. His subjects are its authors but not its masters.
+  quotes:
+  - text: This is the generation of that great LEVIATHAN, or rather, to speak more reverently, of that mortal god.
+    source: Leviathan, ch. 17 (1651)
+  - text: The obligation of subjects to the sovereign is understood to last as long, and no longer, than the power lasteth by which he is able
+      to protect them.
+    source: Leviathan, ch. 21 (1651)
+- id: laws-of-nature
+  title: The laws of nature
+  linkName: natural law
+  wiki: Natural law
+  distractors:
+  - grotius
+  - aquinas
+  - locke
+  prompt: |
+    Even in a condition of universal war, a seventeenth-century philosopher argued, human reason can discover certain general rules. They are not
+    commands of a god handed down from above, but conclusions about what preserves life. The first and fundamental one is simple: seek peace and follow
+    it, as far as there is hope of obtaining it; and when it cannot be obtained, use all the means of war.
+
+    From this follows a second: be willing, when others are too, to lay down your right to all things, and be content with as much liberty against others
+    as you would allow others against yourself. This is the rule of the Gospel, he noted: whatsoever you require that others should do to you, do to them.
+
+    He listed many more: keep your covenants, show gratitude, accommodate yourself to others, pardon offences, do not show contempt, treat others as equals.
+    All could be summed up in one easy sentence: do not do to another what you would not have done to yourself.
+  statement:
+    text: |
+      That every man ought to endeavour peace, as far as he has hope of obtaining it; and when he cannot obtain it, that he may seek and use all helps and advantages of war. ... That a man be willing, when others are so too, as far forth as for peace and defence of himself he shall think it necessary, to lay down this right to all things.
+    source: Leviathan, ch. 14 (1651)
+  meaning: |
+    Hobbes distinguishes the right of nature, the liberty each person has to use his own power to preserve his life, from the laws of nature, which are
+    precepts found out by reason forbidding a person to do what is destructive of his life. In the state of nature, the right of nature extends to all
+    things, even to one another's bodies.
+
+    The laws of nature are rules of prudence for peace. The first commands seeking peace where possible; the second requires laying down the right to all
+    things on condition that others do the same; the third requires keeping covenants, and from it comes the definition of justice. Further laws require
+    gratitude, mutual accommodation, pardon, equality and fair arbitration. They can all be summarised in the negative golden rule.
+
+    Crucially, the laws of nature bind in conscience (in foro interno) always, but in action (in foro externo) only when it is safe to obey them. Since no
+    one can safely keep covenants while others break them, a sovereign is needed to enforce them. Hobbes says that these "laws" are properly theorems about
+    what conduces to self-preservation, and become laws in the strict sense only as commands of God or of the sovereign.
+  interpretations: |
+    Scholars disagree about the nature of Hobbes's laws of nature. Some, following Howard Warrender and A. E. Taylor, argue that they are genuine moral
+    obligations grounded in God's command, making Hobbes a natural law theorist. Others see them as prudential rules of self-interest, so that Hobbes's
+    ethics is a form of rational egoism.
+
+    Game-theoretic readings interpret the laws as conditions for cooperation in repeated interactions, with the sovereign solving the problem of
+    enforcement. David Gauthier developed a theory of "morals by agreement" partly inspired by Hobbes.
+
+    Critics ask how the laws of nature can oblige anyone in the state of nature if obeying them is often dangerous, and whether Hobbes can explain why the
+    "fool" who breaks covenants when it pays is irrational.
+  context: |
+    The laws of nature connect Hobbes's account of the state of nature with his account of the commonwealth. They show what reason recommends, while the
+    state of nature shows why reason alone cannot secure peace. The sovereign makes the laws of nature effective by enforcing covenants and by turning them
+    into civil laws.
+
+    Hobbes also used the laws of nature to answer the "fool", who says in his heart that there is no justice and that breaking covenants is reasonable when it
+    benefits him. Hobbes replies that such a person cannot be trusted by others and will be cast out of the society on which his survival depends.
+  contrast: |
+    Aquinas saw natural law as our participation in God's eternal law, directing us to our natural ends, including knowledge of God and life in society.
+    Hugo Grotius grounded natural law in human sociability and argued that it would hold even if God did not exist.
+
+    Locke, after Hobbes, held that natural law binds already in the state of nature, giving everyone rights to life, liberty and property that governments
+    must respect. Hobbes's laws, by contrast, are effective only under a sovereign. For Hobbes, natural law needs a sovereign.
+  quotes:
+  - text: Every man ought to endeavour peace, as far as he has hope of obtaining it.
+    source: Leviathan, ch. 14 (1651)
+  - text: Do not that to another which thou wouldest not have done to thyself.
+    source: Leviathan, ch. 15 (1651)
+- id: materialism
+  title: Everything is body in motion
+  linkName: mechanism
+  wiki: Mechanism (philosophy)
+  distractors:
+  - descartes
+  - democritus
+  - gassendi
+  prompt: |
+    A seventeenth-century philosopher, inspired by Galileo's new physics and by a chance encounter with Euclid's geometry, set out to explain everything
+    in the world by a single principle: motion. Bodies move and press on one another; that is all that happens in nature.
+
+    Sensation, he argued, is nothing but the pressure of external bodies on our sense organs, transmitted inward to the brain and heart, where it produces
+    a counter-pressure that we experience as colour, sound or taste. Imagination is decaying sense, like the motion of water after the wind has stopped.
+    Desires are small motions toward things, aversions motions away from them. Thought itself is a train of such motions.
+
+    Even the soul and God, he provoked his contemporaries, must be bodies of some kind, since an incorporeal substance is a contradiction, like a round
+    square. The universe is body, and what is not body is nothing.
+  statement:
+    text: |
+      The universe, that is, the whole mass of all things that are, is corporeal, that is to say, body; and hath the dimensions of magnitude, namely, length, breadth, and depth ... and that which is not body is no part of the universe.
+    source: Leviathan, ch. 46 (1651)
+  meaning: |
+    Hobbes was a thoroughgoing materialist and mechanist. He held that everything that exists is body, and that all change is motion caused by the contact
+    of bodies. There are no incorporeal substances, no immaterial souls and no Aristotelian forms or final causes in nature. Words like "incorporeal
+    substance" are, he said, as contradictory as "round square".
+
+    He applied this view to human beings. Perception is motion in the sense organs and nerves, caused by external objects; the qualities we perceive, such
+    as colour and sound, are "phantasms" in us, not in the objects. Imagination and memory are decaying sense. The passions are beginnings of motion,
+    "endeavours", toward or away from objects, which we call appetite and aversion. The will is simply the last appetite in deliberation, so that human
+    action is as determined as any other motion, though people are free when nothing external hinders them from doing what they will.
+
+    Hobbes saw this mechanical science of human nature as the foundation of his politics, which deduces the need for a sovereign from the motions of
+    human passions.
+  interpretations: |
+    Hobbes's contemporaries accused him of atheism because of his materialism and his claim that God must be corporeal. Defenders note that he professed
+    belief in God and argued that God is a "most pure, simple, invisible spirit corporeal". Scholars still debate his sincerity.
+
+    Philosophers of mind see Hobbes as an early proponent of physicalism and of the computational theory of mind, since he wrote that reasoning is nothing
+    but "reckoning", the adding and subtracting of names. His compatibilist account of free will, debated with Bishop Bramhall, remains influential.
+
+    Others question how closely his politics really depends on his physics, since he presented the political argument as accessible to anyone who examines
+    their own passions. His mechanism remains a reference point today.
+  context: |
+    Hobbes planned a philosophical system in three parts, On Body, On Man and On the Citizen, moving from physics through psychology to politics. Leviathan
+    opens with chapters on sense, imagination, speech and the passions before turning to the state of nature, showing how he built his political theory on
+    his account of human nature as matter in motion.
+
+    His materialism also shaped his attacks on scholastic philosophy, which he accused of using meaningless terms like "abstract essences" and "separated
+    forms" to support the power of the clergy.
+  contrast: |
+    Descartes, Hobbes's contemporary, also explained bodies mechanically but held that the mind is an immaterial thinking substance; Hobbes criticised
+    Descartes's Meditations for this in his published Objections. Democritus and the ancient atomists had already explained the world through bodies in
+    motion.
+
+    Pierre Gassendi revived Epicurean atomism in Hobbes's Paris circle, but kept an immaterial soul and divine creation. Hobbes went further, denying
+    incorporeal substance altogether. Hobbes stands out as the most uncompromising materialist of his century, extending mechanical explanation from planets and bodies to sensation, thought, will and finally to the foundations of political society itself.
+  quotes:
+  - text: That which is not body is no part of the universe.
+    source: Leviathan, ch. 46 (1651)
+  - text: For reason, in this sense, is nothing but reckoning, that is adding and subtracting, of the consequences of general names agreed upon.
+    source: Leviathan, ch. 5 (1651)
+- id: power-after-power
+  title: Restless desire for power
+  linkName: Leviathan
+  wiki: Leviathan (Hobbes book)
+  distractors:
+  - nietzsche
+  - machiavelli
+  - spinoza
+  prompt: |
+    What do human beings want? A seventeenth-century philosopher rejected the old answer that they seek a final goal, an ultimate good in which they
+    could rest content. There is no such final end in this life, he wrote. Happiness is a continual progress of desire from one object to another, the
+    attaining of the former being only the way to the latter.
+
+    Since people want not only to enjoy a good once but to secure the way to their future desires, they seek the means to do so, and those means are what
+    he called power: wealth, reputation, friends, office, skill. And because power is relative, measured against the power of others, no amount of it is
+    ever securely enough.
+
+    So he put forward, as a general inclination of all mankind, a perpetual and restless desire of power after power, that ceases only in death. Not
+    because people always want more pleasure, he explained, but because they cannot assure the power they have without acquiring more.
+  statement:
+    text: |
+      So that in the first place, I put for a general inclination of all mankind a perpetual and restless desire of power after power, that ceaseth only in death. And the cause of this is not always that a man hopes for a more intensive delight than he has already attained to ... but because he cannot assure the power and means to live well, which he hath present, without the acquisition of more.
+    source: Leviathan, ch. 11 (1651)
+  meaning: |
+    Hobbes rejects the classical idea of a highest good (summum bonum) in which desire comes to rest. A person whose desires came to an end would be as
+    dead as one whose senses and imagination had stopped. Life is motion, and happiness ("felicity") is continual success in obtaining what one desires.
+
+    Power, which Hobbes defines as a person's present means to obtain some future apparent good, is therefore the universal object of human striving. It
+    includes natural powers, such as strength and eloquence, and instrumental powers, such as riches, reputation and friends. Because power is
+    comparative, each person's power is limited by others', and the pursuit of security leads to competition without limit.
+
+    The desire for power after power is not presented as a moral failing but as a structural feature of human life under uncertainty. It explains why
+    the state of nature becomes a war, and why only a sovereign with overwhelming power can stop the competition from turning violent. Security, not greed, is the deepest motive. Only peace makes moderation possible.
+  interpretations: |
+    Some readers see in this passage a cynical view of humanity, but Hobbes insisted that he was describing tendencies that arise from insecurity, not a
+    lust for domination in everyone. Many people, he said, would be content with moderate power if they could be secure in it.
+
+    C. B. Macpherson read the passage as a description of competitive market society, in which each person's worth is the price others will pay for his
+    power. Others compare it to Nietzsche's will to power, though Nietzsche saw power as self-expression and growth, not merely as security.
+
+    Political realists in international relations, such as Hans Morgenthau, drew on Hobbes's idea that power is relative and that the pursuit of security
+    can drive endless competition among states.
+  context: |
+    The passage belongs to Hobbes's account of human nature in Part I of Leviathan, which analyses the passions, manners and powers of human beings before
+    turning to the state of nature. It supplies the psychological premise for the war of all against all and for the need for absolute sovereignty.
+
+    It also shows Hobbes's break with Aristotelian ethics, which held that human beings have a natural end, the good life in a political community, whereas
+    for Hobbes the political community is an artificial device to manage endless desire.
+  contrast: |
+    Aristotle taught that human life has a final end, happiness or flourishing, in which activity is complete. Machiavelli had observed that human desires
+    are insatiable and that people always want more, but without Hobbes's systematic psychology.
+
+    Spinoza, influenced by Hobbes, described the conatus, each thing's striving to persevere in its being, and Nietzsche made the will to power the basic
+    drive of life, understood as self-overcoming rather than as the pursuit of security. Hobbes's distinctive point is that limitless striving follows from insecurity, so that it can be tamed by a power that makes people secure.
+  quotes:
+  - text: A perpetual and restless desire of power after power, that ceaseth only in death.
+    source: Leviathan, ch. 11 (1651)
+  - text: Felicity is a continual progress of the desire from one object to another, the attaining of the former being still but the way to the
+      latter.
+    source: Leviathan, ch. 11 (1651)
