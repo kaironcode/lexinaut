@@ -1,0 +1,331 @@
+id: wollstonecraft
+name: Mary Wollstonecraft
+fullName: Mary Wollstonecraft
+born: 1759
+died: 1797
+group: enlightenment
+wiki: Mary Wollstonecraft
+sep: wollstonecraft
+tradition: Enlightenment; liberal feminism; radical political thought
+lived: |
+  Born in 1759 in Spitalfields, London, the second of seven children of a father who squandered the family's money and was violent at home. Largely self- educated, she worked as a lady's companion, ran a school at Newington Green with her sister and her friend Fanny Blood, and served as a governess in Ireland. In London she became a writer and translator for the radical publisher Joseph Johnson, meeting Thomas Paine, William Blake and William Godwin. She answered Burke with A Vindication of the Rights of Men (1790) and published A Vindication of the Rights of Woman (1792). She went to Paris to observe the Revolution, had a daughter, Fanny, with the American Gilbert Imlay, and travelled through Scandinavia. She married Godwin in 1797 and died eleven days after giving birth to their daughter, Mary, later Mary Shelley, author of Frankenstein.
+giveaways:
+- wollstonecraft
+- vindication of the rights of woman
+- godwin
+- imlay
+- mary shelley
+- newington
+overview: |
+  Mary Wollstonecraft was an English writer and philosopher, best known for A Vindication of the Rights of Woman (1792), one of the founding works of
+  feminist philosophy. Writing in the age of the French Revolution, she argued that the Enlightenment's principles of reason, liberty and equality must be
+  extended to women, who were denied education, legal rights and independence and trained instead to be pleasing ornaments dependent on men.
+
+  Wollstonecraft's central claim was that women are not naturally inferior to men but appear so because of their education and social position. If women
+  seem frivolous, vain or weak, it is because they are taught from childhood to value beauty and sensibility over reason and virtue. Since virtue requires
+  reason, and since women have souls and reason like men, they must be educated as rational beings, able to become good citizens, wives and mothers by
+  their own understanding rather than by obedience.
+
+  She also wrote A Vindication of the Rights of Men (1790), among the first replies to Burke's Reflections on the Revolution in France, attacking his
+  defence of hereditary privilege and property. Her other works include a history of the French Revolution, novels such as Mary and Maria, or The Wrongs of
+  Woman, and Letters Written During a Short Residence in Sweden, Norway, and Denmark (1796), admired for its descriptions of nature and feeling.
+
+  After her death, Godwin's candid memoir of her unconventional life damaged her reputation for a century, but she was later rediscovered as a pioneer of
+  women's rights.
+quotes:
+- text: I do not wish them to have power over men; but over themselves.
+  source: A Vindication of the Rights of Woman, ch. 4 (1792)
+- text: It is time to effect a revolution in female manners — time to restore to them their lost dignity.
+  source: A Vindication of the Rights of Woman, ch. 3 (1792)
+- text: The mind will ever be unstable that has only prejudices to rest on.
+  source: A Vindication of the Rights of Woman, ch. 5 (1792)
+concepts:
+- id: rational-education
+  title: Educated for reason, not for pleasing
+  linkName: A Vindication of the Rights of Woman
+  wiki: A Vindication of the Rights of Woman
+  distractors:
+  - rousseau
+  - astell
+  - mill
+  prompt: |
+    In 1792, the most celebrated educational treatise of the age taught that a girl should be raised to please men, to be useful to them, to make herself loved
+    and honoured by them, and to make their lives agreeable. An English writer, who had worked as a governess and run a school, answered with a book of her own.
+
+    Women, she argued, are told from infancy that beauty is their sceptre. They are taught to be gentle, docile, attentive to appearance and governed by feeling.
+    Then they are despised for being weak, vain and frivolous. But these faults are not natural. They are the product of an education that deliberately keeps
+    women ignorant and dependent, like birds confined in a cage, with nothing to do but plume themselves.
+
+    If women are rational creatures with immortal souls, she insisted, they must be educated to think for themselves, to acquire knowledge and to practise virtue by
+    understanding rather than by obedience.
+  statement:
+    text: |
+      My own sex, I hope, will excuse me, if I treat them like rational creatures, instead of flattering their fascinating graces, and viewing them as if they were in a state of perpetual childhood, unable to stand alone.
+    source: A Vindication of the Rights of Woman, Introduction (1792)
+  meaning: |
+    Wollstonecraft's central argument in A Vindication of the Rights of Woman is that women are rational beings and must be educated as such. She attacks the
+    prevailing view, expressed by writers such as Rousseau and Dr. John Gregory, that women should be raised to be charming, obedient and dependent companions for
+    men, with an education focused on appearance, accomplishments and sensibility.
+
+    Such an education, she argues, produces exactly the defects it claims to find in women: vanity, cunning, weakness and frivolity. Women deprived of reason
+    cannot be truly virtuous, since virtue requires understanding; they can only follow rules imposed by others or manipulate men through their charms. They also
+    make poor mothers and companions, unable to educate their children or to be genuine friends to their husbands.
+
+    Wollstonecraft therefore calls for a national system of coeducation, in which girls and boys learn together, studying the same subjects and developing both
+    body and mind. Educated women would be independent, able to earn a living, to contribute to society and to marry as equals, on the basis of friendship and
+    mutual respect.
+  interpretations: |
+    A Vindication of the Rights of Woman is widely regarded as a founding text of liberal feminism, which seeks equal rights and opportunities for women within a
+    framework of individual liberty and reason. Its argument that gender differences are largely produced by education and socialisation anticipated later
+    feminist theories, including Simone de Beauvoir's.
+
+    Some critics have noted Wollstonecraft's harsh descriptions of women's behaviour, and her focus on middle-class women, as limitations. Others debate whether
+    she sought equality in all spheres or primarily valued women's roles as rational mothers and citizens.
+
+    The book has also been read as a contribution to republican political theory, emphasising independence and freedom from domination as conditions of virtue. Her proposal for national coeducation was remarkably ahead of its time in Britain.
+  context: |
+    Wollstonecraft wrote the Vindication in about six weeks in late 1791, partly in response to Talleyrand's report to the French National Assembly, which proposed
+    that girls receive only a domestic education. She dedicated the book to Talleyrand, urging him to reconsider.
+
+    It drew on her experience as a teacher and governess, on her earlier Thoughts on the Education of Daughters (1787), and on the radical circle around her publisher
+    Joseph Johnson. It was widely read and reviewed, and translated into French and German within a year.
+  contrast: |
+    Rousseau's Emile argued that a woman's education should be relative to men, training her to please and serve; Wollstonecraft devoted much of her book to refuting
+    him. Mary Astell, a century earlier, had called for women's education and criticised marriage, though from a conservative religious standpoint.
+
+    John Stuart Mill and Harriet Taylor Mill, in The Subjection of Women (1869), carried Wollstonecraft's arguments into a full liberal case for legal and political
+    equality, including women's suffrage. Where Rousseau saw a separate nature, Wollstonecraft saw a separate training, and asked what women might become if they were taught like men.
+  quotes:
+  - text: My own sex, I hope, will excuse me, if I treat them like rational creatures.
+    source: A Vindication of the Rights of Woman, Introduction (1792)
+  - text: Taught from their infancy that beauty is woman's sceptre, the mind shapes itself to the body, and, roaming round its gilt cage, only
+      seeks to adorn its prison.
+    source: A Vindication of the Rights of Woman, ch. 3 (1792)
+- id: power-over-themselves
+  title: Power over themselves
+  linkName: Feminism
+  wiki: Liberal feminism
+  distractors:
+  - beauvoir
+  - de-gouges
+  - mill
+  prompt: |
+    Critics of an eighteenth-century English writer accused her of wanting to turn the world upside down: of seeking to make women masters of men, to overthrow the
+    natural order of the family, and to unsex her readers.
+
+    She replied that they had misunderstood her entirely. She did not want women to rule men, or to compete with them for dominance. What she wanted was something
+    at once more modest and more radical. Women had been taught to gain power over men by flattery, beauty and cunning, the weapons of the weak. This kind of power
+    was degrading to both sexes and left women at the mercy of men's passing desires.
+
+    The power she sought for women was the power that men took for granted for themselves: the ability to think, to judge, to support themselves, and to govern their
+    own lives by reason.
+  statement:
+    text: |
+      I do not wish them to have power over men; but over themselves.
+    source: A Vindication of the Rights of Woman, ch. 4 (1792)
+  meaning: |
+    Wollstonecraft's ideal for women is self-government: the capacity to direct one's own life by reason, independently of the will of others. She contrasts this with
+    the "power" that women were encouraged to seek through their charms, an influence over men gained by flattery and manipulation, which kept them dependent and
+    degraded.
+
+    Self-government has several dimensions in her thought. Intellectually, it means thinking for oneself, rather than accepting opinions on authority. Morally, it means
+    practising virtue from understanding, not from fear or the desire to please. Economically, it means being able to earn a living, so that marriage is not a woman's
+    only means of support. Politically, Wollstonecraft suggested that women should have their own representatives in government, rather than being "arbitrarily governed"
+    without any direct share in deliberation.
+
+    This ideal links Wollstonecraft's feminism to the republican tradition, which held that freedom consists in not being subject to the arbitrary will of another. A wife
+    whose husband had complete legal control over her property and person was, in her view, in a condition close to slavery.
+  interpretations: |
+    Wollstonecraft's call for women's self-government is often seen as the core of liberal and republican feminism. Philosophers such as Philip Pettit and Quentin Skinner
+    have discussed her as a theorist of freedom as non-domination, and feminist historians regard her as a pioneer of the demand for women's political rights.
+
+    Her suggestion that women should have representatives is one of the earliest arguments in English for women's political participation, though she raised it only briefly,
+    anticipating that it would be ridiculed.
+
+    Later feminists, from the suffragists to second-wave writers, invoked Wollstonecraft as a forerunner, while debating how far her ideal of rational independence
+    captures the full range of women's experience and interests. Her image of women as caged birds became a lasting metaphor in feminist writing.
+  context: |
+    The phrase appears in chapter 4 of the Vindication, "Observations on the State of Degradation to which Woman is reduced by Various Causes". Wollstonecraft wrote at a time
+    when English married women had almost no legal existence apart from their husbands, under the doctrine of coverture, and were excluded from universities, professions
+    and politics.
+
+    Her argument reflects the political ferment of the French Revolution, in which women such as Olympe de Gouges also demanded equal rights. She wrote as a woman who had supported herself by her pen, which was itself unusual and widely mocked at the time.
+  contrast: |
+    Olympe de Gouges, in her Declaration of the Rights of Woman and of the Female Citizen (1791), demanded full political equality for women in revolutionary France. Simone de
+    Beauvoir's The Second Sex (1949) analysed how women are constituted as "Other" and argued that one is not born but becomes a woman.
+
+    John Stuart Mill argued that the legal subordination of women was a relic of the law of force, wrong in itself and a hindrance to human improvement. Wollstonecraft's emphasis falls on independence of mind and livelihood as the foundation of all other rights.
+  quotes:
+  - text: I do not wish them to have power over men; but over themselves.
+    source: A Vindication of the Rights of Woman, ch. 4 (1792)
+  - text: Women ought to have representatives, instead of being arbitrarily governed without having any direct share allowed them in the deliberations
+      of government.
+    source: A Vindication of the Rights of Woman, ch. 9 (1792)
+- id: rights-of-men
+  title: Reply to the defender of inherited privilege
+  linkName: A Vindication of the Rights of Men
+  wiki: A Vindication of the Rights of Men
+  distractors:
+  - paine
+  - price
+  - burke
+  prompt: |
+    In November 1790, a famous Irish-born statesman published a passionate attack on the French Revolution, defending hereditary monarchy, aristocracy, the Church and
+    the "pleasing illusions" of chivalry. Within a month, a little-known London writer published a reply, anonymously at first.
+
+    She accused the statesman of caring more for the fall of a queen than for the sufferings of the poor. He wept over the humiliation of Marie Antoinette, but had no
+    tears for the hungry, the impressed sailor dragged from his family, or the labourer whose life was ground down by poverty. His reverence for ancient institutions,
+    she argued, was really reverence for property and privilege. His appeal to sentiment and tradition was a way of avoiding the demands of reason and justice.
+
+    The rights of men, she insisted, are not inherited from ancestors. They are derived from God and from reason, and belong to every human being.
+  statement:
+    text: |
+      The birthright of man ... is such a degree of liberty, civil and religious, as is compatible with the liberty of every other individual with whom he is united in a social compact, and the continued existence of that compact.
+    source: A Vindication of the Rights of Men (1790)
+  meaning: |
+    A Vindication of the Rights of Men was among the first published replies to Burke's Reflections on the Revolution in France. Wollstonecraft defended the principles of
+    the Revolution and of her friend Richard Price, whose sermon Burke had attacked, and argued that rights rest on reason and divine law, not on inheritance or tradition.
+
+    She criticised Burke on several fronts. His defence of tradition, she argued, sanctified injustice simply because it was old; slavery too was ancient, yet surely
+    wrong. His reverence for property protected the rich and ignored the poor, and his praise of aristocracy and chivalry defended a system that corrupted both the
+    powerful and the powerless. She also attacked his aesthetic theory, arguing that his association of beauty with weakness taught women to cultivate frailty.
+
+    Wollstonecraft accused Burke of substituting sentiment for reason, rhetoric for argument. True virtue, she argued, required rational principles, not feelings
+    shaped by habit and prejudice. She also mocked his famous lament that the age of chivalry was gone, arguing that chivalry had always served the powerful and offered nothing to the poor or to women.
+  interpretations: |
+    The Vindication of the Rights of Men established Wollstonecraft's reputation as a radical writer and led directly to her more famous book on the rights of women,
+    which extended its arguments. It was published before Thomas Paine's Rights of Man and was part of the "Revolution Controversy" of the 1790s.
+
+    Scholars have praised its passion and its focus on social injustice and poverty, while some have found it less systematic than her later work. It is now read as an
+    important statement of radical Enlightenment political thought and of the critique of Burke's conservatism.
+
+    Feminist readers have highlighted its analysis of how Burke's aesthetics of the sublime and beautiful reinforced gender hierarchy. It remains a vivid early example of a woman entering public political controversy under her own name.
+  context: |
+    Wollstonecraft wrote the work rapidly, in under a month, after Burke's Reflections appeared in November 1790. The first edition was anonymous; the second, published weeks
+    later, carried her name and attracted much attention.
+
+    The work belongs to a pamphlet war that included replies by Paine, Catharine Macaulay, James Mackintosh and others, and that shaped British political debate throughout the
+    1790s, until government repression of radicals intensified. Burke never replied to her directly. Horace Walpole, a friend of Burke, called her a hyena in petticoats, a sign of the hostility women writers faced when they entered political debate in the 1790s, especially on the radical side.
+  contrast: |
+    Burke defended inherited rights and institutions as the product of accumulated wisdom; Wollstonecraft argued that rights derive from reason and that tradition often
+    preserves injustice. Thomas Paine's Rights of Man (1791) offered a more systematic defence of natural rights and popular sovereignty.
+
+    Richard Price, a dissenting minister and Wollstonecraft's friend, had celebrated the Revolution as an extension of the principles of 1688, prompting Burke's attack. Catharine Macaulay, a historian whom Wollstonecraft admired, also replied to Burke and argued for women's education, influencing her later book. Mary Wollstonecraft's reply differed from Paine's above all in its focus on poverty and on the moral effects of inequality.
+  quotes:
+  - text: The birthright of man ... is such a degree of liberty, civil and religious, as is compatible with the liberty of every other individual.
+    source: A Vindication of the Rights of Men (1790)
+  - text: Your tears are reserved, very naturally considering your character, for the declamation of the theatre, or for the downfall of queens.
+    source: A Vindication of the Rights of Men (1790)
+- id: marriage-friendship
+  title: Marriage as friendship between equals
+  linkName: Maria, or The Wrongs of Woman
+  wiki: 'Maria: or, The Wrongs of Woman'
+  distractors:
+  - aristotle
+  - astell
+  - mill
+  prompt: |
+    Love, an eighteenth-century writer observed, is by its nature a passion that cannot last. The romantic ardour that leads to marriage inevitably cools. What happens
+    then to a woman who was educated only to inspire love, and who has nothing else to offer her husband, her children or herself?
+
+    She argued that marriage should rest instead on a more durable foundation: friendship. Friendship between equals, based on mutual respect, shared understanding and
+    common pursuits, could survive the fading of passion and grow stronger with time. But friendship requires equality. A woman who is ignorant, dependent and legally
+    subordinate cannot be her husband's friend; she can only be his toy, his servant or his manipulator.
+
+    Educate women, give them independence, and marriage could become a partnership of minds. Leave them as they are, and it would remain a kind of bondage, for both.
+  statement:
+    text: |
+      Friendship is a serious affection; the most sublime of all affections, because it is founded on principle, and cemented by time. ... Love and friendship cannot subsist in the same bosom.
+    source: A Vindication of the Rights of Woman, ch. 6 (1792)
+  meaning: |
+    Wollstonecraft argued that marriage should be grounded in friendship rather than romantic passion or economic necessity. Romantic love, she held, is intense but
+    fleeting; friendship is calm, rational and lasting. A good marriage is one in which husband and wife respect each other as rational beings and share in the work of
+    raising children and contributing to society.
+
+    This ideal required radical changes in women's education and legal status. Under English law, a married woman's property, earnings and even her children belonged
+    to her husband, and divorce was nearly impossible for her to obtain. Such dependence made friendship impossible and turned marriage into "legal prostitution", in
+    which women traded their persons for support.
+
+    In her unfinished novel Maria, or The Wrongs of Woman, published after her death, Wollstonecraft depicted a wife imprisoned in an asylum by a tyrannical husband,
+    dramatising the injustice of marriage law. The novel argues that the laws of England made a wife the property of her husband, and that women of all classes suffered
+    under them.
+  interpretations: |
+    Wollstonecraft's ideal of marriage as friendship has been read as a revival of Aristotle's highest form of friendship, between equals in virtue, applied to the
+    relationship between the sexes. The political theorist Ruth Abbey argued that it anticipated John Stuart Mill's similar ideal and contemporary liberal views of
+    marriage as a partnership of equals.
+
+    Feminist scholars have debated whether Wollstonecraft's suspicion of passion reflects a repressive view of female sexuality or a realistic critique of how romance
+    was used to subordinate women. Her own life, including passionate relationships with Imlay and Godwin, complicated her theory.
+
+    The phrase "legal prostitution" for marriage was taken up by later radicals and feminists critical of the institution. Godwin's own account of their marriage suggests they tried to practise this ideal.
+  context: |
+    The discussion of marriage and friendship runs through the Vindication, especially chapters 4 and 6. Maria, or The Wrongs of Woman was left unfinished at
+    Wollstonecraft's death in 1797 and published by Godwin in 1798 in her Posthumous Works.
+
+    Her views reflected her own experiences: her mother's suffering under a violent husband, her sister Eliza's escape from an unhappy marriage, and her painful
+    relationship with Gilbert Imlay. She married Godwin in 1797, though both had criticised marriage as an institution, chiefly so that their expected child would not be stigmatised. They kept separate lodgings and continued to work independently.
+  contrast: |
+    Aristotle described the highest friendship as one between equals in virtue, but held that the relation between husband and wife was unequal. Mary Astell's Some
+    Reflections upon Marriage (1700) criticised the tyranny of husbands while accepting wifely obedience.
+
+    John Stuart Mill described his marriage with Harriet Taylor as a model of friendship between equals and argued in The Subjection of Women for legal equality in
+    marriage. Contemporary philosophers such as Susan Moller Okin argued that justice within the family is a precondition of justice in society, extending this line of thought.
+  quotes:
+  - text: Friendship is a serious affection; the most sublime of all affections, because it is founded on principle, and cemented by time.
+    source: A Vindication of the Rights of Woman, ch. 6 (1792)
+  - text: Marriage will never be held sacred till women, by being brought up with men, are prepared to be their companions rather than their mistresses.
+    source: A Vindication of the Rights of Woman, ch. 12 (1792)
+- id: virtue-sexless
+  title: Virtue has no sex
+  linkName: Sex differences in humans
+  wiki: Feminist philosophy
+  distractors:
+  - plato
+  - rousseau
+  - kant
+  prompt: |
+    Moralists of the eighteenth century often wrote of "feminine virtues" and "masculine virtues", as if goodness itself came in two kinds. Women were to be modest,
+    gentle, patient and obedient; men were to be courageous, rational, just and independent.
+
+    A London writer objected. If virtue is the perfection of reason and the image of God's goodness, she argued, it cannot vary with the body. There may be differences
+    of degree in strength, perhaps even in the use women and men are allowed to make of their abilities, but the nature of virtue must be the same for both. To speak of
+    a separate morality for women is to suggest that women are not fully human, that they have a different relation to truth and to God.
+
+    She went further. Modesty, she wrote, should be the same in both sexes; so should chastity, honesty and courage. A double standard degrades both.
+  statement:
+    text: |
+      I here throw down my gauntlet, and deny the existence of sexual virtues, not excepting modesty. For man and woman, truth, if I understand the meaning of the word, must be the same.
+    source: A Vindication of the Rights of Woman, ch. 4 (1792)
+  meaning: |
+    Wollstonecraft rejects the idea that there are separate virtues for men and women. Virtue, she argues, is grounded in reason and in the nature of God, and since both
+    sexes have reason and are created by the same God, they must share the same standard of virtue. There is one morality, one truth, for all rational beings.
+
+    This position challenged the dominant view of her time, which held that women's virtues, such as modesty, delicacy, gentleness and submission, were fundamentally
+    different from men's. Wollstonecraft argued that these supposedly feminine virtues were often vices in disguise, the result of women's dependence and lack of
+    education. True modesty, for example, is not bashfulness or affected ignorance but a sober estimation of oneself, which both sexes should practise.
+
+    She also attacked the sexual double standard, which punished women severely for unchastity while tolerating it in men. Chastity, she argued, should be required of
+    both, and the cultivation of reason would make both sexes more virtuous. In short, the same reason in all should yield the same virtue in all.
+  interpretations: |
+    Wollstonecraft's denial of "sexual virtues" is one of the clearest statements of moral equality between the sexes in Enlightenment thought. It has been read as a
+    precursor of liberal feminism's insistence on a single standard of rights and morality for all.
+
+    Some later feminists, especially those associated with care ethics, such as Carol Gilligan, argued that women's moral experience may differ, emphasising care and
+    relationships rather than abstract principles. Others defend Wollstonecraft's universalism as necessary to resist the use of difference to justify subordination.
+
+    Scholars have also emphasised the religious foundations of her argument, rooted in rational dissenting Christianity. Debates about whether moral reasoning differs by gender, and whether such differences are natural or learned, continue in moral psychology, and Wollstonecraft's position remains a reference point for those who emphasise shared rational capacities over difference.
+  context: |
+    The argument appears throughout the Vindication, especially in chapter 4 and in chapter 7 on modesty. It reflects Wollstonecraft's engagement with the rational
+    dissenting tradition of Richard Price, who held that moral truths are eternal and knowable by reason.
+
+    It was directed especially against conduct books for young women and against Rousseau's view that women's virtue lay in modesty and the preservation of reputation. Wollstonecraft's claim was bold for its time: she called it throwing down her gauntlet, knowing that many readers would find it scandalous, especially in relation to modesty and chastity.
+  contrast: |
+    Plato, in the Republic, argued that women could be guardians and share the same education, though he regarded them as weaker on average. Rousseau held that men and
+    women have different natures and therefore different virtues and educations.
+
+    Kant, in his early writings, described women's understanding as "beautiful" and men's as "deep", reflecting the view of sexual virtues that Wollstonecraft opposed. Mary Wollstonecraft insisted that differences of strength do not imply differences of moral kind, a distinction that later feminists used to separate biology from moral and political status.
+  quotes:
+  - text: I here throw down my gauntlet, and deny the existence of sexual virtues, not excepting modesty.
+    source: A Vindication of the Rights of Woman, ch. 4 (1792)
+  - text: For man and woman, truth, if I understand the meaning of the word, must be the same.
+    source: A Vindication of the Rights of Woman, ch. 4 (1792)

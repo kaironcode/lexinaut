@@ -1,0 +1,344 @@
+id: bentham
+name: Jeremy Bentham
+fullName: Jeremy Bentham
+born: 1748
+died: 1832
+group: political
+wiki: Jeremy Bentham
+sep: bentham
+tradition: Utilitarianism; legal positivism; philosophical radicalism
+lived: |
+  Born in 1748 in Spitalfields, London, the son of a prosperous attorney who hoped he would become Lord Chancellor. A precocious child, he entered Queen's College, Oxford, at twelve and was called to the bar, but was repelled by the confusion of English law and never practised. Instead he devoted his life to writing about law, government and reform, supported by family wealth. He published A Fragment on Government (1776) and An Introduction to the Principles of Morals and Legislation (1789), designed the Panopticon prison, and corresponded with reformers across Europe and the Americas. He was made an honorary citizen of revolutionary France in 1792. In later life he led the Philosophical Radicals with James Mill, helped found the Westminster Review, and inspired the founding of University College London. He died in London in 1832; at his request his body was dissected and his preserved skeleton, dressed in his clothes, is displayed as the "Auto-Icon" at UCL.
+giveaways:
+- bentham
+- benthamite
+- panopticon
+- felicific
+- auto-icon
+- spitalfields
+overview: |
+  Jeremy Bentham was an English philosopher, jurist and social reformer, and the founder of modern utilitarianism. His guiding idea was simple and radical:
+  the right action, and the right law, is the one that produces the greatest happiness of the greatest number. Pleasure and pain, he argued, are the only
+  things good or bad in themselves, and all moral and political questions can in principle be settled by calculating their consequences for human
+  happiness.
+
+  Bentham applied this principle with relentless consistency to the institutions of his day. He attacked the common law as a mass of fictions made by
+  judges, called for systematic codification of law, and invented the word "codification" itself, as well as "international", "maximise" and "minimise".
+  He rejected natural rights as "nonsense upon stilts", holding that rights are created by law and justified only by their utility. He argued for
+  democratic reform, the secret ballot, freedom of the press, equal treatment of women, the abolition of slavery and of the death penalty, the
+  decriminalisation of homosexuality, and the welfare of animals, whose capacity to suffer, he said, gives them moral standing.
+
+  Bentham also designed the Panopticon, a circular prison in which inmates could be watched at all times from a central tower without knowing when they were
+  observed. He spent years and much of his fortune trying to have it built.
+
+  His followers, the Philosophical Radicals, including James Mill and his son John Stuart Mill, carried his ideas into British politics, contributing to
+  reforms of Parliament, the law and public administration in the nineteenth century.
+quotes:
+- text: It is the greatest happiness of the greatest number that is the measure of right and wrong.
+  source: A Fragment on Government, Preface (1776)
+- text: Natural rights is simple nonsense; natural and imprescriptible rights, rhetorical nonsense, nonsense upon stilts.
+  source: Anarchical Fallacies (written 1796)
+- text: The question is not, Can they reason? nor, Can they talk? but, Can they suffer?
+  source: An Introduction to the Principles of Morals and Legislation, ch. 17, note (1789)
+concepts:
+- id: principle-of-utility
+  title: Two sovereign masters
+  linkName: Utilitarianism
+  wiki: Utilitarianism
+  distractors:
+  - mill
+  - epicurus
+  - kant
+  prompt: |
+    A young English lawyer, disgusted by the tangled reasoning of judges and the appeals to tradition, custom and natural law that filled legal textbooks,
+    decided to start again from what he regarded as the only solid foundation for both morals and legislation.
+
+    Nature, he declared, has placed mankind under the governance of two sovereign masters, pain and pleasure. It is for them alone to point out what we ought to
+    do, as well as to determine what we shall do. On the one hand the standard of right and wrong, on the other the chain of causes and effects, are fastened to
+    their throne. They govern us in all we do, in all we say, in all we think.
+
+    From this starting point he derived a single test for every action of an individual and every measure of a government: does it tend to increase or diminish
+    the happiness of the party whose interest is in question? Everything else, he said, was either a disguised version of this principle or mere prejudice.
+  statement:
+    text: |
+      Nature has placed mankind under the governance of two sovereign masters, pain and pleasure. It is for them alone to point out what we ought to do, as well as to determine what we shall do.
+    source: An Introduction to the Principles of Morals and Legislation, ch. 1 (1789)
+  meaning: |
+    The principle of utility is the foundation of Bentham's philosophy. It holds that the rightness of any action, by an individual or a government, depends
+    entirely on its tendency to augment or diminish the happiness of those affected. Happiness consists in pleasure and the absence of pain; nothing else is
+    good or bad in itself.
+
+    Bentham presents the principle as both psychological and moral. Psychologically, he believed that human beings are always moved by the pursuit of pleasure
+    and the avoidance of pain. Morally, he held that pleasure and pain are the only true standard of value. Each person's happiness counts equally: as his
+    follower would put it, everybody to count for one, nobody for more than one.
+
+    Bentham argued that every other proposed moral standard, such as the moral sense, natural law, divine will, or the "fitness of things", either secretly
+    relies on utility or is arbitrary, a way of imposing one's own sentiments on others. He insisted that legislation be judged by the same test: a law is good
+    only if it increases the total happiness of the community, which is nothing but the sum of the happiness of its individual members.
+  interpretations: |
+    Bentham's principle of utility is the foundation of classical utilitarianism and of consequentialism more broadly, the view that the rightness of actions
+    depends only on their outcomes. It shaped welfare economics, cost-benefit analysis and evidence-based public policy.
+
+    Critics have raised objections that still define debates in ethics. Utilitarianism seems to permit sacrificing individuals for the greater good, to ignore
+    the separateness of persons, and to neglect justice, rights and integrity. Bernard Williams and John Rawls developed influential versions of these
+    criticisms. Others question whether pleasures can be measured and compared across people at all.
+
+    Defenders, from Mill and Sidgwick to Peter Singer, have refined the theory, distinguishing act and rule utilitarianism and expanding the notion of welfare
+    beyond pleasure. The debate between utilitarians and their critics remains one of the central divides in moral philosophy.
+  context: |
+    The principle appears at the opening of An Introduction to the Principles of Morals and Legislation, printed in 1780 and published in 1789. Bentham said he
+    found the phrase "the greatest happiness of the greatest number" in the writings of Joseph Priestley or Cesare Beccaria, and Francis Hutcheson had used a
+    similar formula earlier.
+
+    Bentham's aim was practical: to provide a rational basis for reforming the law, especially criminal law, which he thought should be designed to prevent harm
+    at the least cost in suffering. His later works applied the principle to constitutional design, evidence, prisons and poor relief.
+  contrast: |
+    Epicurus also held that pleasure is the good, but sought individual tranquillity rather than the reform of laws and institutions for the general happiness.
+    Kant rejected basing morality on happiness at all, grounding it instead in duty and respect for persons.
+
+    John Stuart Mill, Bentham's most famous follower, revised the theory by distinguishing higher and lower pleasures, arguing that Bentham's purely quantitative
+    view of pleasure was too crude to capture human dignity and the value of intellectual and moral life. Where Kant asked whether a principle could be universalised, Bentham asked only what it would do to the sum of happiness.
+  quotes:
+  - text: Nature has placed mankind under the governance of two sovereign masters, pain and pleasure.
+    source: An Introduction to the Principles of Morals and Legislation, ch. 1 (1789)
+  - text: It is the greatest happiness of the greatest number that is the measure of right and wrong.
+    source: A Fragment on Government, Preface (1776)
+- id: felicific-calculus
+  title: Measuring pleasures and pains
+  linkName: Felicific calculus
+  wiki: Felicific calculus
+  distractors:
+  - mill
+  - sidgwick
+  - hutcheson
+  prompt: |
+    If the rightness of an action depends on how much pleasure and pain it produces, then a legislator needs a way of measuring pleasure and pain. An English
+    reformer set out to provide one.
+
+    The value of a pleasure or pain, he argued, depends on several circumstances: its intensity, its duration, its certainty or uncertainty, and its nearness or
+    remoteness. When we consider the act that produces it, we must also consider its fecundity, the chance that it will be followed by more sensations of the
+    same kind, and its purity, the chance that it will not be followed by sensations of the opposite kind. Finally, there is its extent, the number of persons
+    affected.
+
+    Sum up the values of all the pleasures on one side and all the pains on the other, for every person concerned. The balance, if on the side of pleasure, gives
+    the good tendency of the act; if on the side of pain, the bad. He even wrote a short rhyme to help students remember the dimensions.
+  statement:
+    text: |
+      Intense, long, certain, speedy, fruitful, pure — Such marks in pleasures and in pains endure. Such pleasures seek if private be thy end: If it be public, wide let them extend.
+    source: An Introduction to the Principles of Morals and Legislation, ch. 4, note (added 1823)
+  meaning: |
+    The felicific calculus, or hedonic calculus, is Bentham's method for estimating the moral value of an action by measuring the pleasures and pains it
+    produces. It identifies seven dimensions of value: intensity, duration, certainty, propinquity (nearness in time), fecundity (tendency to produce further
+    pleasures), purity (freedom from accompanying pains) and extent (the number of people affected).
+
+    To evaluate an act, one estimates the value of each pleasure and pain it produces for each individual, adds them up, and compares the totals. The act is good
+    if the balance favours pleasure, bad if it favours pain. For a community, the procedure is repeated for every person affected, and the results summed.
+
+    Bentham did not expect the process to be carried out precisely before every moral decision, but he insisted that it should always be kept in view, especially
+    by legislators and judges, and that the closer actual practice comes to it, the closer it comes to exactness. For Bentham, all pleasures are commensurable:
+    "prejudice apart, the game of push-pin is of equal value with the arts and sciences of music and poetry", if it gives equal pleasure.
+  interpretations: |
+    The felicific calculus is often seen as an early version of the quantitative methods of modern economics and public policy, including welfare economics,
+    cost-benefit analysis and the measurement of utility. Economists such as William Stanley Jevons and Francis Ysidro Edgeworth built on Bentham's ideas in
+    developing marginal utility theory.
+
+    Critics argue that pleasures and pains cannot be measured on a single scale, that interpersonal comparisons of utility are impossible or arbitrary, and that
+    the calculus ignores the quality of pleasures. Mill's distinction between higher and lower pleasures was a direct response to the push-pin remark.
+
+    Contemporary research on subjective well-being and "happiness economics" has revived the idea of measuring happiness empirically. Behavioural economists such as Daniel Kahneman distinguished experienced utility from decision utility, explicitly invoking Bentham's original notion of pleasure and pain.
+  context: |
+    Bentham sets out the dimensions of pleasure and pain in chapter 4 of An Introduction to the Principles of Morals and Legislation (1789). The mnemonic verse was
+    added in a later edition. Chapters 5 and following classify the many kinds of pleasure and pain and the circumstances that influence sensitivity to them.
+
+    The calculus served Bentham's legal projects: punishments, he argued, should be calibrated so that the pain of punishment just outweighs the pleasure of the
+    offence, with no more suffering than is needed for deterrence.
+  contrast: |
+    Mill rejected the purely quantitative approach, arguing that some pleasures are intrinsically higher in quality than others. Henry Sidgwick gave utilitarianism
+    a more rigorous philosophical foundation, admitting difficulties in measuring happiness while defending its rational basis.
+
+    Francis Hutcheson had earlier proposed mathematical formulas for virtue and benevolence, a precedent for Bentham's attempt to quantify moral reasoning. Kant, by contrast, held that moral worth cannot be measured at all: a good will shines like a jewel for its own sake, whatever its results. Virtue ethicists add that practical wisdom cannot be reduced to a calculation, however careful, because it involves perceiving what a particular situation demands.
+  quotes:
+  - text: Intense, long, certain, speedy, fruitful, pure — Such marks in pleasures and in pains endure.
+    source: An Introduction to the Principles of Morals and Legislation, ch. 4, note
+  - text: Prejudice apart, the game of push-pin is of equal value with the arts and sciences of music and poetry.
+    source: The Rationale of Reward, bk. 3, ch. 1 (1825)
+- id: nonsense-upon-stilts
+  title: Nonsense upon stilts
+  linkName: Anarchical Fallacies
+  wiki: Anarchical Fallacies
+  distractors:
+  - locke
+  - paine
+  - burke
+  prompt: |
+    In 1789, the French National Assembly proclaimed that men are born and remain free and equal in rights, and that the aim of every political association is the
+    preservation of the natural and imprescriptible rights of man. An English reformer, sympathetic to many of the Revolution's goals, read the Declaration with
+    mounting irritation.
+
+    Rights, he argued, are the children of law. Real rights come from real laws, enforced by real governments; from imaginary laws, from laws of nature, come
+    imaginary rights. To say that rights exist prior to and independently of government is not merely false but dangerous. If every citizen believes he has
+    natural rights that no law may touch, then every law that displeases him becomes an act of tyranny, and every malcontent is licensed to resist.
+
+    The proper question is never whether a right is natural, but whether it would be useful to establish it by law.
+  statement:
+    text: |
+      Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense, nonsense upon stilts. ... Right, the substantive right, is the child of law: from real laws come real rights; but from imaginary laws, from laws of nature, fancied and invented by poets, rhetoricians, and dealers in moral and intellectual poisons, come imaginary rights.
+    source: Anarchical Fallacies (written 1796)
+  meaning: |
+    Bentham's critique of natural rights holds that there are no rights apart from those created by law. A right, he argued, is a benefit secured to a person by
+    a legal obligation imposed on others, backed by the sanctions of a government. Talk of rights existing in nature, prior to any law, is meaningless, because
+    there is no natural lawgiver to create them and no authority to enforce them.
+
+    Bentham regarded the doctrine of natural rights as both confused and dangerous. It was confused because it used the language of law without any actual law.
+    It was dangerous because it encouraged people to treat any law they disliked as a violation of their rights, undermining government and inviting anarchy.
+    Absolute rights, he noted, would also conflict: a right to liberty without limit would make all law impossible.
+
+    Bentham did not oppose good laws protecting liberty, property or security. On the contrary, he favoured many of the reforms the Declaration aimed at. But he
+    insisted that such laws be justified by their utility, by the happiness they produce, not by appeal to fictitious rights.
+  interpretations: |
+    Bentham's critique is a founding text of legal positivism, the view that law is a matter of social fact, what has been enacted by recognised authorities,
+    rather than of moral truth. His follower John Austin developed the command theory of law, and H. L. A. Hart later refined positivism in The Concept of Law.
+
+    Bentham's attack on natural rights has been echoed by critics of human rights discourse from various directions, including Marxists and communitarians.
+    Defenders of human rights reply that moral rights can exist and be known independently of legislation, and that the atrocities of the twentieth century
+    showed the need for standards above positive law.
+
+    Some scholars note that Bentham's utilitarianism itself can justify strong legal protections of individual liberties.
+  context: |
+    Bentham wrote Anarchical Fallacies around 1796 as a detailed critique of the French Declaration of the Rights of Man and of the Citizen. It was not published in
+    English until 1843, after his death, though a French version appeared earlier through his editor Étienne Dumont.
+
+    The work belongs to Bentham's wider campaign against "fictions" in law and politics, words like "natural law" and "the original contract" that, he argued, had
+    no real referent and served to obscure the real question of utility. The phrase "nonsense upon stilts" has become proverbial.
+  contrast: |
+    Locke grounded government in natural rights to life, liberty and property, which exist before and independently of the state. Thomas Paine defended the
+    Declaration and the natural rights of man against Burke.
+
+    Edmund Burke also rejected the French Declaration, but in the name of inherited rights and tradition rather than utility. Bentham, despite sharing Burke's
+    hostility to abstract rights, despised Burke's reverence for established institutions. Modern human rights theorists such as James Griffin and Jeremy Waldron have tried to answer Bentham, grounding rights in human agency or dignity while accepting that rights must be specified and enforced through institutions to have practical force.
+  quotes:
+  - text: Natural rights is simple nonsense; natural and imprescriptible rights, rhetorical nonsense, nonsense upon stilts.
+    source: Anarchical Fallacies (written 1796)
+  - text: Right, the substantive right, is the child of law.
+    source: Anarchical Fallacies (written 1796)
+- id: panopticon
+  title: The inspection house
+  linkName: Panopticon
+  wiki: Panopticon
+  distractors:
+  - foucault
+  - beccaria
+  - howard
+  prompt: |
+    Visiting his brother Samuel, who was managing estates in Russia, an English reformer came across an architectural idea that he thought could transform not only
+    prisons but factories, workhouses, hospitals, schools and asylums.
+
+    Imagine, he wrote, a circular building. The cells are arranged around the circumference, each open to the inside by an iron grating. At the centre stands a
+    tower from which an inspector can see into every cell. Blinds and partitions prevent the inmates from seeing whether the inspector is present. Each inmate
+    must therefore behave at every moment as if he were being watched, for he can never know that he is not.
+
+    Morals reformed, health preserved, industry invigorated, instruction diffused, public burthens lightened, he announced: all by a simple idea in architecture.
+    He spent much of his fortune over the next twenty years trying to persuade the British government to build one.
+  statement:
+    text: |
+      Morals reformed — health preserved — industry invigorated — instruction diffused — public burthens lightened — Economy seated, as it were, upon a rock — the gordian knot of the Poor-Laws not cut, but untied — all by a simple idea in Architecture!
+    source: Panopticon; or, the Inspection-House, Preface (1791)
+  meaning: |
+    The Panopticon ("all-seeing") is Bentham's design for an institution in which a single inspector, unseen, can observe all inmates at once. Its key principle
+    is that the inmates cannot tell when they are being watched, so they must assume they always are. Surveillance thus becomes continuous in effect while costing
+    little in practice.
+
+    Bentham saw the Panopticon as a utilitarian invention: it would reduce the cost of supervision, reform prisoners through constant discipline and productive
+    labour, and protect them from abuse, since the inspectors too could be observed by visitors and the public. He proposed that the building be run by a
+    contractor for profit, under strict rules and public inspection, combining efficiency with accountability.
+
+    Bentham applied the same principle to workhouses for the poor, which he called "Industry Houses", as well as to schools and hospitals. The Panopticon prison
+    was approved by Parliament in 1794 and land was bought, but the project was eventually abandoned in 1812, and Bentham received compensation. He also hoped the Panopticon would make punishment visible to the public, turning the prison into a kind of theatre of deterrence.
+  interpretations: |
+    The Panopticon became famous in the twentieth century through Michel Foucault's Discipline and Punish (1975), which used it as the emblem of modern
+    "disciplinary power": a power that works not by violence but by surveillance, normalisation and the internalisation of the watcher's gaze. For Foucault, the
+    Panopticon showed how modern societies produce docile, self-monitoring subjects.
+
+    The concept is now widely used in discussions of surveillance technology, from CCTV to online data collection and workplace monitoring, and has given rise
+    to terms such as "panopticism" and "the digital panopticon".
+
+    Some historians argue that Foucault exaggerated the Panopticon's influence, since few prisons were built on the plan, though several, such as Stateville in
+    Illinois and the Presidio Modelo in Cuba, followed its design.
+  context: |
+    Bentham developed the idea in a series of letters written in 1786–87 from Krichev in Russia, where his brother Samuel had designed a workshop on similar
+    principles. The letters were published in 1791 as Panopticon; or, the Inspection-House.
+
+    The project reflected Bentham's broader concern with penal reform, influenced by Cesare Beccaria and John Howard, and with the efficient administration of
+    public institutions according to the principle of utility. Bentham regarded the project's failure as one of the great disappointments of his life, and blamed the hostility of King George III and of landowners near the proposed sites. The site at Millbank was later used for a different prison.
+  contrast: |
+    Cesare Beccaria argued for proportionate, certain and humane punishment, and John Howard documented the squalor of English prisons; Bentham shared their aims
+    but sought an architectural solution.
+
+    Foucault turned Bentham's design into a critique of modern society, arguing that its logic of surveillance had spread from prisons to schools, factories,
+    hospitals and the state, a reading quite opposed to Bentham's own hopes. Jeremy Bentham saw transparency as a safeguard, applying the inspection principle to rulers as well as inmates; Foucault saw it as an instrument of control flowing in one direction only.
+  quotes:
+  - text: Morals reformed — health preserved — industry invigorated — instruction diffused — public burthens lightened ... all by a simple idea
+      in Architecture!
+    source: Panopticon; or, the Inspection-House, Preface (1791)
+  - text: The more strictly we are watched, the better we behave.
+    source: attributed to Bentham (writings on the Panopticon)
+- id: can-they-suffer
+  title: Can they suffer?
+  linkName: Animal rights
+  wiki: Animal rights
+  distractors:
+  - singer
+  - descartes
+  - kant
+  prompt: |
+    In the late eighteenth century, slavery was still legal throughout the British Empire, and animals were widely regarded as things, beings without moral
+    standing. An English jurist, in a footnote to a book on criminal law, looked ahead.
+
+    The day may come, he wrote, when the rest of the animal creation may acquire those rights which never could have been withheld from them but by the hand of
+    tyranny. The French have already discovered that the blackness of the skin is no reason why a human being should be abandoned without redress to the caprice
+    of a tormentor. It may one day be recognised that the number of the legs, the villosity of the skin, or the termination of the os sacrum are reasons equally
+    insufficient.
+
+    What else should trace the line? Is it the faculty of reason, or perhaps the faculty of speech? A full-grown horse or dog is beyond comparison a more rational,
+    as well as a more conversable animal, than an infant of a day or a week or even a month old.
+  statement:
+    text: |
+      The question is not, Can they reason? nor, Can they talk? but, Can they suffer?
+    source: An Introduction to the Principles of Morals and Legislation, ch. 17, note (1789)
+  meaning: |
+    In this famous footnote, Bentham argues that the capacity to suffer, not the capacity to reason or speak, is what gives a being moral standing. Since the
+    principle of utility counts pleasure and pain wherever they occur, the suffering of animals must count in moral and legal reasoning, just as the suffering of
+    human beings does.
+
+    Bentham draws an explicit analogy with racial slavery. Just as skin colour is no reason to deny a human being protection from cruelty, so the number of legs or
+    the presence of fur is no reason to deny it to an animal. Reason and language cannot draw the line either, since many animals surpass human infants in both,
+    yet we do not deny infants moral consideration.
+
+    Bentham did not argue that killing animals for food is always wrong. He suggested that animals, lacking anticipation of the future, may suffer less from a
+    quick death than from a lingering natural one. But he condemned the infliction of unnecessary suffering and called for legal protections against cruelty.
+  interpretations: |
+    Bentham's footnote is one of the most quoted passages in the history of animal ethics. It inspired nineteenth-century campaigns against cruelty to animals,
+    which led to the first anti-cruelty laws in Britain, and it became a cornerstone of the modern animal rights and animal welfare movements.
+
+    Peter Singer's Animal Liberation (1975) placed Bentham's question at the heart of its argument, coining the term "speciesism" for the prejudice that favours
+    members of one's own species. Others, such as Tom Regan, developed rights-based rather than utilitarian approaches to animal ethics.
+
+    Critics have questioned whether sentience alone is sufficient for moral standing, and how to weigh animal suffering against human interests. The footnote is also cited in debates about the moral status of fish, insects and possibly artificial minds.
+  context: |
+    The footnote appears in the final chapter of An Introduction to the Principles of Morals and Legislation (1789), in a discussion of the limits of the law. It
+    reflects Bentham's consistent application of the principle of utility, which counts every being capable of pleasure and pain.
+
+    Bentham wrote at a time of growing campaigns against the slave trade and of increasing concern about cruelty to animals, especially in blood sports such as
+    bull-baiting and cock-fighting. The first British animal protection law, Martin's Act against cruelty to cattle, was passed in 1822, while Bentham was still alive, and the Society for the Prevention of Cruelty to Animals followed in 1824.
+  contrast: |
+    Descartes held that animals are machines without minds or feelings, and Kant argued that we have only indirect duties concerning animals, since cruelty to
+    them may harden us toward human beings. Bentham, by contrast, gave animal suffering direct moral weight.
+
+    Peter Singer extended Bentham's argument into a systematic critique of factory farming and animal experimentation, arguing for equal consideration of
+    interests across species. Christine Korsgaard has recently developed a Kantian argument for duties to animals, challenging Kant's own conclusion while rejecting Bentham's utilitarian framework. Both views now shape animal welfare law.
+  quotes:
+  - text: The question is not, Can they reason? nor, Can they talk? but, Can they suffer?
+    source: An Introduction to the Principles of Morals and Legislation, ch. 17, note (1789)
+  - text: The day may come, when the rest of the animal creation may acquire those rights which never could have been withholden from them but
+      by the hand of tyranny.
+    source: An Introduction to the Principles of Morals and Legislation, ch. 17, note (1789)
