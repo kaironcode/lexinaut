@@ -1,0 +1,353 @@
+id: wang-yangming
+name: Wang Yangming
+fullName: Wang Shouren (Wang Yangming)
+born: 1472
+died: 1529
+group: chinese
+wiki: Wang Yangming
+sep: wang-yangming
+tradition: Neo-Confucianism; School of Mind (xinxue)
+lived: |
+  Born Wang Shouren in 1472 in Yuyao, Zhejiang, the son of a high-ranking official. As a young man he tried to follow Zhu Xi's advice to investigate things by contemplating bamboo in his father's garden for seven days, and fell ill without gaining insight. He passed the highest civil-service examination in 1499. In 1506 he protested against a powerful eunuch, was flogged and banished to Longchang in remote Guizhou, where in 1508 he had his "great awakening". Later he served as a governor and general, suppressing rebellions and in 1519 defeating the uprising of Prince Ning within weeks. He taught many disciples, who compiled his conversations as the Instructions for Practical Living. He died in 1529 on the way home from a military campaign in Guangxi.
+giveaways:
+- wang
+- yangming
+- shouren
+- liangzhi
+- xinxue
+- longchang
+overview: |
+  Wang Yangming was the most influential Confucian thinker of the Ming dynasty and the leading figure of the School of Mind. He was also a
+  successful general and official, and he insisted that philosophy must transform how a person lives and acts, not only what they think.
+
+  Wang reacted against the dominant teaching of Zhu Xi, which held that one should investigate the principles of things in the world, one by one,
+  to arrive at moral knowledge. In exile in Guizhou he concluded that principle is not found outside the mind: the mind itself is principle, and
+  everyone possesses an innate knowledge of the good (liangzhi) that tells them what is right in each situation. Moral cultivation therefore means
+  removing selfish desires that obscure this innate knowing and acting on it fully.
+
+  His most famous doctrine is the unity of knowledge and action. True knowledge, he argued, always shows itself in action: someone who claims to
+  know filial piety but does not practise it does not yet really know. Knowledge is the beginning of action, and action is the completion of
+  knowledge.
+
+  Wang also described a vision of the sage who "forms one body" with Heaven, Earth and all things, feeling the suffering of every creature as his own.
+  His teaching spread through China and became, as Yomeigaku, a major influence in Japan, inspiring samurai reformers and leaders of the Meiji
+  Restoration. Critics accused it of subjectivism and of drawing too close to Chan Buddhism, while admirers saw it as a liberation of moral
+  autonomy from bookish scholarship.
+quotes:
+- text: Knowledge is the beginning of action and action is the completion of knowledge.
+  source: Instructions for Practical Living, §5 (tr. Wing-tsit Chan)
+- text: There have never been people who know but do not act. Those who are supposed to know but do not act simply do not yet know.
+  source: Instructions for Practical Living, §5 (tr. Wing-tsit Chan)
+- text: The great man regards Heaven, Earth, and the myriad things as one body.
+  source: Inquiry on the Great Learning (tr. Wing-tsit Chan)
+concepts:
+- id: knowledge-action
+  title: Knowing and doing are one
+  linkName: unity of knowledge and action
+  wiki: Unity of knowledge and action
+  distractors:
+  - socrates
+  - zhu-xi
+  - dewey
+  prompt: |
+    A disciple of a Ming dynasty teacher raised an obvious objection. Everyone knows that children should honour their parents and that younger
+    brothers should respect their elders, yet many fail to do so. Surely this shows that knowing what is right and doing it are two different
+    things, and that one must first learn and then practise.
+
+    The teacher replied that such people have been separated from true knowledge by selfish desires. Real knowing and real doing were never two
+    things. Consider how we know that a colour is beautiful: seeing it and loving it happen at once; we do not first see and then decide to love.
+    Or how we know that a smell is bad: smelling it and disliking it are one event. Knowing pain means having felt pain; knowing cold means having
+    been cold.
+
+    Someone who says that he knows filial piety but never acts filially, the teacher concluded, has only heard words about it. Knowledge that does
+    not issue in action is not yet knowledge at all, and action carried out without understanding is blind.
+  statement:
+    text: |
+      There have never been people who know but do not act. Those who are supposed to know but do not act simply do not yet know. ... Knowledge is the direction for action and action the effort of knowledge. Knowledge is the beginning of action and action is the completion of knowledge.
+    source: Instructions for Practical Living, §5 (tr. Wing-tsit Chan)
+  meaning: |
+    Wang Yangming's doctrine of the unity of knowledge and action (zhixing heyi) holds that genuine moral knowledge and moral action are two aspects of
+    a single process. Knowing the good is not a purely intellectual grasp followed by a separate decision to act; it already includes the
+    motivation and the beginning of action, and it is completed only in action.
+
+    His favourite analogy comes from the Great Learning: one loves a beautiful colour and hates a bad smell. Perceiving and responding are a single
+    act. In the same way, when the mind is not obscured by selfish desires, seeing what filial piety requires already moves one to act filially. When
+    people claim to know but fail to act, it shows that their knowledge has been blocked or was never real.
+
+    The doctrine is a practical one. Wang aimed it against scholars who studied the classics and the principles of things endlessly, planning to act
+    later, and who used learning as a substitute for moral effort. For him, every moment of real understanding must show itself at once in conduct, and
+    every action is itself a way of coming to know.
+  interpretations: |
+    Philosophers have compared the doctrine to Socrates' claim that no one does wrong knowingly, and to Aristotle's discussion of weakness of will.
+    Some read Wang as defining moral knowledge so that it necessarily includes motivation, which would make his view a form of motivational
+    internalism in modern terms.
+
+    Others stress the practical, pedagogical purpose: Wang wanted to prevent a gap between study and conduct, and his doctrine is a call to moral
+    seriousness rather than a theory of the meaning of "know". Some scholars, such as Warren Frisina, have connected it with pragmatist ideas of
+    knowing as an activity.
+
+    Critics in his own time argued that the doctrine collapses the careful study of the classics into intuition and makes it impossible to explain
+    ordinary moral failure.
+  context: |
+    The unity of knowledge and action follows from Wang's view that the mind is principle and that everyone possesses innate knowledge of the good.
+    If moral knowledge is innate and immediate, then the task is not to accumulate information but to clear away selfish desires so that this
+    knowledge can flow into action.
+
+    In his later teaching he summarised the whole doctrine as the "extension of innate knowledge" (zhi liangzhi): fully realising, in action, what one
+    already knows to be right. His own career, combining philosophy with administration and military command, was presented by his followers as an
+    example of this unity.
+  contrast: |
+    Zhu Xi taught that knowledge comes first and action follows: one must investigate things and study the classics to know principle before one can
+    act on it reliably. Wang reversed this ordering and fused the two.
+
+    Socrates argued that virtue is knowledge and that wrongdoing comes from ignorance, which is close to Wang's view, though Socrates sought knowledge
+    through argument and definition rather than through an innate moral sense. John Dewey later treated knowing as a form of doing, an activity of
+    inquiry, from a scientific rather than a moral standpoint.
+  quotes:
+  - text: Knowledge is the beginning of action and action is the completion of knowledge.
+    source: Instructions for Practical Living, §5 (tr. Wing-tsit Chan)
+  - text: Those who are supposed to know but do not act simply do not yet know.
+    source: Instructions for Practical Living, §5 (tr. Wing-tsit Chan)
+- id: innate-knowing
+  title: Innate knowledge of the good
+  linkName: liangzhi
+  wiki: Liangzhi
+  distractors:
+  - mencius
+  - butler
+  - rousseau
+  prompt: |
+    A Ming dynasty teacher once found a thief hiding in his house and began to lecture him about conscience. The thief laughed at the idea. The
+    teacher told him to take off his outer clothes, then his shirt, and the thief obeyed. When the teacher told him to take off his underwear too,
+    the thief hesitated and refused out of shame. There, said the teacher, is your conscience: even a thief knows shame.
+
+    The story illustrates his central conviction. Every human being, whether sage or criminal, possesses an inborn knowledge of good and bad that
+    does not depend on learning or reflection. It knows at once, in each situation, what is right, just as the eye sees and the ear hears. It can be
+    clouded by selfish desires, like a mirror covered with dust, but it can never be destroyed.
+
+    The whole of moral cultivation, he taught, is to follow this inner knowing and to remove what obscures it.
+  statement:
+    text: |
+      This innate knowledge is what Mencius called the sense of right and wrong, which all men possess. The sense of right and wrong requires no deliberation to know, nor does it depend on learning to function. This is why it is called innate knowledge.
+    source: Inquiry on the Great Learning (tr. Wing-tsit Chan)
+  meaning: |
+    Liangzhi, translated "innate knowledge" or "pure knowing", is the inborn capacity of the mind to know good and evil immediately. Wang took the
+    term from Mencius, who used it for the knowledge that children have, without being taught, to love their parents and respect their elders.
+
+    For Wang, innate knowledge is not one faculty among others but the very substance of the mind. It is the same in everyone, perfectly good, and
+    identical with Heaven's principle. It does not provide abstract rules; it responds to each concrete situation, telling a person what is right
+    here and now. It is like a compass or a touchstone that can test any opinion, including the teachings of the classics and of Confucius himself.
+
+    People go wrong not because they lack this knowledge but because selfish desires obscure it. Cultivation therefore means "extending" or "realising"
+    innate knowledge (zhi liangzhi): attending to it constantly and acting on it fully in daily affairs. Wang called this the one essential teaching
+    to which all his other doctrines could be reduced.
+  interpretations: |
+    Some modern interpreters, such as Mou Zongsan, saw liangzhi as a form of moral intuition comparable to, and in some ways richer than, Kant's
+    autonomous practical reason. Others compare it to conscience in the Christian and Enlightenment traditions or to moral-sense theories.
+
+    Critics, both in the Ming and later, worried that appeal to innate knowledge allows anyone to justify their own impulses as morally right,
+    undermining the authority of the classics and of social norms. Some of Wang's radical followers, such as Li Zhi, did use the doctrine to challenge
+    convention.
+
+    Philosophers also debate whether liangzhi should be understood as knowledge, as feeling, or as a kind of moral perception in which seeing a situation
+    already involves responding to it.
+  context: |
+    Innate knowledge is the heart of Wang's mature teaching. It grounds the unity of knowledge and action, since the immediate knowing of liangzhi
+    already contains the impulse to act, and it explains his claim that the mind is principle, since moral principles are known within rather than
+    found in external things.
+
+    It also shaped his educational practice. Instead of prescribing long study of commentaries, he encouraged students to attend to their own moral
+    responses in everyday life, a method that made his teaching accessible to merchants, farmers and other people outside the scholar class.
+  contrast: |
+    Mencius had taught that human nature contains innate seeds of goodness that must be nourished, but he did not make innate knowledge the
+    sole basis of morality. Zhu Xi held that principle must be learned through study of things and texts.
+
+    In the West, Joseph Butler made conscience the supreme authority in human nature, and Rousseau praised conscience as an infallible instinct of
+    the soul. Wang's liangzhi resembles these, but he also identifies it with the cosmic principle of Heaven. Unlike them, he held that this inner knowing is the whole of moral cultivation.
+  quotes:
+  - text: The sense of right and wrong requires no deliberation to know, nor does it depend on learning to function.
+    source: Inquiry on the Great Learning (tr. Wing-tsit Chan)
+  - text: Innate knowledge is the original substance of the mind.
+    source: Instructions for Practical Living, §152 (tr. Wing-tsit Chan)
+- id: mind-is-principle
+  title: The mind is principle
+  linkName: School of Mind
+  wiki: Neo-Confucianism
+  distractors:
+  - zhu-xi
+  - berkeley
+  - lu-jiuyuan
+  prompt: |
+    As a young man, a future Ming dynasty philosopher took the advice of the official orthodoxy literally. To understand principle, it said, one must
+    investigate things one by one. So he and a friend sat in front of a bamboo grove and tried to grasp the principle of bamboo. His friend gave up after
+    three days, exhausted; he lasted seven, and fell ill without understanding anything.
+
+    Years later, banished to a remote outpost in the mountains, he suddenly understood his mistake. He had been looking for principle in the wrong place.
+    The principles of filial piety, loyalty and trust are not found in parents, rulers or friends as objects. They are in the mind that serves them. If
+    there is no mind of filial piety, there is no principle of filial piety.
+
+    Is there, he asked his students, any affair in the world outside the mind? Is there any principle outside the mind?
+  statement:
+    text: |
+      The mind is principle. Is there any affair in the world outside of the mind? Is there any principle outside of the mind? ... For example, in serving one's parents, one cannot seek for the principle of filial piety in the parent.
+    source: Instructions for Practical Living, §3 (tr. Wing-tsit Chan)
+  meaning: |
+    Wang's claim that "the mind is principle" (xin ji li) is the core of the School of Mind, which he developed from the earlier thinker Lu Jiuyuan.
+    In Neo-Confucian vocabulary, principle (li) is the pattern or reason that makes things what they ought to be, including the moral principles that
+    govern human relations. Zhu Xi had taught that principle is present in all things and must be grasped by investigating them.
+
+    Wang argued that moral principles do not exist in external objects at all. The principle of filial piety is not in one's parents but in the caring
+    mind that serves them. When the mind is free of selfish desires, it simply is principle, and it will respond correctly to every situation. To seek
+    principle outside the mind is to divide the moral life into an inner knower and an outer object, and to waste effort.
+
+    Accordingly, Wang reinterpreted the "investigation of things" (gewu) from the Great Learning. It does not mean studying external objects but
+    "rectifying" one's intentions in dealing with things, correcting what is not right in the mind as it engages with the world.
+  interpretations: |
+    Some readers have taken the claim as a form of idealism, comparable to Berkeley's, in which things depend on the mind. Wang's famous remark about
+    the flowers on a mountain, which "show their colours" only when we look at them, encouraged this reading.
+
+    Most specialists argue instead that Wang is speaking about moral meaning and value, not about the existence of physical objects. The mind is the
+    place where the world becomes meaningful and where moral principles are realised, not the creator of rocks and trees. Others see the doctrine as
+    influenced by Chan Buddhism's emphasis on the original mind, a charge his critics often made.
+
+    Modern New Confucians developed the doctrine into a metaphysics of moral mind. Their work revived Wang in the twentieth century.
+  context: |
+    "The mind is principle" grounds Wang's doctrines of innate knowledge and the unity of knowledge and action. If principle lies within, then moral
+    knowledge is innate and immediate, and the task is to act on it rather than search for it outside.
+
+    It also explains the shape of Wang's teaching career. After his awakening at Longchang in 1508, he spent the rest of his life arguing against
+    Zhu Xi's interpretation of the Great Learning, which was the basis of the official examinations, and offering students a shorter and more direct
+    path to sagehood.
+  contrast: |
+    Zhu Xi held that principle is present both in the mind and in all external things, and that it must be investigated in things through study. Lu
+    Jiuyuan, a contemporary and rival of Zhu Xi, had already said that the universe is my mind and my mind is the universe, and Wang developed this line.
+
+    Berkeley, in eighteenth-century Ireland, argued that physical objects exist only as perceived; Wang's view concerns moral principles, not the
+    existence of material things. Wang's claim concerns where moral meaning resides, and he never doubted that rocks and rivers exist.
+  quotes:
+  - text: The mind is principle. Is there any affair in the world outside of the mind? Is there any principle outside of the mind?
+    source: Instructions for Practical Living, §3 (tr. Wing-tsit Chan)
+  - text: In serving one's parents, one cannot seek for the principle of filial piety in the parent.
+    source: Instructions for Practical Living, §3 (tr. Wing-tsit Chan)
+- id: one-body
+  title: Forming one body with all things
+  linkName: Inquiry on the Great Learning
+  wiki: Wang Yangming
+  distractors:
+  - zhang-zai
+  - spinoza
+  - schopenhauer
+  prompt: |
+    Why do we feel alarm when we see a child about to fall into a well? A Ming dynasty philosopher answered that it is because our humanity forms
+    one body with the child. But the feeling does not stop there. We feel pity when we hear birds and animals cry before slaughter, distress when we
+    see plants broken and uprooted, regret even when we see tiles and stones shattered.
+
+    This shows, he argued, that the great person regards Heaven, Earth and the myriad things as one body, the world as one family and the country as
+    one person. This is not something he achieves by deliberate effort; it is the original nature of the human heart, which even the petty person
+    possesses. What makes the petty person petty is that selfish desires divide him from others, so that he separates "you" from "me" and attends only
+    to his own body.
+
+    To manifest one's clear character, then, is to restore this original unity with all things, and to love people means letting it extend in practice.
+  statement:
+    text: |
+      The great man regards Heaven, Earth, and the myriad things as one body. He regards the world as one family and the country as one person. ... That the great man can regard Heaven, Earth, and the myriad things as one body is not because he deliberately wants to do so, but because it is natural to the humane nature of his mind.
+    source: Inquiry on the Great Learning (tr. Wing-tsit Chan)
+  meaning: |
+    Wang's doctrine of "forming one body with all things" (wanwu yiti) expresses the Neo-Confucian ideal of humaneness (ren) at its widest. The
+    humane mind does not experience other people, animals, plants and even stones as separate objects; it responds to their suffering as if it were
+    its own, the way a healthy body feels pain in any of its limbs.
+
+    Wang argues from ordinary experience: the alarm we feel at a child in danger, the pity at animals being slaughtered, the regret at the destruction of
+    plants and things. These reactions show that unity with all things is the original state of the human heart, not a mystical achievement. Selfish
+    desires break this unity, creating barriers between self and others.
+
+    The doctrine has practical and political consequences. The great person's care extends from family to country to the whole world, and government
+    should aim to bring everyone into this circle of care, so that each person and each thing can fulfil its nature. Political order, on this view, is the outward extension of an inner sense of unity with others.
+  interpretations: |
+    Scholars such as Tu Weiming have seen the idea as the heart of Confucian spirituality and as a resource for environmental ethics, since it
+    includes animals, plants and the natural world within the scope of moral concern. Philip J. Ivanhoe and others have compared it with ideas of
+    moral sympathy and care.
+
+    Some interpreters emphasise its metaphysical side, the claim that all things share one qi and one principle. Others read it more modestly, as a
+    description of how a cultivated person feels and responds.
+
+    Critics ask whether a universal concern for all things can be reconciled with the Confucian emphasis on graded love, which gives priority to family.
+    Wang himself insisted that care has a natural order, starting with those closest.
+  context: |
+    The idea opens Wang's Inquiry on the Great Learning, written near the end of his life as a summary of his teaching. It connects with innate
+    knowledge, which is the mind's natural response to others, and with the unity of knowledge and action, since feeling one body with others already
+    moves a person to help them.
+
+    It draws on earlier Neo-Confucians, especially Cheng Hao, who said that the humane person forms one body with all things, and Zhang Zai, whose
+    Western Inscription called Heaven his father and Earth his mother.
+  contrast: |
+    Zhang Zai's Western Inscription described all people as one's siblings and all things as one's companions, a vision Wang shared and deepened. Mozi,
+    in ancient China, had called for impartial care for all, but Confucians criticised him for neglecting family priority.
+
+    Spinoza identified God and nature and saw the wise person's love as directed toward the whole. Schopenhauer grounded compassion in the recognition that
+    all beings are expressions of one will, a metaphysical parallel from a pessimistic standpoint. Wang's version stays rooted in everyday feelings of alarm and pity.
+  quotes:
+  - text: The great man regards Heaven, Earth, and the myriad things as one body.
+    source: Inquiry on the Great Learning (tr. Wing-tsit Chan)
+  - text: He regards the world as one family and the country as one person.
+    source: Inquiry on the Great Learning (tr. Wing-tsit Chan)
+- id: flowers-cliff
+  title: The flowers on the cliff
+  linkName: Instructions for Practical Living
+  wiki: Instructions for Practical Living
+  distractors:
+  - berkeley
+  - kant
+  - nagarjuna
+  prompt: |
+    A Ming dynasty teacher was walking with friends in the mountains. One of them pointed to a flowering tree growing on a cliff and posed a
+    challenge. You say that there is nothing under Heaven outside the mind. But these flowers blossom and fall by themselves deep in the mountains.
+    What have they to do with my mind?
+
+    The teacher answered: Before you look at these flowers, they and your mind are both in a state of silence. When you come and look at them, their
+    colours at once show up clearly. From this you can know that these flowers are not outside your mind.
+
+    The exchange became one of the most discussed passages of Chinese philosophy. Some heard in it a denial that the world exists independently of us.
+    Others heard something subtler: a claim about how things become present and meaningful only within an encounter with a living mind.
+  statement:
+    text: |
+      Before you look at these flowers, they and your mind are both in a state of silence. When you come to look at them, their colors at once show up clearly. From this you can know that these flowers are not external to your mind.
+    source: Instructions for Practical Living, §275 (tr. after Wing-tsit Chan)
+  meaning: |
+    The flowering-tree dialogue illustrates Wang's claim that nothing is outside the mind. When the friend objects that the flowers bloom and fall
+    without any relation to us, Wang replies that, unperceived, the flowers and the mind are both "silent" or "at rest", and that the flowers' colours
+    become clear only when the mind encounters them.
+
+    Wang's point is not easy to pin down. He does not say that the flowers cease to exist when unseen. He says that their brightness, their presence as
+    something meaningful, arises together with the mind's attention. Mind and world are not two separate things that later come into contact; they are
+    two poles of a single field of experience, in which things show up as what they are.
+
+    The passage connects with his doctrine that principle is in the mind. Just as the principle of filial piety is realised in the caring heart, the
+    colours of the flowers are realised in the seeing mind. The world becomes a world of significance only in relation to a responsive mind.
+  interpretations: |
+    Early Western readers often called Wang a subjective idealist on the strength of this passage, comparing him with Berkeley's claim that to be is
+    to be perceived. Many specialists reject this reading: Wang shows little interest in the existence of physical objects and much interest in how
+    things become meaningful in moral experience.
+
+    Some recent interpreters compare the passage with phenomenology, especially Husserl's correlation between consciousness and its objects or
+    Heidegger's idea that things show themselves within a world of concern. Others connect it with Buddhist ideas, current in China since Nagarjuna,
+    that things are empty of independent existence.
+
+    The dialogue remains a touchstone for debates about realism and idealism in Chinese philosophy. Its meaning is still disputed among specialists.
+  context: |
+    The passage comes from the third part of the Instructions for Practical Living, which records conversations from Wang's later years. It belongs
+    with his claim that the mind is principle and with his teaching that innate knowledge responds to each situation.
+
+    Wang usually discussed such questions for practical reasons. His aim was to turn his students away from treating things as external objects of study
+    and toward attending to how their own minds engage with things, which he believed was the starting point of moral cultivation.
+  contrast: |
+    Berkeley argued that unperceived objects continue to exist because God perceives them; Wang made no such argument and did not focus on existence at
+    all. Kant distinguished things as they appear to us from things in themselves, a distinction Wang never drew.
+
+    Nagarjuna and later Mahayana Buddhists held that all things are empty and dependently arisen. Wang, despite his critics' accusations, kept the
+    Confucian affirmation of the reality and value of the world. For Wang, the encounter between a responsive mind and a living world is where reality becomes meaningful, and that encounter is itself the place of moral practice.
+  quotes:
+  - text: When you come to look at them, their colors at once show up clearly.
+    source: Instructions for Practical Living, §275 (tr. after Wing-tsit Chan)
+  - text: There is nothing under Heaven external to the mind.
+    source: Instructions for Practical Living, §275 (tr. after Wing-tsit Chan)

@@ -1,0 +1,354 @@
+id: ibn-khaldun
+name: Ibn Khaldun
+fullName: Abū Zayd ʿAbd al-Raḥmān ibn Muḥammad ibn Khaldūn al-Ḥaḍramī
+born: 1332
+died: 1406
+group: islamic
+wiki: Ibn Khaldun
+sep: ''
+tradition: Islamic historiography; Maliki jurisprudence; philosophy of history
+lived: |
+  Born in Tunis in 1332 into an Andalusian family of scholars and officials who had left Seville a century earlier. He lost both parents to the Black Death in 1348–49. He served as secretary, envoy and minister at the courts of Fez, Granada, Bejaia and Tlemcen, often changing sides and spending time in prison. In 1375 he withdrew to the fortress of Qal'at Ibn Salama in present-day Algeria, where in about four years he drafted the Muqaddimah, the introduction to his universal history, the Kitab al-'Ibar. From 1382 he lived in Cairo as a teacher and Maliki chief judge, and in 1401 he met the conqueror Timur outside Damascus. He died in Cairo in 1406.
+giveaways:
+- khaldun
+- muqaddimah
+- asabiyya
+- asabiyyah
+- umran
+- tunis
+overview: |
+  Ibn Khaldun was a North African historian, jurist and statesman whose Muqaddimah ("Introduction") is often called the first work of
+  sociology and of the philosophy of history. Disappointed by historians who repeated impossible stories and inflated numbers, he set out to
+  found a new science of "human social organization" ('ilm al-'umran) that would explain why societies rise and fall, so that reports about
+  the past could be tested against what is possible.
+
+  His central idea is 'asabiyya, the group solidarity that binds people together, strongest among hardy desert or mountain tribes. A group
+  with strong solidarity can seize power and found a dynasty. But once settled in cities, rulers and their followers grow used to luxury,
+  depend on paid soldiers and bureaucrats, and lose the cohesion that brought them to power. Within about three or four generations the
+  dynasty weakens and is replaced by a new group with fresh solidarity. History thus moves in cycles driven by the contrast between
+  nomadic and sedentary life.
+
+  The Muqaddimah also contains striking economic analysis. Ibn Khaldun saw labour as the source of value and wealth, explained how the
+  division of labour makes cities prosperous, and argued that high taxes eventually reduce revenue by discouraging enterprise. He wrote on
+  education, the sciences, language and Sufism, and discussed the limits of philosophy and astrology as a believing Muslim jurist.
+
+  Little noticed for centuries outside a few Ottoman scholars, he was rediscovered by European orientalists in the nineteenth century and
+  is now read as a forerunner of sociology, economics and historical method.
+quotes:
+- text: The past resembles the future more than one drop of water resembles another.
+  source: Muqaddimah, Introduction (tr. Franz Rosenthal)
+- text: Prestige lasts at best four generations in one lineage.
+  source: Muqaddimah II.14 (tr. Franz Rosenthal)
+- text: The vanquished always want to imitate the victor in his distinctive mark, his dress, his occupation, and all his other conditions and
+    customs.
+  source: Muqaddimah II.22 (tr. Franz Rosenthal)
+concepts:
+- id: asabiyya
+  title: Group solidarity
+  linkName: asabiyya
+  wiki: Asabiyyah
+  distractors:
+  - machiavelli
+  - al-farabi
+  - hobbes
+  prompt: |
+    A fourteenth-century statesman, who had served and betrayed half a dozen courts, asked why some peoples conquer and others are
+    conquered. Armies, wealth and numbers were not enough to explain it. The decisive factor, he concluded, was a feeling: the sense of
+    belonging that makes members of a group defend one another, avenge one another and act together without being forced.
+
+    This feeling is born from kinship, or from long alliance and clientship that works like kinship. It is strongest among people who live
+    hard lives on the margins, in deserts and mountains, where survival depends on mutual protection and where no walls or rulers keep them
+    safe. Such groups are brave, self-reliant and loyal to their leaders.
+
+    A group with this bond can overthrow a settled dynasty whose rulers have grown soft. Its leader becomes king. But the feeling that
+    carried him to power is also the thing that his success slowly destroys, as his people move into palaces and cities.
+  statement:
+    text: |
+      Group feeling results only from blood relationship or something corresponding to it. ... The goal to which group feeling leads is royal authority.
+    source: Muqaddimah II.8 and II.17 (tr. Franz Rosenthal)
+  meaning: |
+    'Asabiyya, usually translated "group feeling" or "solidarity", is the social bond that lets a group act together for defence, attack and
+    political ambition. Ibn Khaldun traces it to blood relationship, but he stresses that what matters is the feeling of closeness, which can
+    also arise from long alliance, clientship and shared hardship. Pure genealogy without lived closeness produces no solidarity.
+
+    Solidarity is the engine of political power. Royal authority, in his view, is the natural goal of group feeling: a group with strong
+    'asabiyya seeks domination and, if it is stronger than its rivals, founds a dynasty. Within the group, leadership goes to the family with
+    the strongest solidarity, which can subordinate the others.
+
+    Religion can multiply solidarity. A religious message unites people around a common purpose, removing envy and rivalry among them, which is
+    how the early Arab Muslims achieved conquests far beyond their numbers. But religion itself, he argues, needs group feeling to succeed: a
+    prophet or reformer without a strong group behind him will fail. Without it, even a just and capable ruler cannot hold power for long.
+  interpretations: |
+    Modern scholars have compared 'asabiyya to Durkheim's social solidarity, to the idea of social capital, and to theories of collective
+    action. Ernest Gellner built on Ibn Khaldun to describe a "pendulum" in Muslim societies between tribal cohesion and urban religion.
+
+    Some historians stress that 'asabiyya is not simply tribalism: it is a general account of the cohesion any ruling group needs, and of how
+    that cohesion decays. Others note that Ibn Khaldun's examples come mainly from the Maghreb, with its Berber and Arab tribes, and question
+    whether the theory applies elsewhere.
+
+    Recent work on state formation, such as Peter Turchin's, has used the concept to model why empires form on frontiers where groups must
+    cooperate intensively against strong rivals. Others apply it to modern nations, parties and firms.
+  context: |
+    'Asabiyya is the hinge of the Muqaddimah. It explains the contrast between nomadic and sedentary life, the founding of dynasties, and the
+    cycle by which dynasties decline once luxury weakens the founders' solidarity. It also underlies his views on religion, leadership and
+    the limits of what a single ruler can do without a group behind him.
+
+    The concept belongs to his broader science of social organization, which looks for the natural causes of historical events rather than
+    relying on moral judgement or providential explanations alone.
+  contrast: |
+    Al-Farabi, following Plato, described the virtuous city as one ordered by a philosopher-ruler and knowledge of the good; Ibn Khaldun instead
+    explained political power through social cohesion, whatever the ruler's wisdom. Machiavelli, a century later, also asked how power is won and
+    kept, but focused on the skill of individual princes.
+
+    Hobbes grounded political order in fear and a contract among individuals. For Ibn Khaldun, by contrast, the unit of politics is the group bound
+    by solidarity, not the isolated person. Aristotle, too, began from the household and village rather than from individuals, but he valued the city for the good life, not as the prize of a solidarity group.
+  quotes:
+  - text: Group feeling results only from blood relationship or something corresponding to it.
+    source: Muqaddimah II.8 (tr. Franz Rosenthal)
+  - text: The goal to which group feeling leads is royal authority.
+    source: Muqaddimah II.17 (tr. Franz Rosenthal)
+- id: dynastic-cycle
+  title: The rise and fall of dynasties
+  linkName: Muqaddimah
+  wiki: Muqaddimah
+  distractors:
+  - polybius
+  - vico
+  - spengler
+  prompt: |
+    A North African historian noticed that ruling houses seemed to follow a life span, like a human being. The founder, hardened by desert
+    life and backed by loyal kinsmen, wins power and shares glory with his companions. His son, who saw how power was won, keeps some of his
+    father's qualities but begins to rule through officials rather than comrades.
+
+    The grandson knows only the palace. He imitates his predecessors without understanding what made them strong, spends on luxury, raises taxes
+    to pay for it, and hires mercenaries because his own people no longer fight for him. By the fourth generation the house has forgotten that its
+    prestige was ever earned, and it waits only for a tougher group from the margins to sweep it away.
+
+    He estimated that a dynasty rarely lasts more than three generations, about a hundred and twenty years, and that the process repeats itself
+    again and again across history.
+  statement:
+    text: |
+      As a rule, no dynasty lasts beyond the life span of three generations. ... Prestige lasts at best four generations in one lineage.
+    source: Muqaddimah III.12 and II.14 (tr. Franz Rosenthal)
+  meaning: |
+    Ibn Khaldun's theory of the dynastic cycle explains political history as a recurring pattern. A group with strong solidarity, usually from
+    the desert or mountains, conquers a settled state and founds a dynasty. Over the following generations the rulers become sedentary, wealth and
+    luxury increase, and the original solidarity weakens.
+
+    He describes stages: the founding, when the ruler shares power with his group; the stage of absolute rule, when he excludes his kinsmen and
+    relies on clients and paid troops; a stage of leisure and prosperity, with great building and display; a stage of contentment and imitation;
+    and finally a stage of waste and senility, when the dynasty is ripe for conquest. The finances follow the same arc, from low taxes and high
+    revenue at the start to high taxes and falling revenue at the end.
+
+    The cycle is presented as a natural process, like the ageing of a body. Ibn Khaldun does not think it can be prevented by good advice; at most
+    rulers can delay it. Only the details and the speed vary from case to case.
+  interpretations: |
+    Readers have compared the theory with Polybius's cycle of constitutions, Vico's course of nations and later theories of the rise and fall of
+    civilisations by Spengler and Toynbee. Others see it as an empirical generalisation from Maghrebi history, where Almoravids, Almohads, Marinids
+    and Hafsids did succeed one another in roughly this way.
+
+    Some scholars treat the theory as deterministic; others point out that Ibn Khaldun allows for variation and divine will, and describes
+    tendencies rather than laws. Economists have drawn on his account of fiscal decline, and historians of the Ottoman Empire used his model as early
+    as the seventeenth century to diagnose their own state's decay.
+
+    The theory also raises a general question that remains alive: whether the success of a society produces the very conditions that undermine it.
+  context: |
+    The cycle follows from 'asabiyya: solidarity explains the rise, and its erosion by sedentary luxury explains the fall. It connects with Ibn
+    Khaldun's contrast between nomadic ('badawa') and urban ('hadara') life, his analysis of taxation and economics, and his account of how
+    cities grow, flourish and decline with the dynasties that rule them.
+
+    It also serves his historical method, since knowledge of the normal course of dynasties lets a historian judge which reports are plausible. In this way the theory of the cycle ties his sociology, his economics and his critical history together into one explanatory scheme, which he then applies in the historical volumes of the Kitab al-'Ibar.
+  contrast: |
+    Polybius explained recurring change through the corruption of constitutional forms, monarchy into tyranny and so on, rather than through the
+    decline of group solidarity. Augustine saw history as the drama of two cities moving toward a final judgement, not as an endless cycle.
+
+    Vico later described a recurring course of nations through ages of gods, heroes and men. Modern social scientists such as Peter Turchin have tried to
+    turn Ibn Khaldun's cycle into quantitative models of state collapse. Ibn Khaldun's version is distinctive in tying the cycle to group feeling and the nomad-city contrast.
+  quotes:
+  - text: As a rule, no dynasty lasts beyond the life span of three generations.
+    source: Muqaddimah III.12 (tr. Franz Rosenthal)
+  - text: Prestige lasts at best four generations in one lineage.
+    source: Muqaddimah II.14 (tr. Franz Rosenthal)
+- id: umran
+  title: A science of human society
+  linkName: philosophy of history
+  wiki: Philosophy of history
+  distractors:
+  - comte
+  - herodotus
+  - vico
+  prompt: |
+    Historians of his time, a fourteenth-century scholar complained, copied one another uncritically. They reported armies of hundreds of
+    thousands that no country could feed, palaces that no treasury could pay for, and stories that ignored how people actually live. Untruth, he
+    wrote, naturally afflicts historical information.
+
+    The cure was not more piety or better sources alone. It was a new science: the study of human social organization itself, its nature and its
+    typical conditions. Such a science would ask how people live together, how they earn their living, why they build cities, how power works and
+    what happens to customs when one people conquers another.
+
+    With this knowledge, a historian could test any report against what is possible in society. A story that contradicted the nature of social life
+    could be rejected, however famous its source. He believed that no one had written such a science before him.
+  statement:
+    text: |
+      History is information about human social organization, which itself is identical with world civilization. It deals with such conditions affecting the nature of civilization as savagery and sociability, group feelings, and the different ways by which one group of human beings achieves superiority over another.
+    source: Muqaddimah, Book One, Introduction (tr. Franz Rosenthal)
+  meaning: |
+    Ibn Khaldun's "science of civilization" ('ilm al-'umran) is a systematic study of human society: its origins, forms of life, economy,
+    political power and culture. He presents it as an independent science, with its own subject matter, distinct from rhetoric or political advice.
+
+    Its starting point is that human social organization is necessary. Humans cannot survive alone, because they need cooperation to obtain food and
+    defend themselves, and because their aggressiveness requires a restraining authority. From this follow the main topics of the Muqaddimah: the
+    influence of climate and environment, the contrast between nomadic and sedentary peoples, solidarity and royal authority, cities and crafts, the
+    ways of earning a living, and the sciences.
+
+    The science has a critical purpose. By knowing what is natural and possible in society, a historian can sift reports, rejecting those that are
+    inconsistent with the "nature of civilization" even if they come from respected authorities. History becomes a discipline of explanation rather
+    than mere narration. In his view, a report must be checked not only by asking who transmitted it but by asking whether it could have happened at all.
+  interpretations: |
+    Many modern scholars call Ibn Khaldun the founder of sociology, centuries before Comte gave the field its name. Others warn against reading
+    modern disciplines back into him: his science is embedded in Islamic jurisprudence and Aristotelian philosophy, and it serves the practice of
+    history rather than an independent social science.
+
+    Muhsin Mahdi argued that the Muqaddimah should be read as a work of philosophy in the tradition of al-Farabi and Averroes. Others stress its
+    empirical character and its originality in method. Arnold Toynbee called it a philosophy of history, undoubtedly the greatest work of its kind.
+
+    Debate continues about the influence of Greek political thought on his work, and about how far he saw social laws as natural or as customary
+    regularities ordained by God.
+  context: |
+    The science of civilization frames the entire Muqaddimah, which serves as the theoretical introduction to his multi-volume universal history.
+    Solidarity, the dynastic cycle, urban economics and the study of the sciences are all parts of it.
+
+    It also grew out of his practical experience. As a courtier, diplomat and judge, he had seen dynasties fall and tribes shift alliances, and his
+    science distils this experience into general principles about how societies work. His own career of service, exile and imprisonment gave him unusual first-hand knowledge of how dynasties, tribes and courts behave, and he drew on it throughout the work. He completed the first draft in about five months of retreat.
+  contrast: |
+    Herodotus and Thucydides combined narrative with inquiry into causes, but did not propose a separate science of society. Al-Farabi's political
+    philosophy described the ideal city rather than actual social processes.
+
+    Comte, in the nineteenth century, founded sociology as a positive science of society, much as Ibn Khaldun had envisioned, while Vico's New Science
+    likewise sought the principles of the common nature of nations behind historical change. Ibn Khaldun's originality lies in joining critical history to a general theory of society, and in claiming that this theory was a science in its own right, with its own objects and its own methods.
+  quotes:
+  - text: Untruth naturally afflicts historical information.
+    source: Muqaddimah, Book One, Introduction (tr. Franz Rosenthal)
+  - text: Human social organization is something necessary.
+    source: Muqaddimah I, First Prefatory Discussion (tr. Franz Rosenthal)
+- id: labour-value
+  title: Labour as the source of wealth
+  linkName: Ibn Khaldun's economic thought
+  wiki: Ibn Khaldun
+  distractors:
+  - smith
+  - marx
+  - al-ghazali
+  prompt: |
+    A fourteenth-century jurist asked where wealth comes from. Gold and silver, he observed, are only measures and stores of value. What creates
+    value is human labour: the work of farmers, craftsmen, merchants and builders. Even what is gained through trade or found in nature becomes
+    useful only through the effort people put into it.
+
+    He saw that people working together produce far more than they could alone. One person cannot even make bread without the work of many others,
+    who sow, harvest, grind and bake. When many people cooperate and divide the work among themselves, a surplus arises, and this surplus allows cities to
+    grow, crafts to flourish and luxuries to be traded.
+
+    Large cities are therefore rich not because they hoard metal but because they combine the labour of many hands. When population falls, as he had
+    seen after the great plague, the crafts decline and prosperity vanishes with them.
+  statement:
+    text: |
+      Profit is the value realized from human labor. ... It is clear that gain and profit, in their entirety or for the most part, are value realized from human labor.
+    source: Muqaddimah V.1 (tr. Franz Rosenthal)
+  meaning: |
+    Ibn Khaldun's economics, set out in Book Five of the Muqaddimah, rests on the idea that labour is the source of value and wealth. Whatever people
+    earn is the value of their work, and even goods whose value seems to come from nature depend on labour to make them available.
+
+    He also analysed the division of labour. Cooperation allows a population to produce more than it needs for bare subsistence, and the surplus
+    supports crafts, sciences and luxury goods. The larger the population of a city, the more specialised and productive its labour, and the higher its
+    prices and wages for luxuries.
+
+    His analysis of public finance is equally famous. At the beginning of a dynasty, taxes are low and revenue is high because enterprise flourishes.
+    As rulers raise taxes to pay for luxury, people lose the incentive to work and invest, and revenue falls. Government trading and confiscation, he
+    warned, destroy prosperity and ultimately the dynasty itself. Justice toward subjects is therefore not only a moral duty but an economic necessity.
+  interpretations: |
+    Economists have often seen Ibn Khaldun as a forerunner of Adam Smith and the classical labour theory of value, and of the idea of the division of
+    labour. Arthur Laffer acknowledged him as a source for the relationship between tax rates and revenue now called the "Laffer curve".
+
+    Historians caution that his economic ideas are embedded in his theory of dynasties and in Islamic ethics. His labour theory is not a theory of
+    exchange value in the modern sense, and his warnings against state trading reflect concern for justice as well as efficiency.
+
+    Others have drawn on his account of population and prosperity to understand the economic effects of the Black Death in North Africa. Some see his account of luxury as an early theory of demand.
+  context: |
+    The economic analysis belongs to the science of civilization and to the dynastic cycle. Prosperity grows with the stability and population of a
+    new dynasty and declines with fiscal excess and luxury, so economics is part of the explanation of political rise and fall.
+
+    It also connects with his account of cities, crafts and the sciences, which flourish only when a surplus of labour allows people to specialise. It shows how closely his politics and economics are linked: the same luxury that weakens solidarity also raises taxes, ruins producers and empties the treasury. The decline of a dynasty is at once social, fiscal and economic, and each strand reinforces the others.
+  contrast: |
+    Al-Ghazali discussed earning a living mainly as a matter of religious ethics and lawful conduct. Ibn Khaldun instead studied the economy as a
+    natural social process with its own regularities.
+
+    Adam Smith, four centuries later, developed the division of labour and the labour theory of value into classical political economy, and Marx made
+    labour value the basis of his critique of capitalism. Ibn Khaldun anticipated both themes without their later systematic form. Ibn Khaldun's economic remarks were rediscovered only in modern times and had no direct influence on Smith or Marx, which makes the resemblance all the more striking.
+  quotes:
+  - text: At the beginning of the dynasty, taxation yields a large revenue from small assessments. At the end of the dynasty, taxation yields
+      a small revenue from large assessments.
+    source: Muqaddimah III.36 (tr. Franz Rosenthal)
+  - text: Profit is the value realized from human labor.
+    source: Muqaddimah V.1 (tr. Franz Rosenthal)
+- id: imitation-victor
+  title: The conquered imitate the conqueror
+  linkName: Muqaddimah
+  wiki: Muqaddimah
+  distractors:
+  - hegel
+  - montesquieu
+  - al-farabi
+  prompt: |
+    Watching the peoples of North Africa and Spain, a fourteenth-century observer noticed a strange pattern. Defeated peoples did not merely submit
+    to their conquerors. They copied them: their dress, their weapons, their manners and their customs, even when these were less suited to their
+    own way of life.
+
+    He explained this by a habit of the soul. People always believe that whoever has defeated them must be perfect, and they attribute the victory not
+    to ordinary causes such as solidarity but to the conqueror's customs and character. So they imitate those customs in the hope of sharing the
+    superiority. Children imitate their fathers for the same reason, and subjects imitate their rulers.
+
+    He saw a darker side too. A people that has lost its independence often loses its hope, and with it the energy to grow and prosper, until it fades away
+    under the rule of others.
+  statement:
+    text: |
+      The vanquished always want to imitate the victor in his distinctive mark, his dress, his occupation, and all his other conditions and customs. The reason for this is that the soul always sees perfection in the person who is superior to it and to whom it is subservient.
+    source: Muqaddimah II.22 (tr. Franz Rosenthal)
+  meaning: |
+    Ibn Khaldun's observation about imitation is part of his account of how culture follows power. Defeated groups tend to adopt the clothing,
+    language, military techniques and customs of the dominant group, because they believe these customs are the source of the victors' strength.
+
+    He gives a psychological explanation. The soul respects whoever overpowers it and assumes that the conqueror's superiority is due to his
+    perfection rather than to accidents of solidarity or strength. Imitation is then an attempt to share that perfection. The same mechanism explains
+    why subjects copy rulers and why the customs of the ruling dynasty spread through a whole society.
+
+    He also argued that subjugation can sap a people's vitality. A nation that has been defeated and comes under the rule of another tends to lose
+    hope, its population declines and it may eventually disappear. Cultural imitation and political dependence go together. Culture, on this view, follows power, and the spread of a dynasty's customs is one of the clearest signs of its dominance. When the dynasty falls, its customs often survive among those who imitated them.
+  interpretations: |
+    Modern readers have connected this passage to theories of cultural hegemony and colonialism. Writers on the colonial and postcolonial world,
+    including some in the twentieth-century Arab world, quoted Ibn Khaldun to explain why colonised elites adopted European dress, languages and
+    institutions.
+
+    Sociologists compare the idea with theories of reference groups and status emulation, in which lower-status groups copy higher-status ones.
+    Others point out that imitation sometimes runs the other way, as when conquerors adopt the culture of the conquered, a pattern Ibn Khaldun also
+    recognised when nomadic victors took on urban refinement.
+
+    The passage raises questions about the relationship between power and the perceived value of cultures that remain central to discussions of
+    globalisation. Others connect it with how languages spread.
+  context: |
+    The observation belongs to the second book of the Muqaddimah, on nomadic and sedentary peoples, and it supports his larger account of how
+    dynasties spread their customs and how sedentary culture eventually conquers the conquerors themselves.
+
+    It shows his method: explaining social patterns through the natural tendencies of human beings, here a tendency of the soul to admire and imitate
+    power. It also explains his remark that the customs of a city usually follow those of its rulers, so that changes of dynasty bring changes of dress, manners and taste. In this way the observation links his psychology of the soul with his large-scale account of how civilizations spread and change.
+  contrast: |
+    Al-Farabi explained the customs of a city through the opinions instilled by its rulers and lawgivers, a deliberate design rather than spontaneous
+    imitation. Montesquieu later explained national customs through climate, laws and the spirit of a nation.
+
+    Hegel's master–slave dialectic also describes a relationship between victor and vanquished, but there the slave eventually gains self-consciousness
+    through labour, whereas Ibn Khaldun stresses the vanquished's loss of energy and independence. Ibn Khaldun's account is notable for explaining a cultural pattern through a general tendency of human psychology rather than through the deliberate policies of rulers or the inherent superiority of any culture.
+  quotes:
+  - text: The vanquished always want to imitate the victor in his distinctive mark, his dress, his occupation, and all his other conditions and
+      customs.
+    source: Muqaddimah II.22 (tr. Franz Rosenthal)
+  - text: The soul always sees perfection in the person who is superior to it and to whom it is subservient.
+    source: Muqaddimah II.22 (tr. Franz Rosenthal)
