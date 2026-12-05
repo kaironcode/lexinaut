@@ -1,0 +1,338 @@
+id: hegel
+name: G. W. F. Hegel
+fullName: Georg Wilhelm Friedrich Hegel
+born: 1770
+died: 1831
+group: nineteenth
+wiki: Georg Wilhelm Friedrich Hegel
+sep: hegel
+tradition: German idealism; absolute idealism
+lived: |
+  Born in 1770 in Stuttgart, in the Duchy of Württemberg, the son of a revenue official. He studied theology at the Tübingen seminary, where he shared rooms with the poet Friedrich Hölderlin and the philosopher Friedrich Schelling, and the three celebrated the French Revolution together. After years as a private tutor in Bern and Frankfurt, he joined Schelling at the University of Jena in 1801. He finished the Phenomenology of Spirit there in 1806, as Napoleon's army entered the city after the battle of Jena. He then edited a newspaper in Bamberg and ran a secondary school in Nuremberg, where he wrote the Science of Logic. He became professor at Heidelberg in 1816 and at Berlin in 1818, where he published the Philosophy of Right (1820) and became the dominant figure in German philosophy. He died in Berlin in 1831, probably of cholera.
+giveaways:
+- hegel
+- hegelian
+- phenomenology of spirit
+- jena
+- stuttgart
+- owl of minerva
+overview: |
+  Georg Wilhelm Friedrich Hegel was the most influential of the German idealists, and one of the most ambitious system-builders in the history of
+  philosophy. He sought to show that reality as a whole is rational, a single developing totality that he called the Absolute, or Spirit (Geist), which
+  comes to know itself through nature, human history and culture, and finally through art, religion and philosophy.
+
+  Hegel's method is dialectical. Concepts, forms of consciousness and historical societies contain internal tensions or contradictions that drive them
+  beyond themselves into richer, more comprehensive forms, which preserve what was true in the earlier stages while overcoming their limitations. The word
+  he used for this process, Aufhebung, means at once to cancel, to preserve and to lift up. Truth, for Hegel, is not a single proposition but the whole,
+  the complete system reached at the end of this development.
+
+  In the Phenomenology of Spirit (1807), Hegel traced the journey of consciousness from simple sense-certainty, through self-consciousness and the famous
+  struggle of master and slave, to reason, ethical life, religion and absolute knowing. In the Philosophy of Right (1820) he described the modern state as
+  the realisation of freedom, uniting the family, civil society and political institutions. In his lectures he presented world history as the progress of
+  the consciousness of freedom.
+
+  Hegel's influence was immense and divided. Right Hegelians read him as a defender of the Prussian state and Christianity; Left or Young Hegelians,
+  including Feuerbach and Marx, turned his dialectic into a tool of radical critique. His ideas shaped Marxism, existentialism, critical theory, pragmatism
+  and much of continental philosophy.
+quotes:
+- text: What is rational is actual; and what is actual is rational.
+  source: Elements of the Philosophy of Right, Preface (1820)
+- text: The true is the whole.
+  source: Phenomenology of Spirit, Preface, §20 (1807)
+- text: The owl of Minerva begins its flight only with the onset of dusk.
+  source: Elements of the Philosophy of Right, Preface (1820)
+concepts:
+- id: master-slave
+  title: Lordship and bondage
+  linkName: Master–slave dialectic
+  wiki: Master–slave dialectic
+  distractors:
+  - marx
+  - sartre
+  - fichte
+  prompt: |
+    How does a human being become conscious of himself as a self? Not, a German philosopher argued in 1807, by looking inward, but only through another self. Self-
+    consciousness exists only in being acknowledged by another self-consciousness.
+
+    He imagined two such beings meeting for the first time. Each demands recognition from the other, and each is willing to risk its life to prove that it is free,
+    not bound to mere animal existence. They fight. One of them, fearing death, gives way and submits. He becomes the bondsman; the other becomes the lord.
+
+    But the victory turns out to be hollow. The lord is recognised only by someone he does not recognise in return, a mere servant, and so his recognition is worthless.
+    He depends on the bondsman's labour for everything. The bondsman, meanwhile, through fear and through working on the world, shaping things with his own hands, comes
+    to find in his work a reflection of his own mind. The servant, not the master, is on the path to true freedom.
+  statement:
+    text: |
+      Self-consciousness exists in and for itself when, and by the fact that, it so exists for another; that is, it exists only in being acknowledged. ... Through work, however, the bondsman becomes conscious of what he truly is.
+    source: Phenomenology of Spirit, §178 and §195 (tr. A. V. Miller)
+  meaning: |
+    The dialectic of lordship and bondage (Herrschaft und Knechtschaft), often called the master–slave dialectic, is the most famous section of the Phenomenology of Spirit.
+    It explores how self-consciousness requires recognition by another self-consciousness, and how the attempt to win recognition through domination defeats itself.
+
+    In the first stage, two self-conscious beings engage in a "life-and-death struggle", each seeking to prove its independence by risking its life. If one dies, there is
+    no one left to give recognition, so the struggle ends with one submitting. The lord gains recognition, but it is one-sided and unsatisfying, since it comes from someone
+    he regards as a mere thing. The lord also becomes dependent on the bondsman's labour, living in passive enjoyment.
+
+    The bondsman, by contrast, has experienced the fear of death, which shakes him free of attachment to particular things, and through disciplined labour he transforms the
+    world and sees his own activity embodied in it. He thus gains a form of independence and self-awareness that the lord lacks. Genuine freedom, Hegel suggests, will only
+    come with mutual recognition between equals.
+  interpretations: |
+    The master–slave dialectic has been one of the most influential passages in modern philosophy. Alexandre Kojève's lectures in Paris in the 1930s made it the key to
+    Hegel's whole philosophy, reading history as a struggle for recognition that ends in a universal, egalitarian state. His interpretation influenced Sartre, Lacan,
+    Merleau-Ponty, Bataille and others.
+
+    Marx drew on the dialectic in his analysis of labour, alienation and class struggle, and Frantz Fanon applied it to colonialism and race, arguing that the colonised
+    are denied even the reciprocal struggle Hegel describes. Simone de Beauvoir used it to analyse the relation between men and women.
+
+    Axel Honneth and others have developed a theory of recognition, drawing on Hegel, as the basis of social justice.
+  context: |
+    The dialectic appears in chapter 4 of the Phenomenology of Spirit, "The Truth of Self-Certainty", as a stage in the development of consciousness toward reason and spirit.
+    It is followed by Stoicism, Scepticism and the "Unhappy Consciousness", forms of thought in which the bondsman seeks freedom inwardly while remaining in bondage outwardly.
+
+    Hegel wrote the Phenomenology in Jena in 1805–6, amid the Napoleonic wars. Scholars have debated whether he had in mind historical slavery, the Haitian Revolution,
+    feudalism, or a purely conceptual stage in the development of self-consciousness.
+  contrast: |
+    Fichte had already argued that self-consciousness requires recognition by other free beings, a theme Hegel deepened into a dramatic struggle with historical significance.
+    Hegel's version emphasises conflict, fear of death and labour, rather than simply mutual summons to freedom.
+
+    Marx transformed the dialectic into a materialist theory of history driven by class struggle between owners and workers. Sartre, by contrast, saw human relations as
+    a perpetual conflict of gazes, each consciousness trying to objectify the other, with no final reconciliation in mutual recognition such as Hegel envisaged.
+  quotes:
+  - text: Self-consciousness exists in and for itself when, and by the fact that, it so exists for another; that is, it exists only in being acknowledged.
+    source: Phenomenology of Spirit, §178 (tr. A. V. Miller)
+  - text: It is solely by risking life that freedom is won.
+    source: Phenomenology of Spirit, §187 (tr. A. V. Miller)
+- id: dialectic
+  title: Cancelled, preserved and raised up
+  linkName: Dialectic
+  wiki: Hegelian dialectic
+  distractors:
+  - fichte
+  - plato
+  - marx
+  prompt: |
+    The bud disappears when the blossom breaks through, a German philosopher wrote, and we might say that the former is refuted by the latter. Likewise, the fruit declares
+    the blossom a false form of the plant's existence, and takes its place as the truth of the plant. These forms are not only distinct; they supplant one another as mutually
+    incompatible.
+
+    Yet at the same time, he continued, their fluid nature makes them moments of an organic unity in which they not only do not conflict but in which each is as necessary as the
+    other. This mutual necessity alone constitutes the life of the whole.
+
+    Thought, he argued, works the same way. Every concept, pushed to its limits, reveals a contradiction within itself, and this contradiction drives it forward into a richer
+    concept that both negates and preserves it. Philosophy is not a collection of separate truths, but the self-movement of the concept toward the whole.
+  statement:
+    text: |
+      The bud disappears in the bursting-forth of the blossom, and one might say that the former is refuted by the latter; similarly, when the fruit appears, the blossom is shown up in its turn as a false manifestation of the plant, and the fruit now emerges as the truth of it instead. ... But the ceaseless activity of their own nature makes them at the same time moments of an organic unity.
+    source: Phenomenology of Spirit, Preface, §2 (tr. A. V. Miller)
+  meaning: |
+    Hegel's dialectic is the method and the logic of development that runs through his whole philosophy. A concept, a form of consciousness, a work of art or a social
+    institution contains within itself a tension or contradiction. When this tension is fully worked out, the original form passes over into its opposite, and the conflict
+    between them is resolved in a higher form that incorporates both.
+
+    The key term is Aufhebung, often translated "sublation". It has three meanings in German: to cancel or negate, to preserve, and to raise up. A dialectical transition
+    cancels the earlier stage as a self-sufficient position, preserves what was true in it, and raises it to a higher level where it becomes a moment of a richer whole.
+
+    In the Science of Logic, Hegel begins with the emptiest concept, pure Being. Thought about without any determination, it turns out to be indistinguishable from Nothing.
+    The passing of Being into Nothing and of Nothing into Being is Becoming, the first concrete concept. From there Hegel develops the categories of Quality, Quantity,
+    Essence and Concept, culminating in the Absolute Idea.
+  interpretations: |
+    Hegel's dialectic has been interpreted in many ways. The familiar triad of "thesis, antithesis, synthesis" comes from Fichte and later popularisers; Hegel himself rarely used
+    these terms, and scholars warn that the triad oversimplifies his method, which proceeds by immanent critique rather than mechanical opposition.
+
+    Marx and Engels adapted the dialectic to a materialist account of nature and history, claiming to have turned Hegel "right side up". In the twentieth century, the Frankfurt
+    School, especially Adorno in Negative Dialectics, emphasised the critical, negative side of dialectic, resisting final reconciliation.
+
+    Analytic philosophers long dismissed the dialectic as obscure, but recent scholars such as Robert Brandom and Robert Pippin have reconstructed it as a theory of conceptual
+    content and rational normativity. The debate over how to read it continues.
+  context: |
+    The dialectical method is set out in the Preface to the Phenomenology of Spirit (1807) and developed systematically in the Science of Logic (1812–16) and the Encyclopaedia
+    of the Philosophical Sciences (1817). Hegel saw it as a renewal of the ancient dialectic of Heraclitus, Zeno and Plato, and as a correction of Kant's view that reason
+    falls into unavoidable contradictions.
+
+    For Hegel, contradiction is not a sign that reason has failed, but the driving force of thought and reality itself. Kant's antinomies showed this, though Kant drew the
+    wrong conclusion that reason should be limited.
+  contrast: |
+    Plato's dialectic was a method of question and answer by which the soul ascends to the Forms; Hegel's is the self-development of concepts and of reality itself. Fichte
+    introduced the triadic pattern of positing, counter-positing and synthesis, which Hegel transformed.
+
+    Marx retained the dialectical form but replaced Spirit with material forces of production and class struggle, aiming to explain and transform history rather than to
+    comprehend it as the self-knowledge of Spirit. Kierkegaard rejected Hegel's mediation of opposites, insisting on the either/or of individual choice.
+  quotes:
+  - text: The true is the whole.
+    source: Phenomenology of Spirit, Preface, §20 (tr. A. V. Miller)
+  - text: Contradiction is the root of all movement and vitality.
+    source: Science of Logic, bk. 2 (tr. A. V. Miller)
+- id: owl-of-minerva
+  title: Philosophy arrives at dusk
+  linkName: Philosophy of history
+  wiki: Elements of the Philosophy of Right
+  distractors:
+  - marx
+  - vico
+  - kant
+  prompt: |
+    Should philosophers tell the world how it ought to be? A German professor, writing in Berlin in 1820, thought not. Philosophy, he argued, always comes too late to give
+    instruction about how the world should be. As the thought of the world, it appears only when reality has completed its process of formation and made itself ready.
+
+    When philosophy paints its grey in grey, he wrote, a shape of life has grown old, and it cannot be rejuvenated, only recognised, by the grey in grey of philosophy. Each
+    individual is a child of his time, and philosophy too is its own time comprehended in thoughts. It is as foolish to imagine that a philosophy can transcend its contemporary
+    world as that an individual can overleap his own time.
+
+    He chose an image from Roman mythology: the bird of the goddess of wisdom, which begins its flight only as the day is ending.
+  statement:
+    text: |
+      When philosophy paints its grey in grey, a shape of life has grown old, and it cannot be rejuvenated, but only recognized, by the grey in grey of philosophy; the owl of Minerva begins its flight only with the onset of dusk.
+    source: Elements of the Philosophy of Right, Preface (tr. H. B. Nisbet)
+  meaning: |
+    The image of the owl of Minerva expresses Hegel's view of philosophy's relation to history. Philosophy does not predict the future or prescribe ideals for the world to
+    follow. It comprehends what has already happened, understanding the rational structure of a form of life once that form has fully developed and is beginning to decline.
+
+    This follows from Hegel's conviction that reason is already at work in reality. The task of philosophy is to recognise the rational in the actual, not to set up an abstract
+    ideal against it. Hence the Preface's famous claim: "What is rational is actual; and what is actual is rational." Hegel did not mean that everything that exists is good, but
+    that the deep structures of a historical world embody reason, which philosophy can bring to conscious understanding.
+
+    Philosophy is therefore "its own time comprehended in thoughts". Each philosophy belongs to its epoch and grasps it, but cannot leap beyond it. Only when an era is complete
+    can its meaning be fully understood, which is why wisdom arrives at dusk.
+  interpretations: |
+    The owl of Minerva passage has been read as a statement of philosophical modesty and historicism: philosophy is bound to its time and cannot legislate for the future.
+    Conservatives took it, together with "the rational is actual", as an endorsement of existing institutions, especially the Prussian state.
+
+    Left Hegelians and Marx rejected this contemplative view. Marx's eleventh thesis on Feuerbach, "The philosophers have only interpreted the world in various ways; the point
+    is to change it," is often read as a direct response. Others note that Hegel's view implies that a shape of life recognised by philosophy is already passing away, which
+    can be read as subtly critical.
+
+    The image has become a common expression for the idea that understanding comes only in retrospect.
+  context: |
+    The passage closes the Preface to the Elements of the Philosophy of Right (1820), published in Berlin during a period of political reaction after the Carlsbad Decrees of 1819,
+    which imposed censorship and repressed liberal and nationalist movements in German universities.
+
+    Hegel's philosophy of history, delivered as lectures in Berlin from 1822 and published posthumously, presented world history as the progress of the consciousness of freedom,
+    from the Oriental world, where one is free, through the Greek and Roman worlds, where some are free, to the Germanic world, where all are free.
+  contrast: |
+    Kant's philosophy of history looked forward to a cosmopolitan future of perpetual peace, a regulative ideal guiding action; Hegel looked back, comprehending the rationality of
+    what had already come to pass. Giambattista Vico had earlier seen history as a cycle of ages that human beings can understand because they made it.
+
+    Marx rejected Hegel's retrospective stance, insisting that philosophy must become practical and revolutionary, helping to bring about a new world rather than merely
+    understanding the old one as it fades into the twilight. The disagreement shaped two centuries of debate.
+  quotes:
+  - text: The owl of Minerva begins its flight only with the onset of dusk.
+    source: Elements of the Philosophy of Right, Preface (tr. H. B. Nisbet)
+  - text: Philosophy, too, is its own time comprehended in thoughts.
+    source: Elements of the Philosophy of Right, Preface (tr. H. B. Nisbet)
+- id: cunning-of-reason
+  title: The cunning of reason
+  linkName: Cunning of reason
+  wiki: Cunning of reason
+  distractors:
+  - smith
+  - kant
+  - vico
+  prompt: |
+    Looking back over world history, a nineteenth-century German philosopher saw a slaughter-bench on which the happiness of peoples, the wisdom of states and the virtue of
+    individuals had been sacrificed. Great events were driven not by noble intentions but by passions, private interests and the ambitions of individuals who cared little for
+    the common good.
+
+    Yet out of this chaos, he argued, something rational emerged. Freedom expanded; institutions became more just; human self-understanding deepened. How could this be?
+    Reason, he answered, uses the passions of individuals for its own ends. Great men, such as Caesar or Napoleon, pursued their own aims, but in doing so they carried out what
+    history required. When their work was done, they fell away like empty shells.
+
+    The universal idea, he wrote, does not itself enter into conflict and danger. It remains in the background, untouched and unharmed, and sends forth the particular passions
+    to fight in its place.
+  statement:
+    text: |
+      It is not the universal Idea which enters into opposition, conflict, and danger; it keeps itself in the background, untouched and unharmed, and sends forth the particular of passion to fight and wear itself out in its stead. It may be called the cunning of reason that it sets the passions to work for itself.
+    source: Lectures on the Philosophy of World History, Introduction (tr. after J. Sibree)
+  meaning: |
+    The "cunning of reason" (List der Vernunft) is Hegel's explanation of how history can be rational even though it is driven by irrational passions and selfish interests. Reason
+    works through individuals who pursue their own particular aims, using their energies to bring about results that they did not intend but that advance the development of
+    freedom.
+
+    Hegel singled out "world-historical individuals", such as Alexander, Caesar and Napoleon, whose personal ambitions coincided with what their age required. They grasped,
+    dimly or clearly, the next stage of the world's development and made it their aim. They were not happy, Hegel observed: they achieved their goal and then fell, like Alexander
+    dying young, Caesar murdered, Napoleon exiled.
+
+    This idea allowed Hegel to reconcile the apparent senselessness of historical suffering with his conviction that reason governs the world. History is a theodicy, a
+    justification of the ways of God or reason, showing that the evils of history serve the realisation of freedom. Individuals and peoples are thus both agents and instruments: they act freely for their own ends, yet their actions serve a larger purpose that only philosophy, looking back, can discern.
+  interpretations: |
+    The cunning of reason has been compared with Adam Smith's invisible hand, Kant's "unsocial sociability" and Vico's providence, all ideas that unintended consequences of
+    human action can produce rational or beneficial outcomes. It influenced Marx's view that history moves through the actions of classes pursuing their interests.
+
+    Critics have found the idea troubling. Kierkegaard objected that it reduced individuals to tools of an impersonal process. Karl Popper, in The Open Society and Its Enemies,
+    condemned Hegel's historicism as a justification for authoritarianism and the worship of power and success.
+
+    Others argue that Hegel was describing, not endorsing, how historical change occurs, and that his theodicy aims at understanding rather than justification. The phrase is now used loosely for any case in which history outwits its actors.
+  context: |
+    The concept appears in the introduction to Hegel's Lectures on the Philosophy of World History, delivered in Berlin five times between 1822 and 1831 and published after his
+    death by his students. The lectures present history as the progress of Spirit toward self-conscious freedom.
+
+    Hegel had seen Napoleon ride through Jena in 1806 and described him in a letter as "the world-soul on horseback", an early expression of the idea of world-historical individuals. The lectures were edited from students' notes and Hegel's own manuscripts by Eduard Gans and later by Karl Hegel, his son, and different editions vary considerably.
+  contrast: |
+    Adam Smith's invisible hand describes how self-interest in markets produces public benefit, without a cosmic purpose; Hegel's cunning of reason belongs to a philosophy of
+    Spirit realising itself in history. Kant spoke of nature's hidden plan using human antagonism to develop our capacities.
+
+    Vico saw providence guiding history through human passions toward civil society. Hegel's account is more dramatic, emphasising conflict, tragedy and the sacrifice of
+    individuals, and it was later secularised by Marx into a theory of class interests driving historical change. Tolstoy's War and Peace mocked such great-man views.
+  quotes:
+  - text: It may be called the cunning of reason that it sets the passions to work for itself.
+    source: Lectures on the Philosophy of World History, Introduction (tr. after J. Sibree)
+  - text: Nothing great in the world has been accomplished without passion.
+    source: Lectures on the Philosophy of World History, Introduction (tr. after J. Sibree)
+- id: ethical-life
+  title: Freedom made actual in institutions
+  linkName: Sittlichkeit
+  wiki: Sittlichkeit
+  distractors:
+  - kant
+  - aristotle
+  - rousseau
+  prompt: |
+    Kant had taught that morality consists in obeying a universal law that one's own reason legislates. A younger German philosopher found this noble but empty. Abstract moral
+    duty, he argued, tells us to do our duty for duty's sake, but it cannot tell us what our duties concretely are. It leaves the individual alone with his conscience, which can
+    justify anything.
+
+    Real freedom, he argued, is not found in isolated moral reflection but in a living community: in the family, bound by love; in civil society, where individuals pursue their
+    interests through work, exchange and voluntary associations; and in the state, where citizens recognise the common good as their own. In these institutions, duty and
+    inclination, individual and community, are reconciled.
+
+    The ancient Greeks had lived this way, unreflectively. Modern people must achieve it again, but consciously, through institutions that respect individual freedom.
+  statement:
+    text: |
+      Ethical life is the Idea of freedom as the living good which has its knowledge and volition in self-consciousness, and its actuality through self-conscious action.
+    source: Elements of the Philosophy of Right, §142 (tr. H. B. Nisbet)
+  meaning: |
+    Sittlichkeit, usually translated "ethical life", is Hegel's term for the concrete moral life embodied in social institutions and customs. He contrasts it with Moralität,
+    the abstract morality of individual conscience associated with Kant. Moralität is a necessary stage in the development of freedom, since it recognises the individual's
+    right to judge for himself, but on its own it is empty and potentially dangerous.
+
+    Ethical life consists of three spheres. The family is based on love and immediate unity. Civil society (bürgerliche Gesellschaft) is the sphere of the market, where
+    individuals pursue their private interests, satisfied through the division of labour, protected by law and organised in corporations. The state is the highest sphere,
+    in which individuals consciously will the universal good and find their freedom in participating in a rational political community.
+
+    In ethical life, Hegel argued, duties are not alien constraints but expressions of who we are. A person who fulfils his roles as family member, worker and citizen experiences
+    them as his own, and in this the freedom of the individual becomes actual.
+  interpretations: |
+    Hegel's concept of ethical life has been influential in social and political philosophy. Communitarians such as Charles Taylor, Michael Sandel and Alasdair MacIntyre
+    drew on it to criticise liberal individualism and to argue that identity and morality are formed within communities and traditions.
+
+    Hegel's analysis of civil society, including his worries about poverty, the creation of a "rabble" and the tendency of markets to overproduce, anticipated Marx and later
+    social theory. His account of the state was attacked by liberals, such as Popper, as authoritarian, while others read it as a defence of a constitutional, rule-of-law
+    state with representative institutions.
+
+    Axel Honneth's Freedom's Right reconstructs Hegel's theory as a basis for contemporary social freedom. Its central claim, that freedom requires supportive social institutions, remains widely discussed.
+  context: |
+    Sittlichkeit is the third and culminating part of the Elements of the Philosophy of Right (1820), following Abstract Right (property, contract and wrong) and Morality
+    (intention, welfare and conscience). Hegel delivered lectures on the philosophy of right in Heidelberg and Berlin, and his students' notes, added to later editions,
+    clarify many points.
+
+    Hegel drew on the ideal of the Greek polis, admired by German writers of his generation, and on his study of political economy, especially Adam Smith and James Steuart,
+    to understand modern commercial society.
+  contrast: |
+    Kant located morality in the autonomous rational will and its universal law; Hegel argued that this abstract morality must be completed in concrete social institutions.
+    Aristotle, whom Hegel admired, held that human beings realise their nature in the polis, though without the modern principle of individual freedom.
+
+    Rousseau sought freedom in obedience to the general will; Hegel took up this idea but criticised Rousseau and the French Revolution for basing the state on abstract
+    individual wills, which, he argued, led to the Terror. That critique remains influential.
+  quotes:
+  - text: Ethical life is the Idea of freedom as the living good.
+    source: Elements of the Philosophy of Right, §142 (tr. H. B. Nisbet)
+  - text: What is rational is actual; and what is actual is rational.
+    source: Elements of the Philosophy of Right, Preface (tr. H. B. Nisbet)

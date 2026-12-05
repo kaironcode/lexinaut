@@ -1,0 +1,326 @@
+id: schopenhauer
+name: Arthur Schopenhauer
+fullName: Arthur Schopenhauer
+born: 1788
+died: 1860
+group: nineteenth
+wiki: Arthur Schopenhauer
+sep: schopenhauer
+tradition: Post-Kantian philosophy; pessimism
+lived: |
+  Born in 1788 in Danzig (now Gdańsk) to a wealthy merchant family. His father, Heinrich Floris, groomed him for commerce, taking him on long tours of Europe; after his father's death in 1805, probably a suicide, he left business and studied at Göttingen and Berlin. His mother, Johanna, became a successful novelist in Weimar, where he met Goethe; they quarrelled bitterly and he never saw her again after 1814. His dissertation on the fourfold root of the principle of sufficient reason appeared in 1813, and his main work, The World as Will and Representation, in 1818. As a lecturer in Berlin he scheduled his classes at the same hour as Hegel's and attracted few students. He settled in Frankfurt in 1833, living alone with a succession of poodles. Fame came late, after Parerga and Paralipomena (1851). He died in Frankfurt in 1860.
+giveaways:
+- schopenhauer
+- schopenhauerian
+- danzig
+- world as will and representation
+- parerga
+overview: |
+  Arthur Schopenhauer was a German philosopher, best known for his pessimism and for being among the first Western philosophers to draw seriously on Indian
+  thought. He regarded himself as Kant's true successor and despised Hegel, Fichte and Schelling as charlatans.
+
+  Schopenhauer accepted Kant's distinction between the world as it appears to us and the thing in itself, but claimed to know what the thing in itself is:
+  will. The world as representation is the world of objects in space, time and causality, structured by our minds. But inwardly, in our own bodies, we
+  experience ourselves as striving, desiring, willing. This will, Schopenhauer argued, is the inner nature of everything, from gravity and magnetism to plant
+  growth, animal instinct and human desire: a blind, aimless, insatiable striving that has no goal beyond itself.
+
+  Since the will is never satisfied, life oscillates between pain and boredom. Desire is suffering while unfulfilled; once satisfied, it gives way to
+  boredom or to new desires. The world is therefore not the best of all possible worlds, but the worst. Yet there are ways of escape. Aesthetic
+  contemplation, especially music, frees us temporarily from willing. Compassion, which recognises that all beings share the same inner nature, is the basis
+  of morality. And in the denial of the will, achieved by saints and ascetics, Schopenhauer saw a final release, comparable to the Buddhist nirvana.
+
+  Schopenhauer's influence extended far beyond philosophy, to Wagner, Nietzsche, Tolstoy, Thomas Mann, Freud, Wittgenstein and Samuel Beckett.
+quotes:
+- text: Life swings like a pendulum backward and forward between pain and boredom.
+  source: The World as Will and Representation, vol. 1, §57 (tr. E. F. J. Payne)
+- text: Man can do what he wills but he cannot will what he wills.
+  source: On the Freedom of the Will, ch. 3 (1839)
+- text: Talent hits a target no one else can hit; genius hits a target no one else can see.
+  source: The World as Will and Representation, vol. 2, ch. 31 (paraphrase)
+concepts:
+- id: will
+  title: The world is will
+  linkName: Will (philosophy)
+  wiki: The World as Will and Representation
+  distractors:
+  - kant
+  - hegel
+  - nietzsche
+  prompt: |
+    Kant had taught that we can know only appearances, never things as they are in themselves. A younger German philosopher, who called himself Kant's only true heir, believed
+    that there was one place where we could glimpse the thing in itself: from the inside, in our own bodies.
+
+    When I raise my arm, he observed, I perceive it from outside as an object among objects, moving in space and time according to causal laws. But I also know it from within,
+    immediately, as an act of my own willing. Willing and moving are not two events connected by cause and effect; they are one and the same thing, given in two entirely different ways.
+
+    He then took a bold step. What I find in myself as will, he argued, is the inner nature of everything. The force that makes a stone fall, a magnet turn north, a plant grow
+    toward the light, an animal hunt, is the same blind striving that I experience as desire.
+  statement:
+    text: |
+      "The world is my representation": this is a truth valid with reference to every living and knowing being. ... The world is on the one side entirely representation, just as on the other it is entirely will.
+    source: The World as Will and Representation, vol. 1, §1 (tr. E. F. J. Payne)
+  meaning: |
+    Schopenhauer's main work begins with the claim that the world is "my representation": everything that exists for knowledge is an object for a subject, appearing in the
+    forms of space, time and causality, which come from the mind. This much he took from Kant. But he went beyond Kant by identifying the thing in itself, the reality behind
+    appearances, as will.
+
+    We have access to the will through our own bodies. Each of us knows his body in two ways: as an object among others, and from within, as the expression of willing. Every
+    act of will is at the same time a movement of the body. Schopenhauer argued by analogy that all phenomena, not only human and animal behaviour but also the forces of nature,
+    are expressions of the same will, which objectifies itself at different grades, from gravity up to human beings.
+
+    This will is not rational, conscious or purposeful. It is a blind, endless striving, without any final goal. Individuals are merely its passing manifestations, and the
+    intellect is its servant, a tool developed to help the will satisfy its demands.
+  interpretations: |
+    Schopenhauer's metaphysics of will has been praised for its originality and for anticipating ideas in psychology and biology. His view that the intellect serves deeper,
+    largely unconscious drives influenced Nietzsche's will to power and Freud's theory of the unconscious, and his emphasis on the sexual instinct as the strongest expression of
+    the will anticipated psychoanalysis.
+
+    Critics argue that Schopenhauer's inference from the inner experience of will to the nature of all reality is an unjustified leap, and that calling the thing in itself "will"
+    contradicts the Kantian claim that it is unknowable. Schopenhauer later conceded that will is only the thing in itself as it appears most immediately to us.
+
+    Some scholars compare his metaphysics with Indian ideas of māyā and Brahman.
+  context: |
+    The World as Will and Representation was published in December 1818 (dated 1819) and sold poorly. Schopenhauer added a second volume of supplementary essays in 1844, and a
+    third edition in 1859, as fame arrived late in his life.
+
+    The book is divided into four parts: the world as representation (epistemology), the world as will (metaphysics of nature), the world as representation again (aesthetics), and
+    the world as will again (ethics and the denial of the will). The book was largely ignored for decades; Schopenhauer complained that the academic world had conspired to silence it in favour of Hegel.
+  contrast: |
+    Kant held that the thing in itself is unknowable; Schopenhauer claimed to identify it as will, known through inner experience. Hegel saw reality as rational Spirit progressing
+    toward freedom; Schopenhauer saw it as blind, purposeless striving, with no progress in history at all.
+
+    Nietzsche took up the idea of will but rejected Schopenhauer's pessimism and his ideal of denying the will, celebrating instead the affirmation of life and the will to power.
+    Bergson's élan vital is a later, more optimistic version of a vital force underlying nature.
+  quotes:
+  - text: The world is my representation.
+    source: The World as Will and Representation, vol. 1, §1 (tr. E. F. J. Payne)
+  - text: The world is on the one side entirely representation, just as on the other it is entirely will.
+    source: The World as Will and Representation, vol. 1, §1 (tr. E. F. J. Payne)
+- id: pendulum
+  title: Between pain and boredom
+  linkName: Philosophical pessimism
+  wiki: Philosophical pessimism
+  distractors:
+  - leibniz
+  - buddha
+  - epicurus
+  prompt: |
+    Leibniz had argued that this is the best of all possible worlds. A nineteenth-century German philosopher replied that it was closer to the worst, so badly arranged that if it
+    were even a little worse it could not continue to exist at all.
+
+    All life, he argued, is essentially striving. We strive because we lack something, and lack is pain. If we fail to get what we want, we suffer. If we succeed, our satisfaction
+    is brief, because desire immediately revives in a new form. And if nothing is left to desire, we are seized by a terrible emptiness, which we call boredom.
+
+    Happiness, he concluded, is only negative: the temporary absence of pain. We do not notice our health, only our illnesses; we do not feel the hours that pass pleasantly, but
+    the slow hours drag. Even the greatest joys are shadows compared with suffering.
+  statement:
+    text: |
+      Its life swings like a pendulum backwards and forwards between pain and boredom, and these two are in fact its ultimate constituents.
+    source: The World as Will and Representation, vol. 1, §57 (tr. E. F. J. Payne)
+  meaning: |
+    Schopenhauer's pessimism follows from his metaphysics of will. Since the will is endless striving without a final goal, it can never be satisfied. Every desire springs from a
+    lack, a felt deficiency, which is a form of suffering. When a desire is fulfilled, the satisfaction is short-lived, quickly replaced by new desires or, if no desire remains, by
+    boredom, the painful awareness of the emptiness of existence.
+
+    Happiness, on this view, is essentially negative: it is merely the cessation of a pain or a want, never a positive state in its own right. Pain, by contrast, is positive: it makes
+    itself felt directly. Schopenhauer supported this with observations of animal and human life: the predator's pleasure in eating is far less than the prey's suffering in being eaten.
+
+    Schopenhauer drew radical conclusions. It would be better if the world did not exist; existence is something that ought not to be. He described the world as a kind of penal
+    colony and recommended an attitude of compassion toward all fellow sufferers.
+  interpretations: |
+    Schopenhauer is often called the philosopher of pessimism, and his work became the starting point for later pessimist philosophers such as Eduard von Hartmann and Philipp
+    Mainländer, and for "antinatalist" thinkers today, such as David Benatar, who argue that coming into existence is always a harm.
+
+    Critics argue that Schopenhauer's theory of happiness ignores positive goods, such as love, creativity and achievement, and that his view reflects his own temperament.
+    Nietzsche, initially his disciple, came to see pessimism as a symptom of declining life and sought to overcome it.
+
+    Some scholars have compared his views with the Buddhist teaching that life is dukkha, suffering caused by craving, though Schopenhauer arrived at his ideas before studying
+    Buddhism closely. His essays on suffering are still widely read.
+  context: |
+    Schopenhauer's account of suffering is developed in book 4 of The World as Will and Representation and in the essays "On the Suffering of the World" and "On the Vanity of
+    Existence" in Parerga and Paralipomena (1851), which brought him fame.
+
+    His pessimism stood out against the optimism of his era: the Enlightenment's faith in progress, Leibniz's theodicy and Hegel's view of history as the realisation of reason. It
+    found a wider audience after the failed revolutions of 1848, when many Europeans lost faith in political progress.
+  contrast: |
+    Leibniz argued that God created the best of all possible worlds; Schopenhauer turned this upside down. The Buddha taught that suffering arises from craving and can be ended by
+    extinguishing desire, a teaching Schopenhauer admired and found congenial to his own.
+
+    Epicurus also defined pleasure as the absence of pain, but drew the cheerful conclusion that a simple, tranquil life is easily attainable. Schopenhauer saw no such easy path,
+    except through art, compassion and finally renunciation. Antinatalists today push his conclusion further, arguing that it is better never to have been born at all.
+  quotes:
+  - text: Life swings like a pendulum backwards and forwards between pain and boredom.
+    source: The World as Will and Representation, vol. 1, §57 (tr. E. F. J. Payne)
+  - text: All satisfaction, or what is commonly called happiness, is really and essentially always negative only, and never positive.
+    source: The World as Will and Representation, vol. 1, §58 (tr. E. F. J. Payne)
+- id: aesthetic-contemplation
+  title: Music as a copy of the will itself
+  linkName: Philosophy of music
+  wiki: Philosophy of music
+  distractors:
+  - kant
+  - plato
+  - nietzsche
+  prompt: |
+    If life is endless striving and suffering, is there any respite? A pessimistic German philosopher found one in art. When we contemplate a beautiful landscape, a painting or a
+    tragedy with full attention, he observed, we forget ourselves. For a moment we cease to want anything. We become a pure, will-less subject of knowledge, and the wheel of
+    Ixion, the endless turning of desire, stands still.
+
+    The other arts, he argued, present the eternal Ideas, the archetypal forms in which the will objectifies itself. But one art is different. Music does not copy the Ideas at
+    all. It speaks directly of the inner nature of the world, of the will itself, in all its striving, longing, satisfaction and sorrow.
+
+    That is why music moves us so deeply and so universally, he wrote: it expresses not this or that particular joy or grief, but joy and grief themselves.
+  statement:
+    text: |
+      Music is as immediate an objectification and copy of the whole will as the world itself is, indeed as the Ideas are. ... Music is thus by no means like the other arts, namely a copy of the Ideas, but a copy of the will itself.
+    source: The World as Will and Representation, vol. 1, §52 (tr. E. F. J. Payne)
+  meaning: |
+    Schopenhauer's aesthetics, set out in book 3 of The World as Will and Representation, holds that art offers a temporary escape from the suffering of willing. In aesthetic
+    contemplation, the subject is lifted out of its individual concerns and becomes a "pure will-less subject of knowledge", absorbed in the object. The object, in turn, is perceived
+    not as a particular thing useful or harmful to us, but as an Idea, an eternal form of the will's objectification.
+
+    Each art presents different Ideas: architecture expresses gravity and rigidity, sculpture and painting the human form, poetry and tragedy human character and fate. The genius
+    is a person with an exceptional capacity for this will-less contemplation, who can communicate it to others through works of art.
+
+    Music holds a unique place. It does not represent Ideas but expresses the will directly. Melody corresponds to the striving of the human will, harmony and bass to the lower grades
+    of nature. Music therefore reveals the inmost essence of the world, which is why it affects us more powerfully than any other art.
+  interpretations: |
+    Schopenhauer's philosophy of music had an enormous influence on composers and writers. Richard Wagner read The World as Will and Representation in 1854 and called it a gift from
+    heaven; it shaped his opera Tristan und Isolde and his essay on Beethoven. Gustav Mahler, Arnold Schoenberg and many others admired Schopenhauer's view of music.
+
+    Nietzsche's The Birth of Tragedy (1872) developed Schopenhauer's ideas, associating music with the Dionysian, though he later broke with both Schopenhauer and Wagner.
+
+    Philosophers have questioned how music can "copy" the will if the will is not something perceptible, while others see Schopenhauer's view as an early account of music's
+    expressive power independent of representation. Thomas Mann and Marcel Proust also drew on it in their novels about art and music.
+  context: |
+    Schopenhauer's aesthetics draws on Plato's theory of Forms, reinterpreted as the "Ideas" through which the will objectifies itself, and on Kant's account of disinterested
+    aesthetic judgement. He was himself a keen flautist and played Rossini every day.
+
+    The third book of his main work is often regarded as the most accessible and most influential part of his philosophy, especially among artists, musicians and writers. His account of the sublime, as a state in which we contemplate objects hostile to the will, such as storms and deserts, from a position of safety, owes much to Burke and Kant. He also offered a theory of tragedy as the presentation of the terrible side of life, which brings about resignation.
+  contrast: |
+    Kant's aesthetics emphasised disinterested pleasure and the free play of imagination and understanding; Schopenhauer turned disinterestedness into a release from the will.
+    Plato distrusted art as an imitation of imitations, far from the Forms; Schopenhauer saw art as a direct presentation of the Ideas.
+
+    Nietzsche initially adopted Schopenhauer's view of music but later criticised it as life-denying, and Eduard Hanslick argued, against Schopenhauer and Wagner, that music expresses
+    only "tonally moving forms", not feelings or metaphysical truths. Hegel, by contrast, ranked poetry above music. The debate continues.
+  quotes:
+  - text: Music is thus by no means like the other arts, namely a copy of the Ideas, but a copy of the will itself.
+    source: The World as Will and Representation, vol. 1, §52 (tr. E. F. J. Payne)
+  - text: The effect of music is so very much more powerful and penetrating than is that of the other arts, for these others speak only of the
+      shadow, but music of the essence.
+    source: The World as Will and Representation, vol. 1, §52 (tr. E. F. J. Payne)
+- id: compassion
+  title: Compassion as the basis of morality
+  linkName: On the Basis of Morality
+  wiki: On the Basis of Morality
+  distractors:
+  - kant
+  - hume
+  - rousseau
+  prompt: |
+    In 1839, the Royal Danish Society of Sciences offered a prize for the best essay on the source and foundation of morality. Only one essay was submitted. The Society refused to
+    award it the prize, partly because its author had insulted several distinguished philosophers. He published it anyway, with an indignant preface.
+
+    Kant, he argued, had tried to found morality on pure reason and a categorical imperative, but this was a disguised form of theological command, without any real motive to act.
+    The only genuinely moral motive, he claimed, is compassion: the immediate participation in another's suffering, which leads us to help him or at least not to harm him, as if his
+    woe were our own.
+
+    How is this possible? Because at the deepest level, he answered, the distinction between myself and the other is an illusion. In the suffering of another, I recognise my own being.
+  statement:
+    text: |
+      Boundless compassion for all living beings is the firmest and surest guarantee of pure moral conduct, and needs no casuistry.
+    source: On the Basis of Morality, §19 (tr. E. F. J. Payne)
+  meaning: |
+    Schopenhauer's ethics holds that compassion (Mitleid, literally "suffering with") is the sole source of genuinely moral action. There are, he argued, only three basic motives of
+    human action: egoism, which seeks one's own well-being; malice, which seeks another's suffering; and compassion, which seeks another's well-being. Only actions motivated by
+    compassion have moral worth.
+
+    Compassion has two degrees. In its first, it leads to justice: refraining from harming others. In its second, it leads to loving-kindness: actively helping them. Schopenhauer
+    extended compassion to animals, condemning cruelty to them and criticising Western religion and philosophy for neglecting their suffering.
+
+    Compassion is explained by Schopenhauer's metaphysics. Individuality belongs only to the world of appearance, structured by space and time, the principium individuationis.
+    At the level of the thing in itself, all beings are one will. In compassion, we see through the veil of individuation and recognise ourselves in others, an insight Schopenhauer
+    associated with the Upanishadic formula tat tvam asi, "that thou art". Compassion is thus not a mere feeling but a kind of metaphysical insight, available even to people with no philosophical learning at all.
+  interpretations: |
+    Schopenhauer's ethics of compassion has been influential in animal ethics, in the critique of Kantian rationalism, and in cross-cultural philosophy. His essay remains one of the
+    sharpest critiques of Kant's ethics.
+
+    Nietzsche, however, attacked the morality of pity as a symptom of decadence, which multiplies suffering and weakens the strong. Others have questioned whether compassion can
+    provide a sufficient basis for justice, rights and impartial moral principles.
+
+    Contemporary moral psychologists and care ethicists have revisited the role of empathy and compassion in moral life, sometimes citing Schopenhauer as a forerunner, while others,
+    such as Paul Bloom, argue that empathy can be a biased and unreliable moral guide. His defence of animals was unusually strong for its time in Western philosophy.
+  context: |
+    On the Basis of Morality was written for a prize competition of the Royal Danish Society of Sciences in 1839–40. Though it was the only entry, it was rejected, partly for its
+    disrespectful treatment of "summi philosophi" such as Hegel and Fichte. Schopenhauer published it in 1841 with his prize-winning Norwegian essay On the Freedom of the Will, under
+    the title The Two Fundamental Problems of Ethics.
+
+    His ethics reflects his study of Indian texts, especially the Upanishads, which he read in a Latin translation, and of Buddhism.
+  contrast: |
+    Kant grounded morality in reason and duty, and regarded compassion as an unreliable feeling; Schopenhauer reversed this, making compassion the only genuine moral motive. Hume and
+    Adam Smith had emphasised sympathy as the basis of moral judgement, though without Schopenhauer's metaphysics.
+
+    Rousseau had identified pity as a natural sentiment preceding reason, which Schopenhauer praised. Nietzsche, his former disciple, condemned pity as life-denying, a key point in
+    his attack on Christian and Schopenhauerian morality. The disagreement between them still frames debates about the moral value of pity and empathy in ethics.
+  quotes:
+  - text: Boundless compassion for all living beings is the firmest and surest guarantee of pure moral conduct.
+    source: On the Basis of Morality, §19 (tr. E. F. J. Payne)
+  - text: Compassion for animals is intimately associated with goodness of character, and it may be confidently asserted that he who is cruel
+      to living creatures cannot be a good man.
+    source: On the Basis of Morality, §19 (tr. E. F. J. Payne)
+- id: denial-of-will
+  title: Turning the will against itself
+  linkName: Asceticism
+  wiki: Asceticism
+  distractors:
+  - buddha
+  - eckhart
+  - nietzsche
+  prompt: |
+    Art gives only a brief respite, a nineteenth-century pessimist observed. Compassion makes us better, but does not free us from the wheel of desire. Is there any lasting release
+    from the suffering that existence brings?
+
+    He found an answer in the lives of saints and ascetics, Christian, Hindu and Buddhist alike. Some rare human beings, having seen through the illusion of individuality and
+    recognised the suffering of all things as their own, are filled with horror at the will to live. They turn away from it. They practise voluntary chastity, poverty, fasting and
+    self-denial, not as means to a reward, but because the will in them has turned against itself and ceased to strive.
+
+    What remains when the will is extinguished? To us who are still full of will, he wrote, it is nothing. But to those in whom the will has turned and denied itself, this very real
+    world of ours, with all its suns and galaxies, is nothing.
+  statement:
+    text: |
+      To those in whom the will has turned and denied itself, this very real world of ours, with all its suns and galaxies, is — nothing.
+    source: The World as Will and Representation, vol. 1, §71 (tr. E. F. J. Payne)
+  meaning: |
+    The denial of the will to live (Verneinung des Willens zum Leben) is the culmination of Schopenhauer's ethics. It is the condition achieved by those who have fully seen through
+    the principium individuationis, recognising that all suffering is their own, and who therefore cease to will at all. Their will, as Schopenhauer puts it, turns about.
+
+    This denial is expressed in asceticism: voluntary chastity, which refuses to continue the cycle of life; poverty, fasting and self-mortification, which break the body's
+    demands; and resignation, indifference to all things. It is not a decision of the intellect but a transformation that comes over a person, sometimes after great suffering,
+    which Schopenhauer compared to the Christian idea of grace.
+
+    Schopenhauer distinguished the denial of the will from suicide. The suicide does not deny the will to live but affirms it: he wants to live, but cannot bear the conditions of his
+    life. True denial ends not life but desire. Its final state, viewed from our perspective, is nothing, but Schopenhauer compared it to the Buddhist nirvana and the mystics' peace.
+  interpretations: |
+    Schopenhauer's doctrine of the denial of the will has been seen as one of the first serious engagements of Western philosophy with Buddhist and Hindu ideals of renunciation,
+    and as a philosophical interpretation of mysticism. It influenced Wagner's Parsifal, Tolstoy's later religious thought and Wittgenstein's early reflections on ethics.
+
+    Nietzsche saw it as the clearest expression of the "ascetic ideal", a life-denying valuation that he traced through Christianity and philosophy and sought to overcome through
+    the affirmation of life.
+
+    Critics have questioned whether a will that is supposed to be all of reality can deny itself, and whether the doctrine is consistent with Schopenhauer's determinism. Samuel Beckett's work has also been read in its light. Others read it as a philosophy of release, not of despair.
+  context: |
+    The denial of the will is discussed in the final sections of book 4 of The World as Will and Representation, and the book famously ends with the word "nothing". Schopenhauer
+    drew on Christian mystics such as Meister Eckhart and Madame Guyon, on the Upanishads, and on early Western accounts of Buddhism.
+
+    He kept a gilded statue of the Buddha in his Frankfurt apartment, though he himself lived comfortably and made no attempt to practise asceticism. The ending was deliberate: he wanted readers to feel the contrast between willing and its cessation, which language cannot describe positively.
+  contrast: |
+    The Buddha taught the extinction of craving as the path to nirvana, a teaching Schopenhauer regarded as confirming his own philosophy. Meister Eckhart spoke of detachment
+    (Gelassenheit) and of the soul's emptying of itself to receive God, a mystical parallel Schopenhauer admired.
+
+    Nietzsche rejected the denial of the will as nihilism and proposed instead the affirmation of life, even in its suffering, expressed in his doctrine of eternal recurrence and the
+    figure of the Übermensch. Arthur Schopenhauer insisted that philosophy could describe, but not produce, the saint's renunciation.
+  quotes:
+  - text: To those in whom the will has turned and denied itself, this very real world of ours, with all its suns and galaxies, is — nothing.
+    source: The World as Will and Representation, vol. 1, §71 (tr. E. F. J. Payne)
+  - text: Suicide, far from being denial of the will, is a phenomenon of the will's strong affirmation.
+    source: The World as Will and Representation, vol. 1, §69 (tr. E. F. J. Payne)
