@@ -1,0 +1,342 @@
+id: bacon
+name: Francis Bacon
+fullName: Francis Bacon, 1st Viscount St Alban
+born: 1561
+died: 1626
+group: early-modern
+wiki: Francis Bacon
+sep: francis-bacon
+tradition: Empiricism; philosophy of science
+lived: |
+  Born in London in 1561, the son of Sir Nicholas Bacon, Lord Keeper of the Great Seal under Elizabeth I. He studied at Trinity College, Cambridge, and at Gray's Inn, and entered Parliament in 1581. Under James I he rose rapidly, becoming Solicitor General, Attorney General, Lord Keeper and in 1618 Lord Chancellor. He published his Essays (1597), The Advancement of Learning (1605) and the Novum Organum (1620), part of a planned "Great Instauration" of all knowledge. In 1621 he was convicted of accepting bribes, fined and briefly imprisoned, and removed from office. He spent his last years writing, including the utopia New Atlantis, and died in 1626, reportedly after catching a chill while stuffing a chicken with snow to test whether cold would preserve it.
+giveaways:
+- bacon
+- baconian
+- novum organum
+- instauration
+- new atlantis
+- idols
+overview: |
+  Francis Bacon was a lawyer, statesman and essayist who set out to reform the whole of human knowledge. He believed that the learning of his
+  day, dominated by Aristotle and the scholastics, was sterile: it produced endless disputes but no new works that relieved human life. He
+  proposed instead a "Great Instauration", a renewal of the sciences founded on careful observation, experiment and a new logic of induction.
+
+  In the Novum Organum ("New Instrument"), named against Aristotle's logical works, the Organon, Bacon diagnosed the "idols", or false notions,
+  that distort the human mind: errors rooted in human nature, in individual temperament, in language and in philosophical systems. Only by
+  clearing these away could the mind approach nature faithfully.
+
+  His method was a gradual, cautious induction. Instead of leaping from a few observations to general principles, the investigator should compile
+  tables of instances where a phenomenon is present, absent and present in varying degrees, and then exclude false explanations step by step. He
+  insisted on experiments that "put nature to the question", and on organised, collaborative research, which he imagined in his utopia New Atlantis
+  as a scientific institution called Salomon's House.
+
+  Bacon's aim was practical: knowledge should give human beings power over nature for the relief of man's estate. Though his own method was soon
+  overtaken by mathematical physics, he became the patron saint of the Royal Society, founded in 1660, and a symbol of empirical science.
+quotes:
+- text: Human knowledge and human power meet in one; for where the cause is not known the effect cannot be produced. Nature to be commanded must
+    be obeyed.
+  source: Novum Organum I, aphorism 3 (tr. James Spedding)
+- text: Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.
+  source: Essays, Of Studies (1625)
+- text: If a man will begin with certainties, he shall end in doubts; but if he will be content to begin with doubts, he shall end in certainties.
+  source: The Advancement of Learning, Book I
+concepts:
+- id: idols
+  title: False images of the mind
+  linkName: Idols of the mind
+  wiki: Idola tribus
+  distractors:
+  - descartes
+  - locke
+  - nietzsche
+  prompt: |
+    A Jacobean lawyer, planning a complete renewal of the sciences, began not with nature but with the mind that studies it. The human understanding,
+    he wrote, is like an uneven mirror that distorts the rays of things by mixing its own nature with theirs. Before any reform can succeed, its errors
+    must be identified and cleared away.
+
+    He named four kinds of false images. Some belong to the human race as a whole: we see more order than there is, notice confirming cases and ignore
+    exceptions. Some belong to each individual, shaped by temperament, education and favourite authors, as if each of us lived in a private cave. Some
+    arise from words, which people take for things, as when names refer to non-existent entities. And some come from philosophical systems, which he
+    compared to stage plays, inventing fictional worlds.
+
+    Only a mind purged of these false images, he argued, could enter the kingdom of nature, as one enters the kingdom of heaven, as a little child.
+  statement:
+    text: |
+      There are four classes of Idols which beset men's minds. To these for distinction's sake I have assigned names, calling the first class Idols of the Tribe; the second, Idols of the Cave; the third, Idols of the Market Place; the fourth, Idols of the Theatre.
+    source: Novum Organum I, aphorism 39 (tr. James Spedding)
+  meaning: |
+    Bacon's doctrine of the idols is a catalogue of the systematic errors to which the human mind is prone. The Idols of the Tribe are rooted in human
+    nature itself: the tendency to see more regularity than exists, to be swayed by confirming instances and to neglect contrary ones, to be influenced
+    by desires and to trust the senses too readily. The human understanding, once it has adopted an opinion, draws everything else to support it.
+
+    The Idols of the Cave are individual distortions, arising from each person's temperament, upbringing, reading and habits. Some minds are struck by
+    differences, others by resemblances; some love antiquity, others novelty. The Idols of the Market Place come from language and social
+    communication: words are imposed by common usage and lead to empty disputes about names. The Idols of the Theatre are the received systems of
+    philosophy and the faulty methods of demonstration, which present invented worlds like plays on a stage.
+
+    Recognising the idols is the first, negative part of Bacon's method, a preparation of the mind before induction can begin.
+  interpretations: |
+    Psychologists and philosophers have seen the Idols of the Tribe as an early description of cognitive biases, especially confirmation bias, which
+    Bacon described vividly: people mark the hits and neglect the misses. The Idols of the Market Place anticipate later critiques of language in
+    philosophy, from Locke to Wittgenstein.
+
+    Some historians read the doctrine as an attack on Aristotelian and scholastic philosophy, which Bacon classed among the Idols of the Theatre. Others see
+    a wider project of intellectual reform with religious overtones, in which purging the mind restores something of Adam's knowledge before the Fall.
+
+    Critics note that Bacon thought the idols could be largely neutralised by method, an optimism that later philosophy of science has questioned. Recent psychology has largely confirmed his catalogue.
+  context: |
+    The idols form the negative or "destructive" part of the Novum Organum, Book I, which clears the ground for the positive method of induction in Book II.
+    They belong to Bacon's larger plan, the Great Instauration, which was to renew all knowledge.
+
+    Bacon also connected them with his experimental programme: because the senses and the mind are unreliable, experiments and instruments must correct
+    them, and inquiry must be organised and collaborative rather than left to individual genius. The doctrine also expresses his practical temperament: he was less interested in proving that knowledge is possible than in removing obstacles so that it could grow.
+  contrast: |
+    Descartes, a generation later, also began by clearing away prejudice, but he did so through radical doubt and sought certainty in reason rather than in
+    experiments. Locke's Essay devoted a book to the abuse of words, developing Bacon's Idols of the Market Place.
+
+    Nietzsche diagnosed the distortions of knowledge as expressions of the will to power and of language's grammar, a more radical critique than Bacon's,
+    who believed the idols could be overcome by method. Bacon's idols are obstacles to remove, not permanent features of knowledge as in Nietzsche.
+  quotes:
+  - text: There are four classes of Idols which beset men's minds.
+    source: Novum Organum I, aphorism 39 (tr. James Spedding)
+  - text: The human understanding when it has once adopted an opinion draws all things else to support and agree with it.
+    source: Novum Organum I, aphorism 46 (tr. James Spedding)
+- id: induction
+  title: True induction
+  linkName: Baconian method
+  wiki: Baconian method
+  distractors:
+  - aristotle
+  - mill
+  - popper
+  prompt: |
+    Ordinary reasoning, a seventeenth-century reformer complained, flies from a few particular observations straight to the most general principles and
+    then deduces everything else from them. The result is disputes without end and no new discoveries. He proposed a different path: to rise slowly and
+    by degrees from particulars to intermediate axioms, and only at the end to the most general.
+
+    Take heat. Instead of defining it from a few cases, he suggested, one should list every instance where heat is present: the sun's rays, fire,
+    friction, fermenting dung, quicklime sprinkled with water. Then list similar cases where heat is absent: the moon's rays, for example. Then cases
+    where heat varies in degree. Comparing these tables, one can exclude every candidate explanation that fails to match them all.
+
+    After many exclusions, he concluded, heat appeared to be a kind of motion, an expansive motion of the small particles of bodies, restrained and
+    struggling.
+  statement:
+    text: |
+      There are and can be only two ways of searching into and discovering truth. The one flies from the senses and particulars to the most general axioms ... The other derives axioms from the senses and particulars, rising by a gradual and unbroken ascent, so that it arrives at the most general axioms last of all. This is the true way, but as yet untried.
+    source: Novum Organum I, aphorism 19 (tr. James Spedding)
+  meaning: |
+    Bacon's method of induction, set out in Book II of the Novum Organum, replaces both simple enumeration of instances and the leap to first principles.
+    The investigator first collects a full "natural and experimental history" of the phenomenon. Then the instances are organised in tables: a table of
+    presence (where the phenomenon occurs), a table of absence in proximity (similar cases where it does not), and a table of degrees (where it varies).
+
+    The core of the method is exclusion. Any proposed "form", or underlying nature, must be present wherever the phenomenon is present, absent wherever it
+    is absent, and vary with it. Candidates that fail these tests are rejected. Only after this elimination does Bacon allow a cautious first hypothesis,
+    which he calls the "first vintage". His worked example on heat concludes that heat is a species of motion.
+
+    Bacon stressed that induction must proceed gradually through intermediate axioms, and that negative instances are more powerful than positive ones,
+    since one contrary case can overthrow a generalisation that many agreeing cases cannot prove.
+  interpretations: |
+    Bacon's method was hailed by the Royal Society and by eighteenth-century writers as the foundation of modern science. Later philosophers of science
+    were more critical. Some argued that Bacon underestimated the role of hypothesis and mathematics, which drove the work of Galileo and Newton, and
+    that his tables could not be completed in practice.
+
+    John Stuart Mill's methods of agreement and difference systematised ideas close to Bacon's tables. Karl Popper rejected inductivism and argued that
+    science proceeds by bold conjectures and attempted refutations, though he acknowledged Bacon's emphasis on negative instances.
+
+    Recent historians, such as Peter Urbach, defend Bacon as more sophisticated than his critics allow, recognising the role of hypothesis in his
+    "first vintage". The debate continues today. Scholars still disagree.
+  context: |
+    Induction is the positive part of the Novum Organum, which follows the critique of the idols. It belongs to the Great Instauration, Bacon's plan to
+    rebuild the sciences on a foundation of natural histories and experiments.
+
+    Bacon's emphasis on collecting data and on collaborative research influenced the founding of scientific societies, especially the Royal Society, whose
+    early members saw themselves as carrying out his programme. Bacon himself completed only fragments of the natural histories he planned, such as histories of winds and of life and death, because he believed the method required far more data than any single investigator could gather. He hoped future generations and institutions would finish the work he began.
+  contrast: |
+    Aristotle's logic, which Bacon aimed to replace, centred on syllogistic deduction from first principles, though Aristotle also described induction as
+    the way first principles are grasped. Mill later formalised methods of eliminative induction similar to Bacon's tables.
+
+    Popper denied that science rests on induction at all and treated theories as conjectures to be tested by attempted falsification, preserving
+    Bacon's insight about the force of negative instances while rejecting his gradual ascent. Bacon's emphasis lies on careful elimination and gradual generalisation, rather than on bold hypothesis or formal deduction.
+  quotes:
+  - text: The other derives axioms from the senses and particulars, rising by a gradual and unbroken ascent.
+    source: Novum Organum I, aphorism 19 (tr. James Spedding)
+  - text: In establishing any true axiom, the negative instance is the more forcible of the two.
+    source: Novum Organum I, aphorism 46 (tr. James Spedding)
+- id: knowledge-power
+  title: Knowledge is power
+  linkName: Scientia potentia est
+  wiki: Scientia potentia est
+  distractors:
+  - hobbes
+  - foucault
+  - descartes
+  prompt: |
+    What is knowledge for? A statesman of the early seventeenth century gave a blunt answer. The true and lawful goal of the sciences, he wrote, is to
+    endow human life with new discoveries and powers. Learning that does not produce works, that does not ease labour, cure disease or improve the
+    conditions of life, is barren, like a virgin consecrated to God.
+
+    Knowledge and power, he insisted, come to the same thing. Where the cause is unknown, the effect cannot be produced. But nature cannot be forced; it
+    can be commanded only by obeying its laws. The scientist must first humbly learn how nature works, and then use that knowledge to bend it to human
+    purposes.
+
+    He pointed to three inventions unknown to the ancients, printing, gunpowder and the magnet, which had changed the whole face of the world more than any
+    empire or philosophical sect. Imagine, he suggested, what a systematic science could achieve.
+  statement:
+    text: |
+      Human knowledge and human power meet in one; for where the cause is not known the effect cannot be produced. Nature to be commanded must be obeyed; and that which in contemplation is as the cause is in operation as the rule.
+    source: Novum Organum I, aphorism 3 (tr. James Spedding)
+  meaning: |
+    Bacon's identification of knowledge and power expresses his conviction that the aim of science is practical: to give human beings mastery over nature
+    for "the relief of man's estate". Knowing a cause means knowing how to produce its effect. Theory and practice are two sides of the same knowledge.
+
+    The phrase "knowledge is power" (scientia potentia est) is a later paraphrase; in his Meditationes Sacrae Bacon wrote "ipsa scientia potestas est",
+    knowledge itself is power, and in the Novum Organum he wrote that human knowledge and power meet in one. Crucially, power over nature depends on
+    obedience to it. Nature cannot be commanded by wishes or magic, only by understanding its laws.
+
+    Bacon also thought of this power as a recovery of humanity's lost dominion over creation, given in Genesis and lost at the Fall. Science, guided by
+    charity, could restore it. He warned that knowledge must be used for the benefit of life, not for pride or domination of other people. Power was a means to charity, not an end in itself.
+  interpretations: |
+    Bacon's slogan has been read as the charter of modern technological civilisation. Admirers credit him with the idea that science should improve human
+    welfare, an idea that inspired the Enlightenment and the Royal Society.
+
+    Critics have been harsher. Horkheimer and Adorno, in Dialectic of Enlightenment, saw in Bacon the beginning of an instrumental reason that dominates
+    nature and finally human beings. Some feminist historians, such as Carolyn Merchant, criticised the gendered metaphors of conquering nature in his
+    writings, though others dispute how far these reflect his views.
+
+    Michel Foucault later inverted the slogan, studying how power produces forms of knowledge, not only how knowledge yields power. Bacon himself stressed humility before nature and the duty to use knowledge charitably, themes often lost in later readings.
+  context: |
+    The link between knowledge and power underlies Bacon's whole programme: the critique of sterile scholastic learning, the experimental method, and the
+    vision of organised research in New Atlantis, where Salomon's House pursues the knowledge of causes and "the enlarging of the bounds of human empire".
+
+    It also reflects his career as a statesman. Bacon repeatedly sought royal support for scientific institutions, arguing that useful knowledge would
+    strengthen the kingdom. His dedication of the Novum Organum to James I presented the reform of knowledge as a royal project, comparable to the great voyages of discovery that had enlarged the known world.
+  contrast: |
+    Aristotle had valued theoretical knowledge most highly because it is pursued for its own sake, not for use. Descartes, like Bacon, hoped that science
+    would make us "masters and possessors of nature", but he relied on mathematical reasoning rather than induction.
+
+    Hobbes, who served as Bacon's secretary, applied ideas of power to politics. Foucault turned the relationship around, showing how institutions of power
+    generate the knowledge that justifies them. Bacon's version keeps a theological frame, tying power to charity and to the restoration of humanity's lost dominion.
+  quotes:
+  - text: Human knowledge and human power meet in one.
+    source: Novum Organum I, aphorism 3 (tr. James Spedding)
+  - text: Nature to be commanded must be obeyed.
+    source: Novum Organum I, aphorism 3 (tr. James Spedding)
+- id: ant-spider-bee
+  title: The ant, the spider and the bee
+  linkName: Novum Organum
+  wiki: Novum Organum
+  distractors:
+  - kant
+  - aristotle
+  - locke
+  prompt: |
+    A seventeenth-century reformer of the sciences sorted the learned of his day into two camps, and compared them to animals. The men of experiment, he
+    said, are like the ant: they only collect and use what they gather, piling up observations without understanding them. The reasoners are like the
+    spider: they spin webs out of their own substance, building elaborate systems from pure thought with no contact with things.
+
+    Neither will do. The true business of philosophy, he wrote, is like the bee's. The bee gathers its material from the flowers of the garden and the field,
+    but then transforms and digests it by a power of its own. Philosophy should neither rely solely on the powers of the mind nor simply store up material
+    from natural history and experiments, but should lay it up in the understanding altered and digested.
+
+    From a closer and purer union between these two faculties, the experimental and the rational, he believed, much might be hoped.
+  statement:
+    text: |
+      Those who have handled sciences have been either men of experiment or men of dogmas. The men of experiment are like the ant, they only collect and use; the reasoners resemble spiders, who make cobwebs out of their own substance. But the bee takes a middle course: it gathers its material from the flowers of the garden and of the field, but transforms and digests it by a power of its own.
+    source: Novum Organum I, aphorism 95 (tr. James Spedding)
+  meaning: |
+    Bacon's image of the ant, the spider and the bee describes the right relationship between experience and reason in science. The empirics, like ants,
+    accumulate facts without interpreting them, as alchemists and practical craftsmen did. The rationalists, like spiders, spin theories out of their own
+    minds, as the scholastic philosophers did. Both fail.
+
+    The bee combines the two: it gathers material from nature, through observation and experiment, and then transforms it through the work of reason.
+    Science requires both a broad, carefully collected natural history and a method that digests these facts into axioms.
+
+    The image corrects a common misunderstanding of Bacon as a naive collector of facts. He insisted that experience must be organised and interpreted, and
+    that the "marriage" between the empirical and the rational faculties had never yet been properly arranged. His method of tables and exclusions is the
+    bee's art of transformation. He thought that the failure of earlier philosophy came from separating the two faculties, so that experimenters lacked theory and theorists lacked contact with things. Only their union could produce knowledge that was both true and useful.
+  interpretations: |
+    The passage is widely quoted as a balanced statement of scientific method, uniting empiricism and rationalism. Kant, who took a motto for the Critique of
+    Pure Reason from Bacon, made a similar synthesis central to his philosophy: concepts without intuitions are empty, intuitions without concepts are blind.
+
+    Historians have noted that Bacon's image was aimed at specific targets: the "spiders" were Aristotelian scholastics and the "ants" the alchemists and
+    empirical physicians of his time. Some argue that Bacon himself sometimes leaned toward the ant, compiling natural histories that remained
+    unsynthesised.
+
+    The image has had a long afterlife, used by Jonathan Swift in The Battle of the Books, where the spider stands for the moderns and the bee for the ancients.
+  context: |
+    The aphorism belongs to Book I of the Novum Organum, where Bacon diagnoses the failures of earlier sciences before presenting his method. It summarises
+    his position between pure empiricism and pure rationalism.
+
+    It also connects with his call for collaborative research. The bee's work is social, and Bacon envisaged a community of investigators, as in Salomon's
+    House, gathering and transforming knowledge together. It also expresses his mistrust of solitary genius. He believed that a sound method could level the abilities of individual investigators, much as a compass lets anyone draw a perfect circle, so that progress depends on method and cooperation rather than on exceptional minds.
+  contrast: |
+    Aristotle combined observation and reasoning, but Bacon thought his followers had become spiders spinning syllogisms. Locke, later in the century,
+    grounded all knowledge in experience, closer to the empiricist side of Bacon's balance.
+
+    Kant explicitly synthesised the two sources of knowledge, sensibility and understanding, in a way that recalls Bacon's bee, though grounded in an analysis
+    of the mind's own structures. Bacon's bee remains distinctive in insisting that the materials come from nature through experiment and that the transformation follows a definite method, not the free play of reason. The balance he described became a lasting ideal of science.
+  quotes:
+  - text: The men of experiment are like the ant, they only collect and use; the reasoners resemble spiders, who make cobwebs out of their own
+      substance.
+    source: Novum Organum I, aphorism 95 (tr. James Spedding)
+  - text: But the bee takes a middle course.
+    source: Novum Organum I, aphorism 95 (tr. James Spedding)
+- id: crucial-instance
+  title: The crucial experiment
+  linkName: Experimentum crucis
+  wiki: Experimentum crucis
+  distractors:
+  - newton
+  - popper
+  - galileo
+  prompt: |
+    Sometimes, a seventeenth-century reformer observed, the investigation of nature arrives at a fork in the road. Two explanations both account for
+    everything observed so far, and the understanding hangs in balance, unable to decide which cause to assign. What is needed then is a special kind of
+    case that can decide between them.
+
+    He borrowed the image of the signposts that stand at crossroads, pointing to the different ways, and called such cases "instances of the fingerpost".
+    Consider the tides: do they arise from a forward and backward motion of the waters, like water shaken in a basin, or from a rising and falling of the
+    waters as a whole? One should check whether the tides rise at the same time on opposite shores of the ocean. If they do, the first explanation fails.
+
+    Such decisive instances, he argued, give great light and authority, so that the course of interpretation sometimes ends with them and is completed.
+  statement:
+    text: |
+      Among Prerogative Instances I will put in the fourteenth place Instances of the Fingerpost, borrowing the term from the fingerposts which are set up where roads part, to indicate the several directions. ... These Instances afford very great light and are of high authority, the course of interpretation sometimes ending in them and being completed.
+    source: Novum Organum II, aphorism 36 (tr. James Spedding)
+  meaning: |
+    Bacon's "instances of the fingerpost" (instantiae crucis) are cases that decide between two competing explanations of a phenomenon. When two causes could
+    both account for the observed facts, the investigator must find or construct a situation in which they would lead to different results. The
+    outcome then excludes one explanation and confirms the other.
+
+    Bacon gave several examples, including tests of whether the tides arise from a horizontal motion of the waters or a vertical rising, and of whether
+    weight depends on the attraction of the earth, which he proposed testing by comparing clocks driven by weights at the top of a tower and at the bottom
+    of a mine.
+
+    The idea belongs to his method of exclusion, in which negative instances overthrow false explanations. It also implies that experiments should be
+    designed deliberately, not merely observed: the scientist must "put nature to the question" by arranging situations that answer specific questions. In this sense he anticipated the modern idea of a controlled experiment. Nature, on this view, answers questions only when they are put to it well.
+  interpretations: |
+    Robert Hooke and Isaac Newton adopted the term experimentum crucis, and Newton famously used it for his prism experiment showing that white light is
+    composed of rays with different refrangibility. The crucial experiment became a standard idea in the philosophy of science.
+
+    Later philosophers questioned whether truly crucial experiments exist. Pierre Duhem argued that an experiment never refutes a single hypothesis but only
+    a whole group of hypotheses, so it cannot strictly decide between two theories; W. V. Quine extended the point. Karl Popper, by contrast, gave decisive
+    refutations a central role in science.
+
+    Historians debate how far real scientific controversies have been settled by crucial experiments rather than by gradual accumulation of evidence. The debate shapes philosophy of science today.
+  context: |
+    Instances of the fingerpost are one of the twenty-seven "prerogative instances" Bacon describes in Book II of the Novum Organum, special cases that help
+    the investigator advance faster than the full tables would allow.
+
+    They connect with his emphasis on negative instances and on experiment as active questioning of nature, which together distinguish his method from mere
+    collection of observations. Bacon placed them among the most valuable of all instances, because they allow the investigator to cut through prolonged uncertainty with a single well-chosen observation. His tower-and-mine clock experiment was later actually attempted by others, showing how seriously his proposals were taken by experimental scientists.
+  contrast: |
+    Galileo used thought experiments and actual experiments to decide between Aristotelian and new physics, sometimes in ways close to Bacon's fingerposts.
+    Newton made the crucial experiment a model for proving optical theories.
+
+    Popper later built a whole philosophy of science around falsification, in which decisive tests eliminate theories, while Duhem and Quine argued that no
+    single experiment can isolate one hypothesis for refutation. Bacon's idea remains a guiding ideal for experimental design, even where philosophers doubt that any single test can be fully decisive. It still shapes how experiments are planned.
+  quotes:
+  - text: These Instances afford very great light and are of high authority.
+    source: Novum Organum II, aphorism 36 (tr. James Spedding)
+  - text: The course of interpretation sometimes ending in them and being completed.
+    source: Novum Organum II, aphorism 36 (tr. James Spedding)

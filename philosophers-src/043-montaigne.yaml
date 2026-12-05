@@ -1,0 +1,343 @@
+id: montaigne
+name: Michel de Montaigne
+fullName: Michel Eyquem de Montaigne
+born: 1533
+died: 1592
+group: early-modern
+wiki: Michel de Montaigne
+sep: montaigne
+tradition: Renaissance humanism; scepticism
+lived: |
+  Born in 1533 at the Château de Montaigne in Périgord, near Bordeaux, into a wealthy merchant family recently ennobled. His father had him taught Latin as his first language. He studied law, served as a magistrate in the Parlement of Bordeaux, and formed a close friendship with Étienne de La Boétie, whose death in 1563 marked him deeply. In 1571 he retired to the tower of his château to read and write, and published the first two books of his Essays in 1580. He travelled through Germany, Switzerland and Italy, served two terms as mayor of Bordeaux during the Wars of Religion, mediated between Henry III and Henry of Navarre, and published the third book in 1588. He died at his château in 1592.
+giveaways:
+- montaigne
+- essays
+- essais
+- que sais-je
+- bordeaux
+- la boétie
+- sebond
+overview: |
+  Michel de Montaigne invented the essay as a literary and philosophical form. His Essays, written over twenty years, are attempts ("essais")
+  to test his judgement on every subject: friendship, cannibals, cruelty, education, coaches, thumbs, death, smells and the art of conversation.
+  Their real subject, he told his readers, was himself, painted honestly with all his inconsistencies, because each person bears the whole form
+  of the human condition.
+
+  Montaigne's thought is shaped by ancient scepticism, especially the writings of Sextus Empiricus, which had recently been rediscovered. In his
+  longest essay, the Apology for Raymond Sebond, he attacked human pretensions to certain knowledge, comparing humans unfavourably with animals and
+  showing how reason contradicts itself. His motto "What do I know?" became the emblem of a modern, questioning scepticism.
+
+  He applied this doubt to customs. Writing in the age of European conquest of the Americas, he argued that Europeans call barbarous whatever is not
+  their own practice, and that the cannibals of Brazil were in many ways less cruel than Europeans who tortured each other in the name of religion.
+  He hated cruelty and was one of the first to defend tolerance during the French Wars of Religion.
+
+  Montaigne also wrote on how to live and how to die. He moved from a Stoic preparation for death toward an acceptance of nature and of the body,
+  and he ended his book with a celebration of ordinary life lived well. His influence runs through Shakespeare, Pascal, Descartes, Rousseau,
+  Emerson and Nietzsche, and through every later writer who has used the essay to think aloud.
+quotes:
+- text: I am myself the matter of my book.
+  source: Essays, To the Reader (tr. Donald M. Frame)
+- text: Each man calls barbarism whatever is not his own practice.
+  source: Essays I.31, Of Cannibals (tr. Donald M. Frame)
+- text: Every man bears the whole form of the human condition.
+  source: Essays III.2, Of Repentance (tr. Donald M. Frame)
+concepts:
+- id: self-portrait
+  title: Painting the self
+  linkName: essay
+  wiki: Essay
+  distractors:
+  - augustine
+  - rousseau
+  - pascal
+  prompt: |
+    A retired magistrate shut himself in the tower of his country house, surrounded by a library of a thousand books, and began to write. At first he
+    collected reflections on ancient examples and moral questions. Gradually he noticed that his true subject was the mind doing the reflecting: its
+    changes of mood, its contradictions, its habits, its body.
+
+    He warned his reader at the start that this was a book written in good faith, for private use, in which he would show himself in his simple,
+    natural, ordinary fashion, without straining or artifice. Had he lived among peoples who still enjoy the sweet freedom of nature's first laws, he
+    said, he would gladly have painted himself entire and wholly naked.
+
+    He called his pieces "attempts" or "trials", because each one tested his judgement on a subject without claiming a final answer. He did not portray
+    being, he wrote, but passing: not from age to age, but from day to day, from minute to minute.
+  statement:
+    text: |
+      Thus, reader, I am myself the matter of my book; you would be unreasonable to spend your leisure on so frivolous and vain a subject. ... I do not portray being: I portray passing.
+    source: Essays, To the Reader; III.2, Of Repentance (tr. Donald M. Frame)
+  meaning: |
+    Montaigne's project of self-portrayal turned the self, in all its ordinariness and changeability, into a subject of philosophical inquiry. Unlike
+    earlier autobiographies, which presented a life as an example or a story of conversion, the Essays record a mind thinking, changing and correcting
+    itself over twenty years, with later additions placed alongside earlier views without erasing them.
+
+    The form he invented, the essay, reflects this aim. An "essai" is an attempt, a trial or test of one's judgement. Montaigne moves freely between
+    subjects, quotations and anecdotes, follows digressions, and reaches provisional conclusions. The method is itself a philosophical position: it
+    treats thinking as an open-ended exercise rather than a system.
+
+    Montaigne defended his apparently vain subject by arguing that studying oneself is the most difficult and useful study, and that each person, however
+    ordinary, bears the whole form of the human condition. Knowing oneself honestly, with one's faults and inconsistencies, is a way of knowing humanity. The book, he said, is consubstantial with its author: in shaping it he was shaping himself, so that writing and living became one continuous exercise of judgement.
+  interpretations: |
+    Many readers see Montaigne as the founder of modern subjectivity and of the idea of the individual self, a line running through Descartes to
+    Rousseau's Confessions. Others note that his self is not a foundation of certainty, as in Descartes, but a shifting, embodied and social being.
+
+    Literary scholars treat the Essays as the origin of the essay genre, imitated by Francis Bacon, who borrowed the title, and by later writers such as
+    Hazlitt, Emerson and Virginia Woolf. Philosophers debate whether Montaigne has a philosophy at all or rather a practice of reflection.
+
+    Some recent readers, such as Sarah Bakewell, present him as a guide to living, whose candour about ordinary experience makes him a companion as much
+    as a theorist.
+  context: |
+    The self-portrait is the frame that holds together all Montaigne's other themes: his scepticism, which turns doubt on his own judgement; his reflections
+    on custom, which he tests against his own experience; and his thoughts on death and living well, which he applies to his own body and illnesses.
+
+    It also grew out of personal circumstances. Montaigne began writing after his friend La Boétie's death, and some readers see the Essays as a substitute
+    for the conversation he had lost, addressed to a reader who might become a friend.
+  contrast: |
+    Augustine's Confessions also explored the self, but as the story of a soul turning to God, with a clear beginning and end. Montaigne's self has no
+    conversion and no final destination.
+
+    Pascal, who read Montaigne closely, condemned the "foolish project" of painting oneself and turned self-knowledge toward the misery of humanity without
+    God. Rousseau, in his Confessions, aimed to show a man in all the truth of nature, a project he claimed had no precedent, though it owed much to
+    Montaigne's example. Montaigne's self is neither a sinner to be redeemed nor a hero to be admired.
+  quotes:
+  - text: I am myself the matter of my book.
+    source: Essays, To the Reader (tr. Donald M. Frame)
+  - text: I do not portray being; I portray passing.
+    source: Essays III.2, Of Repentance (tr. Donald M. Frame)
+- id: que-sais-je
+  title: What do I know?
+  linkName: Montaigne's scepticism
+  wiki: Philosophical skepticism
+  distractors:
+  - sextus-empiricus
+  - descartes
+  - hume
+  prompt: |
+    A sixteenth-century writer had a medal struck with a pair of balanced scales and a question in French as its motto: What do I know? He had read the
+    ancient Pyrrhonists, who suspended judgement on every question, and he found their attitude both humbling and liberating.
+
+    In his longest essay he set out to deflate human pride. People think themselves the masters of nature, he wrote, yet they do not even know
+    themselves. Animals show skills and kinds of reason we cannot explain. The senses deceive us; reason argues for everything and its opposite;
+    philosophers have disagreed about every question since the beginning. Custom makes us take local opinions for universal truths.
+
+    Rather than say "I know nothing", which would itself be a claim to knowledge, he preferred a question. Doubt, he suggested, is a soft and healthy
+    pillow on which to rest a well-made head.
+  statement:
+    text: |
+      This idea is more firmly grasped in the form of interrogation: What do I know? as I bear it as my motto, with the device of a pair of scales.
+    source: Essays II.12, Apology for Raymond Sebond (tr. Donald M. Frame)
+  meaning: |
+    Montaigne's scepticism, most fully developed in the Apology for Raymond Sebond, draws on Sextus Empiricus and the Pyrrhonist tradition. He argues that
+    human reason cannot reach certain knowledge about nature, God or even itself. The senses are unreliable, our judgements vary with health, mood and
+    custom, and every argument can be met with an equal and opposite one.
+
+    He takes particular aim at human pride. People think they are superior to animals, yet animals communicate, reason and show virtues; when I play with
+    my cat, he asks, who knows whether she is not amusing herself with me more than I with her? Human beings are not at the centre of creation.
+
+    Montaigne prefers the question "What do I know?" to the claim "I know nothing", because a claim of total ignorance would be a dogmatic assertion of its
+    own. His scepticism ends not in despair but in a calm suspension of judgement and an openness to experience. In religion, it supports fideism: since
+    reason cannot prove the truths of faith, they must be accepted on faith and through custom.
+  interpretations: |
+    Richard Popkin's history of scepticism placed Montaigne at the origin of a "sceptical crisis" in early modern thought, which Descartes tried to answer
+    with his method of doubt. Others see Montaigne's doubt as practical rather than theoretical, a way of moderating judgement in an age of fanaticism.
+
+    His fideism has been read in opposite ways. Some see it as sincere Catholic piety, defending faith by humbling reason. Others suspect irony, a covert
+    undermining of religion. Most scholars now accept that Montaigne was a conforming Catholic who used scepticism against both Protestant and Catholic
+    dogmatism.
+
+    Philosophers also ask whether his scepticism is consistent, since he often makes confident judgements, especially about cruelty and nature. Many read it as a lifelong stance, not a doctrine.
+  context: |
+    Scepticism underlies Montaigne's cultural relativism, since custom shapes what each society takes for truth, and his tolerance during the Wars of
+    Religion, since no party can claim certainty enough to justify killing. It also shapes the essay form, which tests opinions without closing them.
+
+    The Apology for Raymond Sebond was nominally a defence of a fifteenth-century theologian's natural theology, which Montaigne had translated for his
+    father. It ends by attacking the confidence of reason that Sebond's project assumed. His scales medal, struck in 1576, shows how central the attitude was to his self-understanding. He placed the device next to his motto and had sceptical sayings painted on the beams of his library.
+  contrast: |
+    Sextus Empiricus systematised ancient Pyrrhonism as a method of suspending judgement to reach tranquillity; Montaigne adopted the method but applied it
+    in a loose, personal way. Descartes, a generation later, used doubt as a tool to reach certainty, beginning with the cogito.
+
+    Hume, like Montaigne, concluded that reason cannot justify our natural beliefs, and that custom guides life. But Hume grounded this in a science of human
+    nature, while Montaigne remained an essayist examining his own judgement. Montaigne differs from both by refusing to build a system, either to defeat doubt or to explain it. His doubt remains a lived attitude rather than a premise.
+  quotes:
+  - text: What do I know?
+    source: Essays II.12, Apology for Raymond Sebond (tr. Donald M. Frame)
+  - text: When I play with my cat, who knows if I am not a pastime to her more than she is to me?
+    source: Essays II.12, Apology for Raymond Sebond (tr. Donald M. Frame)
+- id: cannibals
+  title: Each calls barbarous what is not his own custom
+  linkName: Of Cannibals
+  wiki: Of Cannibals
+  distractors:
+  - herodotus
+  - rousseau
+  - levi-strauss
+  prompt: |
+    In the 1560s, a French writer met three Tupinambá men from Brazil who had been brought to the court at Rouen. He also kept a servant who had lived
+    for years in the New World and told him about the customs of its peoples: their communal life, their dances, their courage in war, and their practice
+    of eating the bodies of slain enemies.
+
+    Europeans called these peoples barbarians. The writer turned the charge around. Is it more barbarous, he asked, to eat a man dead than to eat him
+    alive: to tear apart by torture and the rack a body still full of feeling, to roast it bit by bit and have it bitten by dogs and swine, as his own
+    countrymen were doing to each other during the religious wars, under the pretext of piety?
+
+    Each person, he concluded, calls barbarism whatever is not his own practice, because we have no other test of truth and reason than the example and
+    pattern of the opinions and customs of our own country.
+  statement:
+    text: |
+      I think there is nothing barbarous and savage in that nation, from what I have been told, except that each man calls barbarism whatever is not his own practice; for indeed it seems we have no other test of truth and reason than the example and pattern of the opinions and customs of the country we live in.
+    source: Essays I.31, Of Cannibals (tr. Donald M. Frame)
+  meaning: |
+    In "Of Cannibals", Montaigne argues that the European judgement of the indigenous Brazilians as barbarians reflects European custom rather than any
+    objective standard. People treat their own customs as natural and rational and condemn those of others as savage, because custom has shaped their very
+    sense of what is reasonable.
+
+    He goes further than relativism. Using the classical contrast between nature and art, he presents the Brazilians as closer to nature, living in
+    simplicity, without commerce, servitude or inequality, and with a code of valour in war. Their cannibalism, he concedes, is horrible, but he finds the
+    torture practised by Europeans in the Wars of Religion more barbarous still. He ends with the Tupinambá visitors' own observations of France: they
+    were astonished that grown men obeyed a child king, and that some people were gorged with wealth while their "halves" starved at the doors.
+
+    The essay is thus both a critique of ethnocentrism and a satire of European society seen through outsiders' eyes. The real barbarism, the essay implies, may lie at home.
+  interpretations: |
+    "Of Cannibals" is often cited as an early statement of cultural relativism and a forerunner of anthropology; Claude Lévi-Strauss called Montaigne a
+    precursor of the discipline. It also influenced the myth of the "noble savage" and Shakespeare's Tempest, where Gonzalo's ideal commonwealth echoes the
+    essay closely.
+
+    Some critics argue that Montaigne idealised the Brazilians and used them mainly as a mirror for criticising Europe, rather than understanding them in
+    their own terms. Others stress that he does not abandon moral judgement: he condemns both cannibalism and torture, using a standard of reason and
+    humanity that transcends custom.
+
+    Postcolonial scholars have discussed the essay as an early reflection on European colonialism and its violence. It remains one of the most anthologised essays in French.
+  context: |
+    The essay applies Montaigne's scepticism about custom and reason to the encounter with the New World. Elsewhere, in "Of Coaches", he condemned the
+    Spanish conquest of Mexico and Peru for its cruelty and greed.
+
+    It also belongs to his hatred of cruelty, a recurring theme of the Essays, and to his reflections on the religious wars in France, whose atrocities
+    provide the essay's most damning comparison. The essay also reflects Montaigne's reading of travel accounts, such as those by André Thevet and Jean de Léry, which he compared with what his servant told him. He trusted the plain servant more than learned writers, because simple witnesses, he said, have no reason to embellish their stories to support an opinion.
+  contrast: |
+    Herodotus told the story of Darius asking Greeks and Indians about their funeral customs, each horrified by the other's, to show that custom is king; Montaigne
+    knew and used the anecdote. Rousseau later developed the idea of natural man uncorrupted by society.
+
+    Lévi-Strauss, in Tristes Tropiques, revisited Montaigne's Brazilians and his critique of ethnocentrism with the tools of structural anthropology,
+    calling the essay's lesson still relevant to modern encounters between cultures. Montaigne's essay differs from both by combining relativism with satire: he uses the outsider's view mainly to expose the follies of his own society.
+  quotes:
+  - text: Each man calls barbarism whatever is not his own practice.
+    source: Essays I.31, Of Cannibals (tr. Donald M. Frame)
+  - text: I think there is more barbarity in eating a man alive than in eating him dead.
+    source: Essays I.31, Of Cannibals (tr. Donald M. Frame)
+- id: learn-to-die
+  title: To philosophize is to learn to die
+  linkName: Montaigne on death
+  wiki: Michel de Montaigne
+  distractors:
+  - seneca
+  - socrates
+  - heidegger
+  prompt: |
+    Cicero had said that to philosophise is nothing else than to prepare oneself for death. A sixteenth-century essayist took the saying as the title of
+    one of his early pieces. Let us deprive death of its strangeness, he urged; let us frequent it, get used to it, have nothing more often in mind than
+    death. We do not know where death awaits us, so let us await it everywhere. Whoever has learned how to die has unlearned how to be a slave.
+
+    Years later, after a near-fatal fall from his horse, during which he had felt himself slipping away gently and without fear, the same writer changed
+    his tone. The peasants around him, he noticed, died calmly without any philosophy at all. Nature itself teaches us how to die when the time comes.
+
+    If you do not know how to die, he wrote, don't worry: nature will tell you what to do on the spot, fully and adequately. She will do this job
+    perfectly for you; don't bother your head about it.
+  statement:
+    text: |
+      If you don't know how to die, don't worry; Nature will tell you what to do on the spot, fully and adequately. She will do this job perfectly for you; don't bother your head about it.
+    source: Essays III.12, Of Physiognomy (tr. Donald M. Frame)
+  meaning: |
+    Montaigne's thought about death changed over the course of the Essays. In the early essay "That to philosophize is to learn to die" (I.20), he follows
+    the Stoics and Cicero: we should think constantly of death, rehearse it in our minds and so rob it of its terrors. Premeditation of death is
+    premeditation of freedom, because whoever no longer fears death cannot be enslaved.
+
+    His later essays take a different view. A riding accident, in which he nearly died and felt no pain or fear, convinced him that dying is gentler than
+    we imagine. He observed that simple people die well without philosophy, and concluded that nature equips us to die when the time comes. Constant
+    preparation spoils life by filling it with the thought of death.
+
+    The shift reflects a broader movement in his thought, from Stoic discipline toward trust in nature and acceptance of the body. Death becomes "the end, but
+    not the goal" of life; the goal is to live well. Philosophy should teach us how to live, and dying will take care of itself.
+  interpretations: |
+    Scholars have long described a development in the Essays from Stoicism through scepticism to an Epicurean or naturalistic acceptance of life, though
+    others argue that these strands coexist throughout. The passages on death are often cited as evidence for this evolution.
+
+    Some readers find in Montaigne's later attitude a profound wisdom about mortality, close to the acceptance urged by modern palliative care. Others see a
+    retreat from philosophical seriousness. Heidegger's analysis of being-toward-death has been compared with the early essay, though Heidegger insisted on
+    facing death authentically rather than trusting nature.
+
+    His account of nearly dying, in "Of Practice", is also read as one of the earliest detailed descriptions of an altered state of consciousness. His frankness still speaks to modern readers.
+  context: |
+    Death is a recurring theme of the Essays, linked to Montaigne's grief for La Boétie, the deaths of his father and several of his children, and his own
+    painful kidney stones, which he describes as a daily rehearsal of mortality. His changing attitude belongs to his larger reflections on nature, the body
+    and living well.
+
+    It also illustrates his method: by recording his views as they changed, without erasing the earlier ones, the Essays show a mind learning from
+    experience. His candour about fear, pain and illness makes these passages among the most personal of the book.
+  contrast: |
+    Seneca and the Stoics urged constant meditation on death as a discipline of freedom; Montaigne first adopted and then softened this teaching. Socrates,
+    in Plato's Phaedo, described philosophy as practice for dying, the separation of the soul from the body.
+
+    Heidegger, in the twentieth century, argued that authentic existence requires facing one's own death as one's ownmost possibility. Montaigne's later
+    view is closer to Epicurus, for whom death is nothing to us and need not be feared. Montaigne's final position trusts nature more than discipline, and life more than its end.
+  quotes:
+  - text: To philosophize is to learn to die.
+    source: Essays I.20, chapter title (tr. Donald M. Frame)
+  - text: He who has learned how to die has unlearned how to be a slave.
+    source: Essays I.20 (tr. Donald M. Frame)
+- id: living-appropriately
+  title: Living appropriately
+  linkName: Of Experience
+  wiki: Michel de Montaigne
+  distractors:
+  - epicurus
+  - aristotle
+  - nietzsche
+  prompt: |
+    The last essay of a long book, written by a man in his fifties suffering from painful kidney stones, turns to the most ordinary things: sleeping,
+    eating, dressing, the habits of the body. Its author had spent his life reading philosophers who tried to raise the soul above the body. He now
+    concluded that such efforts were pretentious and inhuman.
+
+    They want to get out of themselves and escape from the man, he wrote. That is madness: instead of changing into angels, they change into beasts.
+    Even on the highest throne in the world, we are still sitting only on our own bottom. Have you known how to compose your conduct? You have done more than
+    the one who composed books. Have you known how to take rest? You have done more than the one who took empires and cities.
+
+    The greatest achievement, he concluded, is not conquest or learning but simply to live well, as a human being, with one's body and in one's own time.
+  statement:
+    text: |
+      Our great and glorious masterpiece is to live appropriately. All other things, ruling, hoarding, building, are only little appendages and props, at most. ... It is an absolute perfection and virtually divine to know how to enjoy our being rightfully.
+    source: Essays III.13, Of Experience (tr. Donald M. Frame)
+  meaning: |
+    "Of Experience", the final essay of Montaigne's book, presents his mature ethics: an affirmation of ordinary human life, lived according to nature and
+    with attention to one's own experience. Against philosophies that despise the body and aim at superhuman virtue, Montaigne argues that the soul and body
+    should be friends, and that pleasures such as eating, sleeping and conversation are to be enjoyed with moderation and awareness.
+
+    Experience, not abstract reason, is the best teacher. Laws and rules can never capture the variety of particular cases, and each person learns most by
+    observing themselves: their habits, their health, the effects of their passions. Self-knowledge is practical knowledge.
+
+    The essay ends with a prayer to Apollo for a good and cheerful old age. The highest wisdom is to know how to enjoy one's being rightfully, which
+    Montaigne calls almost divine. This is a humanism without heroics: the best human life is a well-lived ordinary life. He saw no shame in enjoying sleep, food, love and friendship, so long as one knew how to do it well. Wisdom, he suggested, is less a matter of extraordinary feats than of ordinary days lived with attention.
+  interpretations: |
+    Many readers consider "Of Experience" Montaigne's finest essay and the culmination of his thought, a synthesis of Epicurean enjoyment, Socratic self-knowledge
+    and sceptical humility. Nietzsche admired Montaigne's cheerfulness and his refusal to slander life, and Emerson made him the type of the sceptic who
+    loves the world.
+
+    Some scholars see in the essay a rejection of the Christian ascetic tradition; others find it compatible with his Catholicism, which he describes as
+    accepting rather than ascetic. Feminist and body-focused readings have highlighted his attention to physical life and illness.
+
+    The essay is also read as a critique of legal formalism, since Montaigne, a former judge, argues that laws multiply uselessly in trying to foresee every case. It is often read as his last word.
+  context: |
+    "Of Experience" draws together the main threads of the Essays: self-portrayal, scepticism about reason and custom, the acceptance of death and the body,
+    and the search for a way of life suited to human nature.
+
+    Montaigne wrote it in his last years, between his term as mayor of Bordeaux and his death, while suffering from the kidney stones he describes in detail.
+    His illness becomes an occasion to practise the acceptance he recommends. It is the longest essay of the third book and the last he wrote, and he kept revising it until his death, so that it stands as his final reflection on what all his self-study had taught him about how to live.
+  contrast: |
+    Aristotle also tied happiness to a complete human life of activity in accordance with virtue, but he ranked contemplation highest, as the most divine
+    activity. Epicurus taught that pleasure, rightly understood as tranquillity and freedom from pain, is the goal of life, a view Montaigne echoes.
+
+    Nietzsche, who admired Montaigne, also affirmed earthly life against otherworldly values, but he did so with an emphasis on self-overcoming that is
+    foreign to Montaigne's moderation. Montaigne's ideal is modest and humane, centred on enjoyment, self-knowledge and moderation, with no ambition to transcend the human condition.
+  quotes:
+  - text: Our great and glorious masterpiece is to live appropriately.
+    source: Essays III.13, Of Experience (tr. Donald M. Frame)
+  - text: On the loftiest throne in the world we are still sitting only on our own rump.
+    source: Essays III.13, Of Experience (tr. Donald M. Frame)
