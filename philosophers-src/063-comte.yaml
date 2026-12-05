@@ -1,0 +1,327 @@
+id: comte
+name: Auguste Comte
+fullName: Isidore Marie Auguste François Xavier Comte
+born: 1798
+died: 1857
+group: nineteenth
+wiki: Auguste Comte
+sep: comte
+tradition: Positivism; founder of sociology
+lived: |
+  Born in 1798 in Montpellier, France, to a Catholic and royalist family. He studied at the École Polytechnique in Paris, which was closed in 1816 for its republican sympathies. From 1817 to 1824 he worked as secretary to the social theorist Henri de Saint-Simon, then broke with him. In 1826 he began a public course on positive philosophy, attended by leading scientists, but suffered a mental breakdown and attempted suicide in 1827. He published the six-volume Course of Positive Philosophy between 1830 and 1842, supporting himself by tutoring and examining at the Polytechnique, posts he later lost. His intense, unconsummated love for Clotilde de Vaux, who died in 1846, transformed his thought, leading him to found a "Religion of Humanity". He spent his last years in poverty, supported by disciples including John Stuart Mill for a time, and died in Paris in 1857.
+giveaways:
+- comte
+- comtean
+- positivism
+- positivist
+- montpellier
+- saint-simon
+- clotilde
+overview: |
+  Auguste Comte was a French philosopher who founded positivism and coined the word "sociology". He believed that the methods of the natural sciences,
+  observation, experiment and the search for laws connecting phenomena, should be applied to the study of society, and that a scientific understanding of
+  society would make it possible to end the political and moral crisis that had followed the French Revolution.
+
+  Comte's best-known idea is the law of three stages. Every branch of knowledge, and humanity as a whole, passes through three successive states: the
+  theological, in which phenomena are explained by the will of gods; the metaphysical, in which they are explained by abstract forces and essences; and the
+  positive, in which the mind gives up the search for ultimate causes and seeks only the laws that describe the regular relations among observed phenomena.
+  He also arranged the sciences in a hierarchy, from mathematics through astronomy, physics, chemistry and biology to sociology, the most complex and the
+  last to reach the positive stage.
+
+  Comte saw sociology as divided into social statics, the study of order, and social dynamics, the study of progress. His motto was "Order and Progress",
+  later placed on the flag of Brazil, where positivism had great influence.
+
+  In his later work, Comte proposed a Religion of Humanity, with a calendar of secular saints, rituals and a priesthood of scientists, to provide the
+  emotional and moral unity that he believed traditional religion could no longer supply. He coined the word "altruism". Even admirers such as Mill thought
+  this late turn had gone too far.
+quotes:
+- text: Love as the principle, order as the foundation, and progress as the goal.
+  source: Système de politique positive (1851–54)
+- text: From science comes prevision; from prevision comes action.
+  source: Course of Positive Philosophy, Lesson 2 (1830)
+- text: Demography is destiny.
+  source: attributed to Comte (disputed)
+concepts:
+- id: three-stages
+  title: Theological, metaphysical, positive
+  linkName: Law of three stages
+  wiki: Law of three stages
+  distractors:
+  - hegel
+  - vico
+  - condorcet
+  prompt: |
+    A young French mathematician, studying the history of the sciences in the 1820s, believed he had discovered a great fundamental law governing the development of the human
+    mind. Each of our principal conceptions, he argued, and each branch of our knowledge, passes successively through three different theoretical states.
+
+    In the first, the mind seeks the origin and purpose of things and explains phenomena by the actions of supernatural beings: spirits, gods, finally a single God. In the second,
+    these beings are replaced by abstract forces, essences and personified abstractions, such as "nature" or "vital force". In the third, the mind gives up the vain search for
+    absolute notions, the origin and destiny of the universe and the inner causes of phenomena, and applies itself to discovering, by observation and reasoning, their laws: their
+    invariable relations of succession and resemblance.
+
+    Astronomy had reached the third state first, he argued, then physics, chemistry and biology. The study of society was next.
+  statement:
+    text: |
+      Each of our leading conceptions — each branch of our knowledge — passes successively through three different theoretical conditions: the Theological, or fictitious; the Metaphysical, or abstract; and the Scientific, or positive.
+    source: Course of Positive Philosophy, Lesson 1 (tr. Harriet Martineau)
+  meaning: |
+    The law of three stages is Comte's account of the development of human thought. In the theological stage, people explain natural events by the will of supernatural beings.
+    This stage itself passes through fetishism, in which objects are thought to be alive and powerful; polytheism, in which many gods govern different aspects of nature; and
+    monotheism, in which a single God rules all.
+
+    In the metaphysical stage, supernatural beings are replaced by abstract entities, such as essences, forces, substances and natural rights. Comte regarded this as a transitional,
+    critical stage, useful for dissolving theological beliefs but unable to build anything stable. He associated it with the Enlightenment and the Revolution.
+
+    In the positive stage, the mind renounces the search for ultimate causes and seeks only to describe the laws of phenomena, discovered by observation and confirmed by prediction.
+    Each science passes through the three stages, in an order determined by its complexity, and society as a whole passes through them too, with corresponding forms of social and
+    political organisation. The scheme is thus at once a history and a forecast.
+  interpretations: |
+    The law of three stages was enormously influential in the nineteenth century, shaping the self-understanding of science as progress beyond religion and metaphysics. It
+    influenced anthropology, the history of science and secular thought generally, and it anticipated later theories of modernisation.
+
+    Critics have argued that the law is too schematic and that the three modes of thought often coexist, even within a single mind or a single science. Others point out that
+    Comte's own late Religion of Humanity seems to contradict the law.
+
+    Philosophers of science in the twentieth century, such as the logical positivists, shared Comte's rejection of metaphysics, though they developed it on different, more logical
+    and linguistic grounds. Sociologists still discuss it as an early theory of secularisation, and historians of science as a pioneering, if oversimplified, account of how disciplines mature.
+  context: |
+    Comte set out the law in an early essay of 1822 and developed it at the opening of the Course of Positive Philosophy (1830–42). He drew on ideas from Turgot, Condorcet and
+    Saint-Simon, who had all described stages in the progress of the human mind.
+
+    The law was meant to explain the crisis of post-revolutionary France, which Comte saw as caught between the old theological order of the Catholic Church and the monarchy and the
+    destructive metaphysical principles of the Revolution, and to show that a new positive order was coming.
+  contrast: |
+    Condorcet had described ten epochs of human progress culminating in the Enlightenment; Comte simplified the scheme into three stages and saw the Enlightenment as only a
+    transitional phase. Vico had described a cycle of ages of gods, heroes and men.
+
+    Hegel also presented history as a rational development of consciousness, but culminating in philosophy and absolute knowing rather than in empirical science. Marx shared
+    Comte's ambition for a science of society but emphasised material forces and class struggle rather than intellectual development. Comte's scheme was far more linear than either.
+  quotes:
+  - text: Each branch of our knowledge passes successively through three different theoretical conditions.
+    source: Course of Positive Philosophy, Lesson 1 (tr. Harriet Martineau)
+  - text: The fundamental character of the positive philosophy is to regard all phenomena as subjected to invariable natural laws.
+    source: Course of Positive Philosophy, Lesson 1 (tr. Harriet Martineau)
+- id: hierarchy-sciences
+  title: The ladder of the sciences
+  linkName: Hierarchy of the sciences
+  wiki: Hierarchy of the sciences
+  distractors:
+  - bacon
+  - aristotle
+  - spencer
+  prompt: |
+    How should the sciences be ordered? A French philosopher of the 1830s proposed a single principle: arrange them according to the decreasing generality and increasing complexity
+    of the phenomena they study.
+
+    At the base stood mathematics, the most abstract, the foundation of all exact reasoning. Then came astronomy, studying the simplest and most general phenomena of nature,
+    the motions of the heavenly bodies. Then physics, chemistry and biology, each depending on the laws established by those before it, but adding phenomena of its own that cannot
+    be reduced to them. At the summit he placed a new science, which he himself named: the science of society, the most complex of all, which depends on all the others.
+
+    This order, he argued, was also the historical order in which each science had reached maturity, and the logical order in which they should be taught.
+  statement:
+    text: |
+      We have thus established ... a rational and positive classification of the fundamental sciences: Mathematics, Astronomy, Physics, Chemistry, Physiology, and Social Physics.
+    source: Course of Positive Philosophy, Lesson 2 (tr. Harriet Martineau)
+  meaning: |
+    Comte's hierarchy of the sciences arranges the fundamental sciences in a sequence from the most general and simple to the most particular and complex: mathematics, astronomy,
+    physics, chemistry, biology (which he called physiology) and sociology. Each science depends on those below it, using their laws and methods, but also studies phenomena that
+    are new and cannot be fully explained by the lower sciences.
+
+    The hierarchy has several functions. It explains the historical order of scientific development, since simpler phenomena are understood first. It provides a programme for
+    education, which should proceed from mathematics to sociology. And it establishes sociology as a distinct science with its own laws, not reducible to biology or psychology,
+    though dependent on them.
+
+    Comte coined the term "sociology" in 1838, having earlier used "social physics", which the Belgian statistician Adolphe Quetelet had adopted. He also argued against
+    reductionism: each level of complexity has its own laws, though Comte later added a seventh science, morals, at the top. The hierarchy therefore combines a claim of dependence with a claim of autonomy for each level.
+  interpretations: |
+    Comte's hierarchy of the sciences remains a reference point in debates about the unity of science and reductionism. Philosophers and scientists have discussed whether the higher
+    sciences can be reduced to the lower ones, as reductionists claim, or whether new levels have emergent properties, as Comte held.
+
+    Sociologists credit Comte with naming their discipline and establishing it as a science, though his own sociology was more speculative than empirical. Herbert Spencer and Émile
+    Durkheim developed sociology further, Durkheim insisting on social facts as a distinct level of reality.
+
+    Critics note that Comte omitted psychology, which he regarded as part of biology, and that he was hostile to some new fields, such as probability theory in social science. The question of emergence remains open in philosophy of science.
+  context: |
+    The hierarchy is set out in the second lesson of the Course of Positive Philosophy (1830), and the following volumes treat each science in turn, culminating in three volumes on
+    sociology. Comte drew on the encyclopaedic tradition of Bacon and the French Encyclopédie, but sought a more systematic and historical principle of classification.
+
+    Comte's training at the École Polytechnique, which emphasised mathematics and the physical sciences, shaped his view of science. He gave his lectures on the sciences to audiences that included leading scientists such as Alexander von Humboldt and the mathematician Joseph Fourier, and he hoped that the general view of the sciences would itself become a new discipline, positive philosophy, uniting all knowledge.
+  contrast: |
+    Bacon had classified knowledge according to the faculties of memory, reason and imagination; Comte classified the sciences according to the complexity of their objects.
+    Aristotle had distinguished theoretical, practical and productive sciences.
+
+    Herbert Spencer criticised Comte's classification and proposed his own, based on degrees of abstractness. Later philosophers of science, such as the logical positivists, aimed
+    at a unified science based on physics, a more reductionist view than Comte's. Contemporary defenders of emergence, such as Philip Anderson in his essay More Is Different, echo Comte's view that each level of complexity requires new concepts and laws, even if its phenomena obey the laws of the levels below.
+  quotes:
+  - text: Mathematics, Astronomy, Physics, Chemistry, Physiology, and Social Physics.
+    source: Course of Positive Philosophy, Lesson 2 (tr. Harriet Martineau)
+  - text: Every science must be studied in its due order.
+    source: Course of Positive Philosophy, Lesson 2 (paraphrase)
+- id: order-progress
+  title: Order and progress
+  linkName: Sociology
+  wiki: Sociology
+  distractors:
+  - burke
+  - saint-simon
+  - spencer
+  prompt: |
+    After the French Revolution, France swung between monarchy, republic and empire. Conservatives longed to restore the old order of throne and altar; revolutionaries wanted
+    continual progress, whatever the cost. A French philosopher argued that both sides were half right, and both wholly wrong.
+
+    Society, he argued, must be studied in two ways. Its statics examine the conditions of order: the family, property, language, religion, the division of labour, the bonds that
+    hold any society together. Its dynamics examine the laws of progress: the sequence through which human societies necessarily develop. Order without progress was stagnation;
+    progress without order was anarchy.
+
+    A science of society would show that order and progress were not opposed but inseparable. Progress was simply the development of order. He made these two words his motto, and
+    decades later a South American republic placed them on its national flag.
+  statement:
+    text: |
+      Order and Progress, which the ancients regarded as irreconcilable, are, by the nature of modern civilization, two conditions equally indispensable. ... Progress is the development of Order.
+    source: Course of Positive Philosophy, Lesson 46 (tr. after Harriet Martineau)
+  meaning: |
+    Comte's sociology was divided into social statics and social dynamics. Social statics studies the conditions of social existence and stability, the "consensus" or interdependence
+    of the parts of society, such as the family, the division of labour, language and religion. Social dynamics studies the laws of social change, especially the law of three stages.
+
+    Comte argued that order and progress, the goals of conservatives and revolutionaries respectively, are not opposed but complementary. Progress is the orderly development of
+    society according to its own laws; order is the necessary basis for progress. The crisis of modern society, he believed, came from the separation of the two, with conservatives
+    clinging to theological order and liberals pursuing metaphysical progress without foundations.
+
+    A positive science of society would end this conflict by showing what forms of social organisation were appropriate to the current stage of development. Comte hoped that
+    scientists and industrialists would guide a new social order, replacing priests and military rulers. In this vision, the spiritual power of the old Church would pass to a body of positive philosophers, who would guide opinion and education, while temporal power would pass to the leaders of industry, bound by duty to the common good.
+  interpretations: |
+    Comte's motto became the official motto of Brazil, where it was adopted on the flag in 1889 by republicans influenced by positivism. Positivist ideas also influenced politics
+    and education in Mexico, Chile and other Latin American countries in the late nineteenth century.
+
+    Comte's sociology influenced Durkheim, who took up the concern with social cohesion and solidarity, and functionalist sociology in the twentieth century. Critics have seen in
+    Comte's vision of a society governed by scientific experts a technocratic and authoritarian streak, hostile to individual liberty and democratic debate.
+
+    Friedrich Hayek, in The Counter-Revolution of Science, criticised Comte and Saint-Simon as founders of "scientism" and central planning. Others see him as a forerunner of modern social science that studies institutions, norms and social change empirically, despite his own speculative excesses.
+  context: |
+    Comte developed his sociology in volumes 4 to 6 of the Course of Positive Philosophy (1839–42) and in the System of Positive Polity (1851–54). He wrote in the aftermath of the
+    Revolution, the Napoleonic era, the Bourbon Restoration and the July Monarchy, a period of repeated political upheaval in France.
+
+    His ideas grew out of his work with Saint-Simon, who had proposed that scientists and industrialists should lead society, and from conservative thinkers such as Joseph de
+    Maistre and Louis de Bonald, whose emphasis on social order he admired.
+  contrast: |
+    Burke defended traditional order against revolutionary progress; Comte sought a new, scientific order that would make progress possible without upheaval. Saint-Simon, Comte's
+    mentor, had envisioned a society led by industrialists and scientists, but with more emphasis on economic organisation.
+
+    Herbert Spencer also developed a sociology of progress, but as a liberal individualist he opposed state direction, believing that social evolution proceeds best through free
+    competition and the minimal state. Durkheim later reworked the problem of order in modern societies through his concepts of solidarity and anomie, giving Comte's questions a firmer empirical basis.
+  quotes:
+  - text: Progress is the development of Order.
+    source: Course of Positive Philosophy, Lesson 46 (tr. after Harriet Martineau)
+  - text: Ordem e Progresso.
+    source: motto on the flag of Brazil (1889), from Comte's positivist formula
+- id: altruism
+  title: Living for others
+  linkName: Altruism
+  wiki: Altruism
+  distractors:
+  - smith
+  - hume
+  - schopenhauer
+  prompt: |
+    Moral philosophers of the eighteenth century, from Hobbes to the economists, had often assumed that human beings were fundamentally selfish, and that benevolence was either a
+    disguised form of self-interest or a weak and occasional feeling. A French philosopher of the nineteenth century, drawing on the new science of the brain, disagreed.
+
+    Human nature, he argued, contains both egoistic and sympathetic instincts. The egoistic ones are stronger at first, but the social instincts can be cultivated and strengthened
+    by education, habit and a proper social order, until they come to dominate. The goal of morality and of society is to make the social instincts prevail over the selfish ones.
+
+    He needed a new word for this ideal, the opposite of egoism. He took it from the Latin for "other", and summed up his whole moral teaching in a phrase: live for others.
+  statement:
+    text: |
+      Vivre pour autrui. [Live for others.]
+    source: Catéchisme positiviste (1852)
+  meaning: |
+    Comte coined the word "altruism" (altruisme) in the 1850s, from the Latin alter, "other", to denote a disposition to live for others, the opposite of egoism. For Comte, the
+    central moral problem of humanity is to subordinate egoism to altruism, the personal to the social.
+
+    Comte believed, following the phrenology of Franz Joseph Gall, that the brain contains distinct organs for egoistic and altruistic instincts. The altruistic instincts, including
+    attachment, veneration and benevolence, are naturally weaker but can be strengthened. Morality consists in cultivating them through education, family life, social institutions
+    and religious practice, so that individuals come to find their happiness in serving others and humanity as a whole.
+
+    This moral ideal underlay Comte's Religion of Humanity, in which humanity itself, the "Great Being" made up of past, present and future generations, replaced God as the object of
+    worship, love and service. He also gave women a central place in this religion, as the guardians of feeling and moral influence within the family, a role that both elevated and confined them, and that Mill and others criticised. The Positivist calendar named each month after a great figure of human history, such as Moses, Aristotle, Dante and Shakespeare.
+  interpretations: |
+    The word "altruism" spread quickly in English, through George Eliot, George Henry Lewes and Herbert Spencer, and became part of everyday language and of scientific debates in
+    evolutionary biology and psychology. Evolutionary biologists, from Darwin to W. D. Hamilton and Robert Trivers, have sought to explain how altruism could evolve through kin
+    selection and reciprocal altruism.
+
+    Comte's ethics of altruism influenced Victorian moral thought and the secular humanist movement. Critics, including Nietzsche, saw it as an extension of Christian self-denial
+    without God. Ayn Rand later attacked altruism as a morality of self-sacrifice.
+
+    Contemporary effective altruism uses the term in a different, more utilitarian sense. Debates about whether genuine altruism exists, or whether all helping behaviour is ultimately self-interested, continue in philosophy and psychology.
+  context: |
+    Comte introduced the term in the System of Positive Polity (1851–54) and popularised it in the Positivist Catechism (1852). His ethics changed after his relationship with Clotilde
+    de Vaux, who he believed had taught him the primacy of feeling and love over intellect.
+
+    The Religion of Humanity, with positivist temples, rituals and a calendar of secular saints, attracted followers in France, Britain and Latin America, especially Brazil, where a
+    positivist temple still stands in Rio de Janeiro. Mill admired Comte but broke with him over the Religion of Humanity.
+  contrast: |
+    Adam Smith and David Hume had emphasised sympathy as a basis of morality, but within a framework that accepted self-interest as natural and often beneficial. Schopenhauer
+    grounded morality in compassion, based on a metaphysics of the unity of all beings.
+
+    Herbert Spencer took over Comte's term but argued that altruism and egoism would be reconciled through evolution. Nietzsche condemned the morality of altruism as a sign of weakness
+    and the denial of life, a continuation of Christianity in secular form. The term has outlived Comte's religion.
+  quotes:
+  - text: Live for others.
+    source: Catéchisme positiviste (1852)
+  - text: The living are always, and more and more, governed by the dead.
+    source: Catéchisme positiviste (1852)
+- id: positive-method
+  title: Laws, not causes
+  linkName: Positivism
+  wiki: Positivism
+  distractors:
+  - hume
+  - mach
+  - bacon
+  prompt: |
+    What can science really know? A French philosopher of the 1830s argued that the human mind had spent millennia asking the wrong questions. It had asked why things happen, what
+    their first causes and final purposes are, what their inner essences consist of. These questions, he insisted, can never be answered.
+
+    Science must instead ask how things happen: what regular relations of succession and similarity connect observable phenomena. Newton's law of gravitation, he pointed out, does
+    not tell us what gravity is. It simply describes, with mathematical precision, how bodies move toward one another. That is all we need, and all we can have.
+
+    The aim of such knowledge, he argued, is prediction, and through prediction, action. Knowing the laws of phenomena, we can foresee them and, where possible, modify them.
+  statement:
+    text: |
+      In the final, the positive state, the mind has given over the vain search after Absolute notions, the origin and destination of the universe, and the causes of phenomena, and applies itself to the study of their laws — that is, their invariable relations of succession and resemblance.
+    source: Course of Positive Philosophy, Lesson 1 (tr. Harriet Martineau)
+  meaning: |
+    Comte's positivism holds that genuine knowledge consists of laws describing relations among observable phenomena. Science should abandon the search for ultimate causes, essences
+    and purposes, which Comte regarded as theological or metaphysical illusions, and confine itself to what can be observed, measured and predicted.
+
+    The word "positive" for Comte carried several meanings: real as opposed to imaginary, useful as opposed to idle, certain as opposed to doubtful, precise as opposed to vague, and
+    constructive as opposed to merely critical. Positive knowledge is relative, not absolute: it is always open to correction as observations improve.
+
+    The goal of positive science is prevision: savoir pour prévoir, prévoir pour pouvoir, "to know in order to foresee, to foresee in order to be able to act". Comte also opposed
+    certain forms of speculation, including attempts to know the chemical composition of stars, which he thought would always remain impossible, a prediction soon refuted by
+    spectroscopy. Comte also rejected introspective psychology as unscientific, since the mind cannot observe itself, and instead studied the human mind through biology and through the history of its products, such as science, religion and social institutions. This choice shaped his whole system.
+  interpretations: |
+    Comte's positivism had a deep influence on nineteenth-century science and philosophy. It shaped the scientific outlook of thinkers such as John Stuart Mill, Ernst Mach and
+    Émile Durkheim, and the Vienna Circle's "logical positivism" in the 1920s, though the logical positivists based their rejection of metaphysics on a theory of meaning rather
+    than on Comte's history of thought.
+
+    Critics argue that Comte's positivism is too restrictive, ruling out unobservable entities such as atoms and fields that later proved essential to science. Philosophers such as
+    Karl Popper and Thomas Kuhn challenged the positivist picture of science as the accumulation of observed laws.
+
+    "Positivism" is now often used loosely, and sometimes pejoratively, for any view that treats natural science as the only source of knowledge.
+  context: |
+    Comte set out the positive method in the first lessons of the Course of Positive Philosophy (1830). He drew on Bacon's empiricism, Descartes's mathematical method, Hume's critique
+    of causation and the success of Newtonian physics, and on French scientists such as Fourier, whose theory of heat avoided speculation about the nature of heat.
+
+    His prediction that the chemical composition of the stars would never be known was disproved within a few years of his death by the spectroscopic work of Kirchhoff and Bunsen. The episode became a famous warning.
+  contrast: |
+    Hume argued that we observe only constant conjunctions, not necessary connections, a view that anticipated Comte's restriction of science to laws. Bacon championed observation and
+    induction against scholastic speculation.
+
+    Ernst Mach developed a more radical positivism, rejecting atoms and absolute space as metaphysical, and influenced Einstein and the Vienna Circle. Popper argued that science advances
+    not by accumulating confirmed laws but by bold conjectures and attempted refutations. Kuhn later argued that science develops through paradigm shifts rather than through the steady accumulation of laws that Comte envisaged, while scientific realists defend the reality of unobservable entities that Comte's restrictions would exclude.
+  quotes:
+  - text: Savoir pour prévoir, prévoir pour pouvoir. [Know in order to foresee, foresee in order to act.]
+    source: Course of Positive Philosophy (formula summarising Lesson 2)
+  - text: The mind has given over the vain search after Absolute notions.
+    source: Course of Positive Philosophy, Lesson 1 (tr. Harriet Martineau)

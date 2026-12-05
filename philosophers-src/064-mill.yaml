@@ -1,0 +1,321 @@
+id: mill
+name: John Stuart Mill
+fullName: John Stuart Mill
+born: 1806
+died: 1873
+group: nineteenth
+wiki: John Stuart Mill
+sep: mill
+tradition: Utilitarianism; liberalism; empiricism
+lived: |
+  Born in 1806 in London, the eldest son of the Scottish philosopher and historian James Mill, a close ally of Jeremy Bentham. His father educated him at home in an intense experiment: he began Greek at three, Latin at eight, and by his teens had studied logic, political economy and much of classical literature. At twenty he suffered a "mental crisis", a deep depression from which he recovered partly through reading Wordsworth's poetry. He worked for the East India Company for thirty-five years. In 1830 he met Harriet Taylor, a married woman, with whom he formed an intimate intellectual partnership; they married in 1851, after her husband's death. He published A System of Logic (1843), Principles of Political Economy (1848), On Liberty (1859), Utilitarianism (1861) and The Subjection of Women (1869). He served as MP for Westminster from 1865 to 1868 and proposed votes for women. He died in Avignon in 1873.
+giveaways:
+- mill
+- harriet taylor
+- on liberty
+- east india company
+- avignon
+overview: |
+  John Stuart Mill was the most influential English-speaking philosopher of the nineteenth century, a defender of individual liberty, utilitarian ethics,
+  representative democracy and equality for women. Raised as Bentham's heir, he developed utilitarianism into a richer and more humane doctrine, while
+  remaining committed to the empiricist view that all knowledge comes from experience.
+
+  In On Liberty (1859), Mill set out the harm principle: the only purpose for which power can rightfully be exercised over any member of a civilised community,
+  against his will, is to prevent harm to others. His own good is not a sufficient warrant. Mill defended freedom of thought and discussion on the grounds that
+  silencing an opinion robs humanity of truth or of a livelier understanding of it, and he warned against the "tyranny of the majority" exercised through
+  social conformity as well as law.
+
+  In Utilitarianism (1861), he defended the greatest happiness principle while arguing that some pleasures, those of the intellect, feelings and imagination,
+  are higher in quality than others. In A System of Logic, he gave an account of inductive reasoning, including "Mill's methods" for discovering causes, and
+  argued that even mathematics rests on experience. In The Subjection of Women, written with ideas developed with Harriet Taylor, he argued for complete
+  legal and political equality between the sexes.
+
+  Mill's writings remain central to debates about free speech, paternalism, democracy, feminism and the foundations of morality.
+quotes:
+- text: It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.
+  source: Utilitarianism, ch. 2 (1861)
+- text: Over himself, over his own body and mind, the individual is sovereign.
+  source: On Liberty, ch. 1 (1859)
+- text: Ask yourself whether you are happy, and you cease to be so.
+  source: Autobiography, ch. 5 (1873)
+concepts:
+- id: harm-principle
+  title: Sovereign over oneself
+  linkName: Harm principle
+  wiki: Harm principle
+  distractors:
+  - locke
+  - rousseau
+  - nozick
+  prompt: |
+    By the middle of the nineteenth century, many countries were becoming more democratic. A London philosopher and civil servant feared that democracy brought a new danger.
+    Kings could oppress their subjects, but a majority could oppress minorities too, not only through laws but through public opinion, social pressure and the tyranny of custom,
+    penetrating far more deeply into the details of life and enslaving the soul itself.
+
+    He proposed one very simple principle to govern all dealings of society with the individual, whether through legal penalties or the moral coercion of public opinion. The
+    only purpose for which power can rightfully be exercised over any member of a civilised community, against his will, is to prevent harm to others.
+
+    A person's own good, physical or moral, is not a sufficient warrant. He may be remonstrated with, reasoned with, persuaded or entreated, but not compelled.
+  statement:
+    text: |
+      The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others. His own good, either physical or moral, is not a sufficient warrant. ... Over himself, over his own body and mind, the individual is sovereign.
+    source: On Liberty, ch. 1 (1859)
+  meaning: |
+    The harm principle is the central idea of Mill's On Liberty. It holds that society, whether through law or social pressure, may interfere with an individual's liberty only to
+    prevent harm to others. Conduct that concerns only oneself, or that affects others only with their free consent, should be left free from interference.
+
+    Mill applied the principle to several domains. Liberty of thought and expression should be nearly absolute. Liberty of tastes and pursuits allows each person to frame the plan of
+    his life to suit his own character, even if others think it foolish or wrong. Liberty of association allows individuals to unite for any purpose not involving harm to others.
+
+    Mill grounded the harm principle in utility, "in the largest sense, grounded on the permanent interests of man as a progressive being". Individuality, he argued, is an essential
+    part of human well-being, and the free development of individuals is necessary for social progress. He excluded children and, controversially, "backward" societies from its scope. This exclusion is now widely criticised.
+  interpretations: |
+    The harm principle is one of the most influential ideas in liberal political philosophy and in debates about the limits of law, including drug policy, sexual morality,
+    censorship, euthanasia and public health measures. Joel Feinberg developed it systematically in The Moral Limits of the Criminal Law, adding an "offence principle".
+
+    Critics have objected that the distinction between self-regarding and other-regarding conduct is unclear, since almost any action can affect others. Patrick Devlin argued, in the
+    Hart–Devlin debate of the 1950s and 1960s, that society may enforce shared morality to protect its cohesion, while H. L. A. Hart defended a Millian view.
+
+    Others question whether Mill's utilitarian foundation can support a principle that seems to protect liberty even when its violation would increase total happiness.
+  context: |
+    On Liberty was published in 1859, shortly after the death of Harriet Taylor Mill, whom Mill described as its joint author. It was written partly in response to Tocqueville's
+    Democracy in America, which warned of the tyranny of the majority, and to the conformity Mill saw in Victorian society.
+
+    Mill drew on the German idea of Bildung, the cultivation of individuality, especially as presented by Wilhelm von Humboldt, whose words on the "development of human beings in
+    their richest diversity" he used as the epigraph.
+  contrast: |
+    Locke grounded liberty in natural rights; Mill grounded it in utility and the value of individuality. Rousseau's general will could legitimately force citizens to be free; Mill
+    feared exactly this kind of collective power over the individual.
+
+    Robert Nozick defended individual liberty on the basis of self-ownership and rights, rejecting Mill's utilitarian foundation. Isaiah Berlin drew on Mill in defending "negative
+    liberty", freedom from interference, against "positive" conceptions of freedom. Contemporary debates over public health, drug laws, seatbelt rules and online speech still turn on how to apply Mill's distinction between harm to oneself and harm to others.
+  quotes:
+  - text: Over himself, over his own body and mind, the individual is sovereign.
+    source: On Liberty, ch. 1 (1859)
+  - text: The only freedom which deserves the name, is that of pursuing our own good in our own way.
+    source: On Liberty, ch. 1 (1859)
+- id: higher-pleasures
+  title: Socrates dissatisfied
+  linkName: Higher and lower pleasures
+  wiki: Higher and lower pleasures
+  distractors:
+  - bentham
+  - epicurus
+  - aristotle
+  prompt: |
+    Critics of utilitarianism had long mocked it as a "doctrine worthy only of swine": if pleasure is the only good, then a pig wallowing in mud is as well off as a poet or a
+    philosopher. A nineteenth-century defender of the doctrine replied that this charge rested on a misunderstanding.
+
+    Human beings, he argued, have faculties more elevated than animal appetites, and once made conscious of them, do not regard anything as happiness that does not include their
+    gratification. Some kinds of pleasure are more desirable and more valuable than others, not merely in quantity but in quality.
+
+    How can we tell which pleasures are higher? Ask those who have experienced both. If nearly all who know both kinds prefer one, even with more discontent attached to it, that
+    pleasure is superior. Few human beings would consent to be changed into any of the lower animals for a promise of the fullest allowance of a beast's pleasures.
+  statement:
+    text: |
+      It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied. And if the fool, or the pig, is of a different opinion, it is because they only know their own side of the question.
+    source: Utilitarianism, ch. 2 (1861)
+  meaning: |
+    Mill's distinction between higher and lower pleasures is his most important revision of Bentham's utilitarianism. Bentham had held that pleasures differ only in quantity, measured
+    by intensity, duration and so on. Mill argued that pleasures also differ in quality: the pleasures of the intellect, of the feelings and imagination, and of the moral sentiments
+    are intrinsically more valuable than the pleasures of mere sensation.
+
+    Mill's test for quality is the preference of competent judges: those who have experienced both kinds of pleasure. If they decidedly prefer one kind, even knowing it to be
+    attended with more discomfort, and would not resign it for any quantity of the other, it is higher in quality. Mill thought that such judges consistently prefer the exercise of
+    the higher faculties.
+
+    This distinction allowed Mill to answer the objection that utilitarianism is a philosophy for pigs and to include the cultivation of character, education and intellectual
+    development in the utilitarian ideal. It also reflected his own experience of mental crisis, from which poetry and feeling had rescued him.
+  interpretations: |
+    Mill's distinction has been widely discussed and criticised. Some argue that it abandons hedonism, since if quality is distinct from quantity of pleasure, something other than
+    pleasure must determine value. Others think Mill's competent judges are biased: educated people, unsurprisingly, prefer educated pleasures.
+
+    Defenders reply that Mill's view is a more plausible form of hedonism, or that it anticipates later "objective list" and "perfectionist" theories of well-being, which hold that
+    certain goods, such as knowledge, friendship and achievement, are valuable independently of the pleasure they bring.
+
+    The distinction also raises questions of paternalism and cultural elitism, given Mill's commitment to liberty. Philosophers such as Roger Crisp have defended Mill's view as a coherent form of hedonism, while others, such as Derek Parfit and James Griffin, used it to motivate broader accounts of well-being.
+  context: |
+    The distinction appears in chapter 2 of Utilitarianism, first published as articles in Fraser's Magazine in 1861 and as a book in 1863. The essay was intended as a popular
+    defence of utilitarianism against common objections.
+
+    Mill's revision of Bentham reflects his reading of the Romantic poets and of Coleridge, and his conviction, after his crisis, that Bentham's view of human nature was too narrow,
+    neglecting conscience, honour, beauty and the love of perfection for its own sake. Mill's Autobiography describes how the crisis led him to value the cultivation of feelings.
+  contrast: |
+    Bentham held that "prejudice apart, the game of push-pin is of equal value with the arts and sciences of music and poetry"; Mill rejected this purely quantitative view. Epicurus
+    also distinguished kinds of pleasure, preferring the calm pleasures of the mind to violent bodily pleasures.
+
+    Aristotle's ethics emphasised the activity of reason as the highest human good, a view Mill's higher pleasures resemble, though Aristotle did not base his account on pleasure. Robert Nozick's experience machine thought experiment later challenged all hedonistic theories, including Mill's, by asking whether we would plug into a machine that guaranteed pleasurable experiences.
+  quotes:
+  - text: It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.
+    source: Utilitarianism, ch. 2 (1861)
+  - text: It is quite compatible with the principle of utility to recognise the fact, that some kinds of pleasure are more desirable and more
+      valuable than others.
+    source: Utilitarianism, ch. 2 (1861)
+- id: free-discussion
+  title: The value of a silenced opinion
+  linkName: Freedom of speech
+  wiki: Freedom of speech
+  distractors:
+  - milton
+  - voltaire
+  - socrates
+  prompt: |
+    Suppose, wrote a nineteenth-century English philosopher, that all mankind minus one were of one opinion, and only one person were of the contrary opinion. Mankind would be no
+    more justified in silencing that one person than he, if he had the power, would be justified in silencing mankind.
+
+    His reasons were these. First, the silenced opinion may be true, and to deny this is to assume our own infallibility. Second, even if it is false, it may contain a portion of
+    truth, since the prevailing opinion is rarely the whole truth. Third, even if the received opinion is wholly true, unless it is vigorously contested, it will be held as a
+    prejudice, with little understanding of its grounds. Fourth, its meaning will be lost, and it will become a dead dogma, unable to influence character or conduct.
+
+    He who knows only his own side of the case, he concluded, knows little even of that.
+  statement:
+    text: |
+      If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.
+    source: On Liberty, ch. 2 (1859)
+  meaning: |
+    Chapter 2 of On Liberty is the classic defence of freedom of thought and discussion. Mill argued that suppressing any opinion is harmful, whether the opinion is true, partly true
+    or false.
+
+    If the opinion is true, suppressing it deprives humanity of the truth. Those who silence it assume their own infallibility, but history shows that even the wisest have persecuted
+    truths, as Athens condemned Socrates. If the opinion is false, suppressing it deprives us of a clearer perception of the truth, produced by its collision with error. If, as is most
+    common, the opinion is partly true, only free discussion allows the different parts of the truth to be combined.
+
+    Moreover, even true beliefs held without challenge become "dead dogma". People who never hear their beliefs challenged do not understand their grounds or their meaning. Mill
+    therefore valued dissent and even eccentricity, and warned against the "social tyranny" of conformity, which can silence opinions as effectively as law. He held that the cure for bad speech is more speech, not enforced silence.
+  interpretations: |
+    Mill's arguments are central to modern defences of free speech, academic freedom and press freedom, and they are often cited in legal and political debates. The idea of a
+    "marketplace of ideas", associated with Justice Oliver Wendell Holmes, is often traced to Mill, though Mill himself did not use the phrase.
+
+    Critics argue that Mill underestimated the harm that speech can cause, for example through hate speech, propaganda or disinformation, and that free discussion does not always lead
+    to truth. Others note that Mill himself accepted limits: speech that incites imminent harm, like a speech to an angry mob outside a corn dealer's house, may be restricted.
+
+    Debates about online platforms and "cancel culture" have renewed interest in Mill's concern with social, not only legal, censorship.
+  context: |
+    Mill wrote On Liberty in the 1850s, when legal restrictions on blasphemy, sedition and religious dissent still existed in Britain. He mentioned recent prosecutions for blasphemy
+    and the exclusion of atheists from testifying in court.
+
+    His defence of free discussion drew on Milton's Areopagitica and on his own experience of intellectual development through debate, as well as his concern about the conformist
+    pressures of Victorian respectability and the rise of mass society. Mill himself had faced the consequences of unpopular opinions: as a young man he was arrested briefly for distributing literature on birth control, and his religious scepticism was carefully kept private for much of his life.
+  contrast: |
+    John Milton's Areopagitica (1644) argued against pre-publication censorship, though it excluded Catholics and atheists from toleration. Voltaire is associated with the defence
+    of free expression against religious persecution.
+
+    Socrates, whom Mill repeatedly invokes, was put to death for his speech by the Athenians, an example Mill used to show that majorities and authorities can be catastrophically wrong
+    in silencing dissent. Herbert Marcuse, in Repressive Tolerance (1965), challenged Mill from the left, arguing that free discussion in an unequal society can entrench domination. Others, such as Jeremy Waldron, argue that hate speech undermines the dignity of vulnerable groups and justifies some legal limits, even within a liberal framework.
+  quotes:
+  - text: He who knows only his own side of the case, knows little of that.
+    source: On Liberty, ch. 2 (1859)
+  - text: If all mankind minus one, were of one opinion ... mankind would be no more justified in silencing that one person, than he ... would
+      be justified in silencing mankind.
+    source: On Liberty, ch. 2 (1859)
+- id: subjection-women
+  title: The legal subordination of one sex
+  linkName: The Subjection of Women
+  wiki: The Subjection of Women
+  distractors:
+  - wollstonecraft
+  - beauvoir
+  - aristotle
+  prompt: |
+    In 1869, Victorian England held that wives belonged in the home, that women's nature fitted them for domestic duties, and that their legal subordination to their husbands was
+    natural and beneficial. A philosopher who had served in Parliament and had proposed giving women the vote published an essay arguing that all of this was wrong.
+
+    The legal subordination of one sex to the other, he wrote, is wrong in itself, and now one of the chief hindrances to human improvement. It ought to be replaced by a principle
+    of perfect equality, admitting no power or privilege on the one side, nor disability on the other.
+
+    What is now called the nature of women, he argued, is an eminently artificial thing, the result of forced repression in some directions and unnatural stimulation in others. We
+    cannot know what women are capable of until they are free to try.
+  statement:
+    text: |
+      The principle which regulates the existing social relations between the two sexes — the legal subordination of one sex to the other — is wrong in itself, and now one of the chief hindrances to human improvement; and ... it ought to be replaced by a principle of perfect equality.
+    source: The Subjection of Women, ch. 1 (1869)
+  meaning: |
+    The Subjection of Women argues for complete legal, political and social equality between the sexes. Mill attacked the laws that gave husbands control over their wives' property,
+    earnings, children and persons, and that excluded women from voting, universities and the professions.
+
+    He argued that the subordination of women was not based on any real knowledge of women's nature but was a relic of the "law of the strongest", the same principle that had
+    justified slavery. Like slavery, it was sustained by custom and by the interests of those who benefited from it. The claim that women are naturally suited to domestic roles is
+    circular: we cannot know what women's nature is, since women have never been free to develop their capacities.
+
+    Mill argued that equality would benefit everyone. It would double the mental resources available to society, make marriage a relationship of friendship between equals rather
+    than a school of despotism, and allow women the same freedom to pursue happiness that men enjoyed. He described the family as a school of sympathy in equality, or else of despotism.
+  interpretations: |
+    The Subjection of Women became a classic of liberal feminism and was widely translated, inspiring women's movements in many countries. Mill acknowledged that its ideas were
+    developed with Harriet Taylor and her daughter Helen Taylor; scholars debate the extent of their contributions.
+
+    Feminist critics have noted limitations: Mill assumed that most married women would choose domestic life even under equality, and he focused on legal reforms rather than on
+    economic and cultural structures. Nonetheless, his argument that women's "nature" is socially produced anticipated later feminist theory.
+
+    The essay is also read as an application of Mill's liberal principles of individuality and the harm principle. It also anticipated his support for women's suffrage, which he championed in Parliament and through the societies he helped to found.
+  context: |
+    Mill wrote the essay in 1861 but published it in 1869, after his parliamentary career. As MP for Westminster, he proposed in 1867 an amendment to the Reform Bill to replace the word
+    "man" with "person", which would have given women the vote on the same terms as men. It was defeated by 196 votes to 73.
+
+    The essay drew on Harriet Taylor's "The Enfranchisement of Women" (1851) and on Mary Wollstonecraft's earlier arguments for women's rights. The defeat did not end the campaign. Women won it in 1918.
+  contrast: |
+    Mary Wollstonecraft argued for women's rational education and moral equality; Mill extended the argument to full legal and political equality, including suffrage. Simone de
+    Beauvoir later analysed women's subordination in existential and cultural terms rather than primarily legal ones.
+
+    Aristotle held that women are naturally inferior in reason and fitted to be ruled, a view Mill explicitly rejected as a rationalisation of the law of force, comparable to the
+    defence of slavery. John Stuart Mill also compared the condition of wives to that of slaves.
+  quotes:
+  - text: What is now called the nature of women is an eminently artificial thing.
+    source: The Subjection of Women, ch. 1 (1869)
+  - text: The legal subordination of one sex to the other ... is wrong in itself, and now one of the chief hindrances to human improvement.
+    source: The Subjection of Women, ch. 1 (1869)
+- id: mills-methods
+  title: Methods for discovering causes
+  linkName: Mill's methods
+  wiki: Mill's methods
+  distractors:
+  - bacon
+  - hume
+  - whewell
+  prompt: |
+    How do scientists discover the causes of things? A nineteenth-century English logician, building on Bacon, proposed a set of systematic rules of inductive reasoning.
+
+    If two or more instances of a phenomenon have only one circumstance in common, that circumstance is probably its cause: the method of agreement. If an instance where the
+    phenomenon occurs and one where it does not differ in only one circumstance, that circumstance is the cause or part of it: the method of difference. If a phenomenon varies
+    whenever another varies in a particular way, they are causally connected: the method of concomitant variations. And if part of a phenomenon is known to result from certain
+    causes, the remainder must result from the rest: the method of residues.
+
+    He went further than most of his contemporaries. Even the truths of geometry and arithmetic, he argued, are generalisations from experience.
+  statement:
+    text: |
+      If an instance in which the phenomenon under investigation occurs, and an instance in which it does not occur, have every circumstance in common save one, that one occurring only in the former; the circumstance in which alone the two instances differ, is the effect, or the cause, or an indispensable part of the cause, of the phenomenon.
+    source: A System of Logic, bk. 3, ch. 8 (1843)
+  meaning: |
+    "Mill's methods" are five methods of experimental inquiry set out in A System of Logic (1843): the method of agreement, the method of difference, the joint method of agreement and
+    difference, the method of residues and the method of concomitant variations. They are rules for identifying causes by comparing cases in which a phenomenon occurs or does not,
+    or varies.
+
+    The method of difference is the most powerful, since it corresponds to a controlled experiment, in which only one factor is varied. The method of agreement is weaker, since
+    common circumstances may be coincidental. Concomitant variation detects causes that cannot be removed altogether, such as heat or gravity.
+
+    Mill's methods were part of a thoroughly empiricist philosophy of science. He held that all knowledge, including logic and mathematics, ultimately rests on induction from
+    experience. The axioms of geometry and the truths of arithmetic, he argued, are very well-confirmed generalisations, not truths known a priori. He thus applied empiricism even where most philosophers made an exception. Logic itself, he suggested, describes how we in fact reason successfully.
+  interpretations: |
+    Mill's methods remain a standard part of the teaching of inductive logic and scientific method. They underlie modern experimental design, epidemiology and causal inference,
+    including randomised controlled trials, which implement the method of difference.
+
+    Critics have pointed out that the methods presuppose that we already know the relevant circumstances and that causes are simple, whereas real phenomena often have multiple
+    interacting causes. William Whewell argued that discovery requires creative hypotheses, not just mechanical rules.
+
+    Mill's empiricist view of mathematics was attacked by Frege, who argued that arithmetic is a priori and analytic, and it is rejected by most philosophers of mathematics, though
+    some, like Quine, revived a version of empiricism about mathematics. Statisticians and philosophers of causation, such as Judea Pearl, now treat these methods as precursors of formal causal inference.
+  context: |
+    A System of Logic, Ratiocinative and Inductive (1843) was Mill's first major work and became a standard textbook in Britain for decades. It aimed to provide a logic of the moral
+    and social sciences as well as the natural sciences, and its final book outlined a science of human nature and society.
+
+    Mill engaged closely with William Whewell's History and Philosophy of the Inductive Sciences, and their debate shaped Victorian philosophy of science. It was also Mill's attempt to defeat intuitionism, the view that some truths are known by intuition, which he saw as a bulwark of conservative prejudice.
+  contrast: |
+    Bacon had proposed tables of presence, absence and degrees as a method of induction, which Mill systematised. Hume had shown that induction cannot be justified by reason,
+    a problem Mill acknowledged but did not fully solve, appealing to the uniformity of nature as itself a generalisation from experience.
+
+    William Whewell emphasised the role of creative conceptions and hypotheses in science, arguing against Mill that facts must be colligated by ideas the mind supplies. Their debate continues in philosophy of science. Their exchange on induction remains a landmark of Victorian thought.
+  quotes:
+  - text: The circumstance in which alone the two instances differ, is the effect, or the cause, or an indispensable part of the cause, of the
+      phenomenon.
+    source: A System of Logic, bk. 3, ch. 8 (1843)
+  - text: The axioms of geometry are experimental truths; generalisations from observation.
+    source: A System of Logic, bk. 2, ch. 5 (paraphrase)
