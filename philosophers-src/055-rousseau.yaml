@@ -1,0 +1,348 @@
+id: rousseau
+name: Jean-Jacques Rousseau
+fullName: Jean-Jacques Rousseau
+born: 1712
+died: 1778
+group: enlightenment
+wiki: Jean-Jacques Rousseau
+sep: rousseau
+tradition: Social contract theory; Enlightenment and its critique; romanticism
+lived: |
+  Born in Geneva in 1712, the son of a watchmaker; his mother died days after his birth. He left Geneva at sixteen and was taken in by Madame de Warens in Savoy, converted to Catholicism, and educated himself through wide reading. In Paris from 1742 he worked as a music copyist and composer and befriended Diderot, writing articles on music for the Encyclopédie. His Discourse on the Sciences and Arts won the Dijon Academy prize in 1750 and made him famous. He published the Discourse on the Origin of Inequality (1755), the novel Julie (1761), and in 1762 both The Social Contract and Emile, which were condemned in Paris and Geneva. He fled to Switzerland and then to England at Hume's invitation, quarrelled bitterly with Hume, and returned to France, writing his Confessions and Reveries of the Solitary Walker. He died at Ermenonville in 1778.
+giveaways:
+- rousseau
+- geneva
+- genevan
+- social contract
+- emile
+- émile
+- julie
+- confessions
+overview: |
+  Jean-Jacques Rousseau was the most original and contradictory thinker of the French Enlightenment, and one of its fiercest critics. He argued that the
+  progress of the arts, sciences and society had not made human beings better or happier, but had corrupted them, replacing natural freedom and
+  compassion with dependence, vanity and inequality.
+
+  In his Discourse on the Origin of Inequality he imagined natural man as solitary, peaceful and content, moved by self-preservation and pity. Society,
+  property and the comparison of oneself with others produced amour-propre, the need to be esteemed above others, and with it competition, deceit and
+  domination. The first man who fenced off a piece of land and said "this is mine" founded civil society and its miseries.
+
+  Rousseau did not propose a return to nature. In The Social Contract he asked how people could live under laws and remain free. His answer was a pact in
+  which each person gives himself entirely to the community, so that sovereignty belongs to the "general will" of all citizens, aimed at the common good.
+  By obeying laws that they themselves make, citizens obey only themselves. In Emile he described an education that protects a child's natural goodness
+  and develops judgement through experience rather than books.
+
+  Rousseau inspired the French Revolution, Romanticism, modern democratic theory and progressive education, but also critics who saw in the general will a
+  danger of collective tyranny. His Confessions founded modern autobiography.
+quotes:
+- text: Man is born free, and everywhere he is in chains.
+  source: The Social Contract I.1 (tr. Victor Gourevitch)
+- text: Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man.
+  source: Emile, Book I (tr. Allan Bloom)
+- text: To renounce one's freedom is to renounce one's quality as man.
+  source: The Social Contract I.4 (tr. Victor Gourevitch)
+concepts:
+- id: general-will
+  title: The general will
+  linkName: General will
+  wiki: General will
+  distractors:
+  - hobbes
+  - locke
+  - kant
+  prompt: |
+    Man is born free, an eighteenth-century writer from a small Swiss republic began, and everywhere he is in chains. How did this happen? He did not know.
+    What can make it legitimate? That question, he thought, he could answer.
+
+    The problem was to find a form of association that defends each member with all the common force, and by which each, uniting with all, nevertheless obeys
+    only himself and remains as free as before. His solution: each person puts himself and all his power in common under the supreme direction of the general
+    will, and the community receives each member as an indivisible part of the whole.
+
+    This will is not the sum of private interests, which he called the will of all. It is the will that aims at the common good, which each citizen shares as
+    a member of the people. The law that expresses it binds everyone equally. Whoever refuses to obey it will be compelled to by the whole body, which means
+    nothing other than that he will be forced to be free.
+  statement:
+    text: |
+      Each of us puts his person and his full power in common under the supreme direction of the general will; and in a body we receive each member as an indivisible part of the whole. ... Whoever refuses to obey the general will shall be constrained to do so by the entire body: which means nothing other than that he shall be forced to be free.
+    source: The Social Contract I.6–7 (tr. Victor Gourevitch)
+  meaning: |
+    The general will (volonté générale) is the central idea of Rousseau's Social Contract. It is the collective will of the people as a sovereign body, directed
+    at the common good, as opposed to the particular wills of individuals or groups directed at their private interests. Rousseau distinguishes it from the
+    "will of all", which is merely the sum of private wills.
+
+    The social contract creates a sovereign people. Each person alienates all his rights to the community, but since everyone does the same and the conditions
+    are equal for all, no one has an interest in making them burdensome to others. In exchange for natural liberty, people gain civil liberty, limited by the
+    general will, and moral liberty, obedience to a law one has prescribed for oneself.
+
+    Sovereignty, for Rousseau, is inalienable and indivisible: it cannot be represented or transferred. Laws must be general, applying equally to all, and voted
+    by citizens assembled. Government is only an agent executing the general will. The famous phrase "forced to be free" expresses the idea that compelling a
+    citizen to obey the law is compelling him to act according to his own will as a citizen.
+  interpretations: |
+    The general will has been read in sharply opposed ways. Kant and many democratic theorists saw it as an ideal of self-legislation and political autonomy,
+    the basis of popular sovereignty and of the idea that legitimate laws are those citizens could give themselves.
+
+    Critics, such as Benjamin Constant, Isaiah Berlin and J. L. Talmon, argued that the idea of a single collective will, which can force individuals to be free,
+    opened the door to totalitarian democracy, in which a party or leader claims to embody the true will of the people. Robespierre and the Jacobins invoked
+    Rousseau.
+
+    Recent interpreters, such as Joshua Cohen and Frederick Neuhouser, defend Rousseau as a theorist of freedom as non-domination, for whom the general will
+    protects each citizen from personal dependence on others.
+  context: |
+    The general will is the solution to the problem Rousseau diagnosed in his Discourses: social life has made people dependent on one another, causing
+    inequality and corruption. The social contract replaces dependence on particular persons with equal dependence on the law, which is impersonal and the same
+    for all.
+
+    Rousseau had Geneva and the republics of antiquity, especially Sparta and early Rome, in mind as models. He thought the ideal state must be small enough for
+    citizens to assemble, and that partial associations and factions endanger the general will.
+  contrast: |
+    Hobbes's contract creates a sovereign who stands above the people; Rousseau's makes the people themselves sovereign. Locke's government holds power as a
+    trust limited by natural rights, while Rousseau's general will is the source of all rights in civil society.
+
+    Kant transformed Rousseau's idea into his principle of autonomy, the will giving the moral law to itself, and into the republican idea that laws must be
+    those that a whole people could agree to. Rousseau's idea of a sovereign people remains the boldest version of the social contract.
+  quotes:
+  - text: Each of us puts his person and his full power in common under the supreme direction of the general will.
+    source: The Social Contract I.6 (tr. Victor Gourevitch)
+  - text: Which means nothing other than that he shall be forced to be free.
+    source: The Social Contract I.7 (tr. Victor Gourevitch)
+- id: origin-inequality
+  title: The origin of inequality
+  linkName: Discourse on Inequality
+  wiki: Discourse on Inequality
+  distractors:
+  - locke
+  - hobbes
+  - marx
+  prompt: |
+    An academy in Burgundy asked what the origin of inequality among people is, and whether it is authorised by natural law. A self-taught writer answered by
+    imagining human beings stripped of everything society had given them.
+
+    Natural man, he wrote, wandered alone in the forests, without industry, speech or home, without war or ties, with no need of others and no desire to harm
+    them. He was moved by two feelings: concern for his own preservation and a natural pity at the suffering of other living beings. Inequality among such
+    beings was slight.
+
+    Then came huts, families, settled life, metallurgy and agriculture. People began to compare themselves with one another and to want to be esteemed. And the
+    first man who, having fenced off a plot of ground, thought of saying "this is mine" and found people simple enough to believe him, was the true founder of
+    civil society. How many crimes, wars and murders would have been spared if someone had pulled up the stakes and cried: beware of listening to this impostor!
+  statement:
+    text: |
+      The first man who, having enclosed a piece of ground, to whom it occurred to say this is mine, and found people sufficiently simple to believe him, was the true founder of civil society. How many crimes, wars, murders, how many miseries and horrors might the human race have been spared by someone who, pulling up the stakes or filling in the ditch, had cried out to his kind: Beware of listening to this impostor.
+    source: Discourse on the Origin of Inequality, Part II (tr. Victor Gourevitch)
+  meaning: |
+    Rousseau's Discourse on the Origin and Foundations of Inequality among Men (1755) distinguishes natural or physical inequality, differences in age, health and
+    strength, from moral or political inequality, established by convention, such as differences in wealth, rank and power. Its aim is to show that political
+    inequality is not natural but the product of history.
+
+    Part I describes the state of nature. Natural man is solitary, self-sufficient, and moved by self-love (amour de soi) and pity. He is neither good nor evil in
+    a moral sense, but innocent. What distinguishes him from animals is freedom and perfectibility, the capacity to develop and change, which is also the source
+    of his misfortunes.
+
+    Part II tells a conjectural history of human corruption. Settled life, family, language and leisure lead to comparison and the desire for esteem. Agriculture
+    and metallurgy create the division of labour and private property, which create the rich and the poor. Finally, the rich propose a social contract, presented
+    as protecting everyone, which in fact consecrates their possessions and makes inequality permanent and legal.
+  interpretations: |
+    The Discourse has been read as a founding text of the critique of civilisation and of social inequality. Marx and Engels admired it, and Engels saw in it a
+    dialectical history of society. Claude Lévi-Strauss called Rousseau the founder of the human sciences for his effort to understand humanity by studying its
+    differences.
+
+    Critics, starting with Voltaire, who told Rousseau that reading his book made one want to walk on all fours, mocked the idea of a happy savage. Rousseau,
+    however, presented his state of nature as a hypothesis, a conjectural reconstruction, not a historical description, and he insisted that there was no going
+    back.
+
+    Recent political philosophers have drawn on the Discourse to analyse how social comparison and the desire for recognition generate inequality and domination.
+  context: |
+    The Discourse on Inequality developed the critique begun in Rousseau's first Discourse, on the Sciences and Arts (1750), which argued that cultural progress
+    had corrupted morals. It prepares The Social Contract, which asks how legitimate society can be built on different foundations than the fraudulent contract of
+    the rich.
+
+    Rousseau wrote it for a prize competition of the Academy of Dijon in 1753; it did not win, but its dedication to the Republic of Geneva and its daring
+    argument made it widely read. It remains his most influential work.
+  contrast: |
+    Hobbes described the state of nature as a war of all against all; Rousseau objected that Hobbes had attributed to natural man the passions of civilised man.
+    Locke defended private property as grounded in labour and natural right; Rousseau saw its establishment as the origin of servitude.
+
+    Marx later developed the critique of property and class into a theory of historical materialism, in which inequality arises from the relations of
+    production. Rousseau's account is distinctive in tracing inequality to psychology as well as economics, to the desire for esteem as well as to property.
+  quotes:
+  - text: The first man who, having enclosed a piece of ground, to whom it occurred to say this is mine ... was the true founder of civil society.
+    source: Discourse on the Origin of Inequality, Part II (tr. Victor Gourevitch)
+  - text: You are lost if you forget that the fruits are everyone's and the earth no one's.
+    source: Discourse on the Origin of Inequality, Part II (tr. Victor Gourevitch)
+- id: amour-propre
+  title: Self-love and pride
+  linkName: Amour-propre
+  wiki: Amour-propre
+  distractors:
+  - hobbes
+  - smith
+  - hegel
+  prompt: |
+    An eighteenth-century writer distinguished two kinds of love of oneself, which most people confused. The first is a natural feeling that leads every
+    animal to look after its own preservation. Guided by reason and modified by pity, it produces humanity and virtue. It is satisfied when our real needs are
+    met.
+
+    The second is relative and artificial, born only in society. It leads each person to value himself more than anyone else, to want to be preferred, admired
+    and looked at. It can never be satisfied, because it depends on comparison, and others cannot all be ranked below everyone. It inspires people with all the
+    harm they do one another and is the true source of honour.
+
+    At the first village gatherings, he imagined, people sang and danced before their huts, and each began to look at the others and to want to be looked at
+    himself. The one who sang or danced best, the handsomest, the strongest became the most esteemed. That was the first step toward inequality and vice.
+  statement:
+    text: |
+      Amour-propre and love of oneself, two passions very different in their nature and their effects, must not be confused. Love of oneself is a natural sentiment which inclines every animal to attend to its self-preservation ... Amour-propre is only a relative sentiment, factitious, and born in society, which inclines every individual to set greater store by himself than by anyone else.
+    source: Discourse on the Origin of Inequality, Note XV (tr. Victor Gourevitch)
+  meaning: |
+    Rousseau distinguishes amour de soi (love of oneself), a natural and benign concern for one's own well-being, from amour-propre, a socially developed concern
+    for one's standing in the eyes of others. Amour de soi is absolute: it concerns only oneself and is satisfied when one's needs are met. Amour-propre is
+    relative: it involves comparison and the desire for esteem, recognition and superiority.
+
+    Amour-propre arises when people begin living together and comparing themselves. Once people care about being esteemed, they come to live "outside
+    themselves", in the opinion of others, and to seem rather than be. This produces vanity, envy, contempt, shame and the competitive pursuit of wealth and
+    status, and it is the psychological engine of inequality and domination.
+
+    In Emile, Rousseau suggests that amour-propre cannot be eliminated in social life but can be educated. Directed properly, the desire for recognition can
+    become a desire for equal respect and can support compassion and virtue. The cure for its excesses is not isolation but a just society, in which each person can be respected without having to dominate others.
+  interpretations: |
+    The distinction has been influential in moral psychology and social theory. Kant drew on it in his account of "unsocial sociability", the competitive
+    desire for standing that both divides people and drives cultural progress. Hegel's theory of the struggle for recognition develops related ideas.
+
+    Frederick Neuhouser and others have argued that Rousseau's view of amour-propre is not simply negative. It is the source of humanity's greatest evils, but
+    also of morality, reason and freedom, since only beings who care about others' regard can come to respect them as equals.
+
+    Contemporary social scientists studying status competition, social comparison and positional goods have found Rousseau's analysis strikingly modern. His insight into the social roots of vanity and competition has made the concept central to modern discussions of status, envy and the politics of recognition.
+  context: |
+    The distinction appears in the Discourse on Inequality and is developed in Emile, where the education of amour-propre is a central theme of Book IV, as Emile
+    enters adolescence and society. It connects with Rousseau's account of the corruption of society and with The Social Contract, whose equality before the law
+    aims to give everyone an equal standing that does not depend on others' favour.
+
+    It also reflects Rousseau's own experience of Parisian society, which he found theatrical, competitive and false. It runs through his whole work.
+  contrast: |
+    Hobbes saw the desire for glory and reputation as a natural cause of conflict; Rousseau insisted that it arises only in society. Adam Smith, influenced by
+    Rousseau, analysed how the desire for others' approval shapes moral sentiments and drives economic activity.
+
+    Hegel transformed the idea into the struggle for recognition between self-consciousnesses, which drives history toward mutual recognition in a rational state. Rousseau's originality was to see the desire for recognition as both the root of social evils and, properly educated, a possible basis for equal respect among citizens. That double view connects his psychology with his politics.
+  quotes:
+  - text: Amour-propre is only a relative sentiment, factitious, and born in society.
+    source: Discourse on the Origin of Inequality, Note XV (tr. Victor Gourevitch)
+  - text: Each one began to look at the others and to want to be looked at himself.
+    source: Discourse on the Origin of Inequality, Part II (tr. Victor Gourevitch)
+- id: natural-education
+  title: Education according to nature
+  linkName: Emile, or On Education
+  wiki: Emile, or On Education
+  distractors:
+  - locke
+  - dewey
+  - plato
+  prompt: |
+    Everything is good as it leaves the hands of the maker of things, an eighteenth-century novel on education began; everything degenerates in the hands of
+    man. Society forces one soil to nourish the products of another, mutilates its dog, its horse, its slave. It does not want even man as nature made him; it
+    must train him like a school horse.
+
+    The author imagined raising an imaginary boy in the countryside, away from the corruptions of the city. For the first twelve years he would learn no books
+    at all, except perhaps Robinson Crusoe. He would learn from things, not words: from the natural consequences of his actions, from his own curiosity, from
+    the need to solve problems with his hands and senses. If he breaks a window, let him feel the cold.
+
+    Only later would he study, enter society, learn about religion and love. The aim was not to make a gentleman or a scholar but a free man, able to judge for
+    himself.
+  statement:
+    text: |
+      Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man. ... Nature wants children to be children before being men. If we want to pervert this order, we shall produce precocious fruits which will be immature and insipid.
+    source: Emile, Books I and II (tr. Allan Bloom)
+  meaning: |
+    Emile, or On Education (1762) presents Rousseau's theory of education through the story of a tutor raising an imaginary pupil from birth to marriage. Its
+    principle is that education should follow the natural development of the child, protecting natural goodness from social corruption and developing each
+    faculty at the right time.
+
+    Rousseau divides childhood into stages. In infancy and early childhood, the child should be free to move and explore, and should learn through the senses
+    and experience. Until about twelve, education should be "negative": not teaching virtue or truth but preventing vice and error, letting the child learn from
+    the natural consequences of actions rather than from commands or punishments. Book learning comes later, guided by the child's own curiosity and sense of
+    usefulness.
+
+    In adolescence, Emile's passions awaken, and the tutor educates his compassion and amour-propre, introduces him to society and history, and finally to
+    religion through the "Profession of Faith of the Savoyard Vicar", a natural religion of conscience. Book V, on the education of Sophie, Emile's future wife,
+    presents a very different and much-criticised education for women.
+  interpretations: |
+    Emile became one of the most influential works on education ever written. It inspired Pestalozzi, Froebel and the progressive education movement, including
+    John Dewey and Maria Montessori, who stressed learning through experience and respect for the child's development.
+
+    Critics have pointed out the artificiality of Rousseau's method: the tutor secretly manipulates every situation, staging experiences so that the child seems to
+    learn freely, which some see as a more insidious form of control. Mary Wollstonecraft attacked Book V's account of Sophie, whose education aims to make her
+    pleasing and subordinate to men.
+
+    Some scholars read Emile as much as a philosophical anthropology, a study of how a natural human being could live in society, as a practical guide. Its influence on schools remains visible.
+  context: |
+    Emile was published in 1762, the same year as The Social Contract. The two works complement each other: one describes how to form a free citizen of a just
+    republic, the other how to form a free man in a corrupt society. Both were condemned and burned in Paris and Geneva, mainly because of the Savoyard Vicar's
+    natural religion.
+
+    Rousseau's own life gave the book an ironic edge: he placed all five of his children by Thérèse Levasseur in a foundling hospital, a fact his enemies exposed.
+  contrast: |
+    Locke's Some Thoughts Concerning Education also emphasised experience and gentle discipline, but aimed to form a virtuous gentleman through habit and reason
+    from an early age. Plato's Republic designed education to produce guardians for the city, subordinating individual development to political ends.
+
+    Dewey developed Rousseau's emphasis on experience into a theory of education as growth and democratic participation, rooted in a scientific understanding of
+    learning. Montessori shared Rousseau's respect for the child's development and freedom, but grounded her methods in careful observation of children in classrooms rather than in the imagined upbringing of a single pupil.
+  quotes:
+  - text: Everything is good as it leaves the hands of the Author of things; everything degenerates in the hands of man.
+    source: Emile, Book I (tr. Allan Bloom)
+  - text: Nature wants children to be children before being men.
+    source: Emile, Book II (tr. Allan Bloom)
+- id: sciences-arts
+  title: Have the arts improved morals?
+  linkName: Discourse on the Arts and Sciences
+  wiki: Discourse on the Arts and Sciences
+  distractors:
+  - voltaire
+  - diderot
+  - nietzsche
+  prompt: |
+    In the summer of 1749, a struggling music copyist was walking from Paris to Vincennes to visit a friend imprisoned there. He read in a newspaper the
+    question set by the Academy of Dijon for a prize essay: has the restoration of the sciences and arts contributed to purifying morals? He later said that in
+    that moment he saw another universe and became another man.
+
+    His answer, delivered in the age of the Encyclopédie and the triumph of reason, was a resounding no. The sciences, letters and arts, he wrote, spread garlands
+    of flowers over the iron chains that weigh people down, stifle in them the sense of the original liberty for which they seemed born, make them love their
+    slavery, and form what are called civilised peoples.
+
+    Look at Athens, Rome and China, he argued: as their arts and sciences flourished, their virtue declined. Sparta, ignorant and austere, kept its freedom and
+    courage.
+  statement:
+    text: |
+      The sciences, letters, and arts ... spread garlands of flowers over the iron chains with which they are burdened, stifle in them the sentiment of that original freedom for which they seemed to have been born, make them love their slavery, and fashion them into what are called civilized peoples.
+    source: Discourse on the Sciences and Arts, Part I (tr. Victor Gourevitch)
+  meaning: |
+    Rousseau's Discourse on the Sciences and Arts (1750), which won the prize of the Academy of Dijon, argues that the progress of knowledge and culture has
+    corrupted morals rather than improving them. Its paradox shocked an age that saw the advance of science and the arts as the very meaning of enlightenment.
+
+    Rousseau's argument is partly historical: he claims that in Egypt, Greece, Rome and China the flourishing of arts and sciences coincided with the decline of
+    virtue, liberty and military courage. It is also psychological and social. The arts and sciences arise from idleness, vanity and luxury, and they foster
+    them in turn. They teach people to please and to seem, rather than to be; politeness replaces sincerity, and conformity replaces freedom.
+
+    Rousseau does not condemn all learning. He praises the great geniuses like Bacon, Descartes and Newton, who need no teachers, and says that learned men should
+    advise rulers. His target is the spread of shallow culture and the pretensions of a society that mistakes refinement for virtue.
+  interpretations: |
+    The first Discourse made Rousseau famous overnight and launched the long debate about whether civilisation brings progress or decline. Voltaire and others
+    mocked it as paradoxical, and Rousseau spent years replying to critics.
+
+    Some scholars see it as the beginning of a lifelong critique of modern society, developed in the second Discourse and the Social Contract. Others see it as
+    a brilliant rhetorical exercise, more extreme than his mature views.
+
+    Its themes, the gap between appearance and reality, the corrupting effect of luxury and the alienation produced by social life, influenced Romanticism,
+    Kant's distinction between being civilised and being moralised, and later critiques of culture by Nietzsche and the Frankfurt School. It remains a powerful dissent from Enlightenment optimism. It still provokes.
+  context: |
+    The Discourse marked the beginning of Rousseau's philosophical career. The "illumination of Vincennes", as he called it, became a founding moment in his own
+    account of his life, told in the Confessions. The friend he was visiting was Diderot, editor of the Encyclopédie, whose project embodied the faith in progress
+    that Rousseau challenged.
+
+    The Discourse's critique was developed in the Discourse on Inequality, which explained the corruption it described by a history of society and property. It is the starting point of all his later work.
+  contrast: |
+    Voltaire and Diderot believed that the spread of knowledge would free humanity from superstition and tyranny. Rousseau, their friend and colleague, argued
+    that knowledge without virtue enslaves more subtly.
+
+    Nietzsche, a century later, also attacked the values of modern civilisation, but in the name of a higher culture rather than a simpler, more natural virtue. Rousseau's critique was unusual because it came from inside the Enlightenment, from a contributor to the Encyclopédie who shared its friends and many of its values. His challenge forced his contemporaries to ask whether knowledge and progress really make people better, a question that has never gone away.
+  quotes:
+  - text: They spread garlands of flowers over the iron chains with which they are burdened.
+    source: Discourse on the Sciences and Arts, Part I (tr. Victor Gourevitch)
+  - text: Our souls have become corrupted in proportion as our sciences and our arts have advanced toward perfection.
+    source: Discourse on the Sciences and Arts, Part I (tr. Victor Gourevitch)

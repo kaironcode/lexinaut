@@ -1,0 +1,349 @@
+id: smith
+name: Adam Smith
+fullName: Adam Smith
+born: 1723
+died: 1790
+group: enlightenment
+wiki: Adam Smith
+sep: smith-moral-political
+tradition: Scottish Enlightenment; moral sentiment theory; classical economics
+lived: |
+  Baptised in Kirkcaldy, Fife, in June 1723; his father, a customs official, died before he was born. He studied at Glasgow under Francis Hutcheson and then at Balliol College, Oxford, which he found intellectually idle. After lecturing in Edinburgh, he became professor of logic and then of moral philosophy at Glasgow, publishing The Theory of Moral Sentiments in 1759. In 1764 he resigned to tutor the young Duke of Buccleuch on a tour of France and Switzerland, meeting Voltaire, Quesnay and Turgot. He spent the next decade largely in Kirkcaldy writing An Inquiry into the Nature and Causes of the Wealth of Nations, published in 1776. He became Commissioner of Customs in Edinburgh in 1778, revised both books, and died in Edinburgh in 1790, having ordered most of his unpublished papers to be burned. His close friend David Hume died in 1776.
+giveaways:
+- smith
+- wealth of nations
+- theory of moral sentiments
+- kirkcaldy
+- invisible hand
+- impartial spectator
+overview: |
+  Adam Smith was a Scottish moral philosopher who is best known as the founder of modern economics. But he saw himself first as a student of human nature,
+  and his two great books, The Theory of Moral Sentiments and The Wealth of Nations, belong to a single project of understanding how people live together.
+
+  In The Theory of Moral Sentiments, Smith explained moral judgement through sympathy, our capacity to imagine ourselves in another's situation and share
+  their feelings. We judge others by whether we can sympathise with their feelings and actions, and we learn to judge ourselves by imagining how an
+  "impartial spectator" would view our conduct. Conscience is this internalised spectator, the "man within the breast".
+
+  In The Wealth of Nations, Smith argued that the wealth of a nation consists not in gold and silver but in the goods its people produce, and that productivity
+  grows through the division of labour, which depends on the extent of the market. In a system of "natural liberty", individuals pursuing their own interest
+  are led, as if by an invisible hand, to promote the general good. He attacked mercantilism, monopolies and the privileges of merchants and manufacturers, who
+  he warned seldom meet together without conspiring against the public.
+
+  Smith also saw the costs of commercial society: the mental mutilation caused by repetitive work, the corruption of moral sentiments by admiration of the rich,
+  and the need for public education and other state functions. His legacy is claimed by free-market economists and by critics of inequality alike.
+quotes:
+- text: It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own
+    interest.
+  source: The Wealth of Nations I.ii.2 (1776)
+- text: People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the
+    public.
+  source: The Wealth of Nations I.x.c.27 (1776)
+- text: How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others.
+  source: The Theory of Moral Sentiments I.i.1.1 (1759)
+concepts:
+- id: sympathy
+  title: Sharing the feelings of others
+  linkName: The Theory of Moral Sentiments
+  wiki: The Theory of Moral Sentiments
+  distractors:
+  - hume
+  - hobbes
+  - mencius
+  prompt: |
+    However selfish we may be, a Scottish professor of moral philosophy began his lectures, there are clearly some principles in our nature that make us
+    interested in the fortunes of others and make their happiness necessary to us, though we gain nothing from it except the pleasure of seeing it.
+
+    When we see a blow about to fall on someone's arm, we shrink back our own arm. When a tightrope walker sways, the crowd sways with him. We have no direct
+    experience of what others feel, he observed, but by imagination we place ourselves in their situation, conceive ourselves enduring the same torments, enter
+    as it were into their body and become in some measure the same person.
+
+    This capacity, which he called fellow-feeling, does not only make us share sorrow and joy. It is the basis of all our moral judgements. We approve of
+    another's feelings when, imagining ourselves in their place, we find that we would feel the same.
+  statement:
+    text: |
+      As we have no immediate experience of what other men feel, we can form no idea of the manner in which they are affected, but by conceiving what we ourselves should feel in the like situation. ... By the imagination we place ourselves in his situation, we conceive ourselves enduring all the same torments, we enter as it were into his body, and become in some measure the same person with him.
+    source: The Theory of Moral Sentiments I.i.1.2 (1759)
+  meaning: |
+    Smith's theory of moral sentiments begins with sympathy, which he defines broadly as fellow-feeling with any passion whatever, not only pity. Sympathy works
+    through imagination: we cannot feel what others feel directly, but we can imagine ourselves in their situation and so come to share, in a weaker form,
+    their emotions.
+
+    Sympathy is the basis of moral judgement. To approve of another's feelings is to observe that we sympathise with them, that, imagining ourselves in the
+    person's situation, we would feel the same way. If someone's grief or anger seems excessive for the situation, we cannot fully enter into it and we
+    disapprove. Propriety is the match between a passion and its cause, as judged by a sympathetic spectator.
+
+    Sympathy also shapes behaviour. Since we take pleasure in being sympathised with, we moderate our passions to a pitch others can share. The person
+    principally concerned lowers his feelings, and the spectator raises his, and they meet somewhere in between. This mutual adjustment is the source of the
+    virtues of self-command and humanity.
+  interpretations: |
+    Smith's theory of sympathy has been compared with modern psychological research on empathy and mirror neurons, and with philosophical work on perspective
+    taking. Some scholars stress that Smith's sympathy is imaginative and cognitive, not merely emotional contagion as in Hume.
+
+    The theory has been central to debates about the "Adam Smith problem", the supposed contradiction between the benevolent sympathy of The Theory of Moral
+    Sentiments and the self-interest of The Wealth of Nations. Most scholars now reject the idea of a contradiction, arguing that Smith saw humans as moved by
+    both self-love and sympathy, operating in different spheres.
+
+    Some feminist and care ethicists have found in Smith a resource for ethics grounded in relationships and responsiveness to particular others. Both readings remain current.
+  context: |
+    Sympathy is the foundation of The Theory of Moral Sentiments (1759), which went through six editions in Smith's lifetime and which he continued to revise
+    until his death. It grew out of his lectures at Glasgow and the tradition of moral sense theory developed by his teacher Francis Hutcheson and his friend
+    David Hume.
+
+    It also connects with his economic thought, since commercial society, for Smith, depends on the moral norms of fairness and trust that sympathy and the
+    impartial spectator sustain. It anchors all his later thought.
+  contrast: |
+    Hume also made sympathy central to morality, but saw it more as a contagious communication of feelings; Smith emphasised imaginative projection into
+    another's situation. Hobbes reduced apparently altruistic feelings to self-interest; Smith insisted that fellow-feeling is a real and irreducible principle of
+    human nature.
+
+    Mencius, in ancient China, also grounded morality in an innate feeling, the heart of compassion that anyone feels on seeing a child about to fall into a well. Smith's version stands out for its careful analysis of how imagination and mutual adjustment produce moral norms in society.
+  quotes:
+  - text: How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others.
+    source: The Theory of Moral Sentiments I.i.1.1 (1759)
+  - text: By the imagination we place ourselves in his situation.
+    source: The Theory of Moral Sentiments I.i.1.2 (1759)
+- id: impartial-spectator
+  title: The man within the breast
+  linkName: Impartial spectator
+  wiki: Impartial spectator
+  distractors:
+  - butler
+  - kant
+  - rawls
+  prompt: |
+    Suppose, an eighteenth-century moralist proposed, that the great empire of China were suddenly swallowed up by an earthquake. How would a humane man in
+    Europe react? He would express sorrow, reflect on the precariousness of human life, perhaps speculate about the effects on European trade, and then go to
+    bed and sleep soundly. But if he were to lose his little finger tomorrow, he would not sleep tonight.
+
+    Would he then, to prevent this trifling misfortune to himself, be willing to sacrifice the lives of a hundred million of his brethren? Human nature
+    shudders at the thought. What prevents him is not the soft power of humanity, but a stronger force. It is reason, principle, conscience, the inhabitant of
+    the breast, the man within, the great judge and arbiter of our conduct.
+
+    We learn to see ourselves, he explained, by imagining how we would appear to an impartial and well-informed spectator, someone who has no special
+    relationship to us or to those our actions affect.
+  statement:
+    text: |
+      It is not the soft power of humanity, it is not that feeble spark of benevolence which Nature has lighted up in the human heart, that is thus capable of counteracting the strongest impulses of self-love. It is a stronger power, a more forcible motive, which exerts itself upon such occasions. It is reason, principle, conscience, the inhabitant of the breast, the man within, the great judge and arbiter of our conduct.
+    source: The Theory of Moral Sentiments III.3.4 (1759)
+  meaning: |
+    The impartial spectator is Smith's account of conscience and moral self-judgement. We first learn to judge others by sympathy. We then learn to judge
+    ourselves by imagining how others see us, as if we were spectators of our own conduct. Society is our mirror: a person raised in solitude could no more
+    think of his own character than of the beauty of his own face.
+
+    But actual spectators may be ignorant, biased or mistaken, and their praise and blame do not always track merit. So we come to imagine an ideal spectator,
+    impartial and well-informed, who sees our situation as it really is. We desire not only to be praised but to be praiseworthy, and not only to avoid blame
+    but to avoid being blameworthy. The impartial spectator, internalised as "the man within the breast", is the judge whose verdict matters most.
+
+    The impartial spectator corrects the natural partiality of self-love, which magnifies our own interests and diminishes those of distant strangers. It shows
+    us the real littleness of ourselves compared with others and teaches the virtues of justice, self-command and generosity.
+  interpretations: |
+    The impartial spectator has been compared with Kant's idea of a universal standpoint and with the impartial observer of utilitarian ethics and John Rawls's
+    original position, all of which try to correct partiality by adopting a viewpoint that gives equal weight to everyone. Amartya Sen has drawn on Smith's
+    impartial spectator to argue for "open impartiality", including perspectives from beyond one's own society.
+
+    Some scholars stress the social origin of Smith's spectator: conscience grows out of social interaction and mirrors social norms, which raises questions
+    about how it can criticise those norms. Smith's answer is that the ideal spectator transcends actual spectators while developing from them.
+
+    Others connect the idea with Smith's concern that admiration for the rich and powerful can corrupt moral sentiments.
+  context: |
+    The impartial spectator is developed in Part III of The Theory of Moral Sentiments, "Of the Foundation of our Judgments concerning our own Sentiments and
+    Conduct, and of the Sense of Duty". Smith revised and expanded this part in the sixth edition of 1790, his last work.
+
+    It connects his moral theory with his account of justice, which he saw as the indispensable foundation of society, and with his view that commercial society
+    needs moral restraints on the pursuit of self-interest. It is the heart of his ethics.
+  contrast: |
+    Joseph Butler made conscience the supreme authority in human nature, a faculty given by God; Smith explained conscience naturalistically, as the product of
+    social experience and imagination. Kant grounded moral judgement in pure reason and the categorical imperative, independent of feeling.
+
+    Rawls's original position asks what principles people would choose behind a veil of ignorance, a modern device for achieving impartiality that some scholars
+    see as related to Smith's spectator. Smith's spectator differs from these in growing out of ordinary social experience rather than pure reason or an artificial thought experiment.
+  quotes:
+  - text: It is reason, principle, conscience, the inhabitant of the breast, the man within, the great judge and arbiter of our conduct.
+    source: The Theory of Moral Sentiments III.3.4 (1759)
+  - text: Man naturally desires, not only to be loved, but to be lovely.
+    source: The Theory of Moral Sentiments III.2.1 (1759)
+- id: division-labour
+  title: The pin factory
+  linkName: Division of labour
+  wiki: Division of labour
+  distractors:
+  - plato
+  - marx
+  - ibn-khaldun
+  prompt: |
+    Take a very trifling manufacture, a Scottish economist suggested: the making of pins. A workman untrained in the trade could scarcely make one pin a day,
+    and certainly not twenty. But in the way the business is now carried on, it is divided into about eighteen distinct operations. One man draws out the
+    wire, another straightens it, a third cuts it, a fourth points it, a fifth grinds it at the top for receiving the head.
+
+    He had seen a small factory of this kind where ten men made upwards of forty-eight thousand pins in a day. Each person, in effect, made four thousand eight
+    hundred pins, instead of perhaps one.
+
+    This enormous increase in productivity, he argued, is the true source of national wealth. It comes from increased dexterity, the saving of time otherwise
+    lost in passing from one task to another, and the invention of machines by workers focused on a single task. But he also warned that a man whose whole life
+    is spent performing a few simple operations generally becomes as stupid and ignorant as it is possible for a human creature to become.
+  statement:
+    text: |
+      The greatest improvement in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is anywhere directed, or applied, seem to have been the effects of the division of labour.
+    source: The Wealth of Nations I.i.1 (1776)
+  meaning: |
+    The Wealth of Nations opens with the division of labour, which Smith regarded as the main cause of economic growth. By dividing production into specialised
+    tasks, a group of workers can produce far more than the same people working separately. Smith gave three reasons: workers become more skilful at a single
+    operation; they save the time lost in switching between tasks; and specialisation encourages the invention of labour-saving machinery.
+
+    The division of labour depends on a natural human propensity to "truck, barter, and exchange one thing for another", and it is limited by the extent of the
+    market. Where markets are small, as in remote Highland villages, everyone must do many things; where trade extends, specialisation can go further, which
+    is why commerce and cities promote wealth.
+
+    Smith also recognised the costs. In Book V, he warned that repetitive work dulls the intellect, the social virtues and martial courage of workers, and
+    argued that the government should provide basic public education to counteract these effects. Wealth, he insisted, is a matter of productivity, not treasure.
+  interpretations: |
+    The pin factory became the most famous illustration in economics and a foundation of theories of productivity and growth. Later economists built on Smith's
+    analysis of specialisation and market size in theories of trade, increasing returns and economic development.
+
+    Marx developed Smith's warning into a critique of the alienation of labour under capitalism, in which workers are reduced to appendages of machines and
+    separated from the product and meaning of their work. Smith's concern for workers' minds is often cited to show that he was no simple apologist for
+    industry.
+
+    Historians note that Smith's account drew on the Encyclopédie's article on pins and on observation of small workshops, before the factory system of the
+    Industrial Revolution was fully developed. Its influence is lasting.
+  context: |
+    The division of labour is the subject of the first three chapters of The Wealth of Nations, and it frames the whole book's argument that wealth consists in
+    the productive powers of labour rather than in the accumulation of precious metals. It connects with Smith's theory of markets, exchange, money and capital.
+
+    The concern with its costs connects with his moral philosophy, which valued the intellectual and moral development of all citizens, and with his advocacy of
+    public schools on the Scottish model. It is the book's opening argument.
+  contrast: |
+    Plato argued in the Republic that the city arises because each person is better suited to one task, an early account of specialisation. Ibn Khaldun had
+    described how cooperation and the division of labour create the surplus that supports cities.
+
+    Marx accepted the productivity of the division of labour but argued that under capitalism it degrades workers and concentrates the gains in the hands of owners. Smith's account combines admiration for the productive power of specialisation with an unusually candid recognition of its human cost, a balance often lost in later popularisations of his work.
+  quotes:
+  - text: The greatest improvement in the productive powers of labour ... seem to have been the effects of the division of labour.
+    source: The Wealth of Nations I.i.1 (1776)
+  - text: The division of labour is limited by the extent of the market.
+    source: The Wealth of Nations I.iii, chapter title (1776)
+- id: invisible-hand
+  title: Unintended public benefits
+  linkName: Invisible hand
+  wiki: Invisible hand
+  distractors:
+  - mandeville
+  - hayek
+  - keynes
+  prompt: |
+    A merchant who invests his capital, an eighteenth-century economist observed, generally neither intends to promote the public interest nor knows how much he
+    is promoting it. He prefers to invest at home rather than abroad for his own security, and he directs his industry so that its product may be of the
+    greatest value, intending only his own gain.
+
+    Yet in doing so, he wrote, the merchant is led, as if by a hand that no one sees, to promote an end which was no part of his intention. By pursuing his own interest, he
+    frequently promotes that of society more effectually than when he really intends to promote it. I have never known much good done, he added drily, by those
+    who affected to trade for the public good.
+
+    It is not from the benevolence of the butcher, the brewer or the baker that we expect our dinner, but from their regard to their own interest. We address
+    ourselves, not to their humanity, but to their self-love.
+  statement:
+    text: |
+      By preferring the support of domestic to that of foreign industry, he intends only his own security; and by directing that industry in such a manner as its produce may be of the greatest value, he intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.
+    source: The Wealth of Nations IV.ii.9 (1776)
+  meaning: |
+    The "invisible hand" is Smith's metaphor for the way in which individuals pursuing their own interest can, without intending it, promote the good of society.
+    In a market economy, people produce what others want to buy, because that is how they earn a living; competition pushes prices toward costs and channels
+    resources to their most valued uses. Order arises from the interaction of many independent decisions, without central direction.
+
+    The phrase appears only once in The Wealth of Nations, in a passage about investing capital at home rather than abroad, and once in The Theory of Moral
+    Sentiments, where the rich, in spending on their own luxuries, are led by an invisible hand to distribute the necessities of life almost as if the earth had
+    been divided equally.
+
+    Smith's argument supports a "system of natural liberty", in which government does not direct private industry. But Smith assigned important duties to the
+    state: defence, the administration of justice and public works and institutions such as roads and education that markets would not provide. He was
+    also deeply suspicious of merchants' attempts to use government to secure monopolies.
+  interpretations: |
+    The invisible hand became the emblem of free-market economics, and in the twentieth century economists linked it with the theory of general equilibrium,
+    which shows under certain conditions that competitive markets allocate resources efficiently. Friedrich Hayek developed the related idea of spontaneous
+    order.
+
+    Many historians argue that the phrase has been given more weight than Smith intended, since he used it only in passing and with irony. Emma Rothschild
+    suggested that Smith may have used it sceptically. Others stress that Smith's market depended on justice, moral norms and institutions, and that he
+    acknowledged many market failures.
+
+    Critics point out that self-interest often harms the public, through monopoly, pollution or exploitation, a danger Smith himself highlighted when he
+    warned against merchants and manufacturers.
+  context: |
+    The invisible hand appears in Book IV of The Wealth of Nations, Smith's attack on the "mercantile system", which sought national wealth through trade
+    surpluses, tariffs and monopolies. Smith argued that such policies benefited merchants and manufacturers at the expense of consumers and the public.
+
+    It also connects with his moral philosophy, in which the unintended consequences of human actions are often beneficial, and with the Scottish Enlightenment's
+    interest in spontaneous social order, developed by Hume and Adam Ferguson. It is his most famous phrase.
+  contrast: |
+    Bernard Mandeville's Fable of the Bees (1714) had argued that "private vices" produce "public benefits", a provocative thesis Smith criticised for confusing
+    self-interest with vice. Hayek developed the idea of spontaneous order into a broad defence of markets against central planning.
+
+    Keynes argued that markets do not automatically produce full employment, and that government intervention is needed to stabilise demand, a challenge to
+    faith in the invisible hand. Smith's own position, balancing markets with justice, public goods and suspicion of monopoly, is more nuanced than either his admirers or his critics often allow.
+  quotes:
+  - text: He is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.
+    source: The Wealth of Nations IV.ii.9 (1776)
+  - text: I have never known much good done by those who affected to trade for the public good.
+    source: The Wealth of Nations IV.ii.9 (1776)
+- id: man-of-system
+  title: The man of system
+  linkName: The Theory of Moral Sentiments
+  wiki: The Theory of Moral Sentiments
+  distractors:
+  - burke
+  - plato
+  - hayek
+  prompt: |
+    An eighteenth-century moral philosopher, revising his book in the year after the fall of the Bastille, warned against a certain kind of reformer. He is
+    often so wise in his own conceit, so enamoured of the supposed beauty of his ideal plan of government, that he cannot bear the smallest deviation from any
+    part of it.
+
+    He seems to imagine, the philosopher wrote, that he can arrange the different members of a great society as easily as the hand arranges the different
+    pieces on a chessboard. He does not consider that the pieces on the chessboard have no other principle of motion besides what the hand impresses on them,
+    but that in the great chessboard of human society every single piece has a principle of motion of its own, altogether different from that which the
+    legislature might choose to impress upon it.
+
+    If the two principles coincide, the game goes on easily and harmoniously. If they are opposite, the game goes on miserably, and society is at all times in
+    the highest degree of disorder.
+  statement:
+    text: |
+      He seems to imagine that he can arrange the different members of a great society with as much ease as the hand arranges the different pieces upon a chess-board. ... In the great chess-board of human society, every single piece has a principle of motion of its own, altogether different from that which the legislature might chuse to impress upon it.
+    source: The Theory of Moral Sentiments VI.ii.2.17 (1790)
+  meaning: |
+    Smith's portrait of the "man of system", added to the sixth edition of The Theory of Moral Sentiments in 1790, warns against political reformers who try to
+    impose a complete, ideal plan on society regardless of the interests, habits and prejudices of the people. Such a reformer treats citizens like chess pieces,
+    to be moved at will, forgetting that each person has their own aims and will resist plans that cut across them.
+
+    Smith contrasts this with the true statesman, guided by public spirit and humanity, who respects established powers and privileges, accommodates reforms to the
+    confirmed habits and prejudices of the people, and, like Solon, when he cannot establish the best system of laws, establishes the best that the people can bear.
+
+    The passage expresses Smith's view that social order emerges from the interaction of many individuals, each with their own motives, rather than from
+    central design. It reinforces his preference for a system of natural liberty and gradual reform over sweeping schemes. Good politics adapts to people as they are.
+  interpretations: |
+    The man of system has often been read as a warning against revolutionary utopianism, and some scholars link it with the French Revolution, which had begun
+    shortly before Smith wrote it. Others note that it may also target enlightened despots, who imposed reforms from above.
+
+    Friedrich Hayek and other critics of central planning saw the passage as a classic statement of the limits of political knowledge and the dangers of
+    "constructivist rationalism". Edmund Burke expressed similar views in his Reflections on the Revolution in France, published the same year.
+
+    Some scholars caution against reading Smith as a conservative: he supported major reforms, including free trade and the abolition of slavery, but insisted that
+    they be introduced with prudence. Its relevance endures.
+  context: |
+    The passage belongs to a section of Part VI of The Theory of Moral Sentiments, on the character of virtue, added in 1790 shortly before Smith's death. It
+    discusses the love of one's country and the difference between public spirit founded on humanity and benevolence and public spirit founded on the love of
+    system.
+
+    It connects with Smith's economic thought, which argued that markets coordinate the actions of individuals better than government direction, and with his
+    broader view of society as a complex order that no single mind can fully grasp.
+  contrast: |
+    Plato's philosopher-king, who would wipe the canvas of society clean and draw a new constitution, is the classic example of the man of system. Edmund Burke,
+    writing in the same year, defended tradition and gradual reform against the abstract schemes of the French revolutionaries.
+
+    Hayek, in the twentieth century, built on Smith to argue that the knowledge needed to run a society is dispersed among millions of people and cannot be
+    centralised in a planner. Smith's warning is less conservative than Burke's. It is a plea for humility.
+  quotes:
+  - text: He seems to imagine that he can arrange the different members of a great society with as much ease as the hand arranges the different
+      pieces upon a chess-board.
+    source: The Theory of Moral Sentiments VI.ii.2.17 (1790)
+  - text: In the great chess-board of human society, every single piece has a principle of motion of its own.
+    source: The Theory of Moral Sentiments VI.ii.2.17 (1790)
