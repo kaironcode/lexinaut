@@ -1,0 +1,345 @@
+id: voltaire
+name: Voltaire
+fullName: François-Marie Arouet (Voltaire)
+born: 1694
+died: 1778
+group: enlightenment
+wiki: Voltaire
+sep: voltaire
+tradition: French Enlightenment; deism
+lived: |
+  Born François-Marie Arouet in Paris in 1694, the son of a notary, and educated by the Jesuits at the Collège Louis-le-Grand. His satirical verses earned him eleven months in the Bastille in 1717–18, where he adopted the name Voltaire. After a quarrel with a nobleman led to a second imprisonment, he went into exile in England from 1726 to 1728, where he discovered Newton, Locke and English liberty. He lived for years with the mathematician Émilie du Châtelet at Cirey, spent an uneasy period at the court of Frederick the Great in Potsdam, and from 1759 settled at Ferney, near the Swiss border, where he ran an estate and campaigned against injustice. He wrote plays, poetry, histories, tales such as Candide, the Philosophical Dictionary and more than twenty thousand letters. He returned to Paris in triumph in 1778 and died there in May that year.
+giveaways:
+- voltaire
+- arouet
+- candide
+- ferney
+- pangloss
+- calas
+- cirey
+overview: |
+  Voltaire was the most famous writer of the French Enlightenment and its tireless campaigner. Poet, playwright, historian, novelist and polemicist, he
+  used wit and ridicule as weapons against fanaticism, superstition and arbitrary power, and above all against the intolerance of the established
+  Church, which he summed up in the slogan "Écrasez l'infâme", crush the infamous thing.
+
+  In his Letters on the English (1733) he held up England as a model of religious toleration, commercial prosperity, scientific progress and political
+  liberty, and introduced Newton's physics and Locke's philosophy to France. His deism held that a supreme being had created the world and the moral law,
+  but rejected revelation, miracles and dogma. If God did not exist, he quipped, it would be necessary to invent him.
+
+  The Lisbon earthquake of 1755 shook his confidence in providential optimism. In Candide (1759), he sent his naive hero through war, shipwreck,
+  earthquake and slavery while his tutor Pangloss insisted that all is for the best in the best of all possible worlds. The book ends with the modest
+  advice to cultivate our garden.
+
+  In later life, from his estate at Ferney, Voltaire campaigned to rehabilitate victims of religious persecution, above all Jean Calas, a Protestant
+  merchant executed in Toulouse, and his Treatise on Tolerance became a classic. He also helped invent the philosophy of history, writing histories of
+  civilisations and manners rather than of kings and battles. His name became a symbol of free thought.
+quotes:
+- text: If God did not exist, it would be necessary to invent him.
+  source: Épître à l'auteur du livre des Trois imposteurs (1770)
+- text: We must cultivate our garden.
+  source: Candide, ch. 30 (1759)
+- text: The best is the enemy of the good.
+  source: Philosophical Dictionary, "Art dramatique" (1770 edition)
+concepts:
+- id: tolerance
+  title: A plea for tolerance
+  linkName: Treatise on Tolerance
+  wiki: Treatise on Tolerance
+  distractors:
+  - locke
+  - spinoza
+  - bayle
+  prompt: |
+    In March 1762, a sixty-three-year-old Protestant cloth merchant in Toulouse was broken on the wheel, strangled and burned. He had been convicted of
+    murdering his son to prevent him from converting to Catholicism. The son had in fact hanged himself; the father was condemned on rumour and religious
+    hatred, and died protesting his innocence.
+
+    An elderly writer living on an estate near Geneva heard the story and could not let it rest. He investigated, wrote pamphlets, mobilised his vast network
+    of correspondents and published a treatise. Three years later the conviction was overturned and the family's honour restored.
+
+    What is tolerance? he asked in his dictionary. It is the consequence of humanity. We are all formed of weakness and error: let us forgive each other our
+    follies. That is the first law of nature.
+  statement:
+    text: |
+      What is tolerance? It is the consequence of humanity. We are all formed of frailty and error; let us pardon reciprocally each other's folly. That is the first law of nature.
+    source: Philosophical Dictionary, "Tolerance" (1764)
+  meaning: |
+    Voltaire's defence of tolerance combined argument, satire and practical campaigning. His Treatise on Tolerance (1763), occasioned by the Calas affair,
+    argued that religious persecution is irrational, cruel and harmful to society. Since human beings are fallible and no one can be certain about disputed
+    questions of theology, killing or punishing others for their beliefs is both arrogant and inhuman.
+
+    He supported his case with history and comparison. In England, Holland and the Ottoman Empire, he noted, many religions lived side by side in peace, and
+    commerce flourished. Persecution, by contrast, had brought France civil wars, massacres and the expulsion of the Huguenots, ruining industry and driving out
+    useful citizens. Tolerance was not only humane but prudent.
+
+    Voltaire's tolerance had limits. He defended freedom of belief and worship but was savagely hostile to the power of the Catholic Church, and his writings
+    contain prejudices of their own, notably against Jews. His ideal was a society in which religion is a private matter and the state protects all peaceful
+    citizens equally. Tolerance, for him, was a civic virtue.
+  interpretations: |
+    Voltaire's campaigns for Calas, Sirven and the Chevalier de La Barre are often regarded as the beginning of the modern public intellectual, using publicity
+    and public opinion to correct injustice. Émile Zola's intervention in the Dreyfus affair a century later consciously followed his example.
+
+    Historians note that the famous line "I disapprove of what you say, but I will defend to the death your right to say it" was written by his biographer
+    Evelyn Beatrice Hall in 1906 as a summary of his attitude, not by Voltaire himself.
+
+    Critics have discussed the limits of his tolerance, especially his antisemitic remarks, which some scholars see as part of his attack on revealed religion
+    and others as genuine prejudice that his principles should have excluded.
+  context: |
+    Tolerance was the central cause of Voltaire's later life, waged from Ferney, close to the Swiss border, where he could escape French authorities if
+    necessary. It connects with his deism, which held that the essentials of religion are a few moral truths shared by all, and with his admiration for English
+    religious pluralism in the Letters on the English.
+
+    The Treatise on Tolerance appeared in 1763 and was quickly banned, but it contributed to the review of the Calas case, which ended in 1765 with Calas's
+    posthumous exoneration.
+  contrast: |
+    Locke's Letter Concerning Toleration argued that the state has no authority over souls, but excluded atheists and Catholics from toleration. Pierre Bayle had
+    argued for toleration even of atheists, on the grounds of conscience and human fallibility.
+
+    Spinoza defended freedom of thought as necessary for a stable state. Voltaire added polemical energy, public campaigning and a gift for satire, bringing the
+    argument for tolerance to a wide reading public across Europe. His contribution was less a new argument than a new way of fighting for an old one: through investigation, publicity and ridicule, aimed at specific injustices.
+  quotes:
+  - text: What is tolerance? It is the consequence of humanity.
+    source: Philosophical Dictionary, "Tolerance" (1764)
+  - text: Let us pardon reciprocally each other's folly; that is the first law of nature.
+    source: Philosophical Dictionary, "Tolerance" (1764)
+- id: cultivate-garden
+  title: Cultivating our garden
+  linkName: Candide
+  wiki: Candide
+  distractors:
+  - leibniz
+  - montaigne
+  - epicurus
+  prompt: |
+    On the morning of All Saints' Day, 1755, an earthquake destroyed much of Lisbon. Tens of thousands died in the collapsing churches, the fires and the
+    tsunami that followed. Across Europe, people asked how a good God could allow such a catastrophe, and how philosophers could still claim that whatever is,
+    is right.
+
+    A sixty-year-old writer answered first with a grim poem, then with a short novel. Its innocent young hero is expelled from a castle, conscripted into an
+    army, shipwrecked, caught in the earthquake, nearly burned by the Inquisition, robbed in the New World and cheated in Paris. At every disaster, his tutor
+    repeats that all is for the best in the best of all possible worlds.
+
+    At the end, the survivors settle on a small farm near Constantinople. When the tutor begins once again to explain how all their misfortunes were linked
+    together for the best, the hero replies simply: that is well said, but we must cultivate our garden.
+  statement:
+    text: |
+      "All events are linked together in the best of all possible worlds ..." "That is very well put," said Candide, "but we must cultivate our garden."
+    source: Candide, ch. 30 (1759)
+  meaning: |
+    Candide is Voltaire's satirical attack on philosophical optimism, the view, associated with Leibniz and Alexander Pope, that this is the best of all
+    possible worlds and that every evil serves a greater good. Through Pangloss, who defends optimism through every catastrophe, Voltaire mocks the habit of
+    explaining away suffering with abstract reasoning.
+
+    The novel piles up evils: war, rape, the Lisbon earthquake, the Inquisition, slavery, greed and betrayal. These are both natural and human evils, and none
+    of them looks like part of a benevolent plan. The episode of the enslaved man in Surinam, who has lost a hand and a leg in the sugar mill, makes the point
+    that European prosperity is built on suffering: "It is at this price that you eat sugar in Europe."
+
+    The famous conclusion, "we must cultivate our garden", offers a practical response instead of a theory. Rather than speculate about the meaning of evil,
+    people should work, make themselves useful and improve what is within their reach. An old Turk tells the travellers that work keeps away three great
+    evils: boredom, vice and need.
+  interpretations: |
+    Readers have understood the garden in many ways. Some see it as a retreat from public life into private contentment; others as a call for modest,
+    practical work to improve the world, a philosophy of action against fatalism. Voltaire's own life at Ferney, where he built houses, founded industries and
+    campaigned for justice, suggests the second reading.
+
+    Leibniz scholars point out that Candide caricatures Leibniz's position, which never claimed that every evil is good in itself. Others argue that
+    Voltaire's real target was the complacency that optimism can encourage toward suffering and injustice.
+
+    Candide is also read as a novel of disillusionment and of coming to maturity, in which the hero learns to trust experience rather than doctrine. Both readings have defenders.
+  context: |
+    Candide was published anonymously in 1759, four years after the Lisbon earthquake and during the Seven Years' War, whose horrors appear in the novel. It
+    continues the argument of Voltaire's Poem on the Lisbon Disaster (1756), which attacked the maxim "whatever is, is right" and provoked a reply from Rousseau.
+
+    The novel was immediately condemned by religious and civil authorities and became one of the best-selling books of the century. Its brevity, speed and ferocious comedy made the philosophical argument accessible to a huge audience, and its final sentence became one of the most quoted lines in French literature.
+  contrast: |
+    Leibniz argued in the Theodicy that God created the best of all possible worlds, in which evils contribute to the greatest overall perfection. Voltaire's
+    Pangloss turns this into a parody of complacent reasoning.
+
+    Epicurus also advised withdrawal into a garden of friends, but as a place of philosophical tranquillity, while Voltaire's garden is a place of work.
+    Montaigne similarly ended his Essays with a turn toward ordinary life and away from grand speculation. Voltaire's garden rejects grand explanations of evil in favour of practical, shared effort to make life a little better.
+  quotes:
+  - text: That is very well put, but we must cultivate our garden.
+    source: Candide, ch. 30 (1759)
+  - text: 'Work keeps at bay three great evils: boredom, vice, and need.'
+    source: Candide, ch. 30 (1759)
+- id: ecrasez
+  title: Crush the infamous thing
+  linkName: Deism
+  wiki: Deism
+  distractors:
+  - spinoza
+  - hume
+  - diderot
+  prompt: |
+    In his letters from the 1760s, an aging French writer signed off again and again with two words of abbreviated defiance, "Écr. l'inf.": crush the infamous
+    thing. What he meant by it was not belief in God, which he defended, but the alliance of superstition, fanaticism and clerical power that had burned
+    heretics, massacred Protestants and justified persecution.
+
+    He was no atheist. The order of the universe, he thought, proves an intelligent maker, as a watch proves a watchmaker. And belief in a God who rewards and
+    punishes is useful: he would not want his lawyer, his tailor or his wife to be atheists, he joked, since he would be robbed and cuckolded less often. If God
+    did not exist, it would be necessary to invent him.
+
+    But the God of nature, known to all through reason, had nothing to do with miracles, dogmas, revealed books or the power of priests. True religion was
+    worship of a supreme being and the practice of justice.
+  statement:
+    text: |
+      If God did not exist, it would be necessary to invent him; but all nature cries out to us that he does exist.
+    source: Épître à l'auteur du livre des Trois imposteurs (1770)
+  meaning: |
+    Voltaire was a deist: he believed in a supreme being who created the universe and established its laws and the moral law, but he rejected revealed
+    religion, with its miracles, prophecies, sacraments and dogmas. He thought the existence of God could be known by reason from the order of nature, as the
+    intricate design of a watch reveals a watchmaker.
+
+    His slogan "Écrasez l'infâme" was directed against "the infamous thing": fanaticism, superstition and the power of institutional religion, above all the
+    Catholic Church in France, which he blamed for persecution, intolerance and the suppression of free thought. His Philosophical Dictionary (1764)
+    ridiculed biblical stories, theological disputes and clerical abuses.
+
+    Voltaire valued religion for its social function, as a support for morality. Belief in a God who punishes and rewards restrains the powerful as well as the
+    weak, which is why he said that if God did not exist it would be necessary to invent him. He opposed both fanatical faith and the dogmatic atheism of
+    some of his younger contemporaries, such as d'Holbach.
+  interpretations: |
+    Voltaire's anticlericalism made him a hero of later secularists and a villain for defenders of the Church. In France, he became a symbol of the struggle
+    between the Republic and Catholic conservatism in the nineteenth century.
+
+    Scholars disagree about the depth of his religious views. Some see his deism as sincere and important to him, rooted in Newtonian science; others see it as
+    a convenient position allowing him to attack Christianity without being labelled an atheist. His remark about inventing God has been read both as a
+    defence of belief and as a cynical endorsement of religion as social control.
+
+    His witty, irreverent treatment of scripture influenced the development of biblical criticism and the popular critique of religion. His sincerity is still debated.
+  context: |
+    The campaign against "l'infâme" dominated Voltaire's later years at Ferney, when he produced a stream of pamphlets, dialogues and dictionary articles,
+    often anonymously or under false names. It was linked with his campaigns for victims of persecution and with the Encyclopédie project of Diderot and
+    d'Alembert, to which he contributed.
+
+    His deism was also shaped by his reading of Newton and the English deists during his exile in England in the 1720s. Many of his anti-religious works were published anonymously or abroad, and he regularly denied writing them, a necessary precaution in a country where books could be burned and authors imprisoned.
+  contrast: |
+    Spinoza identified God with nature, rejecting a personal creator, while Voltaire kept a designer God. Hume, in his Dialogues Concerning Natural Religion,
+    criticised the design argument on which Voltaire's deism rested.
+
+    Diderot and d'Holbach moved beyond deism to materialism and atheism, which Voltaire opposed as socially dangerous and philosophically unconvincing. Voltaire
+    occupied a middle position between them and the Church. Hume's critique undermined the very design argument Voltaire relied on, while the materialists considered his deism a half-measure. Voltaire, for his part, thought atheism would leave morality without support and saw a reasonable belief in a supreme being as the best defence against both fanaticism and moral collapse.
+  quotes:
+  - text: If God did not exist, it would be necessary to invent him.
+    source: Épître à l'auteur du livre des Trois imposteurs (1770)
+  - text: Écrasez l'infâme.
+    source: Letters, 1760s (signature formula)
+- id: english-letters
+  title: Liberty, commerce and the English
+  linkName: Letters on the English
+  wiki: Letters on the English
+  distractors:
+  - montesquieu
+  - locke
+  - tocqueville
+  prompt: |
+    Exiled from France after a quarrel with an aristocrat, a young writer spent two and a half years in England in the 1720s. He attended Newton's funeral in
+    Westminster Abbey, where a mathematician was buried like a king. He met Quakers, read Locke and watched the London theatre. He came home with a book of
+    letters that the French authorities burned.
+
+    Go into the Royal Exchange in London, he wrote, a place more respectable than many courts. There you will see representatives of all nations gathered for
+    the benefit of humanity. There the Jew, the Mahometan and the Christian deal with one another as if they were of the same religion, and call no one an
+    infidel except those who go bankrupt.
+
+    If there were only one religion in England, he observed, there would be danger of despotism; if two, they would cut each other's throats; but there are
+    thirty, and they live in peace and happiness.
+  statement:
+    text: |
+      Take a view of the Royal Exchange in London, a place more venerable than many courts of justice, where the representatives of all nations meet for the benefit of mankind. There the Jew, the Mahometan, and the Christian transact together, as though they all professed the same religion, and give the name of infidel to none but bankrupts.
+    source: Letters on the English, Letter 6 (1733)
+  meaning: |
+    Voltaire's Letters on the English (published in English in 1733 and in French in 1734 as Lettres philosophiques) presented England as a model of a free,
+    tolerant and prosperous society, implicitly criticising France. The letters cover the Quakers and other religious sects, Parliament and the English
+    constitution, commerce, inoculation against smallpox, Bacon, Locke, Newton and English literature.
+
+    The book links religious pluralism, commerce and liberty. Because many sects coexist, none can dominate or persecute; because commerce is honoured, merchants
+    gain wealth and influence, and nobles do not disdain trade; because Parliament limits the monarch, liberty is secure. Voltaire also praised the English for
+    honouring scientists like Newton and for practising inoculation, a sign of reason triumphing over prejudice.
+
+    The letters introduced Newtonian physics and Lockean empiricism to French readers, against the Cartesian orthodoxy of French institutions. The thirteenth
+    letter, on Locke's suggestion that matter might think, was especially provocative. Each letter is short, witty and pointed, and together they form a programme for reforming France along English lines: freedom of conscience, respect for commerce, honour for science and limits on royal power.
+  interpretations: |
+    Historians often call the Letters on the English the "first bomb thrown at the Ancien Régime", in Gustave Lanson's phrase. The book was condemned by the
+    Parlement of Paris, which ordered it burned, and a warrant was issued for Voltaire's arrest.
+
+    Some scholars note that Voltaire idealised England, overlooking its own religious discrimination against Catholics and Dissenters, its corruption and its
+    inequality. The book served his polemical purposes in France more than it offered a balanced portrait.
+
+    Others stress its role in spreading Newtonian science in France, continued in Voltaire's Elements of Newton's Philosophy (1738), written with Émilie du
+    Châtelet. Its portrait was selective, but its influence was enormous: it set the agenda of the French Enlightenment for a generation, making the names of Newton and Locke familiar to educated readers across the continent.
+  context: |
+    The Letters on the English grew out of Voltaire's exile in England from 1726 to 1728. They mark his transition from poet and playwright to philosopher and
+    campaigner, and they announce the themes of his later work: tolerance, reason, science, commerce and the critique of clerical power.
+
+    The book's success and scandal forced Voltaire to leave Paris for Cirey, in Champagne, where he lived with Émilie du Châtelet for fifteen years of intense
+    study and writing. It is often seen as the founding manifesto of his public career.
+  contrast: |
+    Montesquieu, who also visited England, admired its constitution for its separation of powers; Voltaire was more interested in its religious pluralism,
+    commerce and science. Locke's philosophy, which Voltaire popularised, supplied the empiricist basis for his attack on Cartesian metaphysics.
+
+    Tocqueville, a century later, would use America as Voltaire used England, as a mirror in which to examine French society. What Voltaire admired most was the combination of pluralism and prosperity: a society where many religions coexisted peacefully because commerce gave people better things to do than persecute each other. That vision of commercial tolerance remained central to his thought for the rest of his life.
+  quotes:
+  - text: There the Jew, the Mahometan, and the Christian transact together, as though they all professed the same religion, and give the name
+      of infidel to none but bankrupts.
+    source: Letters on the English, Letter 6 (1733)
+  - text: If there were only one religion in England, there would be danger of despotism; if there were two, they would cut each other's throats;
+      but there are thirty, and they live happy and in peace.
+    source: Letters on the English, Letter 6 (1733)
+- id: philosophy-history
+  title: History of manners, not of kings
+  linkName: Philosophy of history
+  wiki: Philosophy of history
+  distractors:
+  - ibn-khaldun
+  - vico
+  - gibbon
+  prompt: |
+    History as it was usually written, an eighteenth-century writer complained, was a list of kings, battles and treaties, mixed with fables and miracles. It
+    told us that a certain prince won a certain battle, but nothing about how people lived, what they believed, what they made or how their minds were formed.
+
+    He proposed a different kind of history. Its subject would be the spirit, manners and customs of nations: their laws, arts, sciences, commerce and religions.
+    It would begin not with Adam or with the Hebrews but with China and India, ancient civilisations that European historians had ignored. It would judge the
+    past by reason and reject what was incredible, however venerable the source.
+
+    He gave this new approach a name that stuck: the philosophy of history. History, he wrote, should be read as a philosopher, not as a chronicler or a
+    theologian.
+  statement:
+    text: |
+      You wish that philosophers had written ancient history, because you wish to read it as a philosopher. You look only for useful truths, and you have found hardly anything but useless errors.
+    source: Essay on the Manners and Spirit of Nations, Introduction ("The Philosophy of History") (1765)
+  meaning: |
+    Voltaire was one of the founders of modern cultural history. In The Age of Louis XIV (1751) and the Essay on the Manners and Spirit of Nations (1756), he
+    shifted attention from rulers and wars to the arts, sciences, customs, commerce and ideas of whole civilisations. He coined the phrase "philosophy of
+    history" for the introduction he added to the Essay in 1765.
+
+    His method combined criticism and comparison. He rejected miracles and legends as historically incredible, applying the standard of what is reasonable and
+    consistent with human nature. And he broke with the Christian, Europe-centred framework of universal history, beginning his survey with China, India,
+    Persia and the Arab world, and treating Europe as one civilisation among others.
+
+    Voltaire's history was also didactic. He saw history as the record of the struggle between reason and fanaticism, and he celebrated ages, such as those of
+    Pericles, Augustus, the Medici and Louis XIV, in which arts and reason flourished. History became, in his hands, a way of understanding humanity as a whole, not a court chronicle.
+  interpretations: |
+    Historians credit Voltaire with broadening the scope of history to include society, economy and culture, and with treating non-European civilisations
+    seriously. His influence on Edward Gibbon and on later cultural historians was considerable.
+
+    Critics have pointed out that his history was shaped by his polemical aims, especially his hostility to Christianity, and that his judgements of the
+    Middle Ages as a period of barbarism and superstition were unfair. His admiration for China partly served to show that morality and civilisation do not
+    depend on Christianity.
+
+    Some historians see in his work the origins of the idea of progress, the belief that reason gradually overcomes superstition, later developed by Condorcet. His comparative scope was unusual for his time, and his insistence on judging reports by their plausibility anticipated modern source criticism.
+  context: |
+    Voltaire's historical works occupied much of his career, from his History of Charles XII (1731) to the Essay on Manners. They connect with his campaign
+    against "l'infâme", since history showed the evils of fanaticism, and with his deism, since comparison of religions revealed a common morality behind their
+    different dogmas.
+
+    They also reflect the Enlightenment ambition to apply reason to every domain, including the human past. His histories were widely read across Europe and helped shape the way educated readers thought about the past, its civilisations and the role of reason and fanaticism in human affairs.
+  contrast: |
+    Ibn Khaldun, centuries earlier, had founded a science of civilisation to criticise historical reports. Vico's New Science described a recurring course of
+    nations, a more cyclical and less critical view than Voltaire's.
+
+    Edward Gibbon, who admired Voltaire, wrote the Decline and Fall of the Roman Empire with a similar irony toward religion and a similar interest in
+    manners and institutions. Voltaire's distinctive contribution was to make the history of civilisation, rather than of dynasties, the main subject of historical writing, and to treat the whole world, not only Christian Europe, as its proper field.
+  quotes:
+  - text: You wish to read ancient history as a philosopher.
+    source: Essay on the Manners and Spirit of Nations, Introduction (1765)
+  - text: History is nothing more than a tableau of crimes and misfortunes.
+    source: L'Ingénu, ch. 10 (1767)

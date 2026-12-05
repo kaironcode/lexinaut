@@ -1,0 +1,340 @@
+id: hume
+name: David Hume
+fullName: David Hume
+born: 1711
+died: 1776
+group: enlightenment
+wiki: David Hume
+sep: hume
+tradition: Empiricism; scepticism; Scottish Enlightenment
+lived: |
+  Born in Edinburgh in 1711 and raised at the family estate of Ninewells in Berwickshire. He entered Edinburgh University at about ten or twelve, and after attempts at law and commerce went to France, where at La Flèche, home of Descartes's old college, he wrote A Treatise of Human Nature, published in 1739–40. It "fell dead-born from the press", in his words. His Essays were more successful, but his reputation for irreligion cost him professorships at Edinburgh and Glasgow. He worked as a tutor, secretary to a general and librarian of the Advocates' Library, published An Enquiry concerning Human Understanding (1748) and a best-selling History of England (1754–62), and served as secretary to the British embassy in Paris, where he was celebrated in the salons. He died in Edinburgh in 1776, calm and cheerful, his Dialogues Concerning Natural Religion published after his death.
+giveaways:
+- hume
+- humean
+- treatise of human nature
+- enquiry
+- ninewells
+- edinburgh
+overview: |
+  David Hume was the most important philosopher to write in English and the most thoroughgoing empiricist of his age. He set out to build a "science of
+  man", applying the experimental method of Newton to human nature, and in doing so reached conclusions that unsettled philosophy for centuries.
+
+  All our ideas, Hume argued, are copies of impressions, our vivid sensations and feelings. When we examine the idea of a necessary connection between
+  cause and effect, we find no impression from which it could come. We observe only that one kind of event constantly follows another; our expectation
+  that it will continue to do so rests not on reason but on custom or habit. Nor can reason justify induction, the inference from past to future, without
+  arguing in a circle. Hume concluded that custom, not reason, is the great guide of human life.
+
+  He turned the same scrutiny on the self, finding only a bundle of perceptions, and on morality, arguing that moral distinctions come from sentiment, not
+  reason, and that reason is and ought only to be the slave of the passions. No "ought" follows from an "is" by reasoning alone.
+
+  Hume also wrote devastating critiques of the argument from design and of belief in miracles, a History of England, and essays on politics and economics
+  that influenced his friend Adam Smith. Kant said that Hume interrupted his dogmatic slumber; Hume's influence on empiricism, philosophy of science,
+  ethics and philosophy of religion remains immense.
+quotes:
+- text: Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.
+  source: A Treatise of Human Nature 2.3.3 (1739–40)
+- text: A wise man, therefore, proportions his belief to the evidence.
+  source: An Enquiry concerning Human Understanding, sect. 10 (1748)
+- text: Be a philosopher; but, amidst all your philosophy, be still a man.
+  source: An Enquiry concerning Human Understanding, sect. 1 (1748)
+concepts:
+- id: induction
+  title: Why expect the future to resemble the past?
+  linkName: Problem of induction
+  wiki: Problem of induction
+  distractors:
+  - popper
+  - bacon
+  - kant
+  prompt: |
+    We are all confident that the sun will rise tomorrow, that bread will nourish us and that fire will burn. A young Scottish philosopher asked what grounds
+    this confidence. We have seen the sun rise every day; but what entitles us to infer from the cases we have observed to those we have not?
+
+    No reasoning from ideas alone can do it, since there is no contradiction in supposing that the sun will not rise, or that bread will poison us. And any
+    argument from experience must assume that the future will resemble the past, which is exactly what we were trying to prove. To argue that nature has
+    always been uniform in the past and so will be in the future is to go round in a circle.
+
+    Yet we cannot help making such inferences, and we would perish if we stopped. The principle that leads us, he concluded, is not reason but custom or habit:
+    the repetition of past experience produces in us an expectation that the same will happen again.
+  statement:
+    text: |
+      All inferences from experience suppose, as their foundation, that the future will resemble the past ... If there be any suspicion that the course of nature may change, and that the past may be no rule for the future, all experience becomes useless, and can give rise to no inference or conclusion.
+    source: An Enquiry concerning Human Understanding, sect. 4 (1748)
+  meaning: |
+    Hume's problem of induction asks how inferences from observed to unobserved cases can be justified. He divides all reasoning into two kinds: relations of
+    ideas, such as the truths of mathematics, whose denial involves a contradiction, and matters of fact, which can be denied without contradiction and are known
+    through experience.
+
+    Inferences about unobserved matters of fact, such as predictions about the future, depend on the relation of cause and effect, which we learn from
+    experience. But experience shows us only what has happened in the past. To extend it to the future, we must assume that nature is uniform. This assumption
+    cannot be proved by relations of ideas, since its denial is not contradictory, nor by experience, since any such argument would assume what it sets out to
+    prove.
+
+    Hume's conclusion is that our inductive inferences are not founded on reason. They arise from custom: after observing that one kind of event regularly
+    follows another, the mind is naturally determined to expect the second when it sees the first. This is not a recommendation to stop reasoning inductively,
+    which is impossible, but a description of what our reasoning really rests on.
+  interpretations: |
+    The problem of induction became one of the central problems of epistemology and the philosophy of science. Kant tried to answer it by arguing that causality
+    is a category the mind imposes on experience. Karl Popper accepted Hume's argument and concluded that science does not rely on induction but proceeds by
+    conjecture and refutation. Nelson Goodman's "new riddle of induction" showed that the problem goes deeper still, since it is unclear which regularities to
+    project.
+
+    Some philosophers, such as P. F. Strawson, argued that asking for a justification of induction is confused, since inductive reasoning is part of what we
+    mean by being reasonable. Bayesian epistemology offers a probabilistic framework, though critics argue it does not escape Hume's challenge.
+
+    Scholars also debate whether Hume himself was a sceptic about induction or a naturalist describing how belief works.
+  context: |
+    The problem of induction appears in the Treatise (Book 1, Part 3) and in section 4 of the Enquiry, "Sceptical Doubts concerning the Operations of the
+    Understanding", followed by section 5, "Sceptical Solution of these Doubts", which introduces custom as the source of our expectations.
+
+    It is part of Hume's broader analysis of causation and belief, and of his project of a science of human nature that explains our beliefs by natural
+    principles of the mind rather than justifying them by reason. Few passages in philosophy have been discussed more.
+  contrast: |
+    Bacon had celebrated induction as the method of science, without asking how it could be justified. Kant, awakened by Hume, argued that causal order is
+    imposed by the understanding, so that knowledge of it is possible a priori.
+
+    Popper accepted that induction cannot be justified and proposed falsificationism instead, holding that scientific theories are never proved by evidence,
+    only tested and possibly refuted. Others, such as Strawson, have argued that asking for a justification of induction misunderstands what rationality is, since inductive reasoning is part of what we mean by being reasonable.
+  quotes:
+  - text: All inferences from experience suppose, as their foundation, that the future will resemble the past.
+    source: An Enquiry concerning Human Understanding, sect. 4 (1748)
+  - text: Custom, then, is the great guide of human life.
+    source: An Enquiry concerning Human Understanding, sect. 5 (1748)
+- id: causation
+  title: Constant conjunction and custom
+  linkName: Hume's theory of causation
+  wiki: Causality
+  distractors:
+  - aristotle
+  - al-ghazali
+  - kant
+  prompt: |
+    One billiard ball strikes another, and the second moves. We say the first caused the second's motion, and we feel that it had to happen, that there is some
+    power or necessary connection in the first ball that produced the effect. A Scottish philosopher examined the scene closely and asked where this necessity is.
+
+    He found three things only: the two events are next to each other in space; the cause comes before the effect; and, as experience shows, events of the first
+    kind are always followed by events of the second. But no power, no force, no necessary tie is ever observed. Look as hard as you like at the first ball, and you
+    will never see in it the motion of the second.
+
+    Where then does the idea of necessity come from? From us, he concluded. After many repetitions, the mind is carried by habit from the one to the other, and it
+    feels this determination. We project that inner feeling onto the objects, and call it necessary connection.
+  statement:
+    text: |
+      We may define a cause to be an object, followed by another, and where all the objects similar to the first are followed by objects similar to the second. ... Or, in other words, an object followed by another, and whose appearance always conveys the thought to that other.
+    source: An Enquiry concerning Human Understanding, sect. 7 (1748)
+  meaning: |
+    Hume's analysis of causation begins from his principle that every simple idea is copied from an impression. To understand the idea of necessary connection,
+    we must find the impression it comes from. In a single case of cause and effect, we observe contiguity (the events are adjacent), priority (the cause
+    precedes) and nothing more. No power or necessity is perceived.
+
+    After observing many similar cases, we have the impression of constant conjunction: events of type A are always followed by events of type B. Still nothing new
+    appears in the objects. What changes is in us: the mind, by custom, passes easily from the idea of A to the idea of B, and we feel this transition as a
+    determination. This internal impression is the source of the idea of necessary connection, which we mistakenly attribute to the objects.
+
+    Hume therefore gives two definitions of a cause: one in terms of constant conjunction among objects, and one in terms of the mind's habitual transition from
+    the idea of one to the idea of the other.
+  interpretations: |
+    Hume's analysis is often read as a "regularity theory" of causation, according to which causation is nothing but constant conjunction. This view influenced
+    positivists and many philosophers of science, who treated causal laws as descriptions of regularities.
+
+    The "New Hume" interpretation, defended by Galen Strawson and others, argues that Hume believed in real causal powers in nature but held that we cannot know
+    or conceive them, making him a sceptical realist rather than a regularity theorist. The debate continues.
+
+    Others, such as Simon Blackburn, read Hume as a "projectivist", for whom talk of causal necessity expresses our habits of inference rather than describing
+    features of the world. Which reading is correct remains one of the most disputed questions in Hume scholarship, and each has consequences for how we understand his scepticism and his naturalism.
+  context: |
+    Hume's theory of causation is central to Book 1 of the Treatise and to sections 4 to 7 of the Enquiry. It underlies his problem of induction, his account
+    of belief as a lively idea produced by custom, his critique of miracles and his discussion of liberty and necessity, where he argued that human actions are
+    as regular as natural events.
+
+    It also challenged the rationalist metaphysics of his time, which claimed to know necessary connections among things through reason. It is his most famous contribution.
+  contrast: |
+    Aristotle distinguished four kinds of cause and held that causes have real powers that necessitate their effects. Al-Ghazali, centuries before Hume, argued
+    that we observe only that fire and burning occur together, not that one necessitates the other, and attributed the connection to God.
+
+    Kant replied that causality is a category of the understanding, a necessary condition of experience, so that necessary connection is real for the world as we
+    experience it, though not for things in themselves. Hume's view remains a reference point for every modern theory of causation.
+  quotes:
+  - text: We may define a cause to be an object, followed by another, and where all the objects similar to the first are followed by objects similar
+      to the second.
+    source: An Enquiry concerning Human Understanding, sect. 7 (1748)
+  - text: All events seem entirely loose and separate. One event follows another; but we never can observe any tie between them.
+    source: An Enquiry concerning Human Understanding, sect. 7 (1748)
+- id: bundle-self
+  title: The self as a bundle of perceptions
+  linkName: Bundle theory
+  wiki: Bundle theory
+  distractors:
+  - descartes
+  - locke
+  - nagarjuna
+  prompt: |
+    Some philosophers, a twenty-something Scot wrote, imagine that we are every moment intimately conscious of what we call our self, that we feel its
+    existence and its continuance, and are certain of its perfect identity and simplicity. He decided to check.
+
+    For my part, he reported, when I enter most intimately into what I call myself, I always stumble on some particular perception or other: of heat or cold,
+    light or shade, love or hatred, pain or pleasure. I never can catch myself at any time without a perception, and never can observe anything but the
+    perception. When my perceptions are removed for a time, as by sound sleep, so long am I insensible of myself, and may truly be said not to exist.
+
+    What we call a mind, he concluded, is nothing but a bundle or collection of different perceptions, which succeed each other with inconceivable rapidity and
+    are in a perpetual flux and movement.
+  statement:
+    text: |
+      For my part, when I enter most intimately into what I call myself, I always stumble on some particular perception or other, of heat or cold, light or shade, love or hatred, pain or pleasure. I never can catch myself at any time without a perception, and never can observe any thing but the perception.
+    source: A Treatise of Human Nature 1.4.6 (1739)
+  meaning: |
+    Hume's bundle theory of the self holds that there is no simple, persisting self or soul underlying our experiences. When we introspect, we find only
+    particular perceptions, impressions and ideas, never a self that has them. Since every idea must come from an impression, and there is no impression of a
+    self distinct from perceptions, we have no idea of such a self.
+
+    The mind, Hume says, is a kind of theatre, where several perceptions successively make their appearance, pass, repass, glide away and mingle in an infinite
+    variety of postures and situations. But the comparison must not mislead us: there is no stage apart from the perceptions themselves.
+
+    Why then do we believe in a persisting self? Hume explains the belief by the imagination. Perceptions are linked by resemblance and causation, and the mind
+    passes so smoothly along these links that it confuses a succession of related perceptions with a single unchanging thing. Personal identity, like the
+    identity of a ship that is repaired plank by plank, is a "fictitious" identity produced by the imagination.
+  interpretations: |
+    Hume's bundle theory has been compared with the Buddhist doctrine of no-self (anatta), which also holds that the self is a stream of mental events without an
+    underlying substance. Scholars have explored whether Hume could have encountered Buddhist ideas through Jesuit sources at La Flèche.
+
+    In an Appendix to the Treatise, Hume confessed dissatisfaction with his account, saying that he could not explain what unites perceptions into one bundle.
+    Commentators still debate what exactly troubled him.
+
+    Contemporary philosophers such as Derek Parfit and neuroscientists who describe the self as a construction of the brain have found Hume's view congenial,
+    while critics argue that perceptions require a subject to whom they appear. The puzzle of what holds the bundle together remains unsolved.
+  context: |
+    The bundle theory appears in the section "Of personal identity" at the end of Book 1 of the Treatise, part of Hume's sceptical examination of the
+    foundations of belief. It applies his copy principle and his account of the imagination to the self, as he had applied them to external objects and to
+    causation.
+
+    Hume did not include the discussion in the Enquiry, perhaps because of the difficulties he admitted in the Appendix. In Books 2 and 3 of the Treatise, on the
+    passions and morals, he treats the self in a more practical way, as the object of pride and humility.
+  contrast: |
+    Descartes held that the self is a thinking substance, known with certainty in the cogito. Locke grounded personal identity in consciousness and memory, but
+    left open the nature of the underlying substance.
+
+    Kant agreed that no persisting self is found in experience, but argued that the unity of consciousness, the "I think" that can accompany all my
+    representations, is a necessary condition of experience, though not an object of knowledge. Buddhist philosophers, such as Nagarjuna, had denied an enduring self long before Hume, though within a very different religious and philosophical framework.
+  quotes:
+  - text: I never can catch myself at any time without a perception, and never can observe any thing but the perception.
+    source: A Treatise of Human Nature 1.4.6 (1739)
+  - text: Nothing but a bundle or collection of different perceptions, which succeed each other with an inconceivable rapidity.
+    source: A Treatise of Human Nature 1.4.6 (1739)
+- id: is-ought
+  title: From is to ought
+  linkName: Is–ought problem
+  wiki: Is–ought problem
+  distractors:
+  - moore
+  - kant
+  - aristotle
+  prompt: |
+    Reading the moralists of his time, an eighteenth-century philosopher noticed a curious habit. The author proceeds for some time in the ordinary way of
+    reasoning, establishing that there is a God, or making observations about human affairs: things are so, or are not so. Then suddenly, without warning, the
+    propositions are no longer joined by "is" and "is not", but by "ought" and "ought not".
+
+    This change is imperceptible, he wrote, but it is of the last consequence. For "ought" expresses a new relation, and it seems altogether inconceivable how it
+    can be deduced from other relations that are entirely different from it. The author ought to explain how this happens, and give a reason for it.
+
+    He suspected that no such explanation could be given, and that paying attention to the gap would subvert all the vulgar systems of morality, showing that
+    morality is not founded on relations of objects perceived by reason.
+  statement:
+    text: |
+      In every system of morality, which I have hitherto met with, I have always remarked, that the author proceeds for some time in the ordinary way of reasoning ... when of a sudden I am surprised to find, that instead of the usual copulations of propositions, is, and is not, I meet with no proposition that is not connected with an ought, or an ought not. This change is imperceptible; but is however, of the last consequence.
+    source: A Treatise of Human Nature 3.1.1 (1740)
+  meaning: |
+    Hume's "is–ought" passage observes that moral conclusions, statements about what ought to be done, cannot be logically derived from purely factual
+    premises, statements about what is the case. "Ought" expresses a new relation, and no amount of reasoning about facts can by itself produce it.
+
+    The passage belongs to Hume's argument that moral distinctions are not derived from reason. Reason discovers relations of ideas and matters of fact, but
+    vice and virtue are not found in either. Examine a wilful murder in all its circumstances, Hume says, and you will find only certain passions, motives,
+    volitions and thoughts; the vice entirely escapes you until you turn your reflection into your own breast and find a sentiment of disapprobation.
+
+    Morality, for Hume, is therefore more properly felt than judged. Moral distinctions arise from the sentiments of approval and disapproval that we feel when
+    we consider actions and characters from a general point of view, through sympathy with those affected. The gap between facts and values is thus the gap between reason and feeling.
+  interpretations: |
+    The passage has been read as the source of "Hume's law" or "Hume's guillotine", the principle that no ought can be derived from an is. This principle
+    became central to twentieth-century metaethics, related to G. E. Moore's naturalistic fallacy, and was used by emotivists and non-cognitivists to argue that
+    moral statements express attitudes rather than describe facts.
+
+    Some scholars, such as Alasdair MacIntyre, argued that Hume was not claiming that ought can never be derived from is, but asking for an explanation, and that
+    his own ethics in fact grounds moral judgements in facts about human sentiment. John Searle and others have proposed derivations of ought from is using
+    institutional facts such as promises.
+
+    The debate continues in discussions of moral realism, naturalism and evolutionary ethics.
+  context: |
+    The is–ought paragraph closes section 3.1.1 of the Treatise, "Moral distinctions not derived from reason", which argues that reason alone cannot motivate
+    action or ground moral distinctions. It is followed by section 3.1.2, "Moral distinctions derived from a moral sense".
+
+    It connects with Hume's claim that reason is the slave of the passions, and with his sentimentalist ethics, developed further in An Enquiry concerning the
+    Principles of Morals (1751). The paragraph is short, almost an afterthought, but it became one of the most discussed passages in moral philosophy, cited in almost every introduction to ethics.
+  contrast: |
+    Aristotle grounded ethics in facts about human nature and its function, deriving what is good for humans from what humans are. Kant agreed with Hume that
+    morality cannot be derived from empirical facts, but grounded it in pure practical reason rather than sentiment.
+
+    G. E. Moore argued that any attempt to define goodness in natural terms commits the "naturalistic fallacy", a related but distinct claim about the meaning of
+    moral terms. Hume's own position is that moral judgements rest on human sentiment, which is itself a fact about human nature, so that ethics is grounded in psychology rather than in reason or metaphysics.
+  quotes:
+  - text: This change is imperceptible; but is however, of the last consequence.
+    source: A Treatise of Human Nature 3.1.1 (1740)
+  - text: Morality, therefore, is more properly felt than judged of.
+    source: A Treatise of Human Nature 3.1.2 (1740)
+- id: slave-passions
+  title: Reason, the slave of the passions
+  linkName: A Treatise of Human Nature
+  wiki: A Treatise of Human Nature
+  distractors:
+  - plato
+  - kant
+  - spinoza
+  prompt: |
+    Philosophers since antiquity, a Scottish writer observed, had spoken of a combat between reason and passion. They praised virtue as conformity to reason and
+    urged us to let reason rule our passions, as a charioteer rules his horses. He proposed to show that this whole picture was mistaken.
+
+    Reason alone, he argued, can never be a motive to any action. It discovers truths: relations of ideas and matters of fact. It can tell us what causes lead to
+    what effects, and what means achieve what ends. But it cannot make us care about any end. Only a passion, a desire or aversion, can move us to act. Reason
+    can direct our desires, but it cannot produce or oppose them.
+
+    He even added a provocative example. It is not contrary to reason, he wrote, to prefer the destruction of the whole world to the scratching of my finger.
+  statement:
+    text: |
+      Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them. ... 'Tis not contrary to reason to prefer the destruction of the whole world to the scratching of my finger.
+    source: A Treatise of Human Nature 2.3.3 (1739)
+  meaning: |
+    Hume's claim that reason is the slave of the passions is the core of his theory of motivation. Reason, he argues, has two functions: comparing ideas to
+    discover relations, as in mathematics, and inferring matters of fact through cause and effect. Neither can by itself produce an action. Abstract reasoning
+    influences action only by directing judgements about causes and effects, which matter only because we already desire certain ends.
+
+    Passions are "original existences": they are not representations of anything and so cannot be true or false, reasonable or unreasonable. A passion can be
+    called unreasonable only in a derivative sense, when it is founded on a false belief about the existence of its object or about the means to satisfy it.
+
+    What philosophers call the victory of reason over passion is really the victory of calm passions, such as benevolence or the general appetite for good, over
+    violent ones, such as anger. Hume's view became the foundation of the "Humean theory of motivation", according to which beliefs alone cannot motivate
+    without desires.
+  interpretations: |
+    Hume's view founded the instrumental conception of rationality, in which reason is a tool for achieving ends set by desire, a view influential in economics
+    and decision theory. Bernard Williams's "internal reasons" theory developed Hume's idea that reasons for action depend on an agent's motivations.
+
+    Kantians object that practical reason can itself determine the will, independently of desire, through the moral law. Critics also find Hume's examples,
+    such as preferring the destruction of the world to a scratched finger, morally shocking, though Hume's point was logical, not a recommendation.
+
+    Some scholars stress that Hume's "slave" is a provocative rhetorical overstatement, and that reason plays an important role in correcting and shaping
+    passions through general rules and reflection. Its interpretation remains disputed.
+  context: |
+    The claim appears in Book 2 of the Treatise, "Of the Passions", in a section titled "Of the influencing motives of the will". It prepares Book 3's
+    argument that moral distinctions are derived from sentiment rather than reason, since morality moves us to act and reason alone cannot.
+
+    It is part of Hume's broader naturalism, which explains human thought and action through natural principles of the mind, such as custom, imagination,
+    sympathy and the passions, rather than through a rational soul. It is his most quoted line.
+  contrast: |
+    Plato compared the soul to a chariot in which reason, the charioteer, should rule the horses of spirit and appetite. Kant argued that pure reason can be
+    practical, commanding us through the categorical imperative regardless of our desires.
+
+    Spinoza also held that only an affect can restrain an affect, but believed that understanding transforms passions into active emotions, giving reason a
+    greater power than Hume allowed. Hume's position is the most radical of these, denying reason any power to set ends at all, and it remains the starting point for debates between Humeans and Kantians about practical reason.
+  quotes:
+  - text: Reason is, and ought only to be the slave of the passions.
+    source: A Treatise of Human Nature 2.3.3 (1739)
+  - text: '''Tis not contrary to reason to prefer the destruction of the whole world to the scratching of my finger.'
+    source: A Treatise of Human Nature 2.3.3 (1739)
