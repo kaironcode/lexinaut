@@ -1,0 +1,349 @@
+id: berkeley
+name: George Berkeley
+fullName: George Berkeley, Bishop of Cloyne
+born: 1685
+died: 1753
+group: enlightenment
+wiki: George Berkeley
+sep: berkeley
+tradition: Empiricism; idealism (immaterialism)
+lived: |
+  Born in 1685 near Kilkenny in Ireland, of English descent. He studied at Trinity College Dublin, where he became a fellow, and in his twenties published An Essay towards a New Theory of Vision (1709), A Treatise concerning the Principles of Human Knowledge (1710) and Three Dialogues between Hylas and Philonous (1713). He travelled in Italy and spent time in London society with Swift, Steele and Pope. In 1728 he sailed to Rhode Island to found a college in Bermuda for colonists and Native Americans, but the promised government funds never arrived and he returned in 1731. He became Bishop of Cloyne in County Cork in 1734, wrote on economics in The Querist and promoted tar-water as a medicine in Siris. He died in Oxford in 1753. The city of Berkeley, California, is named after him.
+giveaways:
+- berkeley
+- berkeleian
+- cloyne
+- hylas
+- philonous
+- immaterialism
+overview: |
+  George Berkeley was an Irish philosopher and bishop who argued that there is no such thing as matter. Physical objects, he claimed, are nothing but
+  collections of ideas perceived by minds: to be is to be perceived (esse est percipi). Tables, trees and mountains exist, but their existence consists
+  in being perceived, by us or by God.
+
+  Berkeley reached this conclusion by pushing Locke's empiricism further. Locke had held that we perceive only our own ideas, yet believed in a material
+  substance behind them, with primary qualities that resemble our ideas. Berkeley argued that this material substance is unknowable, unintelligible and
+  useless. An idea can be like nothing but an idea; we cannot conceive of anything existing unperceived; and the notion of matter leads straight to
+  scepticism and atheism. Remove it, and common sense is restored: the things we see and touch are the real things.
+
+  Berkeley also attacked the doctrine of abstract general ideas, arguing that we cannot form an idea of a triangle that is neither equilateral nor
+  scalene. He offered an original theory of vision, holding that we do not see distance directly but learn to judge it by experience. And he saw the
+  regularity of nature as a kind of language through which God speaks to us.
+
+  Berkeley's immaterialism was widely mocked: Samuel Johnson famously kicked a stone and said "I refute it thus". But his arguments were taken seriously by
+  Hume, influenced Kant and Mill, and continue to challenge philosophers to explain what they mean by a mind-independent world.
+quotes:
+- text: Their esse is percipi, nor is it possible they should have any existence out of the minds or thinking things which perceive them.
+  source: A Treatise concerning the Principles of Human Knowledge, §3 (1710)
+- text: We have first raised a dust and then complain we cannot see.
+  source: A Treatise concerning the Principles of Human Knowledge, Introduction, §3 (1710)
+- text: Westward the course of empire takes its way.
+  source: Verses on the Prospect of Planting Arts and Learning in America (1752)
+concepts:
+- id: esse-percipi
+  title: To be is to be perceived
+  linkName: Subjective idealism
+  wiki: Subjective idealism
+  distractors:
+  - locke
+  - kant
+  - plato
+  prompt: |
+    What do we mean, a young Irish philosopher asked, when we say that the table I write on exists? I mean that I see and feel it; and if I were out of my
+    study, I would say it existed, meaning that if I were in my study I might perceive it, or that some other spirit actually does perceive it. There was an
+    odour, that is, it was smelled; there was a sound, that is, it was heard; there was a colour or figure, that is, it was perceived by sight or touch.
+
+    As for the absolute existence of unthinking things, without any relation to their being perceived, he confessed he found it perfectly unintelligible.
+    Their existence just is their being perceived. Houses, mountains, rivers and all sensible objects are collections of ideas, and ideas cannot exist outside
+    a mind.
+
+    He did not think this made the world unreal. The sun still rises, fire still burns, bread still nourishes. What disappears is only something
+    philosophers had invented: a matter that no one has ever perceived and no one can conceive.
+  statement:
+    text: |
+      For as to what is said of the absolute existence of unthinking things without any relation to their being perceived, that seems perfectly unintelligible. Their esse is percipi, nor is it possible they should have any existence out of the minds or thinking things which perceive them.
+    source: A Treatise concerning the Principles of Human Knowledge, §3 (1710)
+  meaning: |
+    Berkeley's immaterialism holds that sensible objects consist of ideas and exist only as perceived. The whole furniture of the earth and the heavens, he
+    says, has no subsistence without a mind. There are only two kinds of being: spirits or minds, which perceive and act, and ideas, which are perceived and
+    passive.
+
+    His main arguments start from empiricist premises. We perceive only ideas, never anything else. Locke's primary qualities, such as extension and shape,
+    are as mind-dependent as secondary qualities like colour, since they vary with the perceiver and cannot be conceived apart from colour or touch. An idea
+    can resemble nothing but another idea, so there can be no unperceived material originals of our ideas. And the notion of a material substance that
+    "supports" qualities is empty.
+
+    Berkeley insisted that he was defending common sense. Ordinary people believe that the things they see and touch are real; it is the materialist
+    philosophers, who say that real things lie hidden behind our perceptions, who make the world doubtful. The continued existence of things when no human
+    perceives them is secured by God, who perceives everything.
+  interpretations: |
+    Berkeley's view is often called "subjective idealism", but he preferred "immaterialism", since he denied matter but affirmed the reality of sensible things.
+    Many readers have found the conclusion absurd. Samuel Johnson's stone-kicking "refutation", recorded by Boswell, missed Berkeley's point, since Berkeley
+    never denied that stones resist our feet.
+
+    Hume admired the arguments, saying that they admit of no answer and produce no conviction, and pushed them further, doubting even the existence of mental
+    substances. Some twentieth-century phenomenalists, such as A. J. Ayer, reformulated Berkeley's view as the claim that statements about physical objects
+    can be translated into statements about actual and possible experiences.
+
+    Contemporary philosophers continue to debate whether Berkeley's arguments against mind-independent objects can be answered, and some idealists defend
+    updated versions of his view.
+  context: |
+    The doctrine is set out in the Principles of Human Knowledge (1710) and defended in dialogue form in the Three Dialogues between Hylas and Philonous (1713),
+    where Philonous ("lover of mind") gradually brings Hylas ("matter") to abandon his belief in material substance.
+
+    Berkeley's aims were partly religious. He believed that materialism encouraged scepticism, atheism and irreligion, and that showing the world to depend on
+    mind, and ultimately on God, would refute the "free-thinkers" of his day. His full title promised an inquiry into the chief causes of error and difficulty
+    in the sciences, with the grounds of scepticism, atheism and irreligion.
+  contrast: |
+    Locke held that our ideas are caused by material objects with primary qualities that resemble them; Berkeley argued that this view is incoherent and leads to
+    scepticism. Plato regarded the sensible world as less real than the Forms, whereas Berkeley regarded sensible things as fully real, though mind-dependent.
+
+    Kant distinguished his "transcendental idealism" from Berkeley's, holding that space and time are forms of our sensibility but that things in themselves
+    exist independently of us, even if unknowable. Berkeley allowed no unknowable things in themselves at all.
+  quotes:
+  - text: Their esse is percipi, nor is it possible they should have any existence out of the minds or thinking things which perceive them.
+    source: A Treatise concerning the Principles of Human Knowledge, §3 (1710)
+  - text: All the choir of heaven and furniture of the earth ... have not any subsistence without a mind.
+    source: A Treatise concerning the Principles of Human Knowledge, §6 (1710)
+- id: abstract-ideas
+  title: Against abstract ideas
+  linkName: Abstraction
+  wiki: Abstraction
+  distractors:
+  - locke
+  - ockham
+  - hume
+  prompt: |
+    A leading philosopher of the previous generation had claimed that the mind can form general ideas by abstracting from particulars. To form the general
+    idea of a triangle, for instance, the mind leaves out everything particular to this or that triangle and keeps only what is common to all. The result is a
+    triangle that is neither oblique nor rectangle, neither equilateral, isosceles nor scalene, but all and none of these at once.
+
+    A young Irish critic tried the experiment on himself. Whatever triangle he pictured, it always had some particular shape and size. He could imagine a man
+    without a head, or a head without a body, but not a man who was neither tall nor short, neither white nor black. An idea that is all and none of these at
+    once, he concluded, is impossible.
+
+    How then do we think generally? We use a particular idea, he answered, to stand for all others of the same sort, just as a geometer draws one line an inch
+    long and treats it as representing all lines.
+  statement:
+    text: |
+      If any man has the faculty of framing in his mind such an idea of a triangle as is here described, it is in vain to pretend to dispute him out of it, nor would I go about it. All I desire is that the reader would fully and certainly inform himself whether he has such an idea or no.
+    source: A Treatise concerning the Principles of Human Knowledge, Introduction, §13 (1710)
+  meaning: |
+    In the Introduction to the Principles, Berkeley attacks Locke's doctrine of abstract general ideas. Locke had held that we form general ideas, such as the
+    idea of a triangle or of man, by abstracting from the particular features of individual cases, leaving an idea that represents all members of the kind.
+    Locke even admitted that the general idea of a triangle must be "neither oblique nor rectangle, neither equilateral, equicrural, nor scalenon, but all and
+    none of these at once".
+
+    Berkeley argues that such ideas are impossible. Every idea we can form is particular and determinate. We can separate in thought things that can exist
+    apart, such as a head and a body, but not qualities that cannot exist apart, such as colour and extension, or a triangle and its particular shape.
+
+    Generality, Berkeley proposes, comes from use, not from a special kind of idea. A particular idea becomes general when it is used to represent all other
+    particular ideas of the same sort. Words, likewise, are general because they signify any of many particulars, not because they name abstract ideas.
+  interpretations: |
+    Berkeley's attack on abstraction is crucial to his immaterialism. The idea of matter, existing unperceived, depends on abstracting "existence" from
+    "being perceived", which Berkeley considered the most abstract and incomprehensible of all abstract ideas. Without abstraction, the case for matter
+    collapses.
+
+    Hume praised Berkeley's account of general ideas as one of the greatest and most valuable discoveries of recent years in the republic of letters, and
+    adopted it. Philosophers of language and mind have compared Berkeley's view to modern accounts of concepts as capacities or prototypes rather than images.
+
+    Critics argue that Berkeley misread Locke, who may have meant that we attend selectively to some features of an idea rather than form a strange idea of an
+    impossible triangle. The question remains open.
+  context: |
+    The critique of abstract ideas occupies the Introduction to the Principles, which Berkeley thought so important that he placed it before the main argument.
+    He blamed abstraction and the misuse of words for most of the difficulties of philosophy: "we have first raised a dust and then complain we cannot see".
+
+    It also connects with his philosophy of mathematics, in which he criticised the abstract notions of infinitesimals used in Newton's and Leibniz's calculus in
+    The Analyst (1734), calling them "the ghosts of departed quantities".
+  contrast: |
+    Locke defended abstract general ideas as the basis of general words and knowledge. Ockham, centuries earlier, had held that universals are signs, not
+    shared natures, a nominalism close to Berkeley's.
+
+    Hume adopted Berkeley's theory and extended it, holding that all general ideas are particular ideas annexed to a general term. Later philosophers, such as
+    Wittgenstein, developed the idea that meaning lies in the use of words rather than in mental images. Berkeley's version is distinctive because it serves his immaterialism: once abstraction is rejected, the idea of matter existing unperceived loses its last support.
+  quotes:
+  - text: We have first raised a dust and then complain we cannot see.
+    source: A Treatise concerning the Principles of Human Knowledge, Introduction, §3 (1710)
+  - text: An idea which considered in itself is particular, becomes general by being made to represent or stand for all other particular ideas
+      of the same sort.
+    source: A Treatise concerning the Principles of Human Knowledge, Introduction, §12 (1710)
+- id: master-argument
+  title: Can you conceive an unperceived tree?
+  linkName: Master argument (Berkeley)
+  wiki: Master argument
+  distractors:
+  - descartes
+  - kant
+  - russell
+  prompt: |
+    An eighteenth-century philosopher, confident in his case, offered to rest everything on a single challenge. If anyone can conceive it possible for an
+    extended, movable substance, or any idea or thing like an idea, to exist otherwise than in a mind perceiving it, he wrote, I shall readily give up the cause.
+
+    Surely, a critic replies, nothing is easier than to imagine trees in a park, or books in a closet, with nobody there to perceive them. But what are you
+    doing, the philosopher asked, when you imagine them? You are framing in your mind certain ideas, which you call books and trees, and at the same time
+    omitting to frame the idea of anyone who may perceive them. But you yourself perceive or think of them all the while.
+
+    The very attempt to think of an unthought thing, he concluded, defeats itself. When we do our utmost to conceive the existence of external bodies, we are
+    all the while only contemplating our own ideas.
+  statement:
+    text: |
+      But say you, surely there is nothing easier than to imagine trees, for instance, in a park, or books existing in a closet, and no body by to perceive them. I answer, you may so, there is no difficulty in it: but what is all this, I beseech you, more than framing in your mind certain ideas which you call books and trees, and at the same time omitting to frame the idea of any one that may perceive them?
+    source: A Treatise concerning the Principles of Human Knowledge, §23 (1710)
+  meaning: |
+    Berkeley's "master argument", as later scholars called it, aims to show that it is impossible even to conceive of anything existing unperceived. The
+    materialist claims that sensible things can exist outside all minds. Berkeley invites him to conceive of such a thing, a tree that no one perceives.
+
+    Whatever the materialist does, Berkeley replies, he is conceiving the tree. So the tree is, at that moment, an object of his thought. He has imagined the
+    tree while leaving out the idea of a perceiver, but he has not imagined the tree unperceived, since he himself is perceiving it in imagination. The idea of
+    a thing existing unconceived is therefore self-contradictory.
+
+    Berkeley presents the argument as decisive and is willing to rest his whole case on it. If no one can conceive of an unperceived object, then the
+    materialist's claim that such objects exist is not even intelligible. The challenge is meant to be answered by each reader from their own experience, not by theory. If every attempt to imagine an unperceived object turns out to be an act of perceiving or imagining it, then the materialist has no idea to which his words correspond.
+  interpretations: |
+    Most philosophers think the master argument commits a fallacy. To conceive that a tree exists unperceived is not the same as to conceive of a tree that is,
+    during the act of conceiving, perceived by me. The content of my thought ("a tree no one perceives") can differ from the fact that I am thinking it.
+    Russell and others pointed out this confusion between the act of thinking and the object thought of.
+
+    Some defenders argue that Berkeley's point is subtler: we have no positive idea of mind-independent existence, only the negative omission of a perceiver,
+    so the materialist's notion lacks content. Others connect the argument to later discussions of whether we can think of the world "from nowhere".
+
+    The argument remains one of the most debated passages in early modern philosophy.
+  context: |
+    The master argument appears in Principles §§22–23 and in the First Dialogue between Hylas and Philonous. It caps Berkeley's case against matter, after his
+    arguments that primary qualities are mind-dependent and that ideas can resemble only ideas.
+
+    Berkeley regarded it as the simplest and most decisive of his arguments, a direct appeal to the reader's own experience of trying to conceive the world
+    without a mind. He returned to it repeatedly in his writings, confident that no reader could meet the challenge honestly. Few have.
+  contrast: |
+    Descartes thought he could clearly conceive of extended bodies existing independently of minds, and used God's veracity to guarantee their existence. Kant
+    held that we must think of things in themselves as existing independently, even though we can know them only as they appear.
+
+    Russell criticised the master argument as resting on a confusion between the act of apprehension and the thing apprehended, a criticism most philosophers
+    have accepted. Even critics who reject the argument admit that it raises a real puzzle about how we can think about a world without minds.
+  quotes:
+  - text: If you can but conceive it possible for one extended movable substance ... to exist otherwise than in a mind perceiving it, I shall
+      readily give up the cause.
+    source: A Treatise concerning the Principles of Human Knowledge, §22 (1710)
+  - text: When we do our utmost to conceive the existence of external bodies, we are all the while only contemplating our own ideas.
+    source: A Treatise concerning the Principles of Human Knowledge, §23 (1710)
+- id: divine-language
+  title: Nature as God's language
+  linkName: Occasionalism
+  wiki: George Berkeley
+  distractors:
+  - malebranche
+  - spinoza
+  - newton
+  prompt: |
+    If physical things are only ideas in minds, an obvious objection arises. What happens to the tree in the quad when no one is looking? And why are our
+    ideas of sense so orderly, so independent of our will, when the ideas of imagination come and go as we please?
+
+    An Irish bishop answered both questions with one being. Our ideas of sense are not produced by us, since we cannot choose what we see when we open our
+    eyes. Nor are they produced by matter, which does not exist and could not act. They must be produced by another mind, infinitely wise and powerful, who
+    perceives all things at all times. The tree exists unperceived by us because it is perceived by him.
+
+    The regularity of nature, which we call the laws of nature, is the steady way in which this mind gives us ideas. It is like a language. Just as words
+    signify things and allow us to anticipate them, the sight of fire signifies warmth, and the look of a cliff signifies the danger of falling. Nature
+    speaks to us.
+  statement:
+    text: |
+      The ideas of sense are more strong, lively, and distinct than those of the imagination; they have likewise a steadiness, order, and coherence ... Now the set rules or established methods, wherein the mind we depend on excites in us the ideas of sense, are called the laws of nature.
+    source: A Treatise concerning the Principles of Human Knowledge, §30 (1710)
+  meaning: |
+    Berkeley's immaterialism has a theological core. Since ideas are passive and matter does not exist, the only active causes are spirits. Our ideas of
+    imagination are caused by our own minds, but our ideas of sense, which are stronger, more vivid and independent of our will, must be caused by another
+    spirit, namely God.
+
+    The orderliness of sense experience reflects the constancy of God's will. The laws of nature are the regular ways in which God produces ideas in us, and
+    natural science studies these regularities, which allow us to predict and act. But science does not discover hidden causes in matter; it discovers signs.
+
+    Berkeley developed this into the idea that nature is a "divine visual language". In his New Theory of Vision and in Alciphron, he argued that visual ideas
+    are signs of tangible ideas, connected not by necessity or resemblance but by the arbitrary but constant will of God, just as words are connected with their
+    meanings. Learning to perceive the world is like learning to read God's language. God also ensures that things continue to exist when no finite spirit perceives
+    them.
+  interpretations: |
+    Berkeley's account of God has been compared with Malebranche's occasionalism, in which God is the only true cause. Berkeley, however, allowed that finite
+    spirits are genuine causes of their own volitions and ideas of imagination, and he rejected Malebranche's doctrine that we see all things in God.
+
+    The famous limericks attributed to Ronald Knox ("There was a young man who said 'God must think it exceedingly odd if he finds that this tree continues to be
+    when there's no one about in the Quad'") capture the role of God in securing continued existence, though scholars debate how central this role was for
+    Berkeley.
+
+    Some philosophers of science see in Berkeley's view of laws as regularities among signs an anticipation of instrumentalism and of Mach's positivism.
+  context: |
+    The theological argument appears in the Principles (§§25–33, 146–149) and the Three Dialogues, where Philonous argues that the existence of sensible things
+    proves the existence of God more directly than any traditional proof. The idea of a divine language is developed most fully in Alciphron (1732), a defence
+    of Christianity against free-thinkers.
+
+    It connects with Berkeley's early work on vision, which already treated visual appearances as signs from which we learn to judge distance and size. The idea that God speaks through nature runs through all of Berkeley's later work, including his writings on science and religion.
+  contrast: |
+    Malebranche held that God is the only true cause of all events and that we see ideas in God; Berkeley kept finite spirits as causes and located ideas in our
+    own minds. Spinoza identified God with nature, while Berkeley made nature the language of a personal God.
+
+    Newton's mechanics described forces acting among material bodies; Berkeley, in De Motu, argued that forces are mathematical hypotheses, useful for
+    calculation, not real causes in bodies. Berkeley's picture of a world held in existence by God's perception and speaking to us through signs remains one of the most original theologies of the early modern period.
+  quotes:
+  - text: The set rules or established methods, wherein the mind we depend on excites in us the ideas of sense, are called the laws of nature.
+    source: A Treatise concerning the Principles of Human Knowledge, §30 (1710)
+  - text: The great Mover and Author of nature constantly explaineth Himself to the eyes of men by the sensible intervention of arbitrary signs.
+    source: Alciphron, Dialogue IV, §12 (1732)
+- id: vision
+  title: Learning to see distance
+  linkName: An Essay towards a New Theory of Vision
+  wiki: An Essay towards a New Theory of Vision
+  distractors:
+  - descartes
+  - molyneux
+  - helmholtz
+  prompt: |
+    A man born blind learns to distinguish a cube from a sphere by touch. Suppose he suddenly gains his sight. Could he tell which is which just by looking,
+    before touching them? A friend of the philosopher Locke had posed this question, and a young Irish scholar set out to answer it.
+
+    He argued that the answer was no. Sight and touch give us entirely different kinds of ideas, with nothing in common. What we see is light and colour; what
+    we touch is solidity and shape. Distance, too, is not seen directly: a point at the end of a line of sight looks the same whether near or far. We learn to
+    judge distance by experience, from the sensations of the eyes turning and the blurriness of near objects, which come to suggest how far we would have to walk.
+
+    The visual world, he concluded, is a system of signs we learn to read, like a language, through which we anticipate what we will touch.
+  statement:
+    text: |
+      It is, I think, agreed by all that distance, of itself and immediately, cannot be seen. For distance being a line directed endwise to the eye, it projects only one point in the fund of the eye, which point remains invariably the same, whether the distance be longer or shorter.
+    source: An Essay towards a New Theory of Vision, §2 (1709)
+  meaning: |
+    Berkeley's New Theory of Vision (1709) argues that we do not see distance, size or situation directly. The retina receives only a two-dimensional image,
+    and a point on a line extending directly away from the eye produces the same image whatever its distance. Geometrical theories of vision, such as
+    Descartes's, claimed that the mind calculates distance from angles and lines, but we have no awareness of such calculations.
+
+    Instead, Berkeley argues, we judge distance through cues learned by experience: the sensation of turning the eyes, the confusion of objects close to the eye,
+    and the strain of focusing. These visual cues become associated with tactile experiences of how far we must reach or walk. The connection is
+    arbitrary but constant, like that between words and their meanings.
+
+    A crucial conclusion is that the objects of sight and touch are entirely heterogeneous. Visual shape and tangible shape are different ideas. This led
+    Berkeley to answer Molyneux's question in the negative: a man born blind, made to see, would not at first recognise visually the cube and sphere he knew by
+    touch.
+  interpretations: |
+    Berkeley's theory was highly influential in psychology and the study of perception. Its emphasis on learning and association anticipated later empiricist
+    psychology, and nineteenth-century scientists such as Hermann von Helmholtz developed ideas of perception as unconscious inference from cues.
+
+    Molyneux's question became a famous test case. Cases of people who had cataracts removed, beginning with William Cheselden's report in 1728, seemed to
+    support Berkeley, and a 2011 study found that newly sighted children could not at first match objects by sight that they knew by touch, though they learned
+    quickly.
+
+    Philosophers note that the theory prepared the way for Berkeley's immaterialism, since if visual objects are signs, the step to treating all sensible
+    things as ideas is short. His theory is still discussed.
+  context: |
+    The New Theory of Vision was Berkeley's first major work, published at the age of twenty-four. It did not yet deny matter outright, treating tangible
+    objects as external, but it laid the groundwork for the Principles a year later. In the Theory of Vision Vindicated (1733) he made clear that tangible
+    objects, too, are ideas.
+
+    It also connects with his later idea that nature is a divine language, since the relation between visual and tangible ideas is the paradigm of a sign
+    relation established by God.
+  contrast: |
+    Descartes explained depth perception by a natural geometry, in which the mind calculates distance from the angle between the eyes, and held that we see
+    distance by a kind of innate reasoning. William Molyneux, who posed the famous question, and Locke both agreed with Berkeley's negative answer.
+
+    Helmholtz, in the nineteenth century, developed a scientific theory of perception as unconscious inference, continuing Berkeley's emphasis on learned cues. Modern vision science treats depth perception as combining learned and innate mechanisms, giving partial support to both Berkeley and his critics.
+  quotes:
+  - text: Distance, of itself and immediately, cannot be seen.
+    source: An Essay towards a New Theory of Vision, §2 (1709)
+  - text: The proper objects of vision constitute an universal language of the Author of nature.
+    source: An Essay towards a New Theory of Vision, §147 (1709)

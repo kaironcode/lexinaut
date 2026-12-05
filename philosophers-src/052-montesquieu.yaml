@@ -1,0 +1,349 @@
+id: montesquieu
+name: Montesquieu
+fullName: Charles-Louis de Secondat, Baron de La Brède et de Montesquieu
+born: 1689
+died: 1755
+group: enlightenment
+wiki: Montesquieu
+sep: montesquieu
+tradition: Enlightenment political philosophy; liberal constitutionalism
+lived: |
+  Born in 1689 at the Château de La Brède near Bordeaux into a family of the legal nobility. He studied law, and in 1716 inherited from an uncle the title of baron and the office of président à mortier in the Parlement of Bordeaux. He published the satirical Persian Letters anonymously in 1721, which made him famous. He sold his judicial office, was elected to the Académie française in 1728, and travelled for three years through Austria, Hungary, Italy, Germany, the Netherlands and England, where he studied the English constitution. He published Considerations on the Causes of the Greatness of the Romans and their Decline (1734) and, after twenty years of work, The Spirit of the Laws (1748), placed on the Catholic Index in 1751. He died in Paris in 1755, nearly blind.
+giveaways:
+- montesquieu
+- spirit of the laws
+- esprit des lois
+- persian letters
+- lettres persanes
+- bordeaux
+- la brède
+overview: |
+  Montesquieu was a French magistrate and man of letters whose Spirit of the Laws is one of the founding works of political science and sociology. He set
+  out to explain why different peoples have the laws and institutions they have, by relating laws to their many causes: the form of government, the
+  climate and soil, the religion, commerce, customs and manners of a people. Together these produce a nation's "general spirit".
+
+  Montesquieu classified governments into three types, each with its own principle that makes it work: republics, which depend on civic virtue;
+  monarchies, governed by fixed laws and moved by honour; and despotism, the rule of one person without laws, sustained by fear. He feared despotism above all,
+  and believed that political liberty depends on institutions that prevent the abuse of power.
+
+  His most influential idea was the separation of powers. Drawing on his study of England, he argued that liberty requires the legislative, executive and
+  judicial powers to be held by different hands, so that power checks power. This idea shaped the United States Constitution, which James Madison defended
+  by appeal to "the celebrated Montesquieu".
+
+  Montesquieu also argued that commerce softens manners and promotes peace, condemned slavery with biting irony, and in the Persian Letters used the
+  perspective of two Persian travellers in Paris to satirise French society, religion and absolutism. His comparative, empirical approach and his liberal
+  constitutionalism made him a central figure of the Enlightenment.
+quotes:
+- text: When legislative power is united with executive power in a single person or in a single body of the magistracy, there is no liberty.
+  source: The Spirit of the Laws XI.6 (tr. Cohler, Miller and Stone)
+- text: So that one cannot abuse power, power must check power by the arrangement of things.
+  source: The Spirit of the Laws XI.4 (tr. Cohler, Miller and Stone)
+- text: The natural effect of commerce is to lead to peace.
+  source: The Spirit of the Laws XX.2 (tr. Cohler, Miller and Stone)
+concepts:
+- id: separation-powers
+  title: Power must check power
+  linkName: Separation of powers
+  wiki: Separation of powers
+  distractors:
+  - locke
+  - madison
+  - aristotle
+  prompt: |
+    An eighteenth-century French magistrate spent two years in England, attending debates in Parliament and studying how the country was governed. He came
+    away convinced that he had found a constitution whose direct purpose was political liberty, a goal that few states in history had pursued.
+
+    Constant experience shows, he wrote, that every man who has power is led to abuse it; he goes on until he finds limits. Even virtue needs limits. So that
+    no one can abuse power, power must check power by the arrangement of things.
+
+    In every state, he distinguished three kinds of power: the power of making laws, the power of executing them and the power of judging crimes and disputes.
+    When the first two are united in the same hands, there is no liberty, since the same body that makes tyrannical laws can execute them tyrannically. And
+    all would be lost if the same man or body exercised all three.
+  statement:
+    text: |
+      When legislative power is united with executive power in a single person or in a single body of the magistracy, there is no liberty, because one can fear that the same monarch or senate that makes tyrannical laws will execute them tyrannically. Nor is there liberty if the power of judging is not separate from legislative power and from executive power.
+    source: The Spirit of the Laws XI.6 (tr. Cohler, Miller and Stone)
+  meaning: |
+    Montesquieu's doctrine of the separation of powers, set out in Book XI of The Spirit of the Laws, holds that political liberty requires the three powers of
+    government, legislative, executive and judicial, to be exercised by different persons or bodies. Liberty, for Montesquieu, is not doing whatever one wants
+    but the "tranquillity of spirit" that comes from each citizen's sense of security, the confidence that one need not fear another citizen or the government.
+
+    The underlying principle is that power tends to be abused unless checked by other power. Constitutional design should therefore arrange institutions so
+    that each power limits the others. In his idealised description of England, the legislature is divided into two houses, one representing the people and
+    one the nobility, each able to veto the other; the executive, the monarch, can veto legislation but is subject to the laws; and judging is done by juries
+    drawn from the people, a power that should be, as it were, invisible and null.
+
+    Montesquieu combined separation with checks and balances: the powers are not wholly isolated but interlock, so that they are forced to move in concert.
+  interpretations: |
+    The doctrine became one of the most influential ideas in constitutional history. The framers of the United States Constitution drew on it directly; in The
+    Federalist No. 47, James Madison called Montesquieu "the oracle who is always consulted" on this subject, and argued that the Constitution blended rather
+    than strictly separated the powers. The French Declaration of the Rights of Man of 1789 declared that a society without the separation of powers has no
+    constitution.
+
+    Historians note that Montesquieu's account of England was idealised and partly inaccurate, since the cabinet system was already blurring the line between
+    legislature and executive. Others stress that his main concern was to limit despotism, and that the nobility and intermediate bodies played an important
+    role in his scheme.
+
+    Critics, from Rousseau onward, argued that sovereignty is indivisible and that separation produces deadlock.
+  context: |
+    The separation of powers belongs to Montesquieu's larger theory of liberty and despotism in The Spirit of the Laws. He saw despotism as the worst form of
+    government and believed that monarchies avoided it through fixed laws and intermediate powers such as the nobility and the parlements. England offered a
+    different and more direct model of liberty through the distribution of powers.
+
+    His own experience as a judge in the Parlement of Bordeaux, a court that resisted royal absolutism, shaped his interest in independent judicial power.
+  contrast: |
+    Aristotle had distinguished deliberative, executive and judicial functions in the constitution of a city, and favoured a mixed constitution, but did not make
+    their separation the guarantee of liberty. Locke distinguished legislative, executive and federative powers, but left the judicial power within the executive
+    and gave supremacy to the legislature.
+
+    Madison adapted Montesquieu's doctrine to a republic without monarchy or nobility, relying on federalism and checks and balances rather than social classes to
+    divide power. Montesquieu's version became the standard reference. It is still debated.
+  quotes:
+  - text: Every man who has power is led to abuse it; he continues until he finds limits.
+    source: The Spirit of the Laws XI.4 (tr. Cohler, Miller and Stone)
+  - text: So that one cannot abuse power, power must check power by the arrangement of things.
+    source: The Spirit of the Laws XI.4 (tr. Cohler, Miller and Stone)
+- id: principles-government
+  title: Virtue, honour and fear
+  linkName: The Spirit of the Laws
+  wiki: The Spirit of the Laws
+  distractors:
+  - aristotle
+  - polybius
+  - machiavelli
+  prompt: |
+    Political writers since ancient Greece had classified governments by who rules: one, a few or many. An eighteenth-century French writer proposed a
+    different question. Every government, he said, has not only a nature, the structure that makes it what it is, but also a principle, the human passion
+    that makes it move.
+
+    A republic, where the people or part of them hold power, can survive only if citizens love their country and its laws more than themselves, and prefer
+    the public interest to their own. A monarchy, where one rules by fixed and established laws, runs instead on honour: the ambition of each person and each
+    rank to be distinguished, which leads them, while pursuing their own interests, to serve the common good. And despotism, where one rules without laws,
+    by his own will and caprice, is sustained by fear alone.
+
+    When a government's principle is corrupted, he warned, even the best laws become bad and turn against the state.
+  statement:
+    text: |
+      There is this difference between the nature of the government and its principle: its nature is that which makes it what it is, and its principle, that which makes it act. ... Just as virtue is necessary in a republic, and honor in a monarchy, fear is necessary in a despotic government.
+    source: The Spirit of the Laws III.1 and III.9 (tr. Cohler, Miller and Stone)
+  meaning: |
+    Montesquieu's typology distinguishes three kinds of government by their nature. Republican government, either democratic or aristocratic, is one in which
+    the people as a body, or part of the people, has sovereign power. Monarchical government is one in which one person governs, but by fixed and established
+    laws and through intermediate powers such as the nobility. Despotic government is one in which one person governs without laws or rules, by his own will.
+
+    Each type has a principle, a passion that makes it work. The principle of a republic is political virtue, the love of the homeland and of equality, which
+    requires citizens to subordinate private interests to the public good. The principle of monarchy is honour, the prejudice of each person and rank, which
+    leads people to pursue distinction and thereby serve the state. The principle of despotism is fear, which crushes all courage and ambition.
+
+    Laws must be relative to the principle of each government, in education, in civil and criminal matters, in luxury and in the condition of women. When the
+    principle is corrupted, the government collapses.
+  interpretations: |
+    Scholars have admired Montesquieu's typology as a turn from abstract classification to the sociology of political systems, connecting institutions with the
+    passions and manners that sustain them. Émile Durkheim wrote his Latin dissertation on Montesquieu as a forerunner of sociology.
+
+    Critics have noted that Montesquieu's despotism, modelled on a stereotyped image of Asian monarchies such as Persia, Turkey and China, reflects European
+    prejudices. Edward Said and others discussed this as an example of orientalism, while some scholars argue that despotism was also a warning about where
+    French absolutism might lead.
+
+    His claim that republics require virtue influenced the American founders, who debated whether a large commercial republic could survive without the civic
+    virtue of ancient city-states. The debate shaped American politics.
+  context: |
+    The theory of governments occupies Books II to VIII of The Spirit of the Laws and frames the whole work, which then relates laws to climate, terrain,
+    commerce, money, population and religion. It shows Montesquieu's method: laws are explained by their relations to many causes, not by abstract justice
+    alone.
+
+    It also reflects his concern with French politics. The danger he saw was that France's monarchy, by weakening the nobility and the parlements, might slide
+    into despotism. His typology also allowed him to discuss how each form decays.
+  contrast: |
+    Aristotle and Polybius classified constitutions by the number of rulers and whether they ruled for the common good, and described cycles of corruption from
+    good forms into bad. Montesquieu kept the idea of corruption but focused on the passions that sustain each form.
+
+    Machiavelli had stressed civic virtù as the foundation of republics, a theme Montesquieu shared. But Montesquieu also admired monarchy and modern commerce,
+    which do not require the austere virtue of ancient republics. His typology thus joined classical political theory with a modern sensitivity to social passions and manners.
+  quotes:
+  - text: Just as virtue is necessary in a republic, and honor in a monarchy, fear is necessary in a despotic government.
+    source: The Spirit of the Laws III.9 (tr. Cohler, Miller and Stone)
+  - text: Its nature is that which makes it what it is, and its principle, that which makes it act.
+    source: The Spirit of the Laws III.1 (tr. Cohler, Miller and Stone)
+- id: general-spirit
+  title: The general spirit of a nation
+  linkName: Montesquieu's climate theory
+  wiki: The Spirit of the Laws
+  distractors:
+  - herder
+  - ibn-khaldun
+  - hume
+  prompt: |
+    Why do the laws of one people differ so much from those of another? An eighteenth-century jurist, who collected information about societies from China to
+    Peru, rejected the idea that laws are simply invented by wise legislators or dictated by abstract reason. Laws, he wrote, are the necessary relations
+    deriving from the nature of things.
+
+    Many things govern human beings: climate, religion, laws, the maxims of government, the examples of past things, mores and manners. From all these a
+    general spirit of the nation is formed. In some places climate dominates; in others, manners or religion. A cold climate makes people vigorous and
+    brave; a hot one makes them lazy and timid, he claimed, and laws must take account of this.
+
+    The legislator's task is not to impose a single ideal code everywhere, but to follow the spirit of the nation, as long as it is not contrary to the
+    principles of government. For we do nothing better than what we do freely and by following our natural genius.
+  statement:
+    text: |
+      Many things govern men: climate, religion, laws, the maxims of the government, examples of past things, mores, and manners; a general spirit is formed as a result. To the extent that, in each nation, one of these causes acts more forcefully, the others yield to it.
+    source: The Spirit of the Laws XIX.4 (tr. Cohler, Miller and Stone)
+  meaning: |
+    Montesquieu's idea of the "general spirit" (esprit général) of a nation holds that laws are shaped by, and must fit, the whole complex of physical and moral
+    causes that characterise a people. The Spirit of the Laws begins by defining laws in the broadest sense as "the necessary relations deriving from the nature
+    of things", and the work studies the relations between positive laws and everything that affects them.
+
+    Physical causes include climate and terrain. Montesquieu notoriously argued that climate affects the nerves and temperament, so that people in cold
+    climates are more vigorous, courageous and freedom-loving, while those in hot climates are more passive and prone to despotism. Fertile land encourages
+    dependence; barren land, liberty. Moral causes include religion, mores, manners and history, whose influence grows as societies become more civilised.
+
+    The lesson for legislators is relativism within limits: laws should suit the people for whom they are made, and it would be a great chance if the laws of
+    one nation suited another. Changing manners by law is tyrannical; manners should be changed by other manners.
+  interpretations: |
+    Montesquieu's approach is often seen as a founding moment of comparative political science and sociology, studying laws as social facts with causes rather
+    than as commands or abstract ideals. Raymond Aron and Durkheim admired him as a forerunner of sociological explanation.
+
+    His climate theory has been heavily criticised as environmental determinism and as a source of racial and colonial stereotypes. Hume, in "Of National
+    Characters", argued that moral causes such as government and custom matter far more than physical causes like climate. Scholars note that Montesquieu himself
+    said moral causes increasingly dominate physical ones as societies develop.
+
+    His relativism has been debated too: it coexists with firm condemnations of slavery, torture and despotism as contrary to nature and reason. Scholars still disagree.
+  context: |
+    The theory of the general spirit runs through Books XIV to XIX of The Spirit of the Laws, on climate, terrain and manners, and frames the whole work's
+    method of relating laws to their many causes. It reflects Montesquieu's enormous reading of travel literature and histories of non-European societies.
+
+    It also has a political purpose. By showing that laws must suit a nation's spirit, Montesquieu warned rulers against imposing uniform reforms from above,
+    a caution often read as a defence of the traditional liberties of French institutions.
+  contrast: |
+    Ibn Khaldun had already related social forms to environment and way of life, contrasting nomadic and sedentary peoples. Hume emphasised moral causes,
+    such as government and imitation, over climate.
+
+    Herder, later in the eighteenth century, developed the idea that each people has its own spirit, expressed in language, poetry and customs, and should be
+    judged by its own standards, a romantic nationalism that went further than Montesquieu. Montesquieu's distinctive contribution was to combine physical and moral causes into a single explanatory framework and to draw cautious lessons for legislation, rather than treating national character as fixed.
+  quotes:
+  - text: Laws, taken in the broadest meaning, are the necessary relations deriving from the nature of things.
+    source: The Spirit of the Laws I.1 (tr. Cohler, Miller and Stone)
+  - text: We do nothing better than what we do freely and by following our natural genius.
+    source: The Spirit of the Laws XIX.5 (tr. Cohler, Miller and Stone)
+- id: doux-commerce
+  title: Gentle commerce
+  linkName: Doux commerce
+  wiki: Doux commerce
+  distractors:
+  - smith
+  - kant
+  - rousseau
+  prompt: |
+    Wherever there are gentle manners, an eighteenth-century French writer observed, there is commerce; and wherever there is commerce, there are gentle
+    manners. Trade, he argued, cures destructive prejudices. It brings peoples into contact, teaches them about one another's ways, and softens barbarous
+    customs.
+
+    More than that, it leads to peace. Two nations that trade with each other become mutually dependent: if one has an interest in buying, the other has an
+    interest in selling, and all unions are founded on mutual needs. War disrupts the exchange on which both depend.
+
+    He did not think commerce was purely good. The spirit of commerce, he admitted, produces in individuals a certain feeling for exact justice, opposed on
+    the one hand to banditry and on the other to those moral virtues that make one not always discuss one's own interests rigidly. It unites nations, but it
+    does not unite individuals in the same way: in countries moved only by commerce, people traffic in all human actions and all moral virtues.
+  statement:
+    text: |
+      Commerce cures destructive prejudices, and it is an almost general rule that everywhere there are gentle mores, there is commerce and that everywhere there is commerce, there are gentle mores. ... The natural effect of commerce is to lead to peace. Two nations that trade with each other become reciprocally dependent.
+    source: The Spirit of the Laws XX.1–2 (tr. Cohler, Miller and Stone)
+  meaning: |
+    The idea of "doux commerce", gentle or sweet commerce, holds that trade softens manners, cures prejudices and promotes peace among nations. Montesquieu
+    argues that commerce brings knowledge of other peoples' customs, which corrects narrow prejudices, and that the mutual dependence of trading nations makes
+    war costly and peace advantageous.
+
+    Commerce also has political effects. It favours moderate government and limits despotism, since merchants need security of property and predictable laws.
+    Montesquieu observed that Jews, persecuted and expelled, had invented the bill of exchange, which allowed wealth to move invisibly across borders and
+    forced rulers to govern more wisely, since arbitrary seizures would drive capital away.
+
+    Montesquieu's view is not simply celebratory. Commerce produces a spirit of exact calculation and justice, but it can erode generosity and hospitality,
+    and it turns every human action into a matter of trade. It unites nations more than individuals. This double view makes his account more nuanced than later celebrations of commerce. He saw that the same force that pacifies relations between states can weaken the bonds of generosity within them.
+  interpretations: |
+    Albert O. Hirschman, in The Passions and the Interests, traced the doux commerce thesis as part of a broader eighteenth-century hope that interests,
+    especially commercial ones, could tame dangerous passions such as glory and conquest. Montesquieu was a central figure in this tradition, which includes
+    Hume, Smith and Kant.
+
+    The thesis influenced liberal theories of international relations, especially the "commercial peace" argument that economic interdependence reduces the
+    likelihood of war. Critics have pointed to wars among trading partners, such as the First World War, and to the violence of colonial commerce and the slave
+    trade, which Montesquieu condemned.
+
+    Others note that Montesquieu's own view was ambivalent, recognising that commerce corrupts pure mores even as it softens barbarous ones. The argument remains disputed.
+  context: |
+    The discussion of commerce occupies Books XX to XXII of The Spirit of the Laws. It connects with Montesquieu's admiration for England, a commercial nation
+    that he described as having best combined religion, commerce and liberty.
+
+    It also reflects his origins in Bordeaux, a great trading port, and his interest in how modern commercial states differ from ancient republics based on
+    virtue and military glory. His view of commerce links his political sociology with his practical concern for peace among the European states of his time, which were frequently at war over trade and colonies.
+  contrast: |
+    Rousseau argued that commerce and luxury corrupt morals and destroy the civic virtue that republics need. Adam Smith analysed commerce as a system of
+    mutual benefit through the division of labour and the market.
+
+    Kant, in Perpetual Peace, held that the spirit of commerce, which cannot coexist with war, would sooner or later take hold of every nation and push states
+    toward peace, a direct echo of Montesquieu's thesis. Montesquieu's thesis, with its qualifications, remains the classic statement of the hope that trade can civilise and pacify.
+  quotes:
+  - text: Everywhere there are gentle mores, there is commerce and everywhere there is commerce, there are gentle mores.
+    source: The Spirit of the Laws XX.1 (tr. Cohler, Miller and Stone)
+  - text: The natural effect of commerce is to lead to peace.
+    source: The Spirit of the Laws XX.2 (tr. Cohler, Miller and Stone)
+- id: persian-letters
+  title: How can one be Persian?
+  linkName: Persian Letters
+  wiki: Persian Letters
+  distractors:
+  - voltaire
+  - montaigne
+  - swift
+  prompt: |
+    In 1721 a book appeared in Amsterdam presenting itself as the letters of two Persian noblemen, Usbek and Rica, travelling in France. They describe what they
+    see with fresh and astonished eyes: a king who is a great magician, able to make people believe that one crown is worth two; a pope who is an even greater
+    magician, who makes people believe that three are one; fashions that change so fast that a woman who leaves Paris for six months returns as out of date as
+    if she had been away thirty years.
+
+    When Rica walks the streets of Paris in his Persian dress, crowds gather to stare at him. When he changes into European clothes, no one notices him at all.
+    And when someone learns that he is Persian, they exclaim: Ah! Monsieur is Persian? What an extraordinary thing! How can one be Persian?
+
+    Meanwhile, in letters from home, Usbek learns that his harem in Isfahan is falling into revolt. The traveller who sees through French customs cannot see his
+    own tyranny.
+  statement:
+    text: |
+      If by chance someone told the company I was Persian, I would immediately hear a buzzing around me: "Ah! ah! Monsieur is Persian? That is a most extraordinary thing! How can one be Persian?"
+    source: Persian Letters, Letter 30 (tr. Margaret Mauldon)
+  meaning: |
+    The Persian Letters, an epistolary novel published anonymously in 1721, uses the device of foreign observers to satirise French society. Through the
+    eyes of Usbek and Rica, familiar French institutions, the absolute monarchy, the Catholic Church, the court, fashion, the Académie française, appear
+    strange, arbitrary and often absurd. The famous question "How can one be Persian?" turns the reader's assumption of normality back on itself.
+
+    The book is also a reflection on despotism. Usbek, an enlightened critic of French absolutism, is himself a despot in his own household, ruling a harem
+    through eunuchs and fear. The novel ends with the revolt and suicide of his favourite wife, Roxane, who denounces his tyranny: she has lived in servitude,
+    but has always been free.
+
+    The work raises themes Montesquieu later developed in The Spirit of the Laws: the relativity of customs, the critique of despotism, religious tolerance,
+    the relation between virtue and happiness, and the position of women. A parable of the Troglodytes shows that a people cannot be happy without virtue.
+  interpretations: |
+    The Persian Letters was one of the first great works of the French Enlightenment, admired for its wit and its daring critique of church and state
+    disguised as fiction. It established a genre of foreign-observer satire continued by Voltaire, Goldsmith and others.
+
+    Modern critics have discussed its orientalism: the Persia it depicts, with its seraglio, eunuchs and despotic master, draws on European fantasies about the
+    East. Others argue that the novel turns these stereotypes against France, and that the harem plot is a powerful allegory of despotic power and of women's
+    resistance, culminating in Roxane's final letter.
+
+    The work also has been read as a reflection on cultural relativism and the difficulty of seeing one's own society from outside. It remains widely read.
+  context: |
+    Montesquieu published the Persian Letters at the age of thirty-two, while still a magistrate in Bordeaux, at the beginning of the Regency after the death
+    of Louis XIV, a moment of relative freedom after a long and repressive reign. The book's success opened the doors of Parisian society and later the
+    Académie française to him.
+
+    Its themes anticipate The Spirit of the Laws, especially the analysis of despotism as government by fear and the idea that customs and laws are relative to
+    the circumstances of each people.
+  contrast: |
+    Montaigne, in "Of Cannibals", had already used the perspective of outsiders, Brazilian visitors to France, to criticise European society. Jonathan Swift's
+    Gulliver's Travels, published a few years later, used imaginary travels to satirise English politics and human nature.
+
+    Voltaire's philosophical tales, such as Candide and L'Ingénu, continued the device of the naive or foreign observer to expose the follies of European
+    institutions. Montesquieu's novel stands out for joining satire of Europe with a dark portrait of despotism in the household, so that the critic of tyranny is himself revealed as a tyrant.
+  quotes:
+  - text: Ah! ah! Monsieur is Persian? That is a most extraordinary thing! How can one be Persian?
+    source: Persian Letters, Letter 30 (tr. Margaret Mauldon)
+  - text: I may have lived in servitude, but I have always been free.
+    source: Persian Letters, Letter 161 (tr. Margaret Mauldon)
