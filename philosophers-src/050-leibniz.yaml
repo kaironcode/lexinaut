@@ -1,0 +1,346 @@
+id: leibniz
+name: Gottfried Wilhelm Leibniz
+fullName: Gottfried Wilhelm (von) Leibniz
+born: 1646
+died: 1716
+group: early-modern
+wiki: Gottfried Wilhelm Leibniz
+sep: leibniz
+tradition: Rationalism; metaphysics; logic
+lived: |
+  Born in Leipzig in 1646, the son of a professor of moral philosophy. He studied philosophy and law at Leipzig and took a doctorate in law at Altdorf in 1667. He entered the service of the Elector of Mainz, and from 1672 to 1676 lived in Paris on a diplomatic mission, where he met Huygens, Arnauld and Malebranche and invented the infinitesimal calculus. On the way home he visited Spinoza in The Hague. From 1676 until his death he served the dukes of Brunswick-Lüneburg in Hanover as librarian, counsellor and historian of the House of Guelph. He founded the Berlin Academy of Sciences in 1700, built a calculating machine, corresponded with hundreds of scholars, and worked on reuniting the Catholic and Protestant churches. A bitter priority dispute with Newton over the calculus clouded his last years. He died in Hanover in 1716, almost forgotten by the court.
+giveaways:
+- leibniz
+- leibnizian
+- monad
+- monads
+- monadology
+- theodicy
+- hanover
+overview: |
+  Gottfried Wilhelm Leibniz was one of the great universal minds: a philosopher, mathematician, logician, physicist, lawyer, historian, diplomat and
+  inventor. Independently of Newton he invented the calculus, and his notation is the one still used. He developed binary arithmetic, designed a
+  calculating machine and dreamed of a universal language of thought in which disputes could be settled by calculation.
+
+  His metaphysics is among the most original ever constructed. Leibniz held that the ultimate constituents of reality are not atoms of matter but
+  "monads": simple, unextended, soul-like substances, each a centre of perception and appetite. Monads do not interact; each unfolds its states from
+  within, according to its own law, yet all are coordinated in a "pre-established harmony" set up by God, so that each mirrors the whole universe from
+  its own point of view.
+
+  Leibniz's philosophy rests on great principles of reason. The principle of contradiction governs necessary truths; the principle of sufficient reason
+  holds that nothing happens without a reason why it is so rather than otherwise. The identity of indiscernibles holds that no two things are exactly
+  alike. From these he argued that God, choosing among infinitely many possible worlds, must have created the best of all possible worlds, a
+  conclusion he defended in his Theodicy against the problem of evil.
+
+  Voltaire mocked this optimism in Candide, but Leibniz's logic, his metaphysics of force and his ideas about possible worlds have proved remarkably
+  fertile, influencing Kant, modern logic and twentieth-century philosophy.
+quotes:
+- text: Monads have no windows through which something can enter or leave.
+  source: Monadology, §7 (tr. Roger Ariew and Daniel Garber)
+- text: There is no fact that is real or existent and no true proposition unless there is a sufficient reason why it is so and not otherwise.
+  source: Monadology, §32 (tr. Roger Ariew and Daniel Garber)
+- text: Music is the hidden arithmetical exercise of a mind unconscious that it is calculating.
+  source: Letter to Christian Goldbach, 17 April 1712
+concepts:
+- id: monads
+  title: Simple substances without windows
+  linkName: Monadology
+  wiki: Monadology
+  distractors:
+  - democritus
+  - spinoza
+  - descartes
+  prompt: |
+    What are things ultimately made of? Atoms, said many of the new scientists: tiny, hard bits of matter. A German philosopher and mathematician found this
+    impossible. Anything extended in space can be divided, he argued, so a truly simple, indivisible unit cannot be a piece of matter at all. If there are
+    composite things, there must be simple ones, and these simple substances must be something like souls.
+
+    He gave them a Greek name meaning "units". Each has no parts, no shape and no size. It cannot be created or destroyed except all at once by God. Nothing can enter it or
+    leave it from outside: these units have no windows. Yet each has an inner life of perceptions, representing the whole universe from its own point of view, and
+    an inner drive, appetite, that moves it from one perception to the next.
+
+    Most of them perceive dimly, like a person in a dreamless sleep. Some, the souls of animals, have memory; a few, human minds, have reason and
+    self-consciousness. The entire world, he concluded, is made of such living mirrors.
+  statement:
+    text: |
+      The monad, which we will discuss here, is nothing but a simple substance that enters into composites; simple, that is to say, without parts. ... Monads have no windows through which something can enter or leave.
+    source: Monadology, §§1 and 7 (tr. Roger Ariew and Daniel Garber)
+  meaning: |
+    In the Monadology (1714), Leibniz holds that the fundamental constituents of reality are monads, simple substances without parts. Since whatever is
+    extended is divisible, and since composites require simples, monads cannot be extended or material. They are unities of force, closer to souls than to
+    atoms.
+
+    Each monad has two basic properties: perception, the representation of a multiplicity in a unity, and appetition, the tendency to pass from one
+    perception to another. Monads differ only in the clarity and distinctness of their perceptions. Bare monads have only confused perceptions; souls have
+    memory and feeling; spirits or minds have reason and knowledge of necessary truths. Leibniz also introduced the idea of unconscious "petites
+    perceptions", too small to be noticed individually.
+
+    Monads are "windowless": no created substance acts causally on another. Each monad's states follow from its own nature, like a programme unfolding. Bodies
+    are aggregates of monads, and the physical world of extension and motion is a "well-founded phenomenon", the way the harmonious perceptions of monads
+    appear. Matter is how monads look from outside.
+  interpretations: |
+    Scholars debate how literally to take the monadology. Some, following Bertrand Russell, read Leibniz as a thoroughgoing idealist, for whom only minds and
+    their perceptions are real. Others, such as Daniel Garber, argue that in his middle years Leibniz took corporeal substances more seriously and that the
+    pure monadology is a late development.
+
+    The monads' windowlessness has puzzled readers. It follows from Leibniz's logic, in which every true predicate is contained in the concept of its subject,
+    so that all of a substance's states are already contained in its nature.
+
+    Leibniz's idea of unconscious perceptions has been seen as an anticipation of the psychological unconscious, and some contemporary panpsychists look to
+    the monadology as a model of how mind might be fundamental in nature.
+  context: |
+    The monadology summarises the metaphysics Leibniz developed over decades, especially in the Discourse on Metaphysics (1686) and the New System (1695). It is
+    closely connected with pre-established harmony, which explains how windowless monads correspond, and with the principle of sufficient reason.
+
+    Leibniz wrote the Monadology in 1714, in Vienna, as a short summary of his system for Prince Eugene of Savoy and others. It was published only after his
+    death, under a title given by its editors. It distils a lifetime of reflection into ninety short paragraphs, each building on the last.
+  contrast: |
+    Democritus and the atomists held that reality consists of indivisible bits of matter moving in the void; Leibniz argued that matter is infinitely
+    divisible and that true unities must be immaterial. Descartes identified matter with extension and posited two kinds of substance.
+
+    Spinoza held that there is only one substance, God; Leibniz countered with infinitely many individual substances, each a world apart, though all
+    expressing the same universe in harmony. Leibniz's world is thus a society of countless living perspectives, coordinated by God rather than by physical contact.
+  quotes:
+  - text: Monads have no windows through which something can enter or leave.
+    source: Monadology, §7 (tr. Roger Ariew and Daniel Garber)
+  - text: Each simple substance has relations that express all the others, and consequently it is a perpetual, living mirror of the universe.
+    source: Monadology, §56 (tr. Roger Ariew and Daniel Garber)
+- id: best-world
+  title: The best of all possible worlds
+  linkName: Best of all possible worlds
+  wiki: Best of all possible worlds
+  distractors:
+  - voltaire
+  - augustine
+  - plotinus
+  prompt: |
+    Before creating anything, a seventeenth-century philosopher imagined, God surveyed in his understanding an infinity of possible worlds, each a complete
+    way things might have been. A perfectly wise, good and powerful being could not choose arbitrarily among them. It would have to choose the best.
+
+    So the actual world, with all its suffering and wickedness, must be the best of all possible worlds. This did not mean that every part of it is perfect,
+    or that there is no evil. It meant that any world with less evil would be worse overall, because its goods would be fewer, its laws less simple, its
+    variety less rich. Evil is like the dissonance in a piece of music, or the shadows in a painting, which make the whole more beautiful.
+
+    Half a century later, a famous satirist would send a naive young man around the world, from earthquake to shipwreck to slavery, repeating at every
+    disaster that all is for the best in the best of all possible worlds.
+  statement:
+    text: |
+      Now this supreme wisdom, united to a goodness that is no less infinite, cannot but have chosen the best. ... If there were not the best among all possible worlds, God would not have produced any.
+    source: Theodicy, §8 (tr. E. M. Huggard)
+  meaning: |
+    Leibniz's doctrine that this is the best of all possible worlds is his answer to the problem of evil, set out in the Theodicy (1710). God, being
+    omniscient, knows all possible worlds; being good, wills the best; and being omnipotent, can create it. By the principle of sufficient reason, God needs a
+    reason to create one world rather than another, and the only adequate reason is that it is the best.
+
+    "Best" does not mean free of evil. It means the world that contains the greatest variety of things combined with the greatest order and the simplest laws,
+    the greatest perfection overall. Some goods, such as free will, courage and forgiveness, are possible only in worlds that contain evil, and the
+    connections among things are so close that removing one evil would change the whole world for the worse.
+
+    Leibniz distinguished metaphysical evil (the limitation of created things), physical evil (suffering) and moral evil (sin). God permits moral evil as a
+    consequence of creating free creatures in the best world, but does not will it directly.
+  interpretations: |
+    Voltaire's Candide (1759), written after the Lisbon earthquake of 1755, ridiculed the doctrine through the character of Dr Pangloss, and "Leibnizian
+    optimism" became a byword for complacency about suffering. Defenders argue that Voltaire caricatured a sophisticated position, which did not claim that
+    everything is good in itself.
+
+    Philosophers have questioned whether the idea of a best possible world makes sense, since for any world one might imagine a better one, as Robert Adams
+    and others have discussed. Others ask whether God's choice is then necessary, which would threaten divine freedom; Leibniz replied that God's choice is
+    morally, not metaphysically, necessary.
+
+    The framework of possible worlds itself proved fruitful in twentieth-century modal logic, developed by Saul Kripke and others. Optimism remains contested.
+  context: |
+    The doctrine follows from Leibniz's principle of sufficient reason and his conception of God as a perfectly rational agent. It connects with his logic of
+    possibility, in which a possible world is a maximal set of compossible things, and with his pre-established harmony, which coordinates the whole.
+
+    Leibniz developed the Theodicy partly from conversations with Queen Sophie Charlotte of Prussia about Pierre Bayle's sceptical arguments that faith and
+    reason cannot be reconciled on the problem of evil. The book was the only full-length philosophical work Leibniz published in his lifetime, and it was widely read in the eighteenth century.
+  contrast: |
+    Augustine explained evil as a privation of good and a consequence of the free will of angels and humans, and held that the universe is beautiful as a
+    whole, like a poem with its contrasts. Plotinus also defended the goodness of the whole despite the evils in its parts.
+
+    Voltaire rejected optimism as an insult to suffering people, ending Candide with the practical advice that "we must cultivate our garden". Leibniz remained
+    convinced that a rational God must have chosen the best. The quarrel between them still shapes discussions of evil.
+  quotes:
+  - text: If there were not the best among all possible worlds, God would not have produced any.
+    source: Theodicy, §8 (tr. E. M. Huggard)
+  - text: This supreme wisdom, united to a goodness that is no less infinite, cannot but have chosen the best.
+    source: Theodicy, §8 (tr. E. M. Huggard)
+- id: sufficient-reason
+  title: Nothing without a reason
+  linkName: Principle of sufficient reason
+  wiki: Principle of sufficient reason
+  distractors:
+  - spinoza
+  - schopenhauer
+  - hume
+  prompt: |
+    Imagine, a philosopher suggested, a perfectly balanced scale with equal weights on both sides. It will not tip either way, because there is no reason for
+    it to tip one way rather than the other. Or Archimedes' example: a lever with equal weights at equal distances stays at rest.
+
+    Our reasoning, he proposed, rests on two great principles. The first is the principle of contradiction, by which we judge false whatever involves a
+    contradiction, and true what is opposed to the false. It governs the truths of logic and mathematics, which cannot be otherwise. The second is the principle
+    of sufficient reason: no fact can be real, and no statement true, unless there is a sufficient reason why it is so and not otherwise, even if most of the
+    time we cannot know these reasons.
+
+    This second principle, he argued, takes us to God. The series of contingent things, however far back it goes, cannot contain its own reason. There must be a
+    sufficient reason outside the series, a necessary being.
+  statement:
+    text: |
+      Our reasonings are based on two great principles: that of contradiction ... And that of sufficient reason, by virtue of which we consider that we can find no true or existent fact, no true assertion, without there being a sufficient reason why it is thus and not otherwise, although most of the time these reasons cannot be known to us.
+    source: Monadology, §§31–32 (tr. Roger Ariew and Daniel Garber)
+  meaning: |
+    The principle of sufficient reason (PSR) states that for every fact there is a reason why it is so and not otherwise. Leibniz paired it with the principle
+    of contradiction. The principle of contradiction governs necessary truths, "truths of reasoning", whose opposites are impossible. The principle of
+    sufficient reason governs contingent truths, "truths of fact", whose opposites are possible but which nevertheless have reasons.
+
+    Leibniz used the PSR throughout his philosophy. It underlies his proof of God's existence: the whole series of contingent things requires a reason outside
+    itself, which must be a necessary being. It underlies his argument that God created the best world, since God needed a reason to choose. And it was his
+    main weapon against Newton's absolute space: if space were absolute, God would have had no reason to place the universe here rather than shifted three feet
+    to the east, so space must be a system of relations among things.
+
+    Leibniz held that in contingent truths the reason is not a demonstration but an infinite analysis that only God can complete.
+  interpretations: |
+    Many philosophers have treated the PSR as a fundamental principle of rationality, while others have doubted it. Hume argued that we cannot prove that every
+    event has a cause, since we can conceive of something beginning to exist without one. Kant limited the principle to the realm of possible experience.
+
+    Schopenhauer wrote his doctoral dissertation on the "fourfold root" of the principle, distinguishing its forms in logic, physics, mathematics and motivation.
+    Twentieth-century physics, especially quantum indeterminacy, has seemed to some to conflict with it.
+
+    Recent philosophers, such as Michael Della Rocca, have defended a strong version of the PSR, arguing that rejecting it undermines reasoning itself, while
+    others, such as Peter van Inwagen, argue that it leads to the absurd conclusion that everything is necessary.
+  context: |
+    The PSR is one of the pillars of Leibniz's rationalism, together with the principle of contradiction and the identity of indiscernibles, which he partly
+    derived from it. It is central to the Monadology, the Theodicy and his correspondence with Samuel Clarke, Newton's spokesman, in 1715–16.
+
+    It also connects with his logic, in which every true proposition is one whose predicate is contained in its subject, so that, in principle, there is always
+    a reason why a subject has the predicates it does. It runs through almost all his work.
+  contrast: |
+    Spinoza held an even stronger form of the principle, concluding that everything is necessary and that nothing could be otherwise; Leibniz tried to keep
+    room for contingency and divine choice. Hume denied that the principle can be proved by reason or experience.
+
+    Schopenhauer reinterpreted it as the basic form of all representation, applying only to the world as it appears to us, not to the will that lies behind
+    appearances. Leibniz's version, which keeps both reason and contingency, remains the classic statement of the principle and the starting point for contemporary debates about explanation.
+  quotes:
+  - text: There is no fact that is real or existent and no true proposition unless there is a sufficient reason why it is so and not otherwise.
+    source: Monadology, §32 (tr. Roger Ariew and Daniel Garber)
+  - text: The sufficient reason must also be found in contingent truths or truths of fact.
+    source: Monadology, §36 (tr. Roger Ariew and Daniel Garber)
+- id: pre-established-harmony
+  title: Clocks in perfect agreement
+  linkName: Pre-established harmony
+  wiki: Pre-established harmony
+  distractors:
+  - malebranche
+  - descartes
+  - spinoza
+  prompt: |
+    Imagine two clocks that always show exactly the same time. A philosopher of the late seventeenth century listed three ways this could happen. The clocks
+    might be connected, so that one moves the other. A skilled craftsman might constantly adjust them to keep them together. Or they might have been made with
+    such art and precision from the beginning that they keep perfect time on their own, without influencing each other at all.
+
+    The same question arises about the mind and the body. When I decide to raise my arm, it rises; when a needle pricks my finger, I feel pain. Philosophers
+    had supposed either that mind and body act on each other, which seemed impossible for two such different things, or that God intervenes at each moment
+    to coordinate them, which made God a perpetual repairman.
+
+    He chose the third way. God created the soul and the body so that each follows its own laws, yet they agree perfectly, as if one were acting on the other.
+  statement:
+    text: |
+      The soul follows its own laws, and the body likewise follows its own; and they agree in virtue of the harmony pre-established among all substances, since they are all representations of one and the same universe.
+    source: Monadology, §78 (tr. Roger Ariew and Daniel Garber)
+  meaning: |
+    Leibniz's doctrine of pre-established harmony explains how substances that do not interact nevertheless correspond perfectly. Since monads are windowless,
+    no created substance can act causally on another. Yet the perceptions of every monad agree with those of every other, because God created each one with
+    a nature from which all its future states follow, in exact correspondence with the states of all the others.
+
+    The doctrine applies above all to the mind–body problem. Descartes's interactionism made it mysterious how an unextended soul could move an extended body.
+    Malebranche's occasionalism made God the only true cause, intervening constantly. Leibniz's alternative is that soul and body each follow their own laws,
+    the soul according to final causes, the body according to efficient causes, and agree like two clocks set going together.
+
+    Pre-established harmony expresses Leibniz's admiration for God as the supreme engineer, whose work needs no adjustment because it was perfect from the start. Everything that happens to a soul arises from its own depths, yet it corresponds exactly to what happens everywhere else. The universe is a single coordinated performance, written in advance by God.
+  interpretations: |
+    Many of Leibniz's contemporaries found the doctrine ingenious but extravagant. Pierre Bayle raised objections, such as how a dog's soul could feel pain
+    exactly when struck if nothing from outside affected it; Leibniz replied that the dog's soul was already programmed to feel it at that moment.
+
+    Some scholars argue that pre-established harmony follows from Leibniz's logic of complete concepts, in which everything that will happen to a substance is
+    contained in its concept. Others see it mainly as a solution to the mind–body problem.
+
+    Later philosophers rarely accepted the doctrine, but it influenced Christian Wolff and the German school metaphysics that Kant studied. Some see an echo of it
+    in parallelist theories of mind and brain. It is still debated.
+  context: |
+    Pre-established harmony was presented in Leibniz's New System of the Nature and Communication of Substances (1695) and refined in the Monadology. It
+    follows from the windowlessness of monads and the principle that each substance expresses the whole universe.
+
+    It also connects with his physics, in which he argued against Descartes that the quantity of motion is not conserved, and with his theology of a God
+    who created the best world with simple laws and does not need to intervene. It is also one of his most famous ideas.
+  contrast: |
+    Descartes held that mind and body really interact, through the pineal gland. Malebranche's occasionalism held that God alone causes all events, producing
+    bodily motions on the occasion of volitions and sensations on the occasion of bodily changes.
+
+    Spinoza solved the problem by making mind and body two attributes of one substance, so that no coordination is needed. Leibniz kept many substances and
+    relied on God's initial design. Each of these four solutions to the mind–body problem shaped later debates, and Leibniz's clock image remains one of the best-known illustrations in the history of philosophy.
+  quotes:
+  - text: The soul follows its own laws, and the body likewise follows its own; and they agree in virtue of the harmony pre-established among
+      all substances.
+    source: Monadology, §78 (tr. Roger Ariew and Daniel Garber)
+  - text: Bodies act as if, per impossibile, there were no souls, and souls act as if there were no bodies, and both act as if each influenced
+      the other.
+    source: Monadology, §81 (tr. Roger Ariew and Daniel Garber)
+- id: indiscernibles
+  title: No two leaves alike
+  linkName: Identity of indiscernibles
+  wiki: Identity of indiscernibles
+  distractors:
+  - aquinas
+  - clarke
+  - duns-scotus
+  prompt: |
+    Walking in the gardens of Herrenhausen with the Electress Sophia, a philosopher claimed that no two leaves in nature are exactly alike. A courtier, a
+    man of wit, set out to prove him wrong. He searched the garden for two indistinguishable leaves and failed to find any.
+
+    The philosopher meant more than an observation about plants. He held it as a principle: there cannot be two things in nature that differ only in number,
+    perfectly alike in every respect. If two things had all the same properties, God would have had no reason to put one here and the other there, and they
+    would really be one and the same thing.
+
+    The principle had striking consequences. It ruled out perfectly identical atoms, which many scientists of his day accepted. And it was one of his weapons
+    against the idea of absolute space, in which two worlds could differ only by being placed in different positions.
+  statement:
+    text: |
+      There is no such thing as two individuals indiscernible from each other. An ingenious gentleman of my acquaintance, discoursing with me, in the presence of Her Electoral Highness the Princess Sophia, in the garden of Herrenhausen, thought he could find two leaves perfectly alike. The princess defied him to do it, and he ran all over the garden a long time to look for some; but it was to no purpose.
+    source: Fourth Letter to Samuel Clarke, §4 (1716)
+  meaning: |
+    The identity of indiscernibles states that if two things share all their properties, they are identical: there cannot be two distinct things that are
+    exactly alike. Leibniz sometimes derived it from the principle of sufficient reason, since God could have no reason to create two indistinguishable things
+    in different places, and sometimes from his logic, in which each substance has a complete concept that distinguishes it from all others.
+
+    The principle should be distinguished from its converse, the indiscernibility of identicals, which says that if two things are identical they share all
+    properties, a principle almost everyone accepts. Leibniz's principle is more controversial.
+
+    He used it against atomism, since perfectly identical atoms would violate it, and against Newton's absolute space and time, since a universe shifted in
+    space or created earlier would be indistinguishable from ours and so not genuinely different. Space and time, he concluded, are relations among things,
+    not containers in which things are placed. In this way a logical principle about identity became a weapon in the scientific debate over the nature of space.
+  interpretations: |
+    The principle has been widely discussed in modern metaphysics. Max Black proposed a famous counterexample: a universe containing only two qualitatively
+    identical iron spheres at a distance from each other. They seem to be two, yet share all qualitative properties.
+
+    Defenders reply that the spheres differ in relational properties, or that the counterexample presupposes what it should prove. Physicists have noted that
+    quantum mechanics treats particles of the same kind, such as electrons, as genuinely indistinguishable, which some see as a challenge to the principle and
+    others as a confirmation of Leibniz's view that such "things" are not true individuals.
+
+    The principle remains central in debates about individuation, haecceity and the nature of space. Black's spheres remain its best-known challenge.
+  context: |
+    The identity of indiscernibles appears in Leibniz's Discourse on Metaphysics (1686), where he says that it is not true that two substances can be entirely
+    alike and differ only numerically, and in his correspondence with Samuel Clarke, where it serves his relational theory of space and time.
+
+    It connects with his principle of sufficient reason and his doctrine of complete individual concepts, and with the monadology, in which each monad
+    represents the universe from a unique point of view. It is one of his most debated principles.
+  contrast: |
+    Aquinas held that material things of the same species are individuated by matter, so that two could be qualitatively alike yet distinct. Duns Scotus
+    posited a haecceity or "thisness" that individuates each thing beyond its qualities.
+
+    Samuel Clarke, defending Newton, rejected the principle, arguing that God could create two identical particles in different places by a free choice
+    needing no further reason, and that absolute space is real. The debate between Leibniz and Clarke, carried on in letters until Leibniz's death, remains a classic of philosophy of science.
+  quotes:
+  - text: There is no such thing as two individuals indiscernible from each other.
+    source: Fourth Letter to Samuel Clarke, §4 (1716)
+  - text: It is not true that two substances can be entirely alike and differ only in number.
+    source: Discourse on Metaphysics, §9 (tr. Roger Ariew and Daniel Garber)

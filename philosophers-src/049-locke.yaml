@@ -1,0 +1,346 @@
+id: locke
+name: John Locke
+fullName: John Locke
+born: 1632
+died: 1704
+group: early-modern
+wiki: John Locke
+sep: locke
+tradition: Empiricism; liberalism; social contract theory
+lived: |
+  Born in 1632 in Wrington, Somerset, the son of a country lawyer who fought on the Parliamentary side in the Civil War. He studied at Westminster School and Christ Church, Oxford, where he later taught and studied medicine, working with the chemist Robert Boyle. In 1667 he became physician and secretary to Anthony Ashley Cooper, later Earl of Shaftesbury, and was drawn into opposition politics. Suspected of involvement in plots against Charles II and James II, he fled to the Netherlands in 1683. He returned after the Glorious Revolution of 1688 and in 1689–90 published A Letter Concerning Toleration, Two Treatises of Government and An Essay Concerning Human Understanding. He served on the Board of Trade and spent his last years at Oates in Essex, in the house of Lady Damaris Masham, where he died in 1704.
+giveaways:
+- locke
+- lockean
+- two treatises
+- essay concerning human understanding
+- tabula rasa
+- shaftesbury
+overview: |
+  John Locke was the founding figure of British empiricism and of political liberalism. His Essay Concerning Human Understanding asked where our ideas
+  come from and how far human knowledge can reach; his Two Treatises of Government asked what makes political power legitimate and when it may be
+  resisted.
+
+  In the Essay, Locke rejected the doctrine of innate ideas. The mind at birth is like white paper; all our ideas come from experience, either from
+  sensation of external objects or from reflection on the operations of our own minds. Complex ideas, such as substance, cause and infinity, are built
+  from these simple ones. Locke distinguished primary qualities of bodies, such as shape and motion, which exist in the objects, from secondary
+  qualities, such as colour and taste, which are powers to produce sensations in us. He offered a pioneering account of personal identity grounded
+  in consciousness and memory rather than in the sameness of soul or body.
+
+  In politics, Locke argued that people in the state of nature have natural rights to life, liberty and property, known by reason, and that they create
+  government by consent to protect these rights more securely. Property arises when people mix their labour with what nature provides. Government
+  holds power as a trust; if it violates the people's rights, they may resist and replace it. In his Letter Concerning Toleration he argued that the state
+  has no authority over the care of souls.
+
+  Locke's ideas shaped the Enlightenment, the American Declaration of Independence and modern constitutional thought, and his empiricism set the agenda
+  for Berkeley and Hume.
+quotes:
+- text: Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas. How comes it to be furnished? ...
+    To this I answer, in one word, from experience.
+  source: An Essay Concerning Human Understanding II.i.2 (1690)
+- text: The end of law is not to abolish or restrain, but to preserve and enlarge freedom.
+  source: Second Treatise of Government, §57 (1690)
+- text: New opinions are always suspected, and usually opposed, without any other reason but because they are not already common.
+  source: An Essay Concerning Human Understanding, Epistle Dedicatory (1690)
+concepts:
+- id: blank-slate
+  title: The mind as white paper
+  linkName: Tabula rasa
+  wiki: Tabula rasa
+  distractors:
+  - descartes
+  - aristotle
+  - leibniz
+  prompt: |
+    Some time around 1670, five or six friends met in a room in London to discuss morality and religion, and soon found themselves stuck. One of them
+    suggested that before going further they should examine their own abilities, and see what objects the human understanding is fitted to deal with.
+    The task he set himself took nearly twenty years.
+
+    He began by attacking a widespread belief: that certain principles, of logic, morality and religion, are stamped on the mind at birth. If they were,
+    he argued, children and idiots would know them, and all peoples would agree on them. They do not.
+
+    So where do our ideas come from? Let us suppose the mind to be, as we say, white paper, void of all characters. How does it come to be furnished with
+    that vast store of ideas that the busy and boundless fancy of man has painted on it? To this, he answered, in one word: from experience.
+  statement:
+    text: |
+      Let us then suppose the mind to be, as we say, white paper, void of all characters, without any ideas: How comes it to be furnished? ... Whence has it all the materials of reason and knowledge? To this I answer, in one word, from experience. In that all our knowledge is founded; and from that it ultimately derives itself.
+    source: An Essay Concerning Human Understanding II.i.2 (1690)
+  meaning: |
+    Locke's empiricism holds that all our ideas come from experience. Book I of the Essay attacks the theory of innate ideas: there are no principles,
+    speculative or practical, to which all humans universally assent, and even if there were, universal agreement could be explained in other ways.
+    Children and uneducated people show no knowledge of supposedly innate principles such as "whatever is, is".
+
+    In Book II, Locke explains how the mind acquires ideas. Experience has two sources: sensation, through which external objects produce ideas of colours,
+    sounds, tastes and the like, and reflection, the mind's perception of its own operations, such as thinking, doubting, believing and willing. These give
+    us simple ideas, which the mind cannot invent but can combine, compare and abstract to form complex ideas of substances, modes and relations.
+
+    Locke uses "idea" for whatever is the object of the understanding when a person thinks. His programme is to trace even our most abstract ideas, such as
+    infinity, power, substance and identity, back to their origins in sensation and reflection, and to show where knowledge ends and mere opinion begins.
+  interpretations: |
+    Locke's Essay is often presented as the founding text of British empiricism, followed by Berkeley and Hume, in opposition to the rationalism of
+    Descartes, Spinoza and Leibniz. Historians now caution that the contrast is too neat: Locke accepted that we have intuitive and demonstrative knowledge,
+    including knowledge of God's existence.
+
+    Leibniz responded in his New Essays on Human Understanding, arguing that the mind is not a blank tablet but more like a block of veined marble, with
+    dispositions to recognise certain truths. Modern cognitive science and linguistics, especially Chomsky's theory of an innate language faculty, have
+    revived this debate.
+
+    The image of the "blank slate" has also been invoked in political arguments about education and human nature, sometimes far beyond Locke's intentions.
+  context: |
+    The rejection of innate ideas opens Locke's Essay and shapes its whole project of examining "the original, certainty, and extent of human knowledge". It
+    supports his account of primary and secondary qualities, of substance as an unknown support of qualities, and of personal identity as based on
+    consciousness.
+
+    It also had practical consequences. Locke's Some Thoughts Concerning Education stressed the formative power of habit and experience in shaping
+    character, and his attack on innate principles undermined the claims of those who appealed to self-evident truths to justify authority and enthusiasm in
+    religion and politics.
+  contrast: |
+    Descartes held that some ideas, such as the ideas of God, the self and mathematical truths, are innate, implanted in the mind by God. Leibniz defended
+    a modified innatism, in which truths are present in the mind as dispositions waiting to be awakened by experience.
+
+    Aristotle had already compared the mind to a writing tablet on which nothing is yet written, an image Locke made famous. Unlike Aristotle, however, Locke
+    developed it into a systematic theory of the origin of all ideas in sensation and reflection, and used it to mark the limits of human knowledge.
+  quotes:
+  - text: Whence has it all the materials of reason and knowledge? To this I answer, in one word, from experience.
+    source: An Essay Concerning Human Understanding II.i.2 (1690)
+  - text: No man's knowledge here can go beyond his experience.
+    source: An Essay Concerning Human Understanding II.i.19 (1690)
+- id: primary-secondary
+  title: Qualities in the object and in us
+  linkName: Primary–secondary quality distinction
+  wiki: Primary–secondary quality distinction
+  distractors:
+  - galileo
+  - berkeley
+  - descartes
+  prompt: |
+    Take a grain of wheat, a seventeenth-century physician-philosopher proposed, and divide it into two parts. Each part still has solidity, extension,
+    shape and mobility. Divide it again and again, until the parts become too small to see; still each keeps these qualities. They cannot be separated from
+    a body however we divide it.
+
+    Other qualities behave differently. Colour, taste, smell, sound and warmth seem to be in objects, but in fact they are nothing in the objects
+    themselves except powers to produce sensations in us, by means of the size, shape and motion of their tiny parts. Fire that warms us at one distance
+    burns us closer up, yet no one thinks pain is in the fire.
+
+    He offered a test. Put one hand that is hot and another that is cold into the same bowl of lukewarm water. It will feel cold to one hand and warm to the
+    other. The same water cannot be both hot and cold; so the heat and cold must be in us.
+  statement:
+    text: |
+      The ideas of primary qualities of bodies are resemblances of them, and their patterns do really exist in the bodies themselves; but the ideas produced in us by these secondary qualities have no resemblance of them at all. There is nothing like our ideas existing in the bodies themselves.
+    source: An Essay Concerning Human Understanding II.viii.15 (1690)
+  meaning: |
+    Locke distinguishes two kinds of qualities. Primary qualities, such as solidity, extension, figure, motion or rest, and number, are inseparable from
+    bodies and exist in them whether perceived or not. Our ideas of primary qualities resemble the qualities themselves.
+
+    Secondary qualities, such as colours, sounds, tastes, smells and degrees of heat, are not in bodies as we perceive them. They are powers that bodies have,
+    in virtue of the arrangement and motion of their insensible parts, to produce ideas in our minds. Our ideas of secondary qualities do not resemble
+    anything in the objects. A third category, tertiary qualities, are powers of one body to change another, such as fire's power to melt wax.
+
+    The distinction expresses the corpuscular philosophy of Locke's friend Robert Boyle and the new science more generally, which explained the physical
+    world in terms of the size, shape and motion of particles. It separates the world as described by physics from the world as it appears to the senses. Science describes the first; experience presents the second.
+  interpretations: |
+    The distinction became a central topic of early modern philosophy and remains debated in philosophy of perception. Berkeley argued that primary qualities
+    are just as mind-dependent as secondary ones, since we cannot conceive of extension without colour or touch, which undermined the case for material
+    substance.
+
+    Some modern philosophers defend a version of the distinction, holding that colours are dispositions to cause experiences in perceivers, while shapes are
+    intrinsic properties. Others, colour realists, argue that colours are real properties of surfaces, such as reflectance profiles.
+
+    Historians stress that Locke presented the distinction as a hypothesis borrowed from natural science, not as something proved by philosophy alone. The question of whether colours are really out there in the world, or only in us, is still one of the liveliest topics in philosophy of perception.
+  context: |
+    The distinction appears in Book II, chapter viii of the Essay, as part of Locke's account of simple ideas of sensation. It connects his empiricist theory of
+    ideas with the corpuscular physics of Boyle and Newton, whom Locke called "master-builders" whose work he served as an "under-labourer".
+
+    It also leads to Locke's views on substance and real essence: since we know only the qualities and powers of bodies, not the inner constitution of their
+    tiny parts, the real essences of things like gold remain unknown to us.
+  contrast: |
+    Galileo had already distinguished the mathematical properties of bodies from qualities like taste and colour, which he said reside only in the
+    perceiving body. Descartes held that the essence of body is extension and that sensory qualities exist only in the mind.
+
+    Berkeley rejected the distinction altogether, arguing that all qualities, primary and secondary alike, exist only as perceived. This led him to idealism,
+    the view that there is no matter beyond our ideas and the minds that perceive them. Locke's version became the standard formulation for a century.
+  quotes:
+  - text: There is nothing like our ideas existing in the bodies themselves.
+    source: An Essay Concerning Human Understanding II.viii.15 (1690)
+  - text: Such qualities which in truth are nothing in the objects themselves but powers to produce various sensations in us by their primary
+      qualities.
+    source: An Essay Concerning Human Understanding II.viii.10 (1690)
+- id: personal-identity
+  title: Memory and the self
+  linkName: Personal identity
+  wiki: Personal identity
+  distractors:
+  - hume
+  - parfit
+  - descartes
+  prompt: |
+    Suppose, a seventeenth-century philosopher asked, that the soul of a prince, carrying with it all his memories of his princely life, entered the body
+    of a cobbler as soon as the cobbler's own soul had left it. Who would the new person be? Everyone would see the cobbler's body. But the person would be
+    the prince, accountable for the prince's actions and none of the cobbler's.
+
+    What makes someone the same person over time, he argued, is not the same body, which changes constantly, nor even the same immaterial soul, about which we
+    know nothing. It is consciousness: the ability to look back on past thoughts and actions and recognise them as one's own. As far as consciousness can be
+    extended backwards to any past action or thought, so far reaches the identity of that person.
+
+    If I had a soul that once belonged to Socrates but remembered nothing of his life, I would no more be Socrates than I would be any other man.
+  statement:
+    text: |
+      A person ... is a thinking intelligent being, that has reason and reflection, and can consider itself as itself, the same thinking thing, in different times and places. ... And as far as this consciousness can be extended backwards to any past action or thought, so far reaches the identity of that person.
+    source: An Essay Concerning Human Understanding II.xxvii.9 (1694 edition)
+  meaning: |
+    In a chapter added to the second edition of the Essay, Locke distinguishes three questions of identity: the identity of the same substance, the same man
+    (a living human organism) and the same person. These can come apart. A man is the same as long as he has the same organised life; a person is the same
+    as long as there is the same consciousness.
+
+    A person, for Locke, is a "forensic" term: it concerns responsibility, reward and punishment. Personal identity consists in consciousness extending to past
+    actions and thoughts, roughly what we would now call memory. If I can be conscious of a past action as mine, I am the same person who did it, whatever
+    happened to my body or soul in the meantime.
+
+    Locke illustrates the theory with thought experiments: the prince and the cobbler, a soul that once was in Nestor or Thersites, and a little finger cut off
+    with consciousness going along with it. His view separates personal identity from both bodily continuity and the continuity of an unknown spiritual
+    substance.
+  interpretations: |
+    Locke's theory founded the modern debate on personal identity. Critics raised famous objections. Thomas Reid's "brave officer" paradox imagines a man who
+    remembers being flogged as a boy, a general who remembers being a brave officer but not the flogging: by Locke's criterion the general is and is not the
+    boy. Joseph Butler argued that memory presupposes personal identity and cannot constitute it.
+
+    Defenders have refined the view into psychological continuity theories, which appeal to overlapping chains of memories and other mental connections. Derek
+    Parfit developed this approach and concluded that identity is not what matters in survival.
+
+    Some scholars stress the moral and legal purpose of Locke's account, connecting it with debates about resurrection and the justice of divine punishment.
+  context: |
+    The chapter on identity and diversity was added to the Essay in 1694 at the suggestion of William Molyneux. It applies Locke's empiricism to the self:
+    since we have no clear idea of an immaterial substance, personal identity must be explained through something we experience, namely consciousness.
+
+    It also bears on theology. Locke argued that his theory fits the Christian doctrine of resurrection and final judgement, since what matters for divine
+    justice is that the person judged is conscious of the deeds being judged, whatever body or substance they have.
+  contrast: |
+    Descartes identified the self with a thinking substance, an immaterial soul whose persistence explains personal identity. Hume later argued that when he
+    looked within he found only a bundle of perceptions, no persisting self at all.
+
+    Parfit, in the twentieth century, developed Locke's psychological approach through thought experiments about teleportation and division, concluding that
+    what matters is psychological continuity and connectedness, not identity itself, a conclusion Locke did not reach. Hume and Reid both responded directly to Locke, one by dissolving the self into perceptions and the other by insisting that identity is simple and indefinable.
+  quotes:
+  - text: As far as this consciousness can be extended backwards to any past action or thought, so far reaches the identity of that person.
+    source: An Essay Concerning Human Understanding II.xxvii.9 (1694 edition)
+  - text: Person is a forensic term, appropriating actions and their merit.
+    source: An Essay Concerning Human Understanding II.xxvii.26 (1694 edition)
+- id: labour-property
+  title: Property from labour
+  linkName: Labor theory of property
+  wiki: Labor theory of property
+  distractors:
+  - hobbes
+  - rousseau
+  - marx
+  prompt: |
+    God gave the world to mankind in common, a seventeenth-century political writer noted. How, then, could anyone come to own any part of it privately,
+    without the consent of everyone else? If an acorn had to wait for the agreement of all humanity before anyone could eat it, mankind would have starved.
+
+    His answer began with the body. Every person has a property in his own person, which nobody else has any right to. The labour of his body and the work of
+    his hands are therefore properly his. Whatever he removes from the state that nature left it in, he has mixed his labour with, joined to it something that
+    is his own, and thereby made it his property.
+
+    He added limits. One may take only as much as one can use before it spoils, and must leave enough, and as good, for others. And he observed how much
+    labour adds to value: an acre of cultivated land in England yields many times more than an acre of uncultivated land in America.
+  statement:
+    text: |
+      Every man has a property in his own person: this no body has any right to but himself. The labour of his body, and the work of his hands, we may say, are properly his. Whatsoever then he removes out of the state that nature hath provided, and left it in, he hath mixed his labour with, and joined to it something that is his own, and thereby makes it his property.
+    source: Second Treatise of Government, §27 (1690)
+  meaning: |
+    Locke's theory of property, in chapter V of the Second Treatise, explains how private property can arise legitimately from a world originally given to
+    humanity in common, without anyone's consent. The key premise is self-ownership: each person owns their own body and therefore their labour. By mixing
+    labour with unowned natural resources, a person makes them their own.
+
+    Locke sets two limits on appropriation in the state of nature. The spoilage proviso forbids taking more than one can use before it spoils. The
+    sufficiency proviso, "enough and as good left in common for others", protects others' opportunity to appropriate. The invention of money, which does not
+    spoil, allows people to accumulate wealth beyond their immediate needs, by tacit consent, leading to inequality of possessions.
+
+    Locke also argues that labour creates most of the value of things, and that cultivation benefits humanity by increasing the stock of goods. The protection
+    of property, in the broad sense of "lives, liberties and estates", is the chief purpose of government. Labour justifies both ownership and its limits.
+  interpretations: |
+    Locke's theory has been read in opposite ways. Libertarians such as Robert Nozick drew on it to defend strong property rights and a minimal state, while
+    worrying about how to interpret the proviso. Socialists saw in his labour theory of value a precursor of the claim that workers are entitled to what
+    their labour produces.
+
+    C. B. Macpherson argued that Locke provided a justification for capitalist accumulation, since money removes the natural limits on property. Others, such
+    as James Tully, stressed the theological and social duties that constrain property in Locke's view, including the poor's right to charity.
+
+    Postcolonial critics have pointed out that Locke's contrast between cultivated English land and "waste" land in America served to justify the colonial
+    seizure of indigenous lands.
+  context: |
+    The theory of property belongs to the Second Treatise's argument that natural rights exist before government, and that government is created to protect
+    them. It connects with Locke's claim that rulers cannot take property without consent, which grounded the principle of no taxation without representation.
+
+    Locke was personally involved in colonial affairs, as secretary to the Lords Proprietors of Carolina and later on the Board of Trade, which gives his remarks
+    about America added significance. The chapter on property remains one of the most studied texts in political philosophy, because it ties a theory of natural rights to economic questions about labour, value, money and inequality.
+  contrast: |
+    Hobbes denied that there is any property in the state of nature: "mine" and "thine" exist only under a sovereign who defines them. Rousseau saw the first
+    enclosure of land as the origin of inequality and many evils.
+
+    Marx developed the labour theory of value into a critique of capitalism, arguing that capitalists appropriate the surplus value created by workers'
+    labour, a conclusion very different from Locke's defence of property. Nozick, in the twentieth century, revived Locke's theory to argue that taxation for redistribution violates people's rights to what they have justly acquired.
+  quotes:
+  - text: Every man has a property in his own person.
+    source: Second Treatise of Government, §27 (1690)
+  - text: At least where there is enough, and as good, left in common for others.
+    source: Second Treatise of Government, §27 (1690)
+- id: consent-resistance
+  title: Government by consent
+  linkName: Two Treatises of Government
+  wiki: Two Treatises of Government
+  distractors:
+  - hobbes
+  - jefferson
+  - rousseau
+  prompt: |
+    Men being by nature all free, equal and independent, a political writer argued in the aftermath of a revolution, no one can be put out of this
+    condition and subjected to the political power of another without his own consent. People leave the state of nature and join together in a
+    commonwealth only for the mutual preservation of their lives, liberties and estates.
+
+    Political power, therefore, is held as a trust. Those who govern are given authority to protect the people's rights, under known and settled laws. When
+    rulers act contrary to that trust, invading the property of the subjects or making themselves arbitrary masters of their lives and fortunes, they put
+    themselves into a state of war with the people.
+
+    In that case, the writer concluded, the power reverts to the people, who have the right to resist and to set up a new government. Who shall be judge
+    whether the ruler has betrayed the trust? The people shall be judge.
+  statement:
+    text: |
+      Men being, as has been said, by nature all free, equal, and independent, no one can be put out of this estate, and subjected to the political power of another, without his own consent. ... Who shall be judge whether the prince or legislative act contrary to their trust? ... The people shall be judge.
+    source: Second Treatise of Government, §95 and §240 (1690)
+  meaning: |
+    Locke's Second Treatise argues that legitimate political authority rests on the consent of the governed. In the state of nature, people are free and equal
+    and governed by the law of nature, which forbids harming others in their life, health, liberty or possessions. But there is no common judge to settle
+    disputes, and each must enforce the law himself, which is inconvenient and dangerous.
+
+    People therefore agree to form a political society and to entrust a government with the power to make and enforce laws for the public good. This power is
+    limited: it cannot be arbitrary, cannot take property without consent and must govern by established laws. Locke also distinguished legislative,
+    executive and federative powers.
+
+    If the government violates its trust, the people may resist and dissolve it. Locke insisted that revolution is justified only after a long train of abuses,
+    not for minor grievances, but he denied that obedience is owed to tyranny. This right of resistance was the most radical part of his theory. Power flows from the people.
+  interpretations: |
+    Locke's theory is often seen as the classic statement of liberal constitutionalism. The American Declaration of Independence echoes it closely, in its claims
+    about natural rights, government by consent and the right to alter or abolish destructive governments, including Locke's phrase "a long train of abuses".
+
+    Critics have questioned whether most people have ever consented to their government. Locke appealed to "tacit consent", given by enjoying property or simply
+    travelling on the highway within a country, which Hume found implausible.
+
+    Historians such as Peter Laslett showed that the Two Treatises were largely written around 1679–83, during the Exclusion Crisis, as a radical justification of
+    resistance, and only later presented as a defence of the Glorious Revolution of 1688. The dating matters.
+  context: |
+    The First Treatise refuted Sir Robert Filmer's Patriarcha, which argued that kings inherit absolute authority from Adam. The Second Treatise presents
+    Locke's positive theory of the origin, extent and end of civil government.
+
+    Locke's own political career, as an associate of Shaftesbury in the opposition to the Stuart kings, explains the urgency of his argument for resistance. He
+    published the work anonymously and acknowledged authorship only in his will. His caution was understandable: several of his political associates were executed or exiled for conspiracy, and resistance theory was a dangerous subject in Restoration England.
+  contrast: |
+    Hobbes also grounded government in a contract, but made the sovereign absolute and denied any right of rebellion except self-defence. Rousseau, a century
+    later, located sovereignty in the general will of the people, inalienable and indivisible, rather than in a trust given to rulers.
+
+    Thomas Jefferson, drafting the Declaration of Independence, turned Locke's "life, liberty and estate" into "life, liberty and the pursuit of happiness". Locke's limited, trust-based government, with a right of resistance, became the model for constitutional democracies. His influence on modern constitutions is hard to overstate.
+  quotes:
+  - text: No one can be put out of this estate, and subjected to the political power of another, without his own consent.
+    source: Second Treatise of Government, §95 (1690)
+  - text: The people shall be judge.
+    source: Second Treatise of Government, §240 (1690)
