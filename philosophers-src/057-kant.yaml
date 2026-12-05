@@ -1,0 +1,353 @@
+id: kant
+name: Immanuel Kant
+fullName: Immanuel Kant
+born: 1724
+died: 1804
+group: enlightenment
+wiki: Immanuel Kant
+sep: kant
+tradition: German Enlightenment; transcendental idealism
+lived: |
+  Born in 1724 in Königsberg, East Prussia (now Kaliningrad), the fourth of nine children of a harness maker, and raised in a Pietist household. He studied at the University of Königsberg, worked for some years as a private tutor, and returned to the university as an unsalaried lecturer in 1755, teaching logic, metaphysics, physics, geography and anthropology. He became professor of logic and metaphysics in 1770. After a "silent decade" he published the Critique of Pure Reason (1781), followed by the Groundwork of the Metaphysics of Morals (1785), the Critique of Practical Reason (1788) and the Critique of the Power of Judgement (1790). His regular habits became legendary in Königsberg. He clashed with the Prussian censors over religion in the 1790s, wrote Toward Perpetual Peace (1795), and died in Königsberg in 1804, having never travelled far from it.
+giveaways:
+- kant
+- kantian
+- königsberg
+- konigsberg
+- critique of pure reason
+- categorical imperative
+overview: |
+  Immanuel Kant is widely regarded as the most important philosopher of the modern era. He set out to answer three questions: What can I know? What ought
+  I to do? What may I hope? His answers transformed metaphysics, epistemology, ethics, aesthetics and political philosophy.
+
+  Kant sought a path between the rationalists, who trusted reason to know reality beyond experience, and the empiricists, especially Hume, whose
+  scepticism threatened the possibility of science. In the Critique of Pure Reason he proposed a "Copernican revolution": instead of assuming that our
+  knowledge must conform to objects, we should assume that objects must conform to our ways of knowing. Space and time are forms of our sensibility, and
+  concepts such as cause and substance are categories of our understanding. These make experience possible and give us genuine, necessary knowledge of
+  the world as it appears to us. But we cannot know things as they are in themselves, and reason falls into contradictions when it tries to know God, the
+  soul or the world as a whole.
+
+  In ethics, Kant argued that morality rests on reason, not on happiness or feeling. The moral law is a categorical imperative: act only on maxims you could
+  will to be universal laws, and treat humanity always as an end, never merely as a means. Moral worth lies in acting from duty, and autonomy, the
+  capacity to give oneself the moral law, is the source of human dignity.
+
+  Kant also wrote on beauty and the sublime, on enlightenment as the courage to use one's own understanding, and on a federation of free states that could
+  bring perpetual peace. His influence runs through German idealism, phenomenology, analytic philosophy and modern liberal political thought.
+quotes:
+- text: Thoughts without content are empty, intuitions without concepts are blind.
+  source: Critique of Pure Reason, A51/B75 (tr. Paul Guyer and Allen Wood)
+- text: Two things fill the mind with ever new and increasing admiration and reverence, the more often and more steadily one reflects on them,
+    the starry heavens above me and the moral law within me.
+  source: Critique of Practical Reason, 5:161 (tr. Mary Gregor)
+- text: Out of the crooked timber of humanity no straight thing was ever made.
+  source: Idea for a Universal History with a Cosmopolitan Aim, 8:23 (tr. after Isaiah Berlin)
+concepts:
+- id: copernican-revolution
+  title: Objects conform to our knowledge
+  linkName: Transcendental idealism
+  wiki: Transcendental idealism
+  distractors:
+  - hume
+  - berkeley
+  - descartes
+  prompt: |
+    Metaphysics, a Prussian professor complained, had been a battlefield of endless controversies, without a single conquest to show for it. Mathematics and
+    physics, by contrast, had found the secure path of a science. What had they done differently?
+
+    He took inspiration from Copernicus. When the astronomer could not explain the movements of the heavens by assuming that the stars revolve around the
+    observer, he tried assuming that the observer revolves and the stars are at rest. Perhaps metaphysics should try the same reversal. Up to now it had been
+    assumed that all our knowledge must conform to objects. But then we could never know anything about objects a priori, before experience. Let us try
+    instead assuming that objects must conform to our knowledge.
+
+    Space and time, he argued, are not features of things in themselves but the forms in which anything must appear to us. Cause and substance are rules by
+    which our understanding organises what appears. This is why we can know with certainty that every event has a cause. But we pay a price: we can know
+    things only as they appear, never as they are in themselves.
+  statement:
+    text: |
+      Up to now it has been assumed that all our cognition must conform to the objects; but all attempts to find out something about them a priori through concepts ... have come to nothing under that presupposition. Hence let us once try whether we do not get farther with the problems of metaphysics by assuming that the objects must conform to our cognition.
+    source: Critique of Pure Reason, Bxvi (tr. Paul Guyer and Allen Wood)
+  meaning: |
+    Kant's "Copernican revolution" reverses the traditional relation between knower and known. Rather than assuming that the mind passively receives the
+    order of the world, Kant proposes that the mind actively contributes the basic structure of experience. This explains how we can have "synthetic a
+    priori" knowledge: judgements that extend our knowledge, like "every event has a cause" or the truths of geometry, yet are known independently of
+    experience and hold necessarily.
+
+    In the Transcendental Aesthetic, Kant argues that space and time are forms of sensible intuition, the ways in which objects must be given to us. In the
+    Transcendental Analytic, he argues that the understanding applies twelve categories, such as substance, causality and unity, to what is given, and that
+    these categories are necessary conditions of any possible experience. Without them, our perceptions could not be unified in one consciousness.
+
+    The result is transcendental idealism. Objects as they appear to us (phenomena) are structured by our forms of intuition and categories, and we can have
+    certain knowledge of them. Things as they are in themselves (noumena), independent of our cognition, remain unknowable. This limit protects science from
+    scepticism but denies traditional metaphysics its claim to know God, freedom and the soul.
+  interpretations: |
+    Kant's transcendental idealism is one of the most debated doctrines in philosophy. A "two-world" reading holds that appearances and things in themselves
+    are distinct entities; a "two-aspect" reading, defended by Henry Allison, holds that they are the same things considered in two ways, as they appear to us
+    and as they might be in themselves.
+
+    Kant's successors, Fichte, Schelling and Hegel, rejected the unknowable thing in itself and developed absolute idealism. Neo-Kantians in the nineteenth
+    century read Kant as a theorist of scientific knowledge. In the twentieth century, P. F. Strawson reconstructed Kant's arguments as an analysis of the
+    conditions of any intelligible experience, without the idealist metaphysics.
+
+    Kant's idea that the mind structures experience has been compared with cognitive science and with constructivist views of perception and knowledge.
+  context: |
+    The Copernican revolution is announced in the preface to the second edition of the Critique of Pure Reason (1787) and carried out in the work's
+    Transcendental Aesthetic and Analytic. Kant said that Hume's analysis of causation had awakened him from his "dogmatic slumber" and set him on this path.
+
+    The doctrine also prepares the Transcendental Dialectic, where Kant shows that reason, trying to know the unconditioned, falls into illusions and
+    contradictions, the antinomies. By limiting knowledge to appearances, Kant made room for faith in God, freedom and immortality as postulates of practical
+    reason: "I had to deny knowledge in order to make room for faith".
+  contrast: |
+    Hume argued that causal necessity is a projection of custom and that induction cannot be rationally justified; Kant replied that causality is a necessary
+    condition of experience, known a priori. Berkeley held that physical objects are ideas in minds; Kant distinguished his transcendental idealism from
+    Berkeley's "dogmatic idealism", insisting that things in themselves exist.
+
+    Descartes sought certainty in the thinking self and in God's guarantee; Kant found it in the structures that make experience possible, while denying that
+    the self can be known as a substance.
+  quotes:
+  - text: Let us once try whether we do not get farther with the problems of metaphysics by assuming that the objects must conform to our cognition.
+    source: Critique of Pure Reason, Bxvi (tr. Paul Guyer and Allen Wood)
+  - text: I had to deny knowledge in order to make room for faith.
+    source: Critique of Pure Reason, Bxxx (tr. Paul Guyer and Allen Wood)
+- id: universal-law
+  title: Act as if your maxim were a universal law
+  linkName: Categorical imperative
+  wiki: Categorical imperative
+  distractors:
+  - mill
+  - aristotle
+  - hume
+  prompt: |
+    Suppose, an eighteenth-century philosopher asked, that I need money and know that I cannot repay a loan, but also know that no one will lend me anything
+    unless I promise to repay it. May I make a false promise? I might ask whether it would benefit me. But morality asks a different question: could I will
+    that everyone in my situation make false promises?
+
+    The answer is no. If everyone made false promises whenever it suited them, promising itself would become impossible, since no one would believe any promise.
+    My maxim, universalised, destroys itself. That is the mark of a duty: I must not act on a principle I could not consistently will everyone to follow.
+
+    He called this the supreme principle of morality. Unlike rules of skill or prudence, which tell us what to do if we want a certain end, it commands
+    unconditionally, whatever we happen to want. It does not depend on consequences, feelings or the desire for happiness, but on reason alone.
+  statement:
+    text: |
+      There is therefore only a single categorical imperative and it is this: act only in accordance with that maxim through which you can at the same time will that it become a universal law.
+    source: Groundwork of the Metaphysics of Morals, 4:421 (tr. Mary Gregor)
+  meaning: |
+    Kant's categorical imperative is the fundamental principle of his ethics. Kant distinguishes hypothetical imperatives, which command an action as a means
+    to an end we happen to want ("if you want to be healthy, exercise"), from categorical imperatives, which command unconditionally. Morality, he argues,
+    must take the form of a categorical imperative, since its demands bind every rational being regardless of desires.
+
+    The first formulation, the Formula of Universal Law, tests the "maxims" or subjective principles on which we act. A maxim is permissible only if we could
+    will it to become a universal law for all rational beings. Some maxims cannot even be conceived as universal laws without contradiction, like the false
+    promise, which would destroy the practice of promising. Others can be conceived but not consistently willed, like a maxim of never helping others in need,
+    since every rational being may need help.
+
+    Kant gives other formulations, which he regards as equivalent: treat humanity always as an end and never merely as a means; and act as a member of a
+    "kingdom of ends", a community of rational beings who give themselves universal laws.
+  interpretations: |
+    The categorical imperative is the core of deontological ethics, which judges actions by their conformity to duty rather than by their consequences. It has
+    been praised for capturing the ideas of fairness, consistency and respect for persons, and for explaining why morality applies to everyone equally.
+
+    Critics have raised many objections. Hegel argued that the formula is empty, since almost any maxim can be universalised if described appropriately. Others
+    point to counterintuitive implications, such as Kant's claim that one may not lie even to a murderer asking where one's friend is hiding. Defenders, such
+    as Christine Korsgaard and Onora O'Neill, have developed sophisticated reconstructions of the test.
+
+    Utilitarians argue that consequences matter more than consistency, while virtue ethicists object that Kant neglects character and emotions.
+  context: |
+    The categorical imperative is developed in the Groundwork of the Metaphysics of Morals (1785) and the Critique of Practical Reason (1788). It follows from
+    Kant's view that moral worth lies in acting from duty, that only a good will is good without qualification, and that the will of a rational being is
+    autonomous, giving itself the moral law.
+
+    It connects with Kant's theory of freedom. Since we are bound by a law that does not depend on our desires, we must think of ourselves as free, able to act
+    from reason rather than from natural causes, even though theoretical reason cannot prove that we are free.
+  contrast: |
+    Hume held that moral distinctions come from sentiment and that reason is the slave of the passions; Kant grounded morality in pure practical reason,
+    independent of feeling. Aristotle based ethics on the pursuit of happiness and the cultivation of virtuous character.
+
+    John Stuart Mill's utilitarianism judges actions by their consequences for overall happiness, a view directly opposed to Kant's ethics of duty, though some
+    have sought to reconcile the two. Where Hume and Mill look to what we feel or what follows, Kant asks only whether the principle of an action could hold for everyone without contradiction.
+  quotes:
+  - text: Act only in accordance with that maxim through which you can at the same time will that it become a universal law.
+    source: Groundwork of the Metaphysics of Morals, 4:421 (tr. Mary Gregor)
+  - text: It is impossible to think of anything at all in the world, or indeed even beyond it, that could be considered good without limitation
+      except a good will.
+    source: Groundwork of the Metaphysics of Morals, 4:393 (tr. Mary Gregor)
+- id: ends-not-means
+  title: Never merely as a means
+  linkName: Formula of humanity
+  wiki: Categorical imperative
+  distractors:
+  - aquinas
+  - rawls
+  - bentham
+  prompt: |
+    Everything in the world, an eighteenth-century moral philosopher wrote, has either a price or a dignity. What has a price can be replaced by something
+    else of equal value; it can be bought, sold, exchanged. What is raised above all price and admits of no equivalent has a dignity.
+
+    Rational beings, he argued, are of this second kind. A thing exists as a means for others to use. But a person, who can set ends for himself and give
+    himself the moral law, exists as an end in himself, and must never be used merely as a tool for someone else's purposes. When I deceive someone, coerce them
+    or treat them as a mere instrument, I use their reason against them, bypassing their ability to consent.
+
+    This does not forbid all use of others: the baker serves me, and I serve him. What it forbids is treating a person merely as a means, as if their own aims
+    and capacity to choose did not count.
+  statement:
+    text: |
+      So act that you use humanity, whether in your own person or in the person of any other, always at the same time as an end, never merely as a means.
+    source: Groundwork of the Metaphysics of Morals, 4:429 (tr. Mary Gregor)
+  meaning: |
+    Kant's Formula of Humanity is the second formulation of the categorical imperative. It requires us to treat humanity, the rational nature of persons, as an
+    end in itself, never merely as a means. "Humanity" here refers to the capacity to set ends and act according to reason, which Kant regards as the source of
+    all value and the ground of human dignity.
+
+    The formula has two sides. Negatively, it forbids using others in ways they could not possibly consent to: deception, coercion, manipulation, slavery and
+    exploitation treat people as things. Positively, it requires us to promote others' ends, to help them pursue their own purposes, and to develop our own
+    capacities. It applies to oneself too: suicide, self-degradation and neglect of one's talents fail to respect humanity in one's own person.
+
+    Kant connects the formula with the idea of dignity (Würde). Things have a price and can be exchanged; persons have dignity, an incomparable worth that cannot
+    be traded. This idea grounds his conception of morality as mutual respect among free and equal rational beings.
+  interpretations: |
+    The Formula of Humanity has been enormously influential in moral and political thought, especially in the idea of human dignity found in modern human rights
+    declarations and constitutions, such as the German Basic Law's opening article, "Human dignity shall be inviolable."
+
+    Philosophers debate what it means to treat someone "merely" as a means. Some, such as Onora O'Neill, interpret it as a requirement of possible consent;
+    others, such as Christine Korsgaard and Allen Wood, see it as a positive commitment to rational nature as the source of value.
+
+    Critics ask whether the formula protects beings that lack rational nature, such as infants, people with severe cognitive disabilities and animals. Kant held
+    that we have only indirect duties regarding animals, a position challenged by animal ethicists such as Peter Singer.
+  context: |
+    The Formula of Humanity appears in the second section of the Groundwork, where Kant develops several formulations of the categorical imperative. He presents
+    it after the Formula of Universal Law and before the Formula of Autonomy and the Kingdom of Ends.
+
+    It connects with his political philosophy, in which the innate right to freedom requires that each person be independent of others' arbitrary will, and
+    with his opposition to paternalistic government, which treats citizens like children. Kant also applied it to punishment, insisting that a criminal be punished because he deserves it, not merely to deter others, since deterrence alone would use him as a means.
+  contrast: |
+    Bentham's utilitarianism weighs everyone's pleasures and pains equally but permits sacrificing individuals for the greater good; Kant's formula forbids using
+    persons merely as means, whatever the benefits. Aquinas grounded human dignity in creation in God's image and in rational nature.
+
+    Rawls built his theory of justice on a Kantian conception of persons as free and equal, criticising utilitarianism for not taking seriously the
+    distinction between persons. Contemporary contractualists such as T. M. Scanlon ask what principles no one could reasonably reject, a test close in spirit to Kant's formula.
+  quotes:
+  - text: So act that you use humanity, whether in your own person or in the person of any other, always at the same time as an end, never merely
+      as a means.
+    source: Groundwork of the Metaphysics of Morals, 4:429 (tr. Mary Gregor)
+  - text: In the kingdom of ends everything has either a price or a dignity.
+    source: Groundwork of the Metaphysics of Morals, 4:434 (tr. Mary Gregor)
+- id: enlightenment
+  title: Dare to know
+  linkName: What Is Enlightenment?
+  wiki: What Is Enlightenment?
+  distractors:
+  - voltaire
+  - mendelssohn
+  - foucault
+  prompt: |
+    In 1783, a Berlin clergyman writing in a monthly journal asked, in a footnote, a question that he said was almost as important as the question of what truth
+    is: what is enlightenment? A philosopher in East Prussia sent in an answer the following year.
+
+    Enlightenment, he wrote, is the human being's emergence from his self-incurred immaturity. Immaturity is the inability to use one's own understanding without
+    the guidance of another. It is self-incurred when its cause lies not in lack of understanding but in lack of resolution and courage to use it without
+    another's direction. It is so comfortable to be immature! If I have a book that understands for me, a pastor who has a conscience for me, a doctor who
+    judges my diet for me, I need not trouble myself.
+
+    His motto for the age was taken from the Roman poet Horace: Sapere aude! Have the courage to use your own understanding.
+  statement:
+    text: |
+      Enlightenment is the human being's emergence from his self-incurred minority. Minority is inability to make use of one's own understanding without direction from another. ... Sapere aude! Have courage to make use of your own understanding! is thus the motto of enlightenment.
+    source: 'An Answer to the Question: What Is Enlightenment?, 8:35 (tr. Mary Gregor)'
+  meaning: |
+    Kant's essay "An Answer to the Question: What Is Enlightenment?" (1784) defines enlightenment as emancipation from intellectual dependence. People remain in
+    "minority" (Unmündigkeit, immaturity or tutelage) not because they lack reason but because laziness and cowardice make it easier to let guardians, priests,
+    officials and authorities think for them.
+
+    Kant argued that it is difficult for an individual to escape this condition alone, but that a public can enlighten itself if it is given freedom. The only
+    freedom required is the freedom to make public use of one's reason in all matters. He distinguished public use of reason, addressing the whole reading public
+    as a scholar, which must always be free, from private use, exercised in a civil post or office, which may be restricted. An officer must obey orders, but may
+    publish criticisms of military practice; a clergyman must teach the doctrines of his church, but may write as a scholar about their defects.
+
+    Kant described his own age as "an age of enlightenment" but not yet "an enlightened age". He praised Frederick the Great for allowing freedom of thought, and
+    summarised his policy: "Argue as much as you will and about whatever you will, but obey!"
+  interpretations: |
+    Kant's essay is the classic definition of the Enlightenment as a project of intellectual autonomy and freedom of public debate. It has been invoked in
+    defences of free speech, education and democratic deliberation, and Jürgen Habermas built on its idea of the public use of reason.
+
+    Michel Foucault, in his own "What Is Enlightenment?" (1984), read Kant's essay as inaugurating a critical attitude toward the present, a philosophical ethos of
+    questioning the limits imposed on us. Critics, including Hamann in Kant's own time, argued that Kant placed too much faith in reason and too little in
+    community, tradition and faith.
+
+    Some readers find a tension between the essay's call for intellectual courage and its endorsement of obedience to the monarch in action.
+  context: |
+    The essay was published in the Berlinische Monatsschrift in December 1784, in response to a question posed by Johann Friedrich Zöllner. Moses Mendelssohn
+    published his own answer in the same journal, which Kant had not seen before submitting his.
+
+    It connects with Kant's critical philosophy, which examines the limits of reason, and with his political writings, which defend freedom of the pen as the
+    palladium of the people's rights and hope for gradual reform rather than revolution. The essay is short, a few pages long, and written for a general educated audience rather than for specialists, which helps explain its lasting fame.
+  contrast: |
+    Voltaire and the French philosophes fought superstition and clerical power through satire and polemic; Kant framed enlightenment as a matter of each person's
+    courage to think for themselves. Moses Mendelssohn defined enlightenment as the theoretical side of culture, alongside practical civilisation.
+
+    Foucault reinterpreted Kant's essay as the beginning of a critical "ontology of ourselves", asking what limits on thought and action can be transgressed today. Hamann, Kant's friend and neighbour, replied that the real immaturity lay with the guardians themselves, who used the language of enlightenment while holding on to power.
+  quotes:
+  - text: Enlightenment is the human being's emergence from his self-incurred minority.
+    source: An Answer to the Question - What Is Enlightenment?, 8:35 (tr. Mary Gregor)
+  - text: Sapere aude! Have courage to make use of your own understanding!
+    source: An Answer to the Question - What Is Enlightenment?, 8:35 (tr. Mary Gregor)
+- id: perpetual-peace
+  title: A league of free republics
+  linkName: Perpetual Peace
+  wiki: 'Perpetual Peace: A Philosophical Sketch'
+  distractors:
+  - hobbes
+  - grotius
+  - rousseau
+  prompt: |
+    A Dutch innkeeper, a philosopher noted with irony, had once painted a sign showing a churchyard, with the words "Perpetual Peace". Was the satire aimed at
+    humanity in general, at rulers who never tire of war, or only at philosophers who dream that sweet dream?
+
+    Undeterred, the seventy-one-year-old professor wrote a short treaty in the form of articles. No peace treaty should secretly reserve material for a future
+    war. No state should forcibly interfere in another's constitution. Standing armies should gradually be abolished. Then three definitive articles: the
+    constitution of every state should be republican; the law of nations should be based on a federation of free states; and the right of world citizenship
+    should be limited to conditions of universal hospitality.
+
+    Republics, he argued, would be reluctant to go to war, because the citizens who must fight, pay and rebuild would have to consent. And nature itself, through
+    commerce and the spirit of trade, would push humanity toward peace, whether it wanted it or not.
+  statement:
+    text: |
+      The civil constitution in every state shall be republican. ... The right of nations shall be based on a federalism of free states. ... Cosmopolitan right shall be limited to conditions of universal hospitality.
+    source: Toward Perpetual Peace, 8:349–357 (tr. Mary Gregor)
+  meaning: |
+    Toward Perpetual Peace (1795) is Kant's proposal for ending war through law. Written as a mock treaty, it contains six preliminary articles, practical steps
+    such as banning secret clauses in treaties and gradually abolishing standing armies, and three definitive articles setting out the legal conditions of a
+    lasting peace.
+
+    The first definitive article requires every state to be republican, with a separation of powers and representation of citizens under laws that apply equally
+    to all. Kant argued that citizens who would bear the costs of war would hesitate to vote for it, unlike monarchs, for whom war is a pleasure party. The second
+    article calls for a voluntary federation of free states, a league of peace, rather than a world state, which Kant feared would become a soulless despotism. The
+    third establishes a cosmopolitan right of hospitality: strangers have the right not to be treated with hostility when they arrive in another land, though not a
+    right to settle, a principle Kant used to condemn European colonialism.
+
+    Kant presented perpetual peace as a task set by reason, which humanity must approach, and argued that nature, through war, commerce and the "unsocial
+    sociability" of human beings, works toward it.
+  interpretations: |
+    Toward Perpetual Peace has been read as a founding text of liberal internationalism. It influenced the League of Nations, the United Nations and the European
+    Union, and the "democratic peace" thesis in international relations, the empirical observation that liberal democracies rarely or never go to war with each other.
+
+    Realists argue that Kant underestimated the role of power and security in international politics. Others debate whether his preference for a voluntary federation
+    over a world government was a principled position or a concession to political reality.
+
+    Kant's cosmopolitan right has been revived in contemporary debates about migration, refugees and global justice, by thinkers such as Jürgen Habermas and Seyla
+    Benhabib. John Rawls's The Law of Peoples (1999) explicitly reworked Kant's idea of a federation of free states for contemporary international justice.
+  context: |
+    Kant wrote Toward Perpetual Peace in 1795, shortly after the Peace of Basel between Prussia and revolutionary France. It belongs to his political writings, which
+    include the Idea for a Universal History with a Cosmopolitan Aim (1784) and the Metaphysics of Morals (1797).
+
+    It connects with his moral philosophy, which requires treating persons as ends and implies a duty to leave the state of nature among states, and with his
+    philosophy of history, which sees humanity progressing toward a cosmopolitan condition. A second edition in 1796 added a secret article, urging states to consult philosophers on war and peace.
+  contrast: |
+    Hobbes described international relations as a permanent state of nature, a condition of war among sovereigns with no common power above them. Grotius
+    developed a law of nations to regulate war, which Kant dismissed as "sorry comforters", since it justified war rather than ending it.
+
+    Rousseau and the Abbé de Saint-Pierre had already proposed plans for perpetual peace through a European federation, which Kant took seriously and developed into a
+    philosophical theory. Where Hobbes saw only fear restraining states, Kant hoped that law, republican government and trade could make war increasingly irrational and rare.
+  quotes:
+  - text: The civil constitution in every state shall be republican.
+    source: Toward Perpetual Peace, 8:349 (tr. Mary Gregor)
+  - text: The spirit of commerce, which cannot coexist with war, sooner or later takes hold of every people.
+    source: Toward Perpetual Peace, 8:368 (tr. Mary Gregor)

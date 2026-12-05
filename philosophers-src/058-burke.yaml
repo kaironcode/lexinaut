@@ -1,0 +1,344 @@
+id: burke
+name: Edmund Burke
+fullName: Edmund Burke
+born: 1729
+died: 1797
+group: political
+wiki: Edmund Burke
+sep: ''
+tradition: Conservatism; Whig political thought; aesthetics
+lived: |
+  Born in Dublin in 1729 to a Protestant father, a solicitor, and a Catholic mother. He studied at Trinity College Dublin and went to London in 1750 to study law at the Middle Temple, but turned to writing. He published A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful in 1757 and edited the Annual Register. In 1765 he became private secretary to the Marquess of Rockingham and entered Parliament, where he served for nearly thirty years as a leading Whig. He defended the American colonists, campaigned for Catholic relief in Ireland, and led the impeachment of Warren Hastings for misrule in India. His Reflections on the Revolution in France (1790) broke with many Whig friends, including Charles James Fox. He died at his estate near Beaconsfield in 1797.
+giveaways:
+- burke
+- burkean
+- reflections on the revolution in france
+- beaconsfield
+- rockingham
+- hastings
+overview: |
+  Edmund Burke was an Irish-born statesman, orator and political thinker, often regarded as the founder of modern conservatism. Yet for most of his career he
+  was a reforming Whig: he defended the American colonists against British taxation, argued for relief of Irish Catholics, attacked the slave trade and spent
+  years prosecuting the abuses of the East India Company. What united these causes was hostility to arbitrary power and respect for the customs and
+  liberties of peoples.
+
+  Burke's most famous work, Reflections on the Revolution in France (1790), attacked the French revolutionaries for trying to rebuild society on abstract
+  principles of reason and the rights of man, sweeping away inherited institutions. Society, he argued, is not a mere contract among living individuals but
+  a partnership between the living, the dead and those yet to be born. The accumulated wisdom of generations, embodied in traditions, institutions and even
+  "prejudices", is a surer guide than the reasoning of any single generation. Reform is necessary, but it should be gradual, preserving what works and
+  correcting what does not.
+
+  Burke predicted that the Revolution would end in terror and military dictatorship, as it did. His critics, such as Thomas Paine and Mary Wollstonecraft,
+  replied that he defended privilege and pitied the plumage while forgetting the dying bird.
+
+  Burke also wrote an influential treatise on aesthetics, distinguishing the beautiful, which we love, from the sublime, which fills us with awe and terror, a
+  distinction that shaped Kant and Romanticism.
+quotes:
+- text: A state without the means of some change is without the means of its conservation.
+  source: Reflections on the Revolution in France (1790)
+- text: The age of chivalry is gone. That of sophisters, economists, and calculators has succeeded.
+  source: Reflections on the Revolution in France (1790)
+- text: Your representative owes you, not his industry only, but his judgment; and he betrays, instead of serving you, if he sacrifices it to
+    your opinion.
+  source: Speech to the Electors of Bristol (3 November 1774)
+concepts:
+- id: partnership-generations
+  title: A partnership of the dead, the living and the unborn
+  linkName: Reflections on the Revolution in France
+  wiki: Reflections on the Revolution in France
+  distractors:
+  - rousseau
+  - locke
+  - paine
+  prompt: |
+    In 1789, a revolution in France abolished feudal privileges, confiscated the lands of the Church and proclaimed the rights of man. Many in Britain
+    celebrated. An Irish-born member of Parliament, who had defended the American revolutionaries, wrote a long, passionate letter to a young Frenchman
+    condemning it.
+
+    Society is indeed a contract, he granted. But it is not like a partnership in a trade of pepper and coffee, to be dissolved at the fancy of the parties. It
+    is a partnership in all science, in all art, in every virtue and in all perfection. And since the ends of such a partnership cannot be obtained in many
+    generations, it becomes a partnership not only between those who are living, but between those who are living, those who are dead and those who are to be born.
+
+    No single generation, he concluded, has the right to tear down what its ancestors built and its descendants will inherit, as if the nation were its own
+    private property.
+  statement:
+    text: |
+      Society is indeed a contract. ... It is a partnership in all science; a partnership in all art; a partnership in every virtue, and in all perfection. As the ends of such a partnership cannot be obtained in many generations, it becomes a partnership not only between those who are living, but between those who are living, those who are dead, and those who are to be born.
+    source: Reflections on the Revolution in France (1790)
+  meaning: |
+    Burke reinterprets the social contract, central to Enlightenment political thought, as a partnership across generations rather than an agreement among
+    living individuals. Society carries forward the accumulated achievements of the past, in knowledge, art, morals and institutions, and holds them in trust
+    for the future. Present generations are temporary custodians, not owners.
+
+    This view has several consequences. It denies that each generation may remake society according to its own reasoning, as the French revolutionaries claimed
+    the right to do. It grounds political obligation in inheritance and gratitude, not only in consent. And it explains Burke's respect for established
+    institutions, such as the monarchy, the aristocracy, the Church and property, which embody the experience of many generations.
+
+    Burke compared the British constitution to an entailed inheritance, passed down from ancestors with its liberties, which the people claim not as abstract
+    rights of man but as the rights of Englishmen, a patrimony derived from their forefathers. Change is not excluded by this view. Burke held that a state without the means of some change is without the means of its own conservation, and that wise reform repairs the inheritance rather than demolishing it.
+  interpretations: |
+    Burke's idea of an intergenerational partnership is often seen as the heart of conservative political philosophy, emphasising continuity, tradition and the
+    limits of rational design. It has also been invoked in modern debates about obligations to future generations, for example in environmental ethics and climate
+    policy.
+
+    Critics such as Thomas Paine replied that the dead have no authority over the living and that each generation must be free to act for itself: "the vanity and
+    presumption of governing beyond the grave is the most ridiculous and insolent of all tyrannies". Others argued that Burke's reverence for inheritance served
+    to protect aristocratic privilege.
+
+    Some scholars stress that Burke was not opposed to change, but to change that destroys the fabric of society, and that his conservatism was a defence of a
+    liberal constitutional order against revolutionary radicalism.
+  context: |
+    The passage comes from Reflections on the Revolution in France (1790), written as a letter to a young French acquaintance, Charles-Jean-François Depont, and
+    provoked by a sermon by the dissenting minister Richard Price celebrating the Revolution. The book sold widely and provoked many replies, including Paine's
+    Rights of Man and Wollstonecraft's Vindication of the Rights of Men.
+
+    It connects with Burke's long career in Parliament, in which he defended the traditional liberties of the American colonists and Irish Catholics against
+    what he saw as innovations by the British government.
+  contrast: |
+    Locke and Rousseau grounded political society in the consent of living individuals, and Rousseau's general will could reshape institutions according to
+    reason. Burke saw society as an inherited order that no generation can rightfully remake.
+
+    Thomas Paine argued that every generation has the same rights as those before it and that the rights of man, not inherited privileges, are the foundation
+    of legitimate government. Their debate defined the opposition between conservatism and radicalism. Later conservatives such as Roger Scruton took up Burke's image of society as a trust between generations, while liberals stressed the rights of living individuals.
+  quotes:
+  - text: It becomes a partnership not only between those who are living, but between those who are living, those who are dead, and those who
+      are to be born.
+    source: Reflections on the Revolution in France (1790)
+  - text: People will not look forward to posterity, who never look backward to their ancestors.
+    source: Reflections on the Revolution in France (1790)
+- id: little-platoons
+  title: The little platoon
+  linkName: Little platoons
+  wiki: Little platoons
+  distractors:
+  - tocqueville
+  - aristotle
+  - rousseau
+  prompt: |
+    Where does love of one's country come from? An eighteenth-century statesman, watching revolutionaries in France abolish provinces, guilds and corporations
+    in the name of a single nation of equal citizens, gave an answer drawn from ordinary experience.
+
+    We do not begin by loving humanity in general, he argued, or even an abstract nation. We begin by loving those closest to us: our family, our neighbours, our
+    parish, our town, the society and class in which we were raised. To be attached to the subdivision, to love the little platoon we belong to in society, is
+    the first principle, the germ as it were, of public affections.
+
+    It is the first link in the series by which we proceed toward a love of our country and of mankind. Destroy these local attachments, he warned, and you do not
+    produce universal benevolence. You produce isolated individuals, without loyalty to anything.
+  statement:
+    text: |
+      To be attached to the subdivision, to love the little platoon we belong to in society, is the first principle (the germ as it were) of public affections. It is the first link in the series by which we proceed towards a love to our country, and to mankind.
+    source: Reflections on the Revolution in France (1790)
+  meaning: |
+    Burke's image of the "little platoon" expresses his view that political loyalty and moral concern grow outward from local and particular attachments. People
+    learn to care for others first within families, neighbourhoods, religious communities, professions and social ranks. These smaller associations are the
+    training ground of public virtue and the foundation of patriotism.
+
+    The idea is part of Burke's critique of the French Revolution, which abolished traditional provinces, dissolved corporations and religious orders, and tried to
+    bind citizens directly to the nation as abstract equals. Burke feared that destroying intermediate bodies would leave individuals isolated and powerless before
+    a centralised state, and that abstract love of mankind, without local roots, would prove weak or even cruel.
+
+    Burke did not reject universal concern: the little platoon is the "first link" in a chain leading to love of country and mankind. But he insisted that the chain
+    begins with particular attachments, not with abstract principles. For Burke, the affections learned in these small circles are what make larger loyalties real. A citizen who loves nothing in particular is, he suggests, unlikely to sacrifice anything for the public good.
+  interpretations: |
+    The "little platoons" have become a central image of conservative and communitarian thought, emphasising civil society, voluntary associations and local
+    communities as buffers between the individual and the state. British politicians across parties have invoked the phrase in debates about "Big Society" and
+    community.
+
+    Alexis de Tocqueville developed a related argument about the importance of associations in American democracy. Communitarian philosophers such as Michael Sandel
+    and Alasdair MacIntyre have argued that moral identity is formed in particular communities, against the abstract individualism of liberal theory.
+
+    Critics note that Burke's little platoons included rigid social ranks and hierarchies, and that local attachments can also breed parochialism and exclusion. Robert Nisbet's The Quest for Community (1953) extended the argument, linking the decline of intermediate groups to the rise of mass politics.
+  context: |
+    The phrase appears in the Reflections, in a passage defending the French nobility and the attachments that bind people to their class and locality. It belongs
+    to Burke's broader argument that society is an organic whole, woven together by habits, affections and institutions, rather than a machine built by reason.
+
+    It also reflects his Irish background and his experience of empire, where he defended local customs and institutions, in America, Ireland and India, against
+    the uniformity imposed by distant authorities. The military image fits Burke's argument: a platoon is a small unit whose members fight for one another.
+  contrast: |
+    Rousseau distrusted partial associations, which he thought would corrupt the general will by setting particular interests against the common good. Aristotle,
+    by contrast, saw the city as arising naturally from households and villages, a view close to Burke's.
+
+    Tocqueville, a generation later, argued that voluntary associations protect liberty in democracies by preventing the isolation of individuals and the growth
+    of centralised despotism. Kant and later cosmopolitans grounded moral concern in universal reason rather than local attachment, and asked how particular loyalties can be justified at all. Burke answered that universal concern is learned through particular ones.
+  quotes:
+  - text: To love the little platoon we belong to in society, is the first principle (the germ as it were) of public affections.
+    source: Reflections on the Revolution in France (1790)
+  - text: It is the first link in the series by which we proceed towards a love to our country, and to mankind.
+    source: Reflections on the Revolution in France (1790)
+- id: prejudice
+  title: The wisdom of prejudice
+  linkName: Burkean conservatism
+  wiki: Burkean conservatism
+  distractors:
+  - descartes
+  - hume
+  - gadamer
+  prompt: |
+    The philosophers of the age, an eighteenth-century orator complained, wanted to strip away every inherited opinion and judge everything anew by naked reason.
+    He confessed that he and his countrymen did the opposite. Instead of casting away their old prejudices, they cherished them, and the longer they had lasted
+    and the more generally they had prevailed, the more they cherished them.
+
+    This was not mere stubbornness. We are afraid, he wrote, to put men to live and trade each on his own private stock of reason, because we suspect that this
+    stock in each man is small, and that individuals would do better to avail themselves of the general bank and capital of nations and of ages.
+
+    Prejudice, he argued, is of ready application in an emergency. It engages the mind in a steady course of wisdom and virtue, and does not leave a person
+    hesitating at the moment of decision, sceptical, puzzled and unresolved. It renders a man's virtue his habit.
+  statement:
+    text: |
+      We are afraid to put men to live and trade each on his own private stock of reason; because we suspect that this stock in each man is small, and that the individuals would do better to avail themselves of the general bank and capital of nations, and of ages. ... Prejudice renders a man's virtue his habit; and not a series of unconnected acts.
+    source: Reflections on the Revolution in France (1790)
+  meaning: |
+    Burke's defence of "prejudice" is one of the most provocative parts of the Reflections. By prejudice he means not irrational bigotry but inherited judgements,
+    opinions and sentiments that people hold without having reasoned them out for themselves: respect for religion, loyalty to institutions, moral habits,
+    manners.
+
+    He argues that such prejudices often contain more wisdom than individual reasoning, because they are the distilled experience of many generations who tested
+    them in practice. Any individual's reason is limited; the "general bank and capital of nations and of ages" is far richer. Rather than discarding prejudices,
+    wise people seek out the latent wisdom in them.
+
+    Prejudice also has practical advantages. It guides action immediately, without the paralysing doubt that comes from questioning everything. It makes virtue a
+    habit, integrated into character, rather than a calculation renewed each time. Burke contrasts this with the revolutionaries, who, having rejected all
+    inherited restraints, could justify any crime by abstract reasoning. Burke therefore asked that reformers approach established customs with humility, assuming that a practice which has lasted may serve purposes no one has yet fully understood, before deciding to abolish it.
+  interpretations: |
+    Burke's defence of prejudice has been read as a powerful critique of Enlightenment rationalism and of the idea that society can be designed by reason alone.
+    Philosophers such as Michael Oakeshott developed related views about the limits of "rationalism in politics" and the importance of practical, traditional knowledge.
+
+    Hans-Georg Gadamer later rehabilitated "prejudice" (Vorurteil) in hermeneutics, arguing that all understanding begins from inherited pre-judgements, which are
+    not obstacles but conditions of understanding, a view with Burkean echoes.
+
+    Critics argue that Burke's argument can defend any established injustice, such as slavery or the subordination of women, simply because it is old, and that
+    reason must be able to criticise tradition. Burke himself criticised many established practices, which suggests a more selective use of the argument.
+  context: |
+    The defence of prejudice appears in the Reflections, as part of Burke's contrast between the British, who preserve their inheritance, and the French
+    revolutionaries, who reject theirs. It connects with his view of society as an intergenerational partnership and with his preference for gradual reform.
+
+    It also reflects his early empiricist and sceptical influences, including his reading of Hume, and his experience as a practical politician who distrusted
+    abstract theories. Burke's critics seized on the word. Paine and Wollstonecraft treated the defence of prejudice as proof that Burke had abandoned reason altogether, while admirers saw it as a deliberate provocation against the rationalism of the age.
+  contrast: |
+    Descartes began philosophy by doubting all inherited opinions and accepting only what reason found certain; Burke regarded this method, applied to society,
+    as reckless. Hume, whom Burke knew, argued that custom rather than reason is the great guide of life.
+
+    Gadamer, in the twentieth century, argued that understanding always proceeds from pre-judgements formed by tradition, giving Burke's idea a new life in
+    philosophical hermeneutics. Oakeshott later contrasted technical knowledge, which can be written down as rules, with practical knowledge, which lives only in tradition and practice.
+  quotes:
+  - text: We are afraid to put men to live and trade each on his own private stock of reason.
+    source: Reflections on the Revolution in France (1790)
+  - text: Prejudice renders a man's virtue his habit; and not a series of unconnected acts.
+    source: Reflections on the Revolution in France (1790)
+- id: sublime
+  title: The sublime and the beautiful
+  linkName: A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful
+  wiki: A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful
+  distractors:
+  - kant
+  - longinus
+  - hume
+  prompt: |
+    Why do we enjoy a raging storm at sea, a towering mountain, a dark and endless forest, or a tragedy on the stage, when these things would terrify us if we were
+    really in danger? A young Irish writer in London set out to explain.
+
+    He distinguished two kinds of aesthetic experience. The beautiful arises from qualities that inspire love and tenderness: smallness, smoothness, gradual
+    variation, delicacy, soft colours. The other arises from whatever excites ideas of pain and danger: vastness, darkness, obscurity, power, infinity, sudden
+    loud noises, solitude and silence. It produces the strongest emotion the mind is capable of feeling, a kind of delightful horror.
+
+    Terror becomes delight, he explained, when we feel it from a position of safety. The ocean in a storm, seen from the shore, overwhelms the mind, suspends all
+    its motions, and fills it so entirely with its object that it cannot reason about anything else.
+  statement:
+    text: |
+      Whatever is fitted in any sort to excite the ideas of pain and danger, that is to say, whatever is in any sort terrible, or is conversant about terrible objects, or operates in a manner analogous to terror, is a source of the sublime; that is, it is productive of the strongest emotion which the mind is capable of feeling.
+    source: A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful, Part I, sect. 7 (1757)
+  meaning: |
+    Burke's Philosophical Enquiry (1757) distinguishes the sublime from the beautiful and explains each by its relation to human passions. The beautiful is
+    connected with the passions of society, especially love: it consists in qualities such as smallness, smoothness, gradual variation and delicacy, which produce
+    a relaxing, pleasurable feeling.
+
+    The sublime is connected with the passions of self-preservation, especially fear. Its sources include terror, obscurity, power, privation (darkness, emptiness,
+    silence, solitude), vastness, infinity and magnificence. When these are presented at a safe distance, they produce not pain but "delight", a peculiar mixture
+    of terror and pleasure, which Burke calls astonishment, the state of the soul in which all its motions are suspended with some degree of horror.
+
+    Burke grounded aesthetics in physiology and psychology, explaining the effects of the sublime and beautiful through the tension and relaxation of the nerves.
+    He argued that obscurity, as in Milton's description of Death in Paradise Lost, is often more sublime than clarity, because it leaves the imagination to fill
+    in what it cannot see.
+  interpretations: |
+    Burke's Enquiry transformed aesthetic theory and helped shape the Romantic movement, with its taste for wild landscapes, storms, ruins and Gothic horror. Painters
+    such as J. M. W. Turner and Caspar David Friedrich, and writers such as Mary Shelley, are often read in the light of the Burkean sublime.
+
+    Kant's Critique of the Power of Judgement (1790) developed the distinction, but located the sublime in the mind's awareness of its own rational power rather than
+    in physiology. Some scholars see Burke's emphasis on terror and power as linked to his later political thought, in which awe for established authority plays
+    a role.
+
+    Feminist critics have noted that Burke associates beauty with feminine qualities such as weakness and delicacy, and sublimity with masculine power.
+  context: |
+    The Enquiry was Burke's first major work, published when he was twenty-eight and still a struggling writer in London. It drew on the ancient treatise On the
+    Sublime attributed to Longinus, on Locke's psychology and on contemporary debates about taste.
+
+    It connects with Burke's later writings through his interest in the passions as forces that shape human judgement and behaviour, more powerful than abstract reason. The book went through many editions and made Burke's name in literary London, introducing him to figures such as Samuel Johnson and Joshua Reynolds. A second edition in 1759 added an introduction on taste.
+  contrast: |
+    Longinus, in antiquity, treated the sublime as a quality of elevated style in writing that transports the reader. Hume's essay "Of the Standard of Taste" sought
+    a common standard of aesthetic judgement in the verdicts of qualified critics.
+
+    Kant distinguished the mathematical sublime of vastness and the dynamical sublime of power, and held that the sublime reveals the superiority of reason over
+    nature, a more idealist account than Burke's. Edmund Burke's insistence that the sublime begins in physical fear also set him apart from earlier writers like Addison, who linked greatness in nature chiefly with pleasure.
+  quotes:
+  - text: Whatever is fitted in any sort to excite the ideas of pain and danger ... is a source of the sublime.
+    source: A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful, Part I, sect. 7 (1757)
+  - text: No passion so effectually robs the mind of all its powers of acting and reasoning as fear.
+    source: A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful, Part II, sect. 2 (1757)
+- id: trustee
+  title: Judgement, not instructions
+  linkName: Trustee model of representation
+  wiki: Trustee model of representation
+  distractors:
+  - mill
+  - madison
+  - rousseau
+  prompt: |
+    In 1774, a newly elected member of Parliament stood before the voters of a great trading city and told them something they did not expect to hear. His
+    colleague had promised to follow the instructions of his constituents. He would not.
+
+    Parliament, he said, is not a congress of ambassadors from different and hostile interests, each of whom must defend his own interest against the others.
+    It is a deliberative assembly of one nation, with one interest, that of the whole. You choose a member, but when you have chosen him, he is not a member of
+    Bristol; he is a member of Parliament.
+
+    Your representative owes you, he told them, not his industry only, but his judgement; and he betrays you, instead of serving you, if he sacrifices it to your
+    opinion. Six years later, having voted for free trade with Ireland and relief for Catholics against his voters' wishes, he lost his seat.
+  statement:
+    text: |
+      Your representative owes you, not his industry only, but his judgment; and he betrays, instead of serving you, if he sacrifices it to your opinion. ... Parliament is a deliberative assembly of one nation, with one interest, that of the whole; where, not local purposes, not local prejudices ought to guide, but the general good.
+    source: Speech to the Electors of Bristol (3 November 1774)
+  meaning: |
+    Burke's Speech to the Electors of Bristol is the classic statement of the "trustee" model of political representation. A representative, on this view, is not a
+    delegate bound to follow the instructions of constituents, but a trustee who exercises independent judgement on their behalf and on behalf of the nation as a whole.
+
+    Burke argued that a representative should give great weight to the wishes of his constituents, maintain close communication with them and attend to their
+    business. But his "unbiased opinion, his mature judgment, his enlightened conscience" he ought not to sacrifice to anyone. Government and legislation are
+    matters of reason and judgement, not of inclination, and the people's representatives are chosen to deliberate, not merely to register opinions.
+
+    Burke also insisted that Parliament represents the nation, not separate localities. Local interests matter, but the general good must prevail over local
+    purposes and prejudices. In this view, a representative who merely followed instructions would make deliberation pointless, since decisions would be fixed before any debate in Parliament took place.
+  interpretations: |
+    The trustee model has been central to debates about representation ever since, contrasted with the "delegate" model, in which representatives should act as
+    their constituents would wish. Hanna Pitkin's The Concept of Representation analysed the tension between these views.
+
+    Defenders argue that representatives need independence to resist short-term pressures, consider complex information and protect minorities. Critics argue that
+    the trustee model is elitist, assuming that representatives know better than voters, and that it weakens democratic accountability.
+
+    Burke's own fate, losing his Bristol seat after voting against his constituents' commercial interests on Irish trade and Catholic relief, is often cited as an
+    example of the costs of the trustee approach. Edmund Burke's speech remains a standard reference in political science courses on representation.
+  context: |
+    Burke delivered the speech on 3 November 1774, after being elected one of the two members for Bristol, then a major trading port. His fellow member, Henry
+    Cruger, had endorsed the right of constituents to instruct their representative.
+
+    The speech connects with Burke's broader view that politics is a matter of practical wisdom exercised by experienced statesmen, guided by principle and
+    prudence rather than by popular will or abstract theory. Burke later lost the support of Bristol's merchants and withdrew from the election of 1780, explaining his record in a famous speech at the Guildhall.
+  contrast: |
+    Rousseau held that sovereignty cannot be represented: the moment a people gives itself representatives, it is no longer free. James Madison argued that
+    representation refines and enlarges public views by passing them through a chosen body of citizens.
+
+    John Stuart Mill, in Considerations on Representative Government, also defended the independent judgement of representatives while insisting on wide suffrage
+    and the representation of minorities. Delegate theorists, from the Anti-Federalists to modern advocates of direct democracy, have argued that representatives should mirror their constituents' views as closely as possible.
+  quotes:
+  - text: Your representative owes you, not his industry only, but his judgment.
+    source: Speech to the Electors of Bristol (3 November 1774)
+  - text: You choose a member indeed; but when you have chosen him, he is not member of Bristol, but he is a member of parliament.
+    source: Speech to the Electors of Bristol (3 November 1774)
