@@ -1,0 +1,349 @@
+id: spinoza
+name: Baruch Spinoza
+fullName: Baruch (Benedictus) de Spinoza
+born: 1632
+died: 1677
+group: early-modern
+wiki: Baruch Spinoza
+sep: spinoza
+tradition: Rationalism; monism; naturalism
+lived: |
+  Born in Amsterdam in 1632 into a family of Portuguese Jewish merchants who had fled the Inquisition. He studied in the Talmud Torah school and later worked in the family import business. In 1656 the Amsterdam Portuguese-Jewish community issued a cherem, a writ of excommunication of unusual severity, against him for his "abominable heresies". He changed his first name to Benedictus, learned Latin and Cartesian philosophy, and earned his living grinding lenses for microscopes and telescopes. He lived quietly in Rijnsburg, Voorburg and The Hague, corresponding with scientists and philosophers. He published the Principles of Cartesian Philosophy (1663) and, anonymously, the Theological-Political Treatise (1670), which caused a scandal. He declined a professorship at Heidelberg to preserve his freedom. He died in The Hague in 1677, probably of a lung disease aggravated by glass dust. His Ethics appeared after his death.
+giveaways:
+- spinoza
+- spinozism
+- spinozist
+- ethics
+- conatus
+- amsterdam
+- theological-political
+overview: |
+  Baruch Spinoza was a Dutch philosopher of Portuguese Jewish origin who built one of the most radical and rigorous systems in the history of
+  philosophy. His masterpiece, the Ethics, is written in the manner of Euclid's geometry, with definitions, axioms, propositions and proofs, and it
+  aims to lead the reader from metaphysics to human freedom and happiness.
+
+  Spinoza argued that there is only one substance, which he called "God or Nature" (Deus sive Natura). Everything that exists is in God and is a mode
+  or modification of God. God is not a person who created the world by free choice, judges it or intervenes in it; God is the infinite, self-caused
+  reality that expresses itself necessarily in everything. Mind and body are not two substances but two ways in which the one reality is expressed,
+  under the attributes of thought and extension.
+
+  Everything happens by necessity. Human beings are part of nature, driven by a striving to persevere in their being, the conatus, and their emotions
+  follow laws as strict as those of geometry. Most people live in bondage to passions, believing themselves free because they are conscious of their
+  desires but ignorant of their causes. Freedom comes from understanding: the more we understand the causes of our emotions and our place in nature,
+  the less we are ruled by passions and the more we act from reason, culminating in the "intellectual love of God".
+
+  In politics, Spinoza defended democracy and freedom of thought and speech, and in the Theological-Political Treatise he pioneered the historical
+  criticism of the Bible. Condemned as an atheist for a century, he was rediscovered by Lessing, Goethe and the German Idealists, and is admired today
+  by philosophers, scientists and political thinkers alike.
+quotes:
+- text: All things excellent are as difficult as they are rare.
+  source: Ethics V, Prop. 42, Scholium (tr. Edwin Curley)
+- text: A free man thinks of nothing less than of death, and his wisdom is a meditation on life, not on death.
+  source: Ethics IV, Prop. 67 (tr. Edwin Curley)
+- text: I have taken great care not to mock, lament, or execrate human actions, but to understand them.
+  source: Political Treatise, ch. 1, §4 (tr. Edwin Curley)
+concepts:
+- id: deus-sive-natura
+  title: God or Nature
+  linkName: Pantheism
+  wiki: Pantheism
+  distractors:
+  - descartes
+  - leibniz
+  - plotinus
+  prompt: |
+    A lens grinder in seventeenth-century Holland, expelled from his religious community as a young man, set out to prove with the rigour of geometry what
+    God is. He began with definitions. A substance is what exists in itself and is conceived through itself. God is a being absolutely infinite, a
+    substance consisting of infinite attributes.
+
+    From these he drew a startling conclusion. There cannot be two substances with the same nature, and an infinite substance must contain every possible
+    attribute. So there can be only one substance, and it must be God. Everything else, every stone, tree, animal, human being and thought, is not a
+    separate thing created by God and existing outside him, but a modification of God, existing in God and conceived through God.
+
+    God, then, is not a king or a judge who chooses what to make and rewards and punishes. God is the one infinite reality, expressing itself necessarily
+    in everything that exists. He sometimes used a two-word phrase for it, which scandalised his contemporaries: God, or Nature.
+  statement:
+    text: |
+      Whatever is, is in God, and nothing can be or be conceived without God. ... That eternal and infinite being we call God, or Nature, acts from the same necessity from which he exists.
+    source: Ethics I, Prop. 15; Ethics IV, Preface (tr. Edwin Curley)
+  meaning: |
+    Spinoza's monism holds that there is only one substance, God, and that all particular things are modes of this substance. God is defined as an
+    absolutely infinite being with infinite attributes, each expressing God's essence. We know two of these attributes: thought and extension.
+
+    Spinoza argues that substance must be self-caused and infinite, that two substances cannot share an attribute, and therefore that only one substance
+    can exist. Since God is the only substance, everything else exists "in" God, as properties or modifications exist in what they modify. Finite things are
+    ways in which God's attributes are expressed in particular forms.
+
+    This God is radically unlike the God of traditional theology. God has no will, intellect or purposes in the human sense, does not create by choice, and
+    does not act for ends. God acts from the necessity of his own nature, and everything follows from God as the properties of a triangle follow from its
+    definition. Spinoza rejects the idea that nature is made for human benefit as a projection of human desires. "God or Nature" can thus be read either as
+    deifying nature or as naturalising God.
+  interpretations: |
+    Spinoza was condemned for centuries as an atheist, because his God lacks will, providence and personality. In the late eighteenth century, during the
+    "pantheism controversy", Jacobi accused Lessing of Spinozism, and Spinoza's reputation was transformed: Novalis called him a "God-intoxicated man".
+
+    Scholars disagree about whether Spinoza is a pantheist, identifying God with nature as a whole, or a panentheist, for whom everything is in God but God
+    exceeds the world of finite things. Some distinguish "natura naturans" (nature as active cause, God's attributes) from "natura naturata" (nature as
+    effect, the modes).
+
+    Einstein said that he believed in Spinoza's God, who reveals himself in the orderly harmony of what exists, not in a God who concerns himself with the
+    fates and actions of human beings.
+  context: |
+    The doctrine of one substance, set out in Part One of the Ethics, is the foundation of the whole system. Parts Two to Five deduce the nature of the mind,
+    the emotions, human bondage and human freedom from it.
+
+    It also underlies the Theological-Political Treatise, where Spinoza argues that miracles in the sense of violations of natural law are impossible, since
+    the laws of nature are God's decrees, and that the Bible should be read historically as a human text teaching obedience and charity, not philosophy.
+  contrast: |
+    Descartes held that there are three kinds of substance: God, minds and bodies, with created substances depending on God but distinct from him. Spinoza
+    took Descartes's definition of substance seriously and concluded that only God qualifies.
+
+    Leibniz, who visited Spinoza in 1676, held that there are infinitely many individual substances, the monads, created by a God who chooses the best world.
+    Plotinus had described all things emanating from the One, but kept the One beyond being and beyond the world it produces. Spinoza's God is immanent.
+  quotes:
+  - text: Whatever is, is in God, and nothing can be or be conceived without God.
+    source: Ethics I, Prop. 15 (tr. Edwin Curley)
+  - text: That eternal and infinite being we call God, or Nature, acts from the same necessity from which he exists.
+    source: Ethics IV, Preface (tr. Edwin Curley)
+- id: parallelism
+  title: One order of ideas and things
+  linkName: Spinoza's parallelism
+  wiki: Psychophysical parallelism
+  distractors:
+  - descartes
+  - leibniz
+  - malebranche
+  prompt: |
+    How can a thought move an arm? A seventeenth-century philosopher thought the question rested on a mistake. His predecessor had divided the world into
+    two kinds of thing, minds and bodies, and then struggled to explain how they could act on each other, even pointing to a small gland in the brain as
+    the place where they met.
+
+    There is no such interaction, he replied, because there are not two things to interact. There is one reality, which can be understood in two ways:
+    as a system of bodies extended in space, or as a system of ideas. Every body has a corresponding idea, and every idea corresponds to some body. The
+    human mind is simply the idea of the human body.
+
+    A circle existing in nature and the idea of that circle are one and the same thing, explained through different attributes. So the order and connection
+    of ideas, he concluded, is the same as the order and connection of things.
+  statement:
+    text: |
+      The order and connection of ideas is the same as the order and connection of things. ... The thinking substance and the extended substance are one and the same substance, which is now comprehended under this attribute, now under that.
+    source: Ethics II, Prop. 7 and Scholium (tr. Edwin Curley)
+  meaning: |
+    Spinoza's doctrine, often called parallelism, holds that thought and extension are two attributes of the single substance, God, and that every mode of
+    extension, every body, is identical with a mode of thought, an idea. They are not two things that run in parallel but one thing expressed in two ways.
+
+    For human beings, this means that the mind is the idea of the body. Whatever happens in the body is reflected in the mind, and the mind's power to
+    understand depends on the body's capacity to be affected in many ways. A more complex body corresponds to a more capable mind.
+
+    Spinoza draws the consequence that mind and body do not act on each other. Neither can the body determine the mind to think, nor the mind determine the
+    body to move. A decision of the mind and a determination of the body are one and the same event, considered under thought or under extension. This
+    dissolves the Cartesian problem of interaction. Mind and body form one individual. No gland needed.
+  interpretations: |
+    Spinoza's view has been seen as an early form of dual-aspect monism or neutral monism about the mind–body relation, and as a forerunner of the identity
+    theory in modern philosophy of mind. Neuroscientists such as Antonio Damasio, in Looking for Spinoza, have praised his view that mind and body are one
+    process.
+
+    Scholars disagree about details. Does every body, even a stone, have a mind, as Spinoza's view seems to imply, making him a panpsychist? Spinoza
+    accepted that all things are "animate" in different degrees, though few would call a stone's idea a mind.
+
+    Others debate whether the attributes are objective features of substance or only ways in which the intellect perceives it. The details remain contested. Scholars continue to argue.
+  context: |
+    Parallelism is the basis of Part Two of the Ethics, "On the Nature and Origin of the Mind", and of Spinoza's account of knowledge, which depends on how
+    adequately the mind's ideas express the body's affections and their causes.
+
+    It also grounds his theory of the emotions in Part Three, where affects are both bodily changes that increase or decrease the body's power of acting and
+    ideas of those changes. Understanding an emotion means forming an adequate idea of its bodily causes. It underpins everything that follows.
+  contrast: |
+    Descartes held that mind and body are distinct substances that interact through the pineal gland. Malebranche denied real interaction and claimed that
+    God causes the appropriate bodily events on the occasion of mental ones, a doctrine called occasionalism.
+
+    Leibniz proposed a pre-established harmony, in which God set up minds and bodies like synchronised clocks so that they correspond without interacting.
+    Spinoza's solution is more radical: mind and body are not two substances at all. His solution has attracted renewed interest among philosophers of mind seeking an alternative to both dualism and reductive materialism.
+  quotes:
+  - text: The order and connection of ideas is the same as the order and connection of things.
+    source: Ethics II, Prop. 7 (tr. Edwin Curley)
+  - text: The object of the idea constituting the human mind is the body.
+    source: Ethics II, Prop. 13 (tr. Edwin Curley)
+- id: conatus
+  title: Striving to persevere
+  linkName: Conatus
+  wiki: Conatus
+  distractors:
+  - hobbes
+  - schopenhauer
+  - nietzsche
+  prompt: |
+    A seventeenth-century philosopher, who wrote about the emotions as if they were lines, planes and bodies, proposed that every thing has an essence that
+    expresses itself in a single effort. Each thing, as far as it lies in itself, strives to persevere in its being. A stone resists being broken; an animal
+    fights for its life; a human being seeks whatever preserves and strengthens it.
+
+    This striving is not something added to a thing; it is the thing's very essence in action. In human beings, when it is related to the mind and body
+    together, it is called appetite, and when we are conscious of it, desire. From this one principle, he argued, all the emotions can be derived.
+
+    Joy is the passage to a greater power of acting; sadness is the passage to a lesser. Love is joy accompanied by the idea of an external cause; hatred is
+    sadness with the idea of a cause. We do not desire things because we judge them good; we judge them good because we desire them.
+  statement:
+    text: |
+      Each thing, as far as it can by its own power, strives to persevere in its being. ... The striving by which each thing strives to persevere in its being is nothing but the actual essence of the thing.
+    source: Ethics III, Props. 6–7 (tr. Edwin Curley)
+  meaning: |
+    The conatus is Spinoza's principle of self-preservation: the tendency of every finite thing to maintain and increase its power of existing and acting.
+    It is not a separate drive but the essence of the thing itself, considered as active. No thing can be destroyed except by an external cause.
+
+    In human beings the conatus appears as appetite and, when conscious, as desire. Spinoza builds his theory of the emotions on it. There are three primary
+    affects: desire, joy (laetitia), which is the increase of our power of acting, and sadness (tristitia), which is its decrease. All other emotions, love,
+    hatred, hope, fear, envy, pity and so on, are combinations of these with ideas of their causes.
+
+    Spinoza's analysis overturns ordinary moral psychology. We call good whatever increases our power and evil whatever diminishes it; values are not found
+    in things but follow from our striving. Virtue, for Spinoza, is power: acting according to the laws of one's own nature, seeking what is truly useful to
+    oneself, which reason shows to include living in harmony with others.
+  interpretations: |
+    Spinoza's conatus has been compared with Hobbes's psychology of self-preservation, from which it partly derives, and seen as a forerunner of
+    Schopenhauer's will to live, Nietzsche's will to power and Freud's theory of drives. Nietzsche wrote that he had found a precursor in Spinoza.
+
+    Some interpreters stress the biological and naturalistic character of the doctrine, which treats human beings as parts of nature subject to the same
+    laws as everything else. Others emphasise its ethical dimension: Spinoza's egoism is enlightened, because reason shows that nothing is more useful to a
+    human being than another human being who lives by reason.
+
+    Political theorists, such as Antonio Negri, have read the conatus as the basis of a theory of collective power and democracy.
+  context: |
+    The conatus is the hinge of Part Three of the Ethics, "On the Origin and Nature of the Affects", where Spinoza promises to consider human actions and
+    appetites "just as if it were a question of lines, planes, and bodies". It prepares Part Four's account of bondage to the passions and Part Five's account
+    of freedom.
+
+    It also underlies his political philosophy, where the natural right of each thing extends as far as its power, and the state is formed by individuals who
+    join their powers for mutual benefit.
+  contrast: |
+    Hobbes made self-preservation the basic human drive, but saw it as leading to fear and the war of all against all. Spinoza's conatus also leads to
+    cooperation, since free people find their good in one another.
+
+    Schopenhauer's will to live and Nietzsche's will to power developed similar ideas of a fundamental striving, the former pessimistically, as the source of
+    endless suffering, the latter as self-overcoming. Spinoza's version is distinctive because the striving of each individual, guided by reason, leads not to conflict but to friendship and community, since nothing is more useful to a rational being than another rational being.
+  quotes:
+  - text: Each thing, as far as it can by its own power, strives to persevere in its being.
+    source: Ethics III, Prop. 6 (tr. Edwin Curley)
+  - text: We neither strive for, nor will, neither want, nor desire anything because we judge it to be good; on the contrary, we judge something
+      to be good because we strive for it.
+    source: Ethics III, Prop. 9, Scholium (tr. Edwin Curley)
+- id: freedom-understanding
+  title: Freedom through understanding
+  linkName: Ethics (Spinoza book)
+  wiki: Ethics (Spinoza book)
+  distractors:
+  - epictetus
+  - freud
+  - kant
+  prompt: |
+    A stone set in motion by an external cause, a seventeenth-century philosopher imagined, would think, if it were conscious, that it was moving freely,
+    because it was aware of its striving and ignorant of what had pushed it. Human beings, he said, are just like this. They believe themselves free because
+    they are conscious of their desires and ignorant of the causes that determine them. A baby believes it freely wants milk, an angry child that it freely
+    wants revenge, a drunk that he freely says things he later wishes he had kept quiet.
+
+    There is no free will in the sense of an uncaused choice; everything follows necessarily from causes. Yet he did not give up the idea of freedom. Most
+    people, he argued, live in bondage, tossed about by passions like waves driven by contrary winds, not knowing their outcome or their fate.
+
+    Freedom is something else: the power of the mind to understand. An emotion that is a passion ceases to be a passion as soon as we form a clear and
+    distinct idea of it.
+  statement:
+    text: |
+      Men think themselves free, because they are conscious of their volitions and their appetite, and do not think, even in their dreams, of the causes by which they are disposed to wanting and willing, because they are ignorant of them. ... An affect which is a passion ceases to be a passion as soon as we form a clear and distinct idea of it.
+    source: Ethics I, Appendix; Ethics V, Prop. 3 (tr. Edwin Curley)
+  meaning: |
+    Spinoza is a strict determinist: everything, including every human thought and action, follows necessarily from prior causes and ultimately from God's
+    nature. The belief in free will is an illusion born of ignorance of causes. Yet he defines a different kind of freedom. A thing is free when it acts
+    from the necessity of its own nature alone, and unfree when it is determined by external causes.
+
+    Human bondage consists in being governed by passions, emotions caused by external things that we understand inadequately. Freedom consists in acting
+    from reason, guided by adequate ideas. The key to this freedom is understanding. When we form a clear idea of an emotion's causes, it ceases to be a
+    passive suffering and becomes something we understand; and since everything is necessary, understanding that things could not have been otherwise
+    reduces the power of passions such as regret, hatred and fear.
+
+    The highest freedom is the "intellectual love of God", the joy that comes from understanding things through their causes in God. The free person, Spinoza
+    says, thinks of nothing less than death; his wisdom is a meditation on life.
+  interpretations: |
+    Spinoza's view is a classic form of compatibilism, reconciling determinism with a meaningful notion of freedom, though his freedom is closer to
+    self-determination through reason than to the freedom to do as one likes. Kant rejected it, insisting on a freedom beyond natural causation.
+
+    Many readers have compared Spinoza's therapy of the passions with Stoicism, which also sought tranquillity through accepting necessity, and with
+    psychoanalysis, which holds that understanding the hidden causes of our emotions can free us from them. Freud acknowledged Spinoza's influence.
+
+    Some critics find the ideal of freedom through understanding too intellectual, available only to the few; Spinoza himself admitted that the path is
+    difficult and the free person rare. His ideal remains demanding. Few attain it fully, he admitted.
+  context: |
+    The theory of freedom occupies Parts Four and Five of the Ethics, "On Human Bondage, or the Powers of the Affects" and "On the Power of the Intellect, or
+    on Human Freedom". It is the goal toward which the whole geometrical structure of the work leads.
+
+    It also has a political side. In the Theological-Political Treatise, Spinoza argued that the purpose of the state is freedom, and that a free commonwealth
+    allows people to think what they like and say what they think. It completes the work.
+  contrast: |
+    Epictetus and the Stoics taught that freedom lies in accepting what is not in our control and governing our judgements, a view close to Spinoza's. Kant
+    held that genuine freedom requires the will to be independent of natural causes altogether.
+
+    Freud believed that bringing unconscious causes of emotions to consciousness could loosen their hold, a modern echo of Spinoza's claim that a passion
+    ceases to be a passion once clearly understood. Spinoza joins determinism and freedom in a way that remains one of philosophy's boldest proposals.
+  quotes:
+  - text: Men think themselves free, because they are conscious of their volitions and their appetite.
+    source: Ethics I, Appendix (tr. Edwin Curley)
+  - text: An affect which is a passion ceases to be a passion as soon as we form a clear and distinct idea of it.
+    source: Ethics V, Prop. 3 (tr. Edwin Curley)
+- id: freedom-to-philosophize
+  title: Freedom to think and speak
+  linkName: Theological-Political Treatise
+  wiki: Theological-Political Treatise
+  distractors:
+  - locke
+  - mill
+  - hobbes
+  prompt: |
+    In 1670, an anonymous book appeared in the Dutch Republic with a false publisher's name on its title page. It argued that the Bible should be read like any
+    other ancient text, by studying its language, history and authors; that Moses could not have written all of the five books attributed to him; and that
+    miracles, understood as violations of the laws of nature, are impossible.
+
+    Its political conclusion was even more daring. The purpose of the state, it argued, is not to dominate people or keep them in fear, but to free them
+    from fear, so that they can live and act securely without harming one another. The true purpose of the state is freedom.
+
+    Above all, the state must allow people to think what they like and say what they think. Laws against opinions, the author warned, make hypocrites of
+    honest citizens and martyrs of the best. A government that tries to control thoughts will fail, and in failing will be destroyed.
+  statement:
+    text: |
+      The purpose of the state is not to change men from rational beings into beasts or automata, but to enable them to develop their mental and physical faculties in safety, to use their reason without restraint. ... Therefore the purpose of the state is really freedom.
+    source: Theological-Political Treatise, ch. 20 (tr. Samuel Shirley)
+  meaning: |
+    Spinoza's Theological-Political Treatise defends the "freedom of philosophising" (libertas philosophandi) as compatible with, and even necessary for,
+    religious piety and political peace. Its argument has two parts.
+
+    The first part concerns religion. Spinoza argues that scripture teaches only simple moral truths, obedience to God through justice and charity, and does
+    not teach philosophy or science. Since faith requires only good works, not correct opinions about metaphysics, the state and the churches should allow
+    people to think freely about everything else. He pioneered a historical method of reading the Bible, examining authorship, language and context.
+
+    The second part concerns politics. Natural right extends as far as power, and people form a state by transferring their power to a sovereign for the
+    sake of security. But no one can transfer their right to judge and think. A sovereign who tries to control opinions will provoke resistance, while one
+    who allows freedom of thought and speech, restricting only seditious acts, will be most stable. Democracy is the most natural form of state, closest to
+    the freedom that nature grants everyone.
+  interpretations: |
+    Historians such as Jonathan Israel have placed the Treatise at the heart of a "radical Enlightenment", arguing that Spinoza's defence of democracy,
+    freedom of expression and secular reason influenced later revolutionary thought more deeply than the moderate Enlightenment of Locke and Voltaire.
+
+    The Treatise is also seen as a founding text of modern biblical criticism. Its arguments about the authorship of the Pentateuch anticipated conclusions
+    that scholars reached only in the nineteenth century.
+
+    Some interpreters stress the prudence of Spinoza's argument: he defends freedom on grounds of the state's own interest in stability, not on grounds of
+    individual rights, which makes his liberalism different from later rights-based theories. Its relevance to debates about free speech remains strong. Scholars still debate this point.
+  context: |
+    The Treatise was written in response to political tensions in the Dutch Republic, where the liberal regime of Johan de Witt faced pressure from
+    Calvinist preachers and supporters of the House of Orange. In 1672, a mob murdered de Witt and his brother, and Spinoza reportedly had to be restrained
+    from posting a sign reading "ultimi barbarorum", the lowest of barbarians.
+
+    Its account of natural right as power links it with the Ethics, and with Spinoza's unfinished Political Treatise, which analysed monarchy, aristocracy
+    and democracy without moralising.
+  contrast: |
+    Hobbes, from whom Spinoza borrowed the idea that right extends as far as power, argued that the sovereign may control public religion and the teaching
+    of doctrines. Spinoza drew the opposite conclusion: a wise sovereign will grant freedom of thought.
+
+    Locke's Letter Concerning Toleration, published in 1689, defended religious toleration on grounds of the limits of political authority, but excluded
+    atheists and Catholics. Mill's On Liberty later defended free expression on the grounds of truth and individual development. Spinoza argued from stability. Both thinkers built on him.
+  quotes:
+  - text: The purpose of the state is really freedom.
+    source: Theological-Political Treatise, ch. 20 (tr. Samuel Shirley)
+  - text: In a free state every man may think what he likes, and say what he thinks.
+    source: Theological-Political Treatise, ch. 20, title (tr. R. H. M. Elwes)

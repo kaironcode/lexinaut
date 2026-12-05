@@ -1,0 +1,347 @@
+id: pascal
+name: Blaise Pascal
+fullName: Blaise Pascal
+born: 1623
+died: 1662
+group: early-modern
+wiki: Blaise Pascal
+sep: pascal
+tradition: Jansenism; Christian apologetics; philosophy of religion
+lived: |
+  Born in 1623 in Clermont, Auvergne, and educated at home by his father Étienne, a tax official with scientific interests, who moved the family to Paris. As a teenager he wrote a treatise on conic sections, and at nineteen he built a mechanical calculator, the Pascaline, to help his father with tax accounts. He performed experiments on the vacuum and air pressure, including the Puy de Dôme experiment of 1648, and with Fermat founded the mathematical theory of probability. On the night of 23 November 1654 he had an intense religious experience, recorded in his "Memorial", which he kept sewn into his coat. He drew close to the Jansenist community of Port-Royal, defended it in the Provincial Letters (1656–57), and worked on an apology for Christianity left unfinished at his death in Paris in 1662, aged thirty-nine. The fragments were published as the Pensées.
+giveaways:
+- pascal
+- pascaline
+- pensées
+- pensees
+- port-royal
+- jansenist
+overview: |
+  Blaise Pascal was a mathematical prodigy, an experimental physicist, the inventor of a calculating machine and one of the founders of probability
+  theory, who turned in his thirties to the defence of the Christian faith. His unfinished apology, published as the Pensées ("Thoughts"), is one of
+  the masterpieces of French prose and of religious philosophy.
+
+  Pascal's starting point is the human condition, which he describes with unsparing honesty. Human beings are suspended between two infinities, the
+  infinitely large and the infinitely small, and can know neither the beginning nor the end of things. They are a mixture of greatness and
+  wretchedness: wretched because they are mortal, weak and corrupt, great because they know they are wretched. A human being is only a reed, the
+  weakest thing in nature, but a thinking reed. To escape awareness of their condition, people throw themselves into diversion, hunting, gambling,
+  work and war, anything rather than sit quietly in a room.
+
+  Pascal argued that reason cannot prove God's existence; the arguments of metaphysics are too remote from ordinary life to move anyone. Yet we cannot
+  avoid choosing how to live. In his famous wager, he applied the new mathematics of probability to the question: if God exists, believing gains an
+  infinite reward; if not, little is lost. Finally he insisted that religious truth is known not only by reason but by the heart, which has its
+  reasons that reason does not know.
+
+  Pascal's mixture of scepticism, faith and psychological insight influenced Kierkegaard, Nietzsche, the existentialists and modern decision theory.
+quotes:
+- text: The heart has its reasons of which reason knows nothing.
+  source: Pensées, L423 (tr. A. J. Krailsheimer)
+- text: Man is only a reed, the weakest in nature, but he is a thinking reed.
+  source: Pensées, L200 (tr. A. J. Krailsheimer)
+- text: The eternal silence of these infinite spaces fills me with dread.
+  source: Pensées, L201 (tr. A. J. Krailsheimer)
+concepts:
+- id: wager
+  title: The wager on God
+  linkName: Pascal's wager
+  wiki: Pascal's wager
+  distractors:
+  - james
+  - kierkegaard
+  - aquinas
+  prompt: |
+    A seventeenth-century mathematician, who had helped invent the calculus of chances in letters about gambling, addressed a sceptical friend. Either
+    God exists or he does not. Reason cannot settle the question: it is as if a coin were being tossed at the far end of an infinite distance. Which way
+    will you bet?
+
+    You might say you prefer not to bet at all. But you must, he replied. You are already embarked: to live is to choose either to live as if God
+    exists or to live as if he does not. So weigh the gain and the loss. If you bet that God exists and win, you gain everything, an infinity of happy
+    life. If you lose, you lose nothing worth mentioning. Where the possible gain is infinite and the stake finite, he argued, there is no hesitation:
+    you must bet that he exists.
+
+    And if you find that you cannot believe, act as if you did: take holy water, have masses said. That will make you believe naturally.
+  statement:
+    text: |
+      Let us weigh up the gain and the loss involved in calling heads that God exists. Let us assess the two cases: if you win you win everything, if you lose you lose nothing. Do not hesitate then; wager that he does exist.
+    source: Pensées, L418 (tr. A. J. Krailsheimer)
+  meaning: |
+    Pascal's wager is an argument not that God exists but that it is rational to believe, or to try to believe, that he does. Pascal assumes that reason
+    cannot decide the question, and that we cannot avoid deciding it in practice, since we must live one way or another.
+
+    He then applies the logic of decision under uncertainty. If one believes and God exists, the reward is infinite: eternal life and happiness. If one
+    believes and God does not exist, the loss is finite: some pleasures given up. If one does not believe and God exists, the loss may be infinite. Since
+    even a small probability multiplied by an infinite reward outweighs any finite cost, the rational choice is to wager on God.
+
+    Pascal anticipates the reply that belief cannot be chosen at will. He advises the unbeliever to act as believers do, attending church and following
+    religious practices, and to work on his passions, which are the real obstacle to faith. Habit will then incline him to believe. The wager is thus
+    meant to move the unbeliever to begin the search for faith.
+  interpretations: |
+    Pascal's wager is often described as the first formal use of decision theory and expected value. Ian Hacking called it the first contribution to
+    decision theory under uncertainty.
+
+    Critics have raised many objections. The "many gods" objection asks why one should wager on the Christian God rather than any of countless others who
+    might reward or punish belief. Others argue that a God who rewards self-interested belief would not be worth worshipping, or that belief adopted for
+    gain is not genuine faith. William James, in "The Will to Believe", defended a related idea that when evidence is undecided we may choose to believe.
+
+    Some scholars stress that the wager was intended for a particular reader, a libertine gambler, at a particular stage of an apology that also appeals
+    to the heart, and was never meant to stand alone.
+  context: |
+    The wager fragment is one of the longest in the Pensées, a dialogue between Pascal and an imagined unbeliever. It reflects his work with Fermat on
+    probability, which began with a gambler's question about dividing the stakes of an interrupted game.
+
+    In Pascal's planned apology, the wager comes after he has shown that reason cannot prove or disprove God and before he presents the historical and
+    prophetic evidence for Christianity and the experience of the heart. It is a device to awaken the indifferent, not the foundation of faith, which for
+    Pascal is ultimately a gift of grace.
+  contrast: |
+    Aquinas offered five ways of proving God's existence from the observable world; Pascal thought such proofs useless for converting anyone and
+    sought instead to show the reasonableness of committing oneself to faith.
+
+    William James defended the right to believe on non-evidential grounds when a choice is "live, forced and momentous", developing Pascal's insight that
+    we cannot avoid choosing. Kierkegaard rejected all calculation and called faith a leap that cannot be justified by reason at all. Pascal stands between them, using calculation to bring the unbeliever to the threshold of a faith that calculation cannot supply.
+  quotes:
+  - text: If you win you win everything, if you lose you lose nothing. Do not hesitate then; wager that he does exist.
+    source: Pensées, L418 (tr. A. J. Krailsheimer)
+  - text: Yes, but you must wager. There is no choice, you are already committed.
+    source: Pensées, L418 (tr. A. J. Krailsheimer)
+- id: thinking-reed
+  title: The thinking reed
+  linkName: Pensées
+  wiki: Pensées
+  distractors:
+  - montaigne
+  - marcus-aurelius
+  - kierkegaard
+  prompt: |
+    What is a human being? A seventeenth-century thinker answered with an image. Man is only a reed, the weakest thing in nature. The universe need not
+    take up arms to crush him; a vapour, a drop of water is enough to kill him.
+
+    But, he went on, he is a thinking reed. Even if the universe were to crush him, he would still be nobler than what kills him, because he knows that he
+    is dying and knows the advantage the universe has over him. The universe knows nothing of this. All our dignity, he concluded, consists in thought.
+    Let us strive, then, to think well; that is the principle of morality.
+
+    This double nature, he insisted, is the riddle of human existence. Humans are great because they know their wretchedness; a tree does not know it is
+    wretched. They are wretched because they are great enough to see how little they are. Neither angel nor beast, they are a chimera, a monster, a chaos.
+  statement:
+    text: |
+      Man is only a reed, the weakest in nature, but he is a thinking reed. There is no need for the whole universe to take up arms to crush him: a vapour, a drop of water is enough to kill him. But even if the universe were to crush him, man would still be nobler than his slayer, because he knows that he is dying and the advantage the universe has over him. The universe knows none of this. Thus all our dignity consists in thought.
+    source: Pensées, L200 (tr. A. J. Krailsheimer)
+  meaning: |
+    The image of the thinking reed captures Pascal's view of human beings as a paradoxical mixture of greatness and wretchedness (grandeur et misère).
+    Physically, humans are fragile and insignificant, lost in an immense universe. Yet they surpass the whole universe in one respect: they can think, and
+    in thinking they can know their own weakness and mortality.
+
+    Pascal insists on both sides. Those who stress only human greatness, like the Stoics, fall into pride; those who stress only human misery, like the
+    sceptics, fall into despair. The truth is the contradiction itself: human beings are great in knowing that they are wretched. Their greatness lies not
+    in the extent of space they occupy but in the order of their thought.
+
+    For Pascal, this contradiction cannot be explained by philosophy. It is explained only by the Christian doctrine of the Fall: humans were created great,
+    and their present wretchedness is the ruin of that greatness. Only Christianity, he argued, accounts for both sides of the human condition and offers
+    a remedy for both.
+  interpretations: |
+    Readers have taken the thinking reed as an emblem of human dignity in a mechanical universe newly revealed by science: in a cosmos of matter in motion,
+    thought is what distinguishes humans. Some see a tension with Descartes, who also located human essence in thought but saw it as a source of certainty
+    rather than paradox.
+
+    Existentialists such as Camus admired Pascal's lucid description of human fragility and the absurdity of the human situation, while rejecting his
+    religious solution. Others read the fragment ethically: since dignity lies in thought, the task is to think well, to understand oneself honestly.
+
+    Some critics find in Pascal's emphasis on human misery a strategy to drive readers to faith, a reading Voltaire attacked in his "Remarks on the Pensées".
+  context: |
+    The thinking reed belongs to Pascal's analysis of the human condition, which forms the first part of his planned apology for Christianity: showing the
+    misery of man without God before showing the happiness of man with God. It is linked to his reflections on the two infinities, on diversion and on
+    the limits of reason.
+
+    Pascal's scientific work forms the background. He knew from his experiments on the vacuum and from the new astronomy how vast and indifferent the
+    physical universe appeared, and how small a place human beings occupied in it.
+  contrast: |
+    Montaigne, whom Pascal read intensively, described human weakness and inconsistency with sceptical serenity; Pascal found the same facts terrifying and
+    used them to point beyond human nature. Marcus Aurelius urged accepting one's small place in a rational cosmos, while Pascal saw the cosmos as silent
+    and indifferent.
+
+    Kierkegaard developed Pascal's picture of the self as a paradoxical synthesis of the finite and the infinite, which can be resolved only by faith. For Pascal the paradox points to a fall and a redemption that philosophy alone cannot supply.
+  quotes:
+  - text: Man is only a reed, the weakest in nature, but he is a thinking reed.
+    source: Pensées, L200 (tr. A. J. Krailsheimer)
+  - text: Man's greatness comes from knowing he is wretched; a tree does not know it is wretched.
+    source: Pensées, L114 (tr. A. J. Krailsheimer)
+- id: reasons-of-heart
+  title: The reasons of the heart
+  linkName: Pascal's epistemology
+  wiki: Blaise Pascal
+  distractors:
+  - descartes
+  - hume
+  - schleiermacher
+  prompt: |
+    A brilliant geometer, who had proved theorems at sixteen, came to doubt that reason alone could reach the truths that matter most. We know the truth,
+    he wrote, not only through reason but also through the heart. It is through the heart that we know first principles, and reason, which has no part in
+    this knowledge, tries in vain to refute them.
+
+    We know that we are not dreaming, even if we cannot prove it by reason. We know that there are three dimensions of space and that numbers are infinite,
+    and reason then builds its proofs upon these intuitions. It would be as ridiculous for reason to demand proofs of first principles before accepting them
+    as for the heart to demand intuitions of all the propositions that reason demonstrates.
+
+    Faith, he said, is God perceived by the heart, not by reason. And then he wrote the sentence for which he is most remembered: the heart has its reasons
+    which reason knows nothing of.
+  statement:
+    text: |
+      The heart has its reasons of which reason knows nothing: we know this in countless ways. ... It is the heart which perceives God and not the reason. That is what faith is: God perceived by the heart, not by the reason.
+    source: Pensées, L423–424 (tr. A. J. Krailsheimer)
+  meaning: |
+    For Pascal, the "heart" (coeur) is not mere emotion but a faculty of immediate, intuitive knowledge. It grasps first principles, such as the existence
+    of space, time, motion and number, which cannot be proved but on which all proofs depend. Reason (raison) works by demonstration from such principles
+    but cannot establish them.
+
+    This view lets Pascal both humble reason and protect knowledge from scepticism. The sceptics are right that reason cannot prove first principles, but
+    wrong to conclude that we do not know them, since the heart knows them. Dogmatists are wrong to think reason can prove everything.
+
+    In religion, the heart is the faculty by which God is known. Faith is not the conclusion of an argument but a perception of the heart, given by God's
+    grace. Rational arguments can prepare the way, remove obstacles and show that faith is not contrary to reason, but they cannot produce faith. The
+    famous aphorism "the heart has its reasons" expresses this: there are kinds of knowing and loving that reason cannot comprehend or criticise.
+  interpretations: |
+    The aphorism is often misread as a romantic defence of feeling over thought or as a remark about love. Scholars stress that Pascal's "heart" is a
+    cognitive faculty of intuition, close to what Descartes called intuition and to later ideas of basic or self-evident beliefs.
+
+    Some philosophers of religion, such as Alvin Plantinga, have developed views close to Pascal's, holding that belief in God can be properly basic, known
+    directly rather than inferred. Others see in Pascal an anticipation of the Romantic emphasis on feeling in religion, as in Schleiermacher.
+
+    Critics, from Voltaire onward, have argued that appealing to the heart allows any belief to be shielded from rational criticism. The debate over faith and reason continues. It remains a live question for philosophers.
+  context: |
+    The doctrine of the heart connects with Pascal's distinction between the spirit of geometry and the spirit of finesse. The geometric mind reasons from
+    a few clear principles, while the intuitive mind grasps at a glance many subtle principles that cannot be fully stated, as in judgements about people.
+
+    It also belongs to his apologetic strategy. Having shown that reason cannot prove God and that the wager makes belief reasonable, Pascal points to the
+    heart, inclined by grace and habit, as the true seat of faith. It reflects his own conversion, recorded in the Memorial: "God of Abraham, God of
+    Isaac, God of Jacob, not of the philosophers and scholars."
+  contrast: |
+    Descartes sought to ground knowledge, including knowledge of God, in clear and distinct ideas grasped by reason; Pascal thought such proofs
+    useless and turned to the heart. Hume, a century later, also argued that reason cannot justify first principles such as causation, which rest instead
+    on custom and natural instinct.
+
+    Schleiermacher located religion in a feeling of absolute dependence rather than in knowledge or morality, a more emotional view than Pascal's
+    cognitive heart. Pascal's heart knows rather than merely feels, and its knowledge reaches from geometry to God.
+  quotes:
+  - text: The heart has its reasons of which reason knows nothing.
+    source: Pensées, L423 (tr. A. J. Krailsheimer)
+  - text: It is the heart which perceives God and not the reason. That is what faith is.
+    source: Pensées, L424 (tr. A. J. Krailsheimer)
+- id: diversion
+  title: Diversion
+  linkName: Divertissement
+  wiki: Pensées
+  distractors:
+  - seneca
+  - schopenhauer
+  - heidegger
+  prompt: |
+    Why do people chase a hare all day that they would not want if it were given to them? A seventeenth-century observer of court society answered that
+    they do not want the hare; they want the chase. The hunt, the game, the war, the endless business of the court are all valued for one reason: they keep
+    people from thinking about themselves.
+
+    If you leave a person alone with nothing to do, he noticed, he soon feels his nothingness, his dependence, his weakness and his emptiness. Even a king,
+    surrounded by every satisfaction, becomes miserable if he is left without diversions to think about what he is. That is why kings are surrounded by
+    people whose only job is to keep them entertained.
+
+    His conclusion was startling. He had often said, he wrote, that the sole cause of human unhappiness is that people do not know how to stay quietly in
+    their room.
+  statement:
+    text: |
+      I have often said that the sole cause of man's unhappiness is that he does not know how to stay quietly in his room. ... That is why men are so fond of hustle and bustle; that is why prison is such a fearful punishment; that is why the pleasures of solitude are so incomprehensible.
+    source: Pensées, L136 (tr. A. J. Krailsheimer)
+  meaning: |
+    Pascal's analysis of diversion (divertissement) explains much of human behaviour as an escape from awareness of the human condition. Left to
+    reflect, people confront their mortality, weakness and ignorance, which they cannot bear. So they seek activities that absorb their attention:
+    hunting, gambling, conversation, war, ambition, work.
+
+    The objects of these activities, Pascal argues, are not really what people want. A gambler given each day the money he might win would be unhappy;
+    he needs the excitement of play. Hunters do not want the hare but the chase. People seek agitation, not the goal, because agitation keeps them from
+    thinking.
+
+    Diversion is thus both a consolation and a misery. It relieves people of the pain of reflection, but it prevents them from seeking a real remedy for
+    their condition, and it leads them imperceptibly toward death. For Pascal, the only true happiness lies in God, and diversion is the means by which
+    people avoid the question of God. Distraction keeps the deepest question permanently postponed. Death arrives while we look elsewhere.
+  interpretations: |
+    Pascal's analysis has been admired as a profound psychology of restlessness, boredom and distraction. Many modern readers find it strikingly relevant to
+    an age of constant entertainment and digital distraction, and the line about sitting quietly in a room is widely quoted in discussions of attention.
+
+    Existentialist thinkers drew on Pascal's account. Heidegger's analysis of "fallenness" into the everyday, with its idle talk and curiosity, and his
+    view that people flee from anxiety about death, echo Pascal. Camus admired the diagnosis while rejecting the religious cure.
+
+    Critics such as Voltaire replied that activity is natural and good for human beings, and that the desire for occupation is not a symptom of misery. His diagnosis has outlived his era. Many still find it uncomfortably accurate.
+  context: |
+    Diversion belongs to Pascal's account of the "misery of man without God", alongside the thinking reed and the two infinities. It explains why people
+    remain indifferent to the most important question of all, their eternal destiny, which Pascal found astonishing.
+
+    It also draws on Pascal's own life. Before his conversion, during his so-called "worldly period", he frequented aristocratic society and gambling
+    tables, where he observed the behaviour he later analysed, and which inspired his work on probability. The fragment on diversion is one of the most polished in the Pensées.
+  contrast: |
+    Seneca and the Stoics also criticised busyness and urged people to withdraw into themselves; but where they found tranquillity in self-possession,
+    Pascal found only a confrontation with emptiness. Schopenhauer described life as swinging between pain and boredom, a pessimism without Pascal's
+    religious hope.
+
+    Heidegger described everyday distraction as a flight from authentic existence and from being-toward-death, a secular version of Pascal's analysis. Pascal differs from all three in seeing the remedy neither in self-mastery nor in resignation nor in authentic resolve, but in turning toward God, whom diversion helps people avoid.
+  quotes:
+  - text: The sole cause of man's unhappiness is that he does not know how to stay quietly in his room.
+    source: Pensées, L136 (tr. A. J. Krailsheimer)
+  - text: The only thing that consoles us for our miseries is diversion, and yet that is the greatest of our miseries.
+    source: Pensées, L414 (tr. A. J. Krailsheimer)
+- id: two-infinities
+  title: Between two infinities
+  linkName: Pensées
+  wiki: Pensées
+  distractors:
+  - bruno
+  - nicholas-of-cusa
+  - leibniz
+  prompt: |
+    A seventeenth-century scientist invited his reader to contemplate nature in its full majesty. Look at the sun, a dazzling light, and the earth, a
+    mere point compared with the vast orbit it describes; then consider that this orbit is itself a tiny point compared with the stars. The visible world is
+    only an imperceptible dot in the ample bosom of nature. It is an infinite sphere whose centre is everywhere and circumference nowhere.
+
+    Then turn to the smallest things. Take a mite, with its tiny body and still tinier joints, veins, blood and humours. Divide these further, and imagine in
+    them universes, each with its own firmament and planets and earth, and in that earth further mites. One is lost in wonders as amazing in their
+    smallness as the others are in their vastness.
+
+    What is a human being in all this? A nothing compared with the infinite, an everything compared with nothingness, a middle point between all and nothing,
+    infinitely far from understanding either extreme.
+  statement:
+    text: |
+      For, after all, what is man in nature? A nothing compared to the infinite, a whole compared to the nothing, a middle point between all and nothing, infinitely remote from an understanding of the extremes; the end of things and their principles are unattainably hidden from him in impenetrable secrecy.
+    source: Pensées, L199 (tr. A. J. Krailsheimer)
+  meaning: |
+    Pascal's fragment on the "disproportion of man" places human beings between the infinitely large and the infinitely small. The new astronomy and the
+    microscope had revealed a universe far vaster and more finely divided than anyone had imagined, and Pascal drew the philosophical consequences.
+
+    Humans occupy a middle position in every respect. In size, they are infinitely small compared with the cosmos and infinitely large compared with the
+    minute. In knowledge, they can grasp neither the first principles nor the ultimate ends of things, only the middle. Their senses perceive nothing
+    extreme: too much noise deafens, too much light dazzles. Everything that is infinite escapes them.
+
+    This position humbles every claim to complete knowledge. Philosophers who claim to explain the principles of things are presumptuous. Yet Pascal's point
+    is not despair: by revealing human limits, the two infinities prepare the mind to recognise its need for a revelation beyond nature. The silence of
+    infinite space, which terrifies him, drives him toward the God who speaks. Humility becomes the beginning of wisdom.
+  interpretations: |
+    Historians of science read the fragment as a response to the "infinite universe" of the new cosmology, which shattered the closed, hierarchical cosmos of
+    medieval thought, as Alexandre Koyré described in From the Closed World to the Infinite Universe. Pascal's line about the eternal silence of infinite
+    spaces has become an emblem of modern cosmic loneliness.
+
+    Some scholars connect the two infinities with Pascal's mathematics, including his work on infinitesimals and on the arithmetical triangle. Others stress
+    the rhetorical purpose: by overwhelming the reader with vastness, Pascal aims to unsettle the complacent unbeliever.
+
+    Existentialist readers found in the fragment a description of human beings thrown into an indifferent universe. The fragment remains among his most quoted. Its imagery still haunts readers today.
+  context: |
+    The two infinities belong to the first part of Pascal's apology, which describes the condition of man without God, together with diversion, the thinking
+    reed and the limits of reason. They provide the cosmic setting for his account of human disproportion.
+
+    The fragment also reflects his scientific work on the vacuum, which showed that nature does not abhor empty space, and on mathematics, where he worked
+    with infinite series and the infinitely small. Its vivid images were meant to shake the reader out of the comfortable assumption that human reason can master the world.
+  contrast: |
+    Nicholas of Cusa and Giordano Bruno had celebrated an infinite universe as an expression of divine infinity; Bruno was burned in 1600 partly for this
+    view. Pascal borrowed the image of the sphere whose centre is everywhere but found the infinite terrifying rather than exhilarating.
+
+    Leibniz, a generation later, embraced the infinitely small as the key to a harmonious universe, in which every part mirrors the whole, a cosmic optimism
+    opposed to Pascal's dread. Pascal's response is unique in turning cosmic vastness into a reason for humility and for seeking God.
+  quotes:
+  - text: A nothing compared to the infinite, a whole compared to the nothing, a middle point between all and nothing.
+    source: Pensées, L199 (tr. A. J. Krailsheimer)
+  - text: The eternal silence of these infinite spaces fills me with dread.
+    source: Pensées, L201 (tr. A. J. Krailsheimer)
