@@ -1,0 +1,326 @@
+id: peirce
+name: Charles Sanders Peirce
+fullName: Charles Sanders Peirce
+born: 1839
+died: 1914
+group: pragmatist
+wiki: Charles Sanders Peirce
+sep: peirce
+tradition: Pragmatism; logic; semiotics
+lived: |
+  Born in 1839 in Cambridge, Massachusetts, the son of Benjamin Peirce, Harvard's leading mathematician, who trained him intensively from childhood. He graduated from Harvard and its Lawrence Scientific School in chemistry, and worked for thirty years for the United States Coast and Geodetic Survey, measuring gravity with pendulums. With William James, Oliver Wendell Holmes Jr. and others he took part in the informal "Metaphysical Club" in Cambridge in the early 1870s. He lectured on logic at Johns Hopkins University from 1879 to 1884, but was dismissed, partly over scandal surrounding his divorce and remarriage, and never again held an academic post. Difficult, proud and often in debt, he retired with his second wife, Juliette, to a house near Milford, Pennsylvania, which he named Arisbe. He wrote tens of thousands of manuscript pages, mostly unpublished, and died there in poverty in 1914.
+giveaways:
+- peirce
+- peircean
+- arisbe
+- metaphysical club
+- coast survey
+- milford
+overview: |
+  Charles Sanders Peirce was an American philosopher, logician, mathematician and scientist, the founder of pragmatism and one of the most original and
+  versatile thinkers America has produced. Largely neglected in his lifetime, he made fundamental contributions to logic, the theory of signs, the
+  philosophy of science and metaphysics.
+
+  Peirce's pragmatic maxim proposed that the meaning of a concept lies in its conceivable practical consequences: what difference it would make to
+  experience and conduct if it were true. Applied to belief, his theory held that inquiry begins with the irritation of doubt and aims at settled belief,
+  and that the scientific method is the only method that can fix belief in a way that is responsive to reality. Truth is the opinion that would ultimately be
+  agreed upon by all who investigate, if inquiry were pushed far enough. Peirce later called his view "pragmaticism", a name "ugly enough to be safe from
+  kidnappers", to distinguish it from William James's version.
+
+  In logic, Peirce independently developed quantification theory around the same time as Frege, invented a graphical logic of "existential graphs", and
+  anticipated the use of electrical switching circuits for logical operations. He distinguished three kinds of inference: deduction, induction and
+  abduction, the creative inference to an explanatory hypothesis. His theory of signs, or semiotics, classified signs as icons, indices and symbols.
+
+  Peirce also defended fallibilism, the view that any belief may be mistaken, and a metaphysics of evolution in which chance, habit and continuity play
+  central roles.
+quotes:
+- text: Do not block the way of inquiry.
+  source: '"F.R.L." [First Rule of Logic] (c. 1899), Collected Papers 1.135'
+- text: The opinion which is fated to be ultimately agreed to by all who investigate, is what we mean by the truth.
+  source: How to Make Our Ideas Clear (1878)
+- text: We cannot begin with complete doubt.
+  source: Some Consequences of Four Incapacities (1868)
+concepts:
+- id: pragmatic-maxim
+  title: Meaning lies in practical consequences
+  linkName: Pragmatic maxim
+  wiki: Pragmatic maxim
+  distractors:
+  - james
+  - dewey
+  - descartes
+  prompt: |
+    What do we mean when we call something hard? A nineteenth-century American logician, writing in a popular science magazine, proposed a test. To say a thing is hard is to say
+    that it will not be scratched by many other substances. There is nothing more to the meaning. A diamond that was never touched or tested, he suggested, would differ in no way
+    from a soft diamond as far as its meaning for us is concerned.
+
+    He extended this to all concepts. Consider what effects, which might conceivably have practical bearings, we conceive the object of our conception to have. Then our
+    conception of these effects is the whole of our conception of the object. Two concepts that would make no difference to any possible experience are not two concepts but one.
+
+    Applied to old metaphysical disputes, he argued, the test would show that many of them were simply verbal, or empty.
+  statement:
+    text: |
+      Consider what effects, that might conceivably have practical bearings, we conceive the object of our conception to have. Then, our conception of these effects is the whole of our conception of the object.
+    source: How to Make Our Ideas Clear, Popular Science Monthly (January 1878)
+  meaning: |
+    The pragmatic maxim is Peirce's rule for clarifying the meaning of concepts and the founding principle of pragmatism. To understand what a concept means, we must ask what
+    practical effects its object would have: what we would experience, and how we would act, if the concept applied. The sum of these conceivable consequences is the concept's
+    whole meaning.
+
+    Peirce described this as the third and highest grade of clarity. The first grade is familiarity, being able to use a word in ordinary situations. The second, from Descartes and
+    Leibniz, is giving an abstract definition. The third goes further, connecting the concept to experience and conduct.
+
+    Peirce used the maxim to criticise metaphysical disputes that make no difference to experience, and to analyse scientific concepts such as weight, force and reality. He
+    illustrated it with the Catholic doctrine of transubstantiation: if the bread and wine have all the sensible effects of bread and wine, Peirce argued, to say they are really
+    something else is to say nothing that could make a practical difference. Later, Peirce stressed that the maxim concerns would-be's, general conditional habits, not only actual
+    outcomes.
+  interpretations: |
+    The pragmatic maxim inspired the pragmatist movement, but its interpretation divided its founders. William James popularised a broader version in which the meaning and truth of
+    beliefs depend on their practical value for the believer's life, which Peirce thought too loose and subjective, leading him to rename his own view pragmaticism.
+
+    The maxim anticipated the verification principle of the logical positivists, who held that a statement is meaningful only if it can be empirically verified. Unlike them, Peirce
+    did not dismiss metaphysics entirely but sought a scientific metaphysics.
+
+    Recent philosophers, such as Cheryl Misak and Robert Brandom, have revived Peirce's ideas in theories of meaning, truth and inference. Peirce himself kept refining the maxim for the rest of his life, stressing general habits rather than particular outcomes.
+  context: |
+    The maxim was first published in "How to Make Our Ideas Clear" (1878), the second of six articles called "Illustrations of the Logic of Science" in Popular Science Monthly. It grew
+    out of discussions in the Metaphysical Club in Cambridge in the early 1870s, where Peirce read a paper on pragmatism.
+
+    The word "pragmatism" itself did not appear in print until William James credited Peirce with it in an 1898 lecture at Berkeley, which launched pragmatism as a movement.
+    Peirce took the term from Kant's pragmatisch, relating to definite human purposes.
+  contrast: |
+    Descartes sought clear and distinct ideas through intuition and definition; Peirce argued that real clarity requires tracing concepts to their practical consequences. William
+    James applied the maxim to religious and personal beliefs, emphasising their value for life, which Peirce regarded as a distortion.
+
+    John Dewey developed pragmatism into a theory of inquiry and democracy, closer in spirit to Peirce's scientific emphasis. The logical positivists' verificationism resembled
+    Peirce's maxim but was more restrictive, declaring metaphysics meaningless rather than seeking to reform it scientifically. The disagreement shaped the whole movement.
+  quotes:
+  - text: Our conception of these effects is the whole of our conception of the object.
+    source: How to Make Our Ideas Clear (1878)
+  - text: Our idea of anything is our idea of its sensible effects.
+    source: How to Make Our Ideas Clear (1878)
+- id: fixation-of-belief
+  title: The irritation of doubt
+  linkName: The Fixation of Belief
+  wiki: The Fixation of Belief
+  distractors:
+  - descartes
+  - hume
+  - mill
+  prompt: |
+    Why do we inquire at all? A nineteenth-century American scientist, writing for a general audience, answered with an analogy from physiology. Doubt is an uneasy and dissatisfied
+    state from which we struggle to free ourselves. Belief is a calm and satisfactory state which we do not wish to avoid. The irritation of doubt causes a struggle to attain
+    belief, and he called this struggle inquiry.
+
+    There are, he observed, several ways of settling opinion. One can cling stubbornly to whatever one already believes and avoid anything that might disturb it. A state can impose
+    beliefs by force and propaganda. One can adopt whatever seems agreeable to reason, as metaphysicians do. Each fails in the end, because other people disagree, or the world
+    intrudes.
+
+    Only one method, he argued, makes belief answerable to something independent of what anyone thinks: the method of science.
+  statement:
+    text: |
+      The irritation of doubt causes a struggle to attain a state of belief. I shall term this struggle inquiry. ... The sole object of inquiry is the settlement of opinion.
+    source: The Fixation of Belief, Popular Science Monthly (November 1877)
+  meaning: |
+    In "The Fixation of Belief" (1877), Peirce offers a naturalistic account of inquiry. Beliefs are habits of action; doubt is the unsettled state in which we do not know how to act.
+    Doubt is unpleasant, and it moves us to inquire until a settled belief is reached. Inquiry therefore begins not with universal Cartesian doubt, which Peirce regarded as pretence,
+    but with real, specific doubts arising in experience.
+
+    Peirce compares four methods of fixing belief. The method of tenacity clings to existing beliefs and avoids contrary evidence. The method of authority imposes beliefs through
+    institutions, as churches and states have done. The a priori method accepts what is "agreeable to reason", but is governed by fashion and taste. All three fail because they cannot
+    withstand the social impulse to compare beliefs with those of others, and with experience.
+
+    The method of science alone presupposes that there are real things, independent of our opinions, which affect our senses according to regular laws, so that anyone who inquires
+    long enough will reach the same conclusion. It is self-correcting, and it alone distinguishes right from wrong ways of reasoning.
+  interpretations: |
+    "The Fixation of Belief" is often read as a founding text of pragmatism and of naturalised epistemology, treating knowledge as a product of inquiry by finite, social beings rather
+    than of solitary certainty. Its belief-doubt model influenced Dewey's theory of inquiry and later philosophy of science.
+
+    Some readers find a tension in the essay: if the aim of inquiry is merely settled belief, why prefer the scientific method? Peirce's answer is that only it can produce beliefs that
+    will remain stable in the long run, because they answer to reality. Scholars such as Cheryl Misak develop this into a pragmatist theory of truth.
+
+    The essay's analysis of authority and tenacity has also been applied to propaganda and dogmatism. It remains widely taught.
+  context: |
+    "The Fixation of Belief" was the first of Peirce's six "Illustrations of the Logic of Science", published in Popular Science Monthly in 1877–78, followed by "How to Make Our
+    Ideas Clear". It drew on the psychologist Alexander Bain's definition of belief as that upon which a man is prepared to act, discussed in the Metaphysical Club.
+
+    Peirce wrote as a working scientist at the Coast Survey, familiar with measurement, error and the gradual convergence of results, which shaped his view of inquiry. The articles reached a wide audience.
+  contrast: |
+    Descartes began with methodical universal doubt and sought indubitable foundations; Peirce rejected universal doubt as paper doubt and saw inquiry as starting from real doubts in
+    the midst of beliefs. Hume emphasised custom and habit in belief formation, a view Peirce partly shared but supplemented with a normative account of good inquiry.
+
+    John Stuart Mill grounded scientific method in induction from experience; Peirce added abduction and emphasised the community of inquirers and the long-run convergence of opinion. Later philosophers of science, such as Popper and Kuhn, debated whether inquiry really converges at all.
+  quotes:
+  - text: The irritation of doubt causes a struggle to attain a state of belief.
+    source: The Fixation of Belief (1877)
+  - text: The sole object of inquiry is the settlement of opinion.
+    source: The Fixation of Belief (1877)
+- id: abduction
+  title: Inference to a hypothesis
+  linkName: Abductive reasoning
+  wiki: Abductive reasoning
+  distractors:
+  - aristotle
+  - mill
+  - popper
+  prompt: |
+    Logic textbooks of the nineteenth century recognised two kinds of reasoning. Deduction draws necessary conclusions from premises; induction generalises from observed cases. An
+    American logician argued that something essential was missing: neither could explain how new ideas enter science.
+
+    Suppose, he wrote, we observe a surprising fact. Then we reason: if a certain hypothesis were true, this fact would be a matter of course. Hence there is reason to suspect that the
+    hypothesis is true. A bag of white beans stands beside a pile of white beans on a table; we guess the pile came from the bag. Fossil fish are found far inland; we suppose the
+    land was once covered by the sea.
+
+    Such reasoning proves nothing, he admitted. It is weak and fallible. But it is the only kind of inference that introduces any new idea. All the ideas of science come to it this way.
+  statement:
+    text: |
+      The surprising fact, C, is observed; But if A were true, C would be a matter of course, Hence, there is reason to suspect that A is true.
+    source: Lectures on Pragmatism (1903), Collected Papers 5.189
+  meaning: |
+    Abduction, which Peirce also called retroduction or hypothesis, is the form of inference by which we arrive at an explanatory hypothesis. Faced with a surprising or puzzling fact,
+    we propose a hypothesis that, if true, would explain it. Abduction does not establish that the hypothesis is true; it only shows that it is worth considering and testing.
+
+    Peirce placed abduction alongside deduction and induction as one of three fundamental types of reasoning, each playing a distinct role in inquiry. Abduction suggests hypotheses;
+    deduction draws out their consequences; induction tests those consequences against experience. Only abduction is creative, introducing new ideas.
+
+    Peirce wondered why abduction works as well as it does, given the infinite number of possible hypotheses. He suggested that the human mind has a natural instinct for guessing
+    right, an affinity with nature developed through evolution, though he also offered rules of economy for choosing which hypotheses to test first, preferring those that are simple,
+    testable and cheap to investigate. For Peirce, every scientific advance begins with such a guess.
+  interpretations: |
+    Peirce's account of abduction is now central to the philosophy of science, epistemology and artificial intelligence. It is closely related to "inference to the best explanation",
+    a term introduced by Gilbert Harman in 1965, though scholars debate whether Peirce meant abduction as a method of justifying hypotheses or only of generating them.
+
+    Abduction is widely used to describe reasoning in medical diagnosis, detective work, historical explanation and everyday problem-solving. Sherlock Holmes's "deductions" are often
+    cited as examples of abduction. Computer scientists have built abductive reasoning systems for diagnosis and natural language understanding.
+
+    Philosophers continue to debate how abduction relates to probability and to Bayesian confirmation theory. Some scholars argue that it is the most distinctive of all his contributions to logic.
+  context: |
+    Peirce began classifying inferences in the 1860s, initially calling the third type "hypothesis" and linking it to Aristotle's apagōgē, which he thought had been mistranslated. In
+    later work, especially his 1903 Harvard Lectures on Pragmatism, he refined his view, calling it abduction and connecting it with the pragmatic maxim: a hypothesis is worth
+    entertaining if its practical consequences can be tested.
+
+    Peirce's work as a scientist, estimating errors and forming hypotheses about measurements, informed his interest in the logic of discovery. These lectures were poorly attended.
+  contrast: |
+    Aristotle distinguished deduction and induction, and discussed a kind of reasoning that Peirce identified with abduction. John Stuart Mill treated hypotheses as provisional
+    inductions and focused on methods for testing causal claims rather than generating them.
+
+    Karl Popper later argued that there is no logic of discovery, only of testing, and that hypotheses arise from bold conjectures that cannot be rationally reconstructed, a view
+    opposed to Peirce's attempt to give abduction a logical form. Contemporary Bayesian accounts try to absorb abduction into probability theory, treating explanatory power as one factor among others in confirmation.
+  quotes:
+  - text: The surprising fact, C, is observed; But if A were true, C would be a matter of course, Hence, there is reason to suspect that A is
+      true.
+    source: Lectures on Pragmatism (1903)
+  - text: Abduction is the process of forming an explanatory hypothesis. It is the only logical operation which introduces any new idea.
+    source: Lectures on Pragmatism (1903), Collected Papers 5.172
+- id: signs
+  title: Icon, index, symbol
+  linkName: Semiotic theory of Charles Sanders Peirce
+  wiki: Semiotic theory of Charles Sanders Peirce
+  distractors:
+  - saussure
+  - locke
+  - augustine
+  prompt: |
+    What is a sign? An American logician, working in isolation in rural Pennsylvania, spent decades building a theory that he believed underlay all thought. A sign, he argued, is
+    something which stands to somebody for something in some respect or capacity. Every sign involves three elements: the sign itself, the object it stands for, and an interpreting
+    thought that it produces.
+
+    Signs relate to their objects in three different ways. Some resemble what they stand for, as a portrait resembles a person or a map a territory. Some are physically connected to
+    their objects, as smoke is connected to fire, a weathervane to the wind, or a pointing finger to what it points at. Others are connected only by convention or habit, as the word
+    "tree" stands for trees.
+
+    All thought, he concluded, is in signs, and the meaning of a sign is always another sign.
+  statement:
+    text: |
+      A sign, or representamen, is something which stands to somebody for something in some respect or capacity. It addresses somebody, that is, creates in the mind of that person an equivalent sign, or perhaps a more developed sign. That sign which it creates I call the interpretant of the first sign.
+    source: Collected Papers 2.228 (c. 1897)
+  meaning: |
+    Peirce's semiotics, or theory of signs, holds that all signs involve a triadic relation among three elements: the sign (or representamen), the object it represents, and the
+    interpretant, the effect or understanding it produces in an interpreter, which is itself a further sign. Meaning is therefore not a two-place relation between word and thing, but
+    an ongoing process of interpretation, which Peirce called semiosis.
+
+    His most famous classification divides signs by their relation to their objects. An icon represents by resemblance or shared qualities: a picture, a diagram, a map. An index
+    represents by a real, causal or physical connection: smoke for fire, a thermometer reading for temperature, a footprint for a foot, a demonstrative like "this". A symbol represents
+    by convention or habit: words, numbers, flags.
+
+    Peirce developed many further classifications, eventually distinguishing dozens of types of sign. He held that all thought is in signs, so that semiotics is closely connected with
+    logic, which he defined as the formal science of signs. Even the self, he suggested, is a kind of sign.
+  interpretations: |
+    Peirce's semiotics, alongside the semiology of Ferdinand de Saussure, founded the modern study of signs. His triad of icon, index and symbol is widely used in linguistics,
+    anthropology, film studies, art history, design and computer science. Umberto Eco, Roman Jakobson and Thomas Sebeok drew extensively on Peirce.
+
+    Biosemiotics, which studies sign processes in living organisms, has adopted Peirce's framework, arguing that semiosis is a feature of life itself. Philosophers of mind and language
+    have discussed his theory of the interpretant as an alternative to representational theories of meaning.
+
+    His later, more complex classifications remain difficult and are debated by specialists. Designers use the triad to analyse icons and interfaces, and anthropologists such as Terrence Deacon have used it to explain how symbolic thought may have evolved from simpler indexical and iconic communication in animals.
+  context: |
+    Peirce worked on semiotics throughout his life, from early papers in the 1860s, such as "On a New List of Categories" (1867), to extensive manuscripts and letters to Lady Victoria
+    Welby in the 1900s. Most of this work was unpublished until the Collected Papers appeared in the 1930s.
+
+    His theory of signs is tied to his three categories, Firstness (quality), Secondness (reaction) and Thirdness (mediation, law), which correspond to icon, index and symbol. His correspondence with Welby, a pioneer of the study of meaning, contains some of his clearest statements of the theory, and it has been published as Semiotic and Significs.
+  contrast: |
+    Ferdinand de Saussure's semiology defined the sign as a two-sided relation between signifier and signified, arbitrary and defined by differences within a language system;
+    Peirce's triadic model includes the object and the interpretant and covers non-linguistic signs.
+
+    Locke had proposed a "doctrine of signs" (semiotikē) as one branch of knowledge. Augustine defined a sign as a thing that brings something else to mind, an early account
+    that Peirce's theory greatly extended and systematised. Charles Morris later divided semiotics into syntax, semantics and pragmatics, building on Peirce.
+  quotes:
+  - text: A sign, or representamen, is something which stands to somebody for something in some respect or capacity.
+    source: Collected Papers 2.228 (c. 1897)
+  - text: We think only in signs.
+    source: What Is a Sign? (1894)
+- id: fallibilism
+  title: Do not block the way of inquiry
+  linkName: Fallibilism
+  wiki: Fallibilism
+  distractors:
+  - popper
+  - socrates
+  - descartes
+  prompt: |
+    Philosophers since Descartes had sought certainty: foundations that could not possibly be doubted. An American logician thought this search misguided. No belief, he argued, can be
+    absolutely certain. We can never be sure that we have reached the final truth on any question, not even in mathematics, where mistakes are always possible.
+
+    This was not scepticism. He did not doubt that we have knowledge, or that inquiry makes progress. On the contrary, he believed that if inquiry is pursued long enough by a community
+    of investigators, it will converge on the truth. But at any given moment our beliefs are provisional, open to revision in light of new evidence.
+
+    From this he drew one rule that he thought deserved to be inscribed on every wall of the city of philosophy: never close off a question, never declare something unknowable, never
+    block the road to further investigation.
+  statement:
+    text: |
+      Upon this first, and in one sense this sole, rule of reason, that in order to learn you must desire to learn ... there follows one corollary which itself deserves to be inscribed upon every wall of the city of philosophy: Do not block the way of inquiry.
+    source: '"F.R.L." (c. 1899), Collected Papers 1.135'
+  meaning: |
+    Fallibilism is the view that any of our beliefs might be mistaken. Peirce coined the term and made it central to his philosophy. He argued that we can never attain absolute certainty,
+    exactitude or universality in our knowledge, since all reasoning, even in mathematics, is liable to error.
+
+    Fallibilism is not scepticism. Peirce held that we do have knowledge and that inquiry makes progress toward the truth. But knowledge is the provisional product of an ongoing,
+    self-correcting process, carried on by a community of inquirers over time. No individual and no generation can claim to have the final word.
+
+    From fallibilism Peirce derived the "first rule of reason": do not block the way of inquiry. He identified four ways in which philosophers block inquiry: by asserting absolute
+    certainty, by declaring something unknowable, by claiming that some element of science is basic and inexplicable, and by holding that some law or truth has received its final
+    and perfect formulation. All four, he thought, prevent the correction of error. Inquiry must stay open.
+  interpretations: |
+    Peirce's fallibilism has become a widely accepted view in epistemology and philosophy of science. It influenced Karl Popper's critical rationalism, W. V. O. Quine's view that any
+    belief can be revised, and contemporary views of science as an open-ended, self-correcting enterprise.
+
+    Philosophers debate how fallibilism can be reconciled with knowledge: if we might be wrong, can we really know? Contemporary epistemologists have developed "fallibilist" theories
+    of knowledge, holding that knowledge does not require certainty.
+
+    Peirce's maxim "Do not block the way of inquiry" is often cited as a principle of intellectual openness and scientific freedom, and against dogmatism. The ideal of an open community of inquiry, in which no claim is beyond revision and all may contribute, has also influenced theories of democratic deliberation and of academic freedom.
+  context: |
+    Peirce developed his fallibilism in papers from the 1890s, including drafts on the "first rule of logic" written around 1899. It was connected with his evolutionary metaphysics,
+    which held that the universe itself is not fully determined but contains real chance (tychism), so that laws of nature are habits that have evolved.
+
+    It also reflected his scientific practice, in which measurements always carry a margin of error and results are refined by repeated observation. The "F.R.L." manuscript was part of a projected book on logic that Peirce never finished, like many of his projects.
+  contrast: |
+    Descartes sought indubitable foundations for knowledge; Peirce held that no such foundations exist and that knowledge rests on a self-correcting process. Socrates professed to know
+    nothing and pursued inquiry through questioning, an attitude Peirce admired.
+
+    Karl Popper developed a similar fallibilism, holding that scientific theories can never be verified, only falsified, though Peirce, unlike Popper, believed that inquiry converges on
+    truth in the long run. Quine extended fallibilism to logic and mathematics themselves, holding that even these could in principle be revised in response to experience, a position close to Peirce's view that no part of knowledge is immune from error. Peirce, unlike Quine, kept a robust ideal of truth as the end of inquiry.
+  quotes:
+  - text: Do not block the way of inquiry.
+    source: '"F.R.L." (c. 1899), Collected Papers 1.135'
+  - text: We cannot in any way reach perfect certitude nor exactitude.
+    source: Collected Papers 1.147 (c. 1897)

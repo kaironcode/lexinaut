@@ -1,0 +1,326 @@
+id: james
+name: William James
+fullName: William James
+born: 1842
+died: 1910
+group: pragmatist
+wiki: William James
+sep: james
+tradition: Pragmatism; radical empiricism; psychology
+lived: |
+  Born in 1842 in New York City, the eldest son of the eccentric Swedenborgian theologian Henry James Sr.; his brother was the novelist Henry James. The children were educated erratically in America and Europe. He studied painting, then chemistry and medicine at Harvard, and joined Louis Agassiz's expedition to Brazil. In his twenties he suffered a long depression, from which he recovered partly by resolving to believe in free will. He taught at Harvard from 1872 to 1907, first physiology, then psychology and philosophy, and founded one of the first psychological laboratories in America. His Principles of Psychology (1890) took twelve years to write. He married Alice Howe Gibbens in 1878. He gave the Gifford Lectures, published as The Varieties of Religious Experience (1902), and popularised pragmatism in lectures of 1907. He died at his summer home in New Hampshire in 1910.
+giveaways:
+- william james
+- henry james
+- harvard
+- gifford
+- principles of psychology
+- varieties of religious experience
+overview: |
+  William James was an American philosopher and psychologist, a founder of both pragmatism and modern psychology. Warm, vivid and generous as a writer, he
+  sought a philosophy that would do justice to the full range of human experience, including feeling, will and religious life, while remaining faithful to
+  the empirical spirit of science.
+
+  His Principles of Psychology (1890) established psychology as a natural science in America. It introduced the idea of the "stream of consciousness",
+  analysed habit, attention, the self and the emotions, and proposed the James-Lange theory that emotions are our perception of bodily changes: we feel sorry
+  because we cry, not the other way round.
+
+  In philosophy, James popularised pragmatism, extending Peirce's maxim into a theory of truth: true ideas are those we can assimilate, validate, corroborate and
+  verify; truth is what works, in the long run and on the whole. In "The Will to Believe" he defended the right to adopt religious and moral beliefs when the
+  question is live, forced and momentous and cannot be settled by evidence. In The Varieties of Religious Experience he studied conversion, mysticism and
+  saintliness with sympathy and psychological insight. His radical empiricism held that experience itself contains relations and that reality is a
+  pluralistic, unfinished universe.
+
+  James influenced Dewey, Bergson, Husserl, Wittgenstein and the psychology of religion, and his phrase "stream of consciousness" entered literature.
+quotes:
+- text: The art of being wise is the art of knowing what to overlook.
+  source: The Principles of Psychology, ch. 22 (1890)
+- text: My first act of free will shall be to believe in free will.
+  source: Diary entry, 30 April 1870
+- text: The true is only the expedient in our way of thinking, just as the right is only the expedient in our way of behaving.
+  source: Pragmatism, Lecture 6 (1907)
+concepts:
+- id: stream-of-consciousness
+  title: Thought flows like a river
+  linkName: Stream of consciousness (psychology)
+  wiki: Stream of consciousness (psychology)
+  distractors:
+  - hume
+  - bergson
+  - locke
+  prompt: |
+    British empiricist psychologists had described the mind as a collection of separate ideas, like beads on a string or bricks in a wall, combined according to laws of
+    association. An American physician turned psychologist, writing a textbook that took him twelve years, thought this picture fundamentally false to experience.
+
+    Consciousness, he observed, does not appear to itself chopped up in bits. Such words as "chain" or "train" do not describe it fitly as it presents itself in the first instance.
+    It is nothing jointed; it flows. Every thought is part of a personal consciousness, always changing, sensibly continuous, and always selecting some features of its objects while
+    ignoring others.
+
+    He compared it to a bird's life: an alternation of flights and perchings, resting places of definite images and transitive passages of relation, of "and" and "if" and "but".
+  statement:
+    text: |
+      Consciousness, then, does not appear to itself chopped up in bits. ... It is nothing jointed; it flows. A "river" or a "stream" are the metaphors by which it is most naturally described. In talking of it hereafter, let us call it the stream of thought, of consciousness, or of subjective life.
+    source: The Principles of Psychology, ch. 9 (1890)
+  meaning: |
+    The "stream of consciousness" is James's description of the nature of conscious experience in The Principles of Psychology. Against the associationist view that the mind consists
+    of discrete, atomic ideas combined by association, James argued that consciousness is a continuous, flowing process.
+
+    He identified five characteristics of thought. Every thought tends to be part of a personal consciousness, owned by someone. Within each personal consciousness, thought is always
+    changing: no state, once gone, can recur exactly. Thought is sensibly continuous, even across gaps such as sleep. It always appears to deal with objects independent of itself.
+    And it is selective, interested in some parts of its objects to the exclusion of others.
+
+    James distinguished "substantive" parts of the stream, its resting places, from "transitive" parts, the flights between them, including feelings of relation, tendency and
+    expectation, such as the feeling of a name on the tip of one's tongue. These "fringes" of consciousness, he argued, had been ignored by psychologists who attended only to
+    definite images. The image remains his most famous.
+  interpretations: |
+    James's concept of the stream of consciousness was enormously influential in psychology, philosophy and literature. It inspired the phenomenology of Husserl, who admired
+    James's descriptive psychology, and Henri Bergson's account of duration as continuous flow.
+
+    In literature, the phrase was adopted for the narrative technique of rendering a character's flowing thoughts, used by James Joyce, Virginia Woolf, Dorothy Richardson and William
+    Faulkner. Critic May Sinclair first applied James's term to fiction in 1918.
+
+    Contemporary cognitive science and philosophy of mind continue to debate whether experience is truly continuous or composed of discrete moments, and how attention shapes it. Neuroscientists studying the "default mode" of the brain and mind-wandering still cite James, and meditation researchers draw on his descriptions of attention and its fringe of half-noticed contents.
+  context: |
+    The Principles of Psychology was commissioned in 1878 and published in two volumes in 1890, after twelve years of work. The chapter "The Stream of Thought" grew out of an article,
+    "On Some Omissions of Introspective Psychology", published in Mind in 1884.
+
+    James wrote at a time when psychology was emerging from philosophy as an experimental science, led by Wilhelm Wundt in Germany, and he combined experimental results with
+    careful introspective description. Its vivid style made the textbook popular far beyond psychology, and an abridged version, nicknamed the "Jimmy", became a standard student text.
+  contrast: |
+    Hume described the mind as a "bundle or collection of different perceptions", a view James accepted in part but criticised for missing the continuity and relations within
+    experience. Locke and the associationists built the mind from simple ideas combined by association.
+
+    Bergson, whom James admired, developed a similar view of consciousness as pure duration, a continuous flow that cannot be divided into spatial units, and the two philosophers
+    corresponded and influenced each other. Husserl's analysis of time-consciousness developed related insights with phenomenological rigour. Both stressed flow over parts.
+  quotes:
+  - text: It is nothing jointed; it flows.
+    source: The Principles of Psychology, ch. 9 (1890)
+  - text: Like a bird's life, it seems to be made of an alternation of flights and perchings.
+    source: The Principles of Psychology, ch. 9 (1890)
+- id: will-to-believe
+  title: The right to believe
+  linkName: The Will to Believe
+  wiki: The Will to Believe
+  distractors:
+  - clifford
+  - pascal
+  - kierkegaard
+  prompt: |
+    An English mathematician, W. K. Clifford, had argued that it is wrong always, everywhere and for anyone to believe anything upon insufficient evidence. A shipowner who
+    convinces himself his old vessel is seaworthy, without checking, is guilty of the deaths of those who drown, even if the ship happens to arrive safely.
+
+    An American philosopher, speaking to the philosophy clubs of Yale and Brown, replied that Clifford's rule could not be followed in all cases. Some questions are live, forced
+    and momentous: we must decide one way or the other, the choice matters greatly, and evidence alone cannot settle it. Refusing to believe is itself a decision, with its own risks.
+
+    In such cases, he argued, our passional nature not only lawfully may, but must, decide. A rule of thinking that would absolutely prevent me from acknowledging certain kinds of
+    truth if those kinds of truth were really there would be an irrational rule.
+  statement:
+    text: |
+      Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option that cannot by its nature be decided on intellectual grounds.
+    source: The Will to Believe, sect. 4 (1896)
+  meaning: |
+    In "The Will to Believe" (1896), James defends the right to adopt certain beliefs, especially religious ones, in the absence of conclusive evidence. He argues against W. K.
+    Clifford's evidentialism, which holds that it is always wrong to believe on insufficient evidence.
+
+    James's argument applies only to "genuine options", choices between hypotheses that are live (both are real possibilities for the person), forced (there is no third alternative,
+    such as suspending judgement without consequences) and momentous (the stakes are high and the opportunity unique). When such an option cannot be settled by evidence, our
+    "passional nature", our feelings, hopes and will, must decide.
+
+    James notes that the sceptic who refuses to believe until evidence arrives is also taking a risk: he prefers avoiding error to gaining truth. In some cases, moreover, faith in a
+    fact can help create the fact, as when trusting another person helps make the relationship trustworthy. Religion, he argued, may be such a case, and to refuse belief on principle
+    may cut us off from a truth that would be accessible only through it.
+  interpretations: |
+    "The Will to Believe" is one of the most famous essays in the philosophy of religion and the ethics of belief. Critics, including Bertrand Russell and many evidentialists,
+    accused James of licensing wishful thinking, and one critic suggested it should have been called "The Will to Make-Believe".
+
+    Defenders argue that James's conditions are strict and that his argument concerns cases where evidence is genuinely unavailable, not where it is ignored. The essay has influenced
+    debates about faith and reason, the rationality of religious commitment, and "pragmatic encroachment" in epistemology, the idea that practical stakes affect what we should believe.
+
+    It is often compared with Pascal's wager, though James rejected the wager as too calculating. Its influence remains wide. Debate about it continues.
+  context: |
+    The essay was delivered as an address to the philosophical clubs of Yale and Brown universities in 1896 and published in The Will to Believe and Other Essays in Popular Philosophy
+    (1897). It responds directly to W. K. Clifford's "The Ethics of Belief" (1877).
+
+    James's own life gave the theme personal weight: during his depression in 1870 he resolved, after reading the French philosopher Charles Renouvier, that his first act of free
+    will would be to believe in free will. It became one of his most-read works.
+  contrast: |
+    W. K. Clifford held that it is always wrong to believe anything on insufficient evidence; James argued that in genuine options such a rule is irrational. Pascal's wager argued
+    that belief in God is the prudent bet given the infinite stakes; James found this too mechanical, since faith adopted by calculation would lack inner reality.
+
+    Kierkegaard, unknown to James, had also argued that faith involves a passionate commitment beyond evidence, though Kierkegaard emphasised paradox and absurdity rather than
+    pragmatic justification. Their emphases differ greatly. Both resisted strict evidentialism.
+  quotes:
+  - text: Our passional nature not only lawfully may, but must, decide an option between propositions, whenever it is a genuine option.
+    source: The Will to Believe, sect. 4 (1896)
+  - text: Faith in a fact can help create the fact.
+    source: The Will to Believe, sect. 9 (1896)
+- id: pragmatic-truth
+  title: Truth happens to an idea
+  linkName: Pragmatic theory of truth
+  wiki: Pragmatic theory of truth
+  distractors:
+  - peirce
+  - russell
+  - dewey
+  prompt: |
+    Most philosophers held that truth is a static relation: an idea is true when it copies or corresponds to reality. In a series of popular lectures given in Boston and New York in
+    1906 and 1907, an American philosopher proposed a different view.
+
+    Ask, he said, what concrete difference an idea's being true will make in anyone's actual life. True ideas are those that we can assimilate, validate, corroborate and verify. False
+    ideas are those that we cannot. The truth of an idea is not a stagnant property inherent in it. Truth happens to an idea. It becomes true, is made true by events.
+
+    Truth, he summarised, is only the expedient in our way of thinking, just as the right is only the expedient in our way of behaving: expedient in almost any fashion, and expedient
+    in the long run and on the whole. His critics were outraged.
+  statement:
+    text: |
+      The truth of an idea is not a stagnant property inherent in it. Truth happens to an idea. It becomes true, is made true by events. Its verity is in fact an event, a process: the process namely of its verifying itself, its veri-fication.
+    source: Pragmatism, Lecture 6 (1907)
+  meaning: |
+    James's pragmatic theory of truth holds that truth is not a static correspondence between ideas and reality, but a matter of how ideas function in experience. A true idea is one
+    that "works": that leads us successfully through experience, connects smoothly with other experiences and beliefs, and can be verified, directly or indirectly.
+
+    James did not deny that true ideas must agree with reality. But he interpreted "agreement" pragmatically: an idea agrees with reality when it guides us to it, or into useful
+    contact with it, rather than when it copies it. Most of our truths are taken on credit, he observed, like banknotes, verified by someone at some time, and accepted because they
+    work.
+
+    Truth is also plural and evolving. As experience grows, ideas once taken as true may be revised. James spoke of "absolute truth" as an ideal toward which our temporary truths
+    converge, but held that we must live today by what truth we can get today, and be ready tomorrow to call it falsehood. Truth, in this view, is something we make.
+  interpretations: |
+    James's theory of truth provoked fierce criticism. Bertrand Russell and G. E. Moore argued that it confused truth with usefulness or verification, and that some useful beliefs are
+    false and some true beliefs useless. Russell joked that on James's view it would be true that Santa Claus exists if believing it made people happy.
+
+    Peirce also distanced himself from James's version, preferring to define truth as the opinion that would be reached at the end of inquiry. Dewey developed a theory of "warranted
+    assertibility" instead of truth.
+
+    Richard Rorty revived James's view in the late twentieth century, while scholars such as Hilary Putnam and Cheryl Misak have offered more charitable readings. The debate about pragmatism and truth remains lively. It is still contested.
+  context: |
+    James set out his theory in Pragmatism: A New Name for Some Old Ways of Thinking (1907), based on lectures at the Lowell Institute in Boston and at Columbia University, and defended
+    it against critics in The Meaning of Truth (1909).
+
+    The lectures were dedicated to John Stuart Mill, "from whom I first learned the pragmatic openness of mind", and presented pragmatism as a mediator between "tough-minded"
+    empiricism and "tender-minded" rationalism and religion. The book sold widely and made pragmatism the best-known American philosophy of its time, provoking critical replies across Europe.
+  contrast: |
+    Peirce defined truth as the opinion destined to be agreed upon by all inquirers in the long run, a more objective and communal view than James's. Russell defended a
+    correspondence theory, in which truth is a relation between beliefs and facts, independent of usefulness.
+
+    Dewey replaced truth with "warranted assertibility", the status of beliefs produced by competent inquiry. Rorty, following James, argued that truth is not a relation to
+    reality at all but a compliment we pay to beliefs that serve us well. The disagreement continues today.
+  quotes:
+  - text: Truth happens to an idea. It becomes true, is made true by events.
+    source: Pragmatism, Lecture 6 (1907)
+  - text: The true is only the expedient in our way of thinking.
+    source: Pragmatism, Lecture 6 (1907)
+- id: varieties
+  title: Religion as experience
+  linkName: The Varieties of Religious Experience
+  wiki: The Varieties of Religious Experience
+  distractors:
+  - schleiermacher
+  - freud
+  - kierkegaard
+  prompt: |
+    Invited to give a famous series of lectures on natural religion at the University of Edinburgh in 1901 and 1902, an American psychologist decided to study not theology, churches or
+    doctrines, but personal religious experience: the feelings, acts and experiences of individual men and women in their solitude, so far as they apprehend themselves to stand in
+    relation to whatever they may consider the divine.
+
+    He collected autobiographical accounts of conversions, mystical states, saintliness and despair from many traditions, quoting them at length. He distinguished the "healthy-minded",
+    who see the world as fundamentally good, from the "sick souls", who feel evil and suffering deeply and need to be "twice-born".
+
+    He refused to dismiss such experiences as merely the products of nervous disorder. By their fruits ye shall know them, he said: judge religious experience by its effects on life,
+    not by its origins.
+  statement:
+    text: |
+      Religion, therefore, as I now ask you arbitrarily to take it, shall mean for us the feelings, acts, and experiences of individual men in their solitude, so far as they apprehend themselves to stand in relation to whatever they may consider the divine.
+    source: The Varieties of Religious Experience, Lecture 2 (1902)
+  meaning: |
+    The Varieties of Religious Experience (1902) is James's empirical study of religion as lived experience. Rather than analysing doctrines or institutions, he examined first-hand
+    accounts of religious feelings and experiences, treating them as data for psychology and philosophy.
+
+    James distinguished several types. The "religion of healthy-mindedness" sees the world as good and refuses to dwell on evil; the "sick soul" is haunted by evil and finds salvation
+    only through a crisis. Conversion, whether sudden or gradual, unifies a divided self. Saintliness produces charity, purity, asceticism and strength of soul. Mysticism involves
+    states that are ineffable, noetic (felt as knowledge), transient and passive.
+
+    James argued that such experiences cannot be dismissed by "medical materialism", which explains them away by their physiological causes, since every state of mind has bodily
+    causes. Instead, they should be judged by their fruits for life. He concluded cautiously that religious experience suggests that the conscious self is continuous with a "more",
+    a wider self through which saving experiences come. He left the question of its ultimate source open.
+  interpretations: |
+    The Varieties of Religious Experience became a classic of the psychology and philosophy of religion, praised for its empathy, its wealth of documents and its pluralism. It influenced
+    the study of mysticism, conversion and spirituality, and the founders of Alcoholics Anonymous drew on its account of conversion and surrender.
+
+    Critics argue that James focused too much on individual, extraordinary experiences and neglected the communal, ritual and doctrinal dimensions of religion, and that he drew mainly
+    on Protestant sources. Others question whether experiences can be separated from the concepts and traditions that shape them.
+
+    The book remains a touchstone in debates about whether religious experience can provide evidence for religious belief. Scholars of mysticism still use his four marks of mystical states.
+  context: |
+    The book was based on the Gifford Lectures, delivered at the University of Edinburgh in 1901–02. James was in poor health with heart disease during their preparation.
+
+    It drew on studies of conversion by psychologists such as Edwin Starbuck, on Frederic Myers's work on the subliminal self, and on James's lifelong interest in psychical research,
+    altered states and the religious experience of his father. He quoted from diaries, letters and memoirs by figures as varied as Tolstoy, John Bunyan, Saint Teresa of Ávila, George Fox and anonymous correspondents, letting the documents speak for themselves. The lectures were hugely popular and the book has never gone out of print.
+  contrast: |
+    Friedrich Schleiermacher had grounded religion in a feeling of absolute dependence, an emphasis on experience that James shared. Freud later explained religion as an illusion arising
+    from infantile wishes, a form of the "medical materialism" James rejected.
+
+    Kierkegaard emphasised the individual's passionate relation to God and the anguish of the sick soul, but within a specifically Christian and paradoxical framework, while James
+    studied religious experience comparatively and empirically. Rudolf Otto's The Idea of the Holy (1917) later described religious experience as an encounter with the numinous, a mystery both terrifying and fascinating, building on similar ground with a more theological emphasis.
+  quotes:
+  - text: By their fruits ye shall know them, not by their roots.
+    source: The Varieties of Religious Experience, Lecture 1 (1902)
+  - text: Our normal waking consciousness ... is but one special type of consciousness, whilst all about it ... there lie potential forms of consciousness
+      entirely different.
+    source: The Varieties of Religious Experience, Lectures 16–17 (1902)
+- id: emotion-theory
+  title: We feel sorry because we cry
+  linkName: James–Lange theory
+  wiki: James–Lange theory
+  distractors:
+  - descartes
+  - darwin
+  - spinoza
+  prompt: |
+    Common sense says we meet a bear, are frightened, and run; we lose our fortune, are sorry, and weep. The emotion comes first and causes the bodily response. An American psychologist
+    argued in 1884 that this order is wrong.
+
+    The bodily changes, he claimed, follow directly the perception of the exciting fact, and our feeling of the same changes as they occur is the emotion. We feel sorry because we
+    cry, angry because we strike, afraid because we tremble, and not that we cry, strike or tremble because we are sorry, angry or fearful.
+
+    To test this, he suggested, imagine some strong emotion and then try to abstract from it all the feelings of its bodily symptoms: the quickened heart, the shallow breathing, the
+    trembling lips, the goosebumps. What remains? Nothing but a cold and neutral state of intellectual perception.
+  statement:
+    text: |
+      Common sense says, we lose our fortune, are sorry and weep; we meet a bear, are frightened and run. ... The more rational statement is that we feel sorry because we cry, angry because we strike, afraid because we tremble.
+    source: What Is an Emotion?, Mind (1884)
+  meaning: |
+    The James-Lange theory, proposed independently by James and the Danish physician Carl Lange, holds that emotions are the perception of bodily changes. When we perceive an exciting
+    object, the body responds automatically, with changes in heart rate, breathing, muscle tension and facial expression. Our awareness of these changes is the emotion.
+
+    James supported the theory with a thought experiment: if we try to imagine an emotion without any bodily feelings, nothing emotional is left. He also noted that deliberately
+    adopting the outward expressions of an emotion tends to produce the emotion, and that refusing to express an emotion tends to weaken it, advice he offered for moral training.
+
+    The theory reversed the common-sense order of mind and body, giving the body a central role in emotional life. It implied that different emotions must correspond to different
+    patterns of bodily change, and it made emotions continuous with physiology, accessible to scientific study. The theory also explained why emotions feel so physical: on James's view, the bodily sensations are not side effects of an emotion but its very substance. Remove them and the emotion disappears.
+  interpretations: |
+    The James-Lange theory was challenged in the 1920s by Walter Cannon and Philip Bard, who argued that bodily changes are too slow and too similar across emotions to explain them,
+    and that animals whose bodily feedback was cut off still showed emotional behaviour. Stanley Schachter and Jerome Singer later proposed that emotion combines bodily arousal with
+    cognitive interpretation.
+
+    In recent decades, the theory has been partly revived. Antonio Damasio's "somatic marker hypothesis" and Jesse Prinz's "embodied appraisal" theory give bodily feelings a central
+    role in emotion, and research on facial feedback has tested James's claim that expressions can produce feelings.
+
+    Philosophers debate whether emotions are feelings, judgements or perceptions, with James a key reference point. Its influence continues. Debate about it continues.
+  context: |
+    James first set out the theory in "What Is an Emotion?", published in Mind in 1884, and developed it in chapter 25 of The Principles of Psychology (1890). Carl Lange published a
+    similar theory in Danish in 1885, emphasising changes in blood vessels.
+
+    James drew on Darwin's The Expression of the Emotions in Man and Animals (1872) and on the physiology of the nervous system, which was developing rapidly in the late nineteenth
+    century. Their names were later joined in textbooks. Lange's account was soon translated into German.
+  contrast: |
+    Descartes explained the passions as caused by movements of animal spirits, but treated them as perceptions in the soul caused by the body, a view that partly anticipated James.
+    Spinoza defined emotions as affections of the body and the ideas of those affections.
+
+    Darwin studied emotional expression as evolved behaviour shared with animals. Cannon and Bard argued that emotions originate in the brain, especially the thalamus, and occur
+    simultaneously with, not as a result of, bodily changes. Modern appraisal theorists stress cognition. Appraisal theorists such as Richard Lazarus put judgement first.
+  quotes:
+  - text: We feel sorry because we cry, angry because we strike, afraid because we tremble.
+    source: What Is an Emotion? (1884)
+  - text: A purely disembodied human emotion is a nonentity.
+    source: What Is an Emotion? (1884)
