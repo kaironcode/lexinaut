@@ -1,0 +1,319 @@
+id: bergson
+name: Henri Bergson
+fullName: Henri-Louis Bergson
+born: 1859
+died: 1941
+group: continental
+wiki: Henri Bergson
+sep: bergson
+tradition: French spiritualism; process philosophy; vitalism
+lived: |
+  Born in 1859 in Paris to a Polish-Jewish composer father, Michał Bergson, and an English-Jewish mother; he spent part of his childhood in London. A brilliant student, he won a national mathematics prize and entered the École Normale Supérieure, choosing philosophy over mathematics. He taught at lycées in Angers and Clermont-Ferrand, where he developed his idea of duration, and published Time and Free Will (1889) as his doctoral thesis, followed by Matter and Memory (1896). Appointed to the Collège de France in 1900, his lectures drew such crowds that they caused traffic jams. Creative Evolution (1907) made him world-famous. He undertook diplomatic missions to the United States during the First World War, chaired the League of Nations committee that became UNESCO, and won the Nobel Prize in Literature in 1927. Drawn to Catholicism, he refused to convert in solidarity with persecuted Jews. He died in occupied Paris in January 1941.
+giveaways:
+- bergson
+- bergsonian
+- élan vital
+- elan vital
+- creative evolution
+- collège de france
+overview: |
+  Henri Bergson was a French philosopher whose ideas about time, memory, life and intuition made him one of the most famous intellectuals in the world in the
+  early twentieth century. Against mechanistic science and determinism, he defended the reality of time as lived duration, the creativity of life and the
+  freedom of the human spirit.
+
+  Bergson's central idea is the distinction between two kinds of time. Spatialised time, measured by clocks and used in physics, divides time into
+  identical, separate instants laid out like points on a line. Real time, which he called duration (durée), is experienced from within as a continuous,
+  qualitative flow, in which each moment interpenetrates the others like notes in a melody. Free action springs from the whole of our duration, so that
+  determinism rests on the error of treating time as space.
+
+  In Matter and Memory, Bergson argued that memory is not stored in the brain, which functions as an organ for selecting action, and distinguished habit
+  memory from pure memory of past events. In Creative Evolution, he proposed that evolution is driven not merely by mechanism or design, but by an élan vital,
+  a vital impulse that creates new and unforeseeable forms. He contrasted intellect, which analyses and spatialises, with intuition, which grasps duration
+  and life from within.
+
+  Bergson influenced William James, Marcel Proust, the modernist arts, process philosophy, phenomenology and Gilles Deleuze. His famous debate with Einstein
+  in 1922 damaged his scientific reputation, but interest in his work revived later in the century.
+quotes:
+- text: To exist is to change, to change is to mature, to mature is to go on creating oneself endlessly.
+  source: Creative Evolution, ch. 1 (1907)
+- text: Time is invention or it is nothing at all.
+  source: Creative Evolution, ch. 4 (1907)
+- text: Think like a man of action, act like a man of thought.
+  source: Message to the Congrès Descartes (1937)
+concepts:
+- id: duration
+  title: Time lived, not measured
+  linkName: Duration (philosophy)
+  wiki: Duration (philosophy)
+  distractors:
+  - kant
+  - husserl
+  - zeno-of-elea
+  prompt: |
+    If I want to mix a glass of sugar and water, a French philosopher observed, I must wait until the sugar melts. This little fact is big with meaning. The time I have to wait is not
+    the mathematical time that could be applied equally well to the entire history of the material world spread out instantaneously in space. It coincides with my impatience, with a
+    certain portion of my own duration, which I cannot lengthen or contract as I like.
+
+    Physics, he argued, treats time as a line of identical, separable instants, like points in space, and that is useful for measuring. But this is not time as we live it. Lived time is
+    a continuous flow, in which past and present interpenetrate, like the notes of a melody that we hear as a whole, not as a sequence of isolated sounds.
+
+    Philosophers since Zeno, he believed, had been confused because they mistook the spatial picture of time for time itself.
+  statement:
+    text: |
+      Pure duration is the form which the succession of our conscious states assumes when our ego lets itself live, when it refrains from separating its present state from its former states.
+    source: Time and Free Will, ch. 2 (1889), tr. F. L. Pogson
+  meaning: |
+    Duration (durée) is Bergson's term for time as it is lived and experienced from within: a continuous, indivisible flow in which each moment is qualitatively different and
+    permeated by the past. It contrasts with "spatialised" time, the homogeneous, measurable time of clocks and physics, which represents time as a line of separate, identical units.
+
+    Bergson argued that we habitually confuse the two, because our intellect, designed for practical action on matter, thinks in spatial terms. We represent time as a line and states
+    of consciousness as distinct, juxtaposed things. But in reality our conscious states melt into one another, forming an organic whole, like the notes of a tune.
+
+    This confusion produces philosophical errors. Zeno's paradoxes of motion arise from treating movement as a series of positions in space, rather than an indivisible act. Determinism
+    arises from treating the self as a collection of separate states governed by causes, rather than as a living duration from which free acts spring. Duration, for Bergson, is the very stuff of reality. It is change itself.
+  interpretations: |
+    Bergson's concept of duration was enormously influential in philosophy, literature and the arts. William James welcomed it as a confirmation of his own views. Marcel Proust's In
+    Search of Lost Time, with its exploration of involuntary memory and lived time, is often read in a Bergsonian light, as is the work of Virginia Woolf and the Cubists' interest in
+    simultaneity.
+
+    Bergson's view of time came into conflict with Einstein's theory of relativity in a famous debate in Paris in 1922, after which many scientists regarded him as having misunderstood
+    physics. Some historians now argue that the debate was more nuanced than its reputation.
+
+    Gilles Deleuze revived Bergson in Bergsonism (1966), and duration has been discussed in recent philosophy of time and phenomenology.
+  context: |
+    Bergson developed the concept of duration in Time and Free Will (Essai sur les données immédiates de la conscience, 1889), his doctoral thesis, while teaching at a lycée in
+    Clermont-Ferrand. He later said that the idea came to him when he realised that the time of mechanics, which he had been studying in Herbert Spencer, is not real time at all.
+
+    The sugar-water example comes from Creative Evolution (1907), where he extended duration from consciousness to life and the universe as a whole. The thesis made his name.
+  contrast: |
+    Kant held that time is a form of intuition, a structure the mind imposes on experience; Bergson held that lived duration is reality itself, while spatialised time is an abstraction.
+    Zeno argued that motion is impossible because it involves infinitely many points; Bergson replied that motion is indivisible and that Zeno confused it with the space traversed.
+
+    Husserl analysed the structure of time-consciousness phenomenologically, with retention and protention, offering a more rigorous description of experiences Bergson evoked. William James welcomed Bergson's account as close to his own idea of the stream of consciousness.
+  quotes:
+  - text: Pure duration is the form which the succession of our conscious states assumes when our ego lets itself live.
+    source: Time and Free Will, ch. 2 (tr. F. L. Pogson)
+  - text: If I want to mix a glass of sugar and water, I must, willy-nilly, wait until the sugar melts.
+    source: Creative Evolution, ch. 1 (tr. Arthur Mitchell)
+- id: elan-vital
+  title: The vital impulse
+  linkName: Élan vital
+  wiki: Élan vital
+  distractors:
+  - darwin
+  - spencer
+  - aristotle
+  prompt: |
+    Darwin's theory explained evolution by natural selection acting on small random variations. Others, following Herbert Spencer, saw evolution as a mechanical process. Finalists,
+    on the other side, held that evolution realises a predetermined plan. A French philosopher in 1907 rejected both mechanism and design.
+
+    Consider the eye, he suggested. The eye of a mollusc and the eye of a vertebrate evolved independently, along entirely different lines, yet arrived at remarkably similar structures.
+    How could random variations, accumulating separately, produce such convergence? And yet there was no blueprint either: the future of life is genuinely open and unforeseeable.
+
+    He proposed that life is driven by an original impulse, a current of creative energy that passes from generation to generation, dividing into different lines of evolution as it
+    meets the resistance of matter, inventing new forms as it goes.
+  statement:
+    text: |
+      Life, from its origin, is the continuation of one and the same impetus, divided into divergent lines of evolution. ... This impetus, sustained right along the lines of evolution among which it gets divided, is the fundamental cause of variations.
+    source: Creative Evolution, ch. 1 (1907), tr. Arthur Mitchell
+  meaning: |
+    The élan vital, or vital impulse, is Bergson's name for the creative force that he believed drives the evolution of life. In Creative Evolution (1907), he argued that neither
+    mechanism, which explains evolution as the accumulation of random variations under natural selection, nor finalism, which sees it as the realisation of a preconceived plan, can
+    account for the creativity of life.
+
+    Life, for Bergson, is a current of creative energy that pushes against the inertia of matter, organising it into ever more complex forms. As it encounters obstacles, it divides
+    into divergent lines: plants, which store energy; animals, which use it in movement; and, among animals, the lines of instinct, culminating in insects, and intelligence, culminating
+    in human beings.
+
+    Evolution is thus genuinely creative: it produces novelty that could not have been predicted, even in principle. The future is not contained in the past. Bergson saw this as
+    analogous to human freedom and to artistic creation. Human intelligence, with its tools and language, is one of the most remarkable products of this impulse, but it is only one line among many, not the goal of evolution.
+  interpretations: |
+    The élan vital made Bergson world-famous and inspired writers, artists and theologians, including George Bernard Shaw, Nikos Kazantzakis and the Jesuit palaeontologist Pierre
+    Teilhard de Chardin. It also influenced Alfred North Whitehead's process philosophy.
+
+    Biologists, however, generally rejected the élan vital as an unscientific vitalism, explaining nothing that the modern synthesis of genetics and natural selection could not explain.
+    Julian Huxley quipped that explaining life by an élan vital was like explaining a railway engine by an élan locomotif.
+
+    Some philosophers have defended Bergson's concept as a metaphor for the open-ended creativity of evolution, rather than a literal force, and connected it with theories of emergence
+    and self-organisation. The debate about vitalism has largely ended in biology. Philosophers still discuss it.
+  context: |
+    Creative Evolution (L'Évolution créatrice, 1907) was Bergson's most famous book, translated into many languages. It engaged closely with the biology of its time, including Darwin,
+    Lamarck, Weismann's germ-plasm theory and the debates between mechanists and vitalists.
+
+    It was published at the height of Bergson's fame, when his lectures at the Collège de France attracted fashionable crowds as well as students. Its literary qualities contributed to Bergson's Nobel Prize in Literature in 1927, and the book was read by artists, poets and political thinkers as well as philosophers, making Bergsonism a cultural phenomenon in Paris before the First World War. Its popularity even led the Catholic Church to place his works on its Index of Prohibited Books in 1914.
+  contrast: |
+    Darwin explained evolution by natural selection acting on random variations, without any guiding force; Bergson thought this inadequate to explain the creativity and convergence of
+    life. Herbert Spencer presented evolution as a mechanical process of increasing complexity, which Bergson criticised as reading the present back into the past.
+
+    Aristotle explained living things through final causes, purposes inherent in nature; Bergson rejected both Aristotelian finalism and modern mechanism in favour of open creativity. Teilhard de Chardin later fused Bergson's creative evolution with Christian theology. Biologists have mostly sided with Darwin.
+  quotes:
+  - text: Life, from its origin, is the continuation of one and the same impetus, divided into divergent lines of evolution.
+    source: Creative Evolution, ch. 1 (tr. Arthur Mitchell)
+  - text: The role of life is to insert some indetermination into matter.
+    source: Creative Evolution, ch. 2 (tr. Arthur Mitchell)
+- id: intuition
+  title: Grasping a thing from within
+  linkName: Intuition (Bergson)
+  wiki: Intuition
+  distractors:
+  - kant
+  - spinoza
+  - descartes
+  prompt: |
+    There are two profoundly different ways of knowing a thing, a French philosopher wrote in 1903. The first implies that we move round the object; the second that we enter into it.
+    The first depends on the point of view at which we are placed and on the symbols by which we express ourselves. The second neither depends on a point of view nor relies on any symbol.
+
+    Consider a character in a novel. The author can describe his actions, his words, his appearance at length; we come to know him from outside. But if, for a single moment, we could
+    coincide with the character himself, we would grasp him from within, in a simple, indivisible act, and all the descriptions would seem like so many partial views.
+
+    The first kind of knowledge, he argued, is analysis, the method of science and intellect. The second is a kind of intellectual sympathy, which he proposed as the method of metaphysics.
+  statement:
+    text: |
+      By intuition is meant the kind of intellectual sympathy by which one places oneself within an object in order to coincide with what is unique in it and consequently inexpressible. Analysis, on the contrary, is the operation which reduces the object to elements already known.
+    source: An Introduction to Metaphysics (1903), tr. T. E. Hulme
+  meaning: |
+    Intuition, for Bergson, is a method of knowing that grasps reality from within, in its movement and uniqueness, as opposed to analysis, which knows it from outside by breaking it into
+    parts and representing it through general concepts and symbols.
+
+    The intellect, Bergson argued, evolved for practical action on solid matter. It excels at dividing, measuring and manipulating, and its natural product is science. But it is
+    ill-suited to grasping duration, life and consciousness, which are continuous and creative. When it tries, it substitutes static snapshots for movement, a procedure Bergson compared
+    to the cinematograph, which reconstructs motion from still frames.
+
+    Intuition reverses the habitual direction of thought. It is not a mystical feeling or vague instinct, but a difficult effort of sympathetic attention, through which one coincides
+    with the flow of duration. Bergson held that metaphysics should use intuition, while science uses analysis, and that the two are complementary. Intuition, in other words, is reason stretched to follow movement, not reason abandoned. Bergson often said that the hardest part of philosophy is stating a problem well, and that intuition helps us see which problems are false ones.
+  interpretations: |
+    Bergson's account of intuition was attacked by critics, including Bertrand Russell, as anti-intellectualism, a rejection of reason in favour of feeling. Russell's essay "The
+    Philosophy of Bergson" (1912) was particularly scathing.
+
+    Defenders, such as Gilles Deleuze, argued that Bergson's intuition is a rigorous philosophical method, with precise rules, aimed at stating problems correctly and distinguishing
+    differences in kind. Others compare it with phenomenological description or with the "knowledge by acquaintance" of other philosophers.
+
+    Bergson's emphasis on intuition influenced artists and writers who sought to capture experience from within, including the Symbolists and modernist novelists. Philosophers of mind have also compared his account to the distinction between first-person and third-person knowledge, and to debates about whether subjective experience can be captured by objective scientific descriptions.
+  context: |
+    Bergson set out his view of intuition in "An Introduction to Metaphysics", published in the Revue de métaphysique et de morale in 1903, and later collected in The Creative Mind
+    (1934). The essay was translated into English by the poet and critic T. E. Hulme.
+
+    Bergson's critique of intellectual analysis was part of a broader reaction in the late nineteenth century against positivism and scientism, which he shared with James and others. Hulme's translation helped spread Bergson's ideas among English-language modernist writers. Hulme championed him in London.
+  contrast: |
+    Kant denied that human beings have intellectual intuition, the capacity to know things as they are in themselves; Bergson claimed that intuition grasps reality as duration. Spinoza
+    described a third kind of knowledge, intuitive knowledge, which sees things in their essence from the standpoint of eternity.
+
+    Descartes valued clear and distinct ideas obtained by analysis and method; Bergson argued that analysis distorts the continuous reality of life and consciousness. Russell, his sharpest critic, defended logical analysis as the proper method of philosophy, the very method Bergson regarded as distorting.
+  quotes:
+  - text: By intuition is meant the kind of intellectual sympathy by which one places oneself within an object in order to coincide with what
+      is unique in it.
+    source: An Introduction to Metaphysics (1903), tr. T. E. Hulme
+  - text: The intellect is characterized by a natural inability to comprehend life.
+    source: Creative Evolution, ch. 2 (tr. Arthur Mitchell)
+- id: memory
+  title: The past survives entire
+  linkName: Matter and Memory
+  wiki: Matter and Memory
+  distractors:
+  - locke
+  - freud
+  - augustine
+  prompt: |
+    Where are our memories kept? Neurologists of the late nineteenth century, studying patients with brain lesions who had lost the ability to speak or recognise words, believed that
+    memories were stored in specific places in the brain, like images in a cabinet. A French philosopher spent five years studying their research and reached a different conclusion.
+
+    There are, he argued, two kinds of memory. One is habit: the memory of a lesson learned by heart through repetition, which is really a set of motor mechanisms stored in the body. The
+    other is the memory of a particular event: the memory of reading the lesson on a certain day, which is unique and cannot be repeated. The brain, he argued, does not store this second
+    kind. It acts as a filter, selecting from the whole of the past those memories useful for present action.
+
+    The past, he concluded, survives in its entirety. What the brain does is to keep most of it out of consciousness.
+  statement:
+    text: |
+      The brain is no more than a kind of central telephonic exchange: its office is to allow communication, or to delay it. ... Memory is something other than a function of the brain.
+    source: Matter and Memory, ch. 1 and ch. 4 (1896), tr. N. M. Paul and W. S. Palmer
+  meaning: |
+    In Matter and Memory (1896), Bergson addressed the relation between mind and body through the problem of memory. He distinguished two forms of memory. Habit memory is the bodily
+    acquisition of mechanisms through repetition, like learning to recite a poem; it is stored in the body as motor patterns. Pure memory, or recollection, records each event of our
+    lives in its uniqueness, like the memory of a particular reading of the poem.
+
+    Bergson argued that the brain is not a storehouse of memories but an instrument of action, a "central telephonic exchange" that receives stimuli and organises responses. Pure memory
+    is not stored in the brain at all. The past survives in itself, virtually, and the brain's role is to select and actualise those memories relevant to present action, while
+    inhibiting the rest.
+
+    Bergson depicted this with the image of a cone, its point touching the plane of present action and its base containing the whole past. Different levels of memory correspond to
+    different degrees of tension of consciousness, from dreamlike recall to focused action. Brain damage, on this view, impairs the actualisation of memories, not the memories themselves.
+  interpretations: |
+    Matter and Memory is often considered Bergson's most original and difficult work. Its account of the brain as a filter rather than a producer of consciousness influenced William
+    James and was later taken up by Aldous Huxley in The Doors of Perception.
+
+    Neuroscientists generally reject Bergson's claim that memories are not stored in the brain, given evidence about the neural basis of memory. However, his distinction between habit
+    memory and recollection anticipated the modern distinction between procedural and episodic memory, and his emphasis on the brain's role in action resonates with "embodied"
+    approaches to cognition.
+
+    Gilles Deleuze drew on Bergson's concept of the "virtual" past in his own philosophy, and Merleau-Ponty engaged with his account of the body. It remains a classic.
+  context: |
+    Bergson wrote Matter and Memory after studying the neurological literature on aphasia for five years, especially the work of Paul Broca and Carl Wernicke on localisation of language
+    functions. He aimed to refute the materialist view that the mind is simply a product of the brain.
+
+    The book appeared in 1896, seven years after Time and Free Will, and prepared the way for his later work on life and evolution. Bergson read the clinical literature carefully, arguing that the patterns of memory loss after brain injury fit his theory better than the localisation theories of his day, which he examined case by case.
+  contrast: |
+    Locke grounded personal identity in memory and treated memories as ideas stored in the mind; Bergson distinguished bodily habit from pure recollection, which survives outside the
+    brain. Augustine described memory as a vast palace in which images are stored.
+
+    Freud, a contemporary, also held that the past is preserved in the unconscious, but explained its persistence through repression and psychological dynamics rather than Bergson's
+    metaphysics of duration. Contemporary neuroscience distinguishes episodic from procedural memory, echoing Bergson's two forms, while locating both in the brain. The debate goes on.
+  quotes:
+  - text: The brain is no more than a kind of central telephonic exchange.
+    source: Matter and Memory, ch. 1 (tr. N. M. Paul and W. S. Palmer)
+  - text: Memory is something other than a function of the brain.
+    source: Matter and Memory, ch. 4 (tr. N. M. Paul and W. S. Palmer)
+- id: laughter
+  title: The mechanical encrusted on the living
+  linkName: Laughter (Bergson)
+  wiki: Theories of humor
+  distractors:
+  - hobbes
+  - kant
+  - freud
+  prompt: |
+    A man running along the street stumbles and falls, and the passers-by laugh. Why? A French philosopher in 1900 suggested that they would not laugh if they thought he had suddenly
+    decided to sit down on the ground. They laugh because his sitting down is involuntary: through lack of elasticity, his muscles continued to perform the same movement when
+    circumstances demanded something else.
+
+    Life, he argued, requires constant attention and flexibility. What we laugh at is rigidity where we expect suppleness: the absent-minded professor, the repetitive gesture, the person
+    who behaves like a machine or a puppet, the bureaucrat who follows a rule absurdly. Something mechanical encrusted on the living.
+
+    And laughter, he suggested, is a social correction. By laughing, society punishes rigidity and recalls its members to the alertness and flexibility that social life demands.
+  statement:
+    text: |
+      The attitudes, gestures and movements of the human body are laughable in exact proportion as that body reminds us of a mere machine. ... Something mechanical encrusted upon the living.
+    source: 'Laughter: An Essay on the Meaning of the Comic, ch. 1 (1900), tr. C. Brereton and F. Rothwell'
+  meaning: |
+    In Laughter (Le Rire, 1900), Bergson proposed that the comic arises when something mechanical appears in the living: when human beings behave rigidly, automatically or repetitively,
+    like machines, instead of with the flexibility and attentiveness that life requires. His formula was "something mechanical encrusted upon the living".
+
+    Bergson identified many forms of comic mechanism. Physical comedy arises from involuntary, automatic movements, like stumbling. Comedy of character arises from fixed habits and
+    obsessions, the miser or the hypochondriac. Comedy of situation uses repetition, inversion and the "reciprocal interference of series", as in farces where two meanings of a
+    situation overlap. Comedy of language includes puns and absurd literalness.
+
+    Laughter, Bergson argued, has a social function. It is a gesture by which society corrects rigidity and eccentricity, and requires a certain detachment: we laugh only when our
+    emotions are not engaged. Comedy is addressed to the intelligence, not the heart, and it is always a group phenomenon. Bergson also noted that we laugh at things only insofar as they resemble human beings, and that laughter needs an echo: it is shared, social, and depends on a complicity among those who laugh together.
+  interpretations: |
+    Bergson's essay on laughter became one of the classic theories of humour, alongside the superiority theory of Hobbes and the incongruity theory associated with Kant and
+    Schopenhauer. It is often read as a special version of incongruity theory: the incongruity between the living and the mechanical.
+
+    Critics note that the theory does not explain all forms of humour, such as wordplay or absurdity, and that its emphasis on correction makes laughter seem harsh. Freud's Jokes and
+    Their Relation to the Unconscious (1905) offered a rival psychological account.
+
+    Film theorists have applied Bergson's theory to silent comedy, especially Charlie Chaplin and Buster Keaton, whose mechanical bodies and machines dramatise exactly the comic of
+    rigidity he described. It remains widely read. It remains widely cited.
+  context: |
+    Laughter was first published in three articles in the Revue de Paris in 1899 and as a book in 1900. It applies Bergson's general philosophy, the contrast between life as creative
+    flexibility and mechanism as rigidity, to an everyday phenomenon.
+
+    Bergson drew his examples largely from French comic theatre, especially Molière and the farces of Eugène Labiche, as well as from everyday life. The book was translated into English in 1911 and became one of Bergson's most popular works, read by comic writers and critics as well as philosophers, and it is still often reprinted today.
+  contrast: |
+    Hobbes explained laughter as "sudden glory", a feeling of superiority over others' weaknesses; Bergson's account includes an element of correction but focuses on mechanical rigidity.
+    Kant described laughter as arising from a strained expectation suddenly reduced to nothing, an incongruity theory.
+
+    Freud explained jokes as a release of repressed energy and a way of expressing forbidden thoughts, a psychological theory quite different from Bergson's social and metaphysical one. Modern psychologists study humour empirically, testing theories like these. Many find Bergson's account most convincing for physical comedy and farce.
+  quotes:
+  - text: Something mechanical encrusted upon the living.
+    source: Laughter, ch. 1 (tr. C. Brereton and F. Rothwell)
+  - text: Laughter is, above all, a corrective.
+    source: Laughter, ch. 3 (tr. C. Brereton and F. Rothwell)

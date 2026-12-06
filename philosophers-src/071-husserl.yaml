@@ -1,0 +1,323 @@
+id: husserl
+name: Edmund Husserl
+fullName: Edmund Gustav Albrecht Husserl
+born: 1859
+died: 1938
+group: continental
+wiki: Edmund Husserl
+sep: husserl
+tradition: Phenomenology
+lived: |
+  Born in 1859 in Prossnitz (Prostějov), Moravia, then part of the Austrian Empire, to a Jewish family of cloth merchants. He studied astronomy, mathematics and philosophy at Leipzig, Berlin and Vienna, earning a doctorate in mathematics in 1883 with work on the calculus of variations. In Vienna he attended Franz Brentano's lectures and turned to philosophy. He converted to Lutheranism in 1886. He taught at Halle, then Göttingen from 1901 and Freiburg from 1916, where Martin Heidegger was his assistant. His Logical Investigations (1900–01) launched phenomenology, and Ideas I (1913) introduced transcendental phenomenology. His son Wolfgang was killed at Verdun in 1916. After the Nazi seizure of power, as a man of Jewish birth he was barred from the university and isolated. He died in Freiburg in 1938. A Franciscan priest, Herman Van Breda, smuggled his 40,000 pages of shorthand manuscripts to Leuven, saving them.
+giveaways:
+- husserl
+- husserlian
+- freiburg
+- göttingen
+- logical investigations
+- brentano
+overview: |
+  Edmund Husserl was a German philosopher and mathematician who founded phenomenology, one of the most influential movements in twentieth-century
+  philosophy. Phenomenology is the study of the structures of experience and consciousness, as they appear from the first-person point of view. Its
+  rallying cry was "to the things themselves": philosophy should describe what is actually given in experience, without presuppositions or theories.
+
+  Husserl began by criticising psychologism, the view that logic and mathematics are branches of psychology, arguing in the Logical Investigations that
+  logical truths are ideal and objective. He then developed a method for studying consciousness. Following his teacher Brentano, he held that consciousness
+  is intentional: it is always consciousness of something. Every act of perceiving, remembering, imagining or judging is directed toward an object, and has a
+  structure that can be described.
+
+  To study this structure, Husserl proposed the phenomenological reduction, or epoché: suspending, or "bracketing", our natural belief in the existence of
+  the external world, in order to attend to the world purely as it appears to consciousness. He also proposed eidetic analysis, seeking the essential
+  structures of experience by imaginatively varying examples. He analysed perception, time-consciousness, the body, empathy and our experience of other
+  minds.
+
+  In his late work, The Crisis of European Sciences, Husserl introduced the concept of the "lifeworld", the everyday world of lived experience that science
+  presupposes but forgets. His students and readers, including Heidegger, Sartre, Merleau-Ponty, Levinas, Edith Stein and Derrida, transformed his ideas.
+quotes:
+- text: We want to go back to the "things themselves".
+  source: Logical Investigations, vol. 2, Introduction, §2 (1901)
+- text: Philosophy as science, as serious, rigorous, indeed apodictically rigorous, science — the dream is over.
+  source: The Crisis of European Sciences, Appendix (1936)
+- text: All consciousness is consciousness of something.
+  source: Cartesian Meditations, §14 (paraphrase)
+concepts:
+- id: intentionality
+  title: Consciousness is always of something
+  linkName: Intentionality
+  wiki: Intentionality
+  distractors:
+  - brentano
+  - descartes
+  - sartre
+  prompt: |
+    Think of any experience you have: seeing a tree, remembering a holiday, fearing an exam, wishing for summer, doubting a claim. A German philosopher at the turn of the twentieth
+    century pointed out what all of them have in common. Each is directed toward something. Seeing is seeing something; remembering is remembering something; fearing is fearing
+    something, even if what is feared does not exist.
+
+    This directedness, he argued, is the fundamental feature of consciousness. Every act of consciousness has two sides: the act itself, the seeing or remembering or judging, which he
+    called noesis; and the object as it is meant or intended in that act, which he called noema. The same tree can be perceived, remembered, imagined or described, and each time it is
+    given in a different way.
+
+    Philosophy, he proposed, should describe these structures carefully, without first asking how the mind connects to an external world.
+  statement:
+    text: |
+      It belongs as a general feature to the essence of every actual cogito to be a consciousness of something.
+    source: Ideas Pertaining to a Pure Phenomenology, vol. 1, §84 (1913), tr. F. Kersten
+  meaning: |
+    Intentionality is the "aboutness" or directedness of consciousness: the fact that mental acts are always directed toward objects. Husserl took the concept from his teacher Franz
+    Brentano, who had proposed it as the mark that distinguishes mental from physical phenomena, and made it the central theme of phenomenology.
+
+    For Husserl, every intentional experience has a structure. The noesis is the act of consciousness, with its particular quality, such as perceiving, imagining, judging or valuing.
+    The noema is the object as intended, the object just as it is meant in the act: the tree as seen from this side, in this light, as beautiful. The same object can be intended
+    through many different noemata.
+
+    Intentionality does not depend on the object's existence. One can imagine a unicorn or fear a ghost. Husserl argued that phenomenology studies the intentional structure of
+    experience as such, describing how objects are constituted, how they come to have meaning for us, in the flow of conscious life. Describing these structures, rather than explaining them causally, was the task he set for philosophy.
+  interpretations: |
+    Husserl's account of intentionality shaped all of phenomenology. Heidegger reinterpreted it as a feature of our practical being-in-the-world rather than of consciousness, and Sartre
+    used it to argue that consciousness has no contents, being nothing but a relation to the world. Merleau-Ponty located intentionality in the body.
+
+    In analytic philosophy, intentionality became a central problem for philosophy of mind, discussed by Roderick Chisholm, John Searle and Daniel Dennett, among others. A key question
+    is whether intentionality can be explained in physical terms, a problem sometimes called the problem of "naturalising" intentionality.
+
+    Scholars still debate whether the noema is an abstract meaning, similar to Frege's sense, or the object itself as experienced. It remains a central theme in philosophy of mind.
+  context: |
+    Husserl developed his theory of intentionality in the Logical Investigations (1900–01) and refined it in Ideas I (1913), where he introduced the terms noesis and noema. He had studied
+    with Brentano in Vienna from 1884 to 1886.
+
+    Brentano had revived the medieval scholastic term intentio in his Psychology from an Empirical Standpoint (1874). Husserl's version emphasised the meaning structure of acts rather
+    than the "inexistence" of objects in the mind. Husserl's early training in mathematics shaped his ambition to make philosophy a rigorous science, and his analysis of intentional acts began with the question of what we mean when we use numbers and logical concepts.
+  contrast: |
+    Brentano defined intentionality as the mark of the mental, with objects existing "in" the mind; Husserl rejected this, insisting that consciousness is directed toward objects
+    themselves, not mental images. Descartes treated ideas as representations in the mind, raising the problem of how they relate to external things.
+
+    Sartre radicalised intentionality, holding that consciousness is entirely outward-directed, with no inner contents at all: "all consciousness is consciousness of something", and
+    therefore consciousness is nothing in itself. Heidegger, in turn, located intentionality in practical involvement rather than in conscious acts.
+  quotes:
+  - text: It belongs as a general feature to the essence of every actual cogito to be a consciousness of something.
+    source: Ideas I, §84 (tr. F. Kersten)
+  - text: We want to go back to the "things themselves".
+    source: Logical Investigations, vol. 2, Introduction, §2 (1901)
+- id: epoche
+  title: Bracketing the world
+  linkName: Epoché
+  wiki: Epoché
+  distractors:
+  - descartes
+  - pyrrho
+  - sextus-empiricus
+  prompt: |
+    In everyday life, we simply take the world for granted. We assume that the things we see exist, that other people have minds, that the past happened, that science describes
+    reality. A German philosopher called this the natural attitude, and proposed that philosophy must begin by suspending it.
+
+    He did not mean that we should doubt the world's existence, as Descartes had tried to do. He meant that we should put our belief in it out of play, set it aside, "bracket" it, so
+    that we can attend to the world purely as it appears to us. The existence of the tree is not denied; it is simply left out of consideration, so that we can describe how the tree is
+    given in experience.
+
+    He borrowed a Greek word from the ancient sceptics, who had used it for suspending judgement. Through this suspension, he believed, a new field of research would open up: pure
+    consciousness and its achievements.
+  statement:
+    text: |
+      We put out of action the general positing which belongs to the essence of the natural attitude; we parenthesize everything which that positing encompasses with respect to being.
+    source: Ideas I, §32 (tr. F. Kersten)
+  meaning: |
+    The epoché, or phenomenological reduction, is Husserl's method for beginning philosophy without presuppositions. In the "natural attitude", we take for granted the existence of the
+    world and of the objects in it. Husserl proposed suspending this belief, not denying it, but "bracketing" it, so that we can study the world purely as a phenomenon, as it appears
+    to consciousness.
+
+    The epoché does not lead to scepticism or solipsism. Everything remains as it was, but now considered purely as experienced: the tree as perceived, the memory as remembered, the
+    other person as encountered. This shift allows the phenomenologist to describe the structures through which the world is given and constituted in consciousness.
+
+    Husserl distinguished several reductions. The eidetic reduction moves from particular facts to essences, by imaginatively varying an example to find what cannot change. The
+    transcendental reduction leads back to transcendental subjectivity, the consciousness in and through which the world has its sense and validity. The reduction thus turns attention from what is experienced to how it is experienced, revealing the meaning-giving activity of consciousness that normally remains hidden behind our absorption in things.
+  interpretations: |
+    The epoché is one of the most debated aspects of Husserl's phenomenology. Heidegger and Merleau-Ponty questioned whether a complete reduction is possible; Merleau-Ponty wrote that
+    the most important lesson of the reduction is the impossibility of a complete reduction, since we are always already in the world.
+
+    Critics accused Husserl of falling back into Cartesian idealism, placing the world inside consciousness. Defenders argue that the reduction is a methodological shift of attention,
+    not a metaphysical claim about the world's dependence on the mind.
+
+    The idea of bracketing has been adopted in qualitative research methods in psychology and the social sciences, where researchers try to set aside their assumptions to describe
+    participants' experiences. Debate continues over what exactly it achieves. It remains contested.
+  context: |
+    Husserl introduced the reduction in lectures of 1907, published as The Idea of Phenomenology, and set it out in Ideas I (1913) and Cartesian Meditations (1931), based on lectures
+    at the Sorbonne in 1929.
+
+    The Greek term epoché, meaning suspension or withholding, comes from the ancient Pyrrhonian sceptics, who suspended judgement to achieve tranquillity. Husserl used it for a different,
+    methodological purpose. Husserl returned to the reduction throughout his life, offering several different routes into it, including a Cartesian way through doubt, a psychological way through reflection on experience, and a way through the lifeworld, and he never regarded his presentations of it as final.
+  contrast: |
+    Descartes doubted the existence of the external world to find an indubitable foundation in the thinking self; Husserl suspended belief without doubting, to study experience as
+    such. The ancient sceptics, such as Pyrrho and Sextus Empiricus, practised epoché to reach tranquillity through suspension of judgement.
+
+    Heidegger rejected the transcendental reduction, arguing that we cannot step outside our being-in-the-world, and turned phenomenology toward the analysis of human existence. Merleau-Ponty retained the reduction but insisted that it could never be completed, since our embodied existence always precedes and exceeds reflection. For him, the reduction reveals our inherence in the world rather than a detached transcendental ego.
+  quotes:
+  - text: We put out of action the general positing which belongs to the essence of the natural attitude.
+    source: Ideas I, §32 (tr. F. Kersten)
+  - text: The most important lesson which the reduction teaches us is the impossibility of a complete reduction.
+    source: Maurice Merleau-Ponty, Phenomenology of Perception, Preface (1945), on Husserl
+- id: lifeworld
+  title: The world science forgets
+  linkName: Lifeworld
+  wiki: Lifeworld
+  distractors:
+  - heidegger
+  - habermas
+  - galileo
+  prompt: |
+    In 1935, as Europe drifted toward catastrophe, an aging German philosopher, barred from his university, gave lectures in Vienna and Prague on what he called the crisis of the
+    European sciences. The sciences were more successful than ever. Yet they had lost their meaning for human life.
+
+    Since Galileo, he argued, modern science had replaced the world we actually experience, with its colours, sounds, warmth and meanings, by a mathematised world of measurable
+    quantities. This idealised world was then taken to be the true reality, while the world of everyday experience was dismissed as merely subjective. But science itself grows out of
+    everyday experience and depends on it at every step.
+
+    He called this forgotten ground the world of life: the pre-given world in which we live, act, perceive and understand one another, before any theory.
+  statement:
+    text: |
+      The life-world ... is always already there, existing in advance for us, the "ground" of all praxis whether theoretical or extratheoretical. ... Galileo ... is at once a discovering and a concealing genius.
+    source: The Crisis of European Sciences and Transcendental Phenomenology, §§9h, 37 (1936), tr. David Carr
+  meaning: |
+    The lifeworld (Lebenswelt) is Husserl's term for the world as it is lived and experienced in everyday life, before scientific theorising: the world of tables and trees, colours and
+    sounds, other people, practical tasks and shared meanings. It is the taken-for-granted horizon of all our activities, including science.
+
+    Husserl argued that modern science, beginning with Galileo, had mathematised nature, replacing the qualitative world of experience with an idealised world of geometrical shapes and
+    quantities. This was an enormous achievement, but it led to a forgetting: the mathematical world came to be seen as the real world, while the lifeworld was dismissed as subjective
+    appearance. Galileo was thus "at once a discovering and a concealing genius".
+
+    This forgetting produced a crisis. Science lost touch with the human meaning of its own activity and could say nothing about questions of reason, value and purpose. Husserl
+    proposed that phenomenology, by returning to the lifeworld and showing how science arises from it, could restore the meaning of science and reason. It was his final great theme.
+  interpretations: |
+    The concept of the lifeworld has been highly influential in philosophy and the social sciences. Alfred Schutz developed a phenomenological sociology of the everyday lifeworld, and
+    Jürgen Habermas made the lifeworld a central concept in his theory of communicative action, contrasting it with the "systems" of money and power that colonise it.
+
+    Merleau-Ponty and Heidegger developed related ideas of pre-reflective experience and everyday being-in-the-world. Philosophers of science have discussed Husserl's critique of
+    scientific objectivism, and the concept has influenced environmental philosophy and medical ethics, which emphasise lived experience of illness.
+
+    Critics ask whether there is a single, pre-theoretical lifeworld, or whether lifeworlds vary across cultures and history. Recent work in the philosophy of science and in science studies continues to explore the relation between scientific models and everyday experience, often citing Husserl.
+  context: |
+    The Crisis of European Sciences and Transcendental Phenomenology was Husserl's last work, based on lectures in Vienna and Prague in 1935. Its first two parts were published in
+    Belgrade in 1936, since Husserl, of Jewish origin, could not publish in Nazi Germany. The rest was published posthumously in 1954.
+
+    The work responded to the political and cultural crisis of Europe in the 1930s, which Husserl saw as a crisis of reason, and to the rise of irrationalism, including Heidegger's
+    philosophy. It was his last major project.
+  contrast: |
+    Heidegger described everyday being-in-the-world and the readiness-to-hand of tools, a related but more practical analysis of pre-theoretical experience. Habermas used the lifeworld
+    as the background of shared meanings for communicative action, threatened by bureaucratic and economic systems.
+
+    Galileo, in Husserl's account, inaugurated the mathematisation of nature, treating the book of nature as written in the language of mathematics and relegating sensory qualities to
+    the subjective. Contemporary philosophers such as Wilfrid Sellars contrasted the "manifest image" of the world with the "scientific image", a distinction close to Husserl's, though Sellars gave priority to the scientific image as the ultimate measure of what there is.
+  quotes:
+  - text: Galileo ... is at once a discovering and a concealing genius.
+    source: The Crisis of European Sciences, §9h (tr. David Carr)
+  - text: Merely fact-minded sciences make merely fact-minded people.
+    source: The Crisis of European Sciences, §2 (tr. David Carr)
+- id: time-consciousness
+  title: Retention, primal impression, protention
+  linkName: Husserl's phenomenology of time
+  wiki: Time-consciousness
+  distractors:
+  - augustine
+  - bergson
+  - james
+  prompt: |
+    When you hear a melody, a German philosopher asked, what exactly do you experience? At any instant only one note is sounding. Yet you do not hear a series of disconnected notes; you
+    hear a melody. The previous notes have not simply vanished, and the coming notes are somehow already anticipated. How is this possible?
+
+    He proposed that every moment of consciousness has three aspects. There is the primal impression of the note now sounding. There is retention, in which the just-past notes are still
+    held, not remembered as in recollection, but retained as just having been. And there is protention, an anticipation of what is about to come.
+
+    The present, he argued, is not a knife-edge instant but a living present, extended in both directions. Without this structure, we could never experience a melody, a sentence, or
+    any movement at all.
+  statement:
+    text: |
+      The "source-point" with which the "production" of the enduring object begins is a primal impression. ... The tone-now changes into a tone-having-been; the impressional consciousness, constantly flowing, passes over into ever new retentional consciousness.
+    source: On the Phenomenology of the Consciousness of Internal Time, §11 (lectures 1905), tr. John Brough
+  meaning: |
+    Husserl's analysis of internal time-consciousness describes how we experience temporal objects, such as melodies, movements and sentences, which extend over time. If consciousness
+    were a series of isolated instants, each containing only what is present now, we could never experience duration or succession.
+
+    Husserl argued that each phase of consciousness has a threefold structure. The primal impression is the consciousness of the now. Retention holds on to the immediately past phases,
+    which are still given, though as "just past", fading gradually. Protention anticipates the immediate future, what is about to come. Together they form a "living present", with a
+    temporal width.
+
+    Retention differs from recollection. When I remember yesterday's concert, I reproduce a past experience in a new act. Retention, by contrast, is part of the present experience itself,
+    the immediate holding of what has just elapsed. Husserl also argued that this time-structure underlies all consciousness, so that consciousness is fundamentally temporal, a
+    constant flow. Our very sense of an enduring self rests, for Husserl, on this temporal structure, which unifies the flow of experience into a continuous life.
+  interpretations: |
+    Husserl's analysis of time-consciousness is often regarded as one of the most brilliant achievements of phenomenology. Heidegger, who edited the lectures for publication in 1928,
+    developed his own account of temporality as the meaning of human existence. Merleau-Ponty and Derrida also engaged closely with it, Derrida arguing that retention undermines the
+    idea of a pure present.
+
+    Cognitive scientists and philosophers of mind, such as Francisco Varela and Dan Zahavi, have used Husserl's model to study the temporal structure of perception and the "specious
+    present", a term introduced by E. R. Clay and popularised by William James.
+
+    The model has also been applied to music perception and to the study of disorders of time experience. It is still widely studied. Its influence continues.
+  context: |
+    Husserl gave lectures on time-consciousness in Göttingen in 1905 and continued to work on the topic for decades. Edith Stein, his assistant, prepared the manuscripts, and Heidegger
+    published them in 1928 as Lectures on the Phenomenology of Internal Time-Consciousness. Further manuscripts were published later.
+
+    Husserl's analysis responded to Augustine's famous puzzle about time in the Confessions, which he called the most profound treatment of the problem before his own. Heidegger's edition was based on Stein's arrangement of the manuscripts, which combined texts from different periods, and scholars now use the later critical edition in Husserliana to trace how Husserl's views on time developed and changed.
+  contrast: |
+    Augustine asked how we can measure time if the past is no longer and the future not yet, and located time in the soul's memory, attention and expectation. Bergson described time as
+    lived duration, a continuous flow that cannot be divided into instants.
+
+    William James described the "specious present", a short duration of which we are immediately aware, and the stream of consciousness, ideas close to Husserl's living present. Husserl's analysis is more systematic than any of these predecessors, distinguishing the layers of time-constitution down to the absolute flow of consciousness itself.
+  quotes:
+  - text: The tone-now changes into a tone-having-been.
+    source: On the Phenomenology of the Consciousness of Internal Time, §11 (tr. John Brough)
+  - text: The analysis of time-consciousness is an age-old crux of descriptive psychology and theory of knowledge.
+    source: On the Phenomenology of the Consciousness of Internal Time, §1 (tr. John Brough)
+- id: empathy
+  title: How we experience other minds
+  linkName: Intersubjectivity
+  wiki: Intersubjectivity
+  distractors:
+  - stein
+  - descartes
+  - sartre
+  prompt: |
+    I can perceive my own thoughts and feelings directly. But I cannot perceive yours in the same way. All I see is your body, your face, your movements. How, then, do I experience you
+    as another conscious being, a subject with your own perspective on the world, rather than a mere object?
+
+    A German philosopher, seeking to avoid the trap of solipsism, the idea that only my own mind can be known, devoted much of his late work to this question. He argued that I
+    experience the other's body as a living body like my own, through a kind of "pairing" or "appresentation": just as I see the back of a cube without seeing it directly, I experience
+    the other's inner life as co-given with their visible body.
+
+    Through such experience, he argued, the world becomes not just my world, but our world, shared by a community of subjects, which gives it its objectivity.
+  statement:
+    text: |
+      The Other is a "mirroring" of my own self and yet not a mirroring proper, an analogue of my own self and yet again not an analogue in the usual sense.
+    source: Cartesian Meditations, Fifth Meditation, §44 (1931), tr. Dorion Cairns
+  meaning: |
+    Husserl's theory of intersubjectivity addresses how we experience other subjects and how the world comes to be shared and objective. In the Fifth Cartesian Meditation, he asked how,
+    starting from my own experience, I can constitute the other as another ego, with his own experiences, rather than as a mere physical body.
+
+    His answer was "analogical apperception" or "pairing". I experience my own body (Leib) as a living body through which I perceive and act. When I see another body behaving in similar
+    ways, it is spontaneously "paired" with mine, and I experience it as a living body animated by a consciousness like mine. The other's experiences are not directly given, but
+    "appresented", co-intended along with the body, as the hidden sides of a perceived object are.
+
+    Intersubjectivity is crucial for Husserl because the objectivity of the world depends on it. The world is not merely my private representation but a world given to a community of
+    subjects, a "transcendental intersubjectivity". Husserl also studied empathy (Einfühlung) as the basic act in which others are given.
+  interpretations: |
+    Husserl's account of intersubjectivity has been praised for its subtlety and criticised for its starting point. Critics such as Alfred Schutz and Levinas argued that beginning from
+    the solitary ego makes it impossible to reach the genuine otherness of the other. Levinas held that the other's face confronts me before any constitution, as an ethical demand.
+
+    Edith Stein, Husserl's student, wrote a dissertation On the Problem of Empathy (1917), developing the phenomenology of empathy. Merleau-Ponty emphasised the bodily, pre-reflective
+    basis of intersubjectivity.
+
+    Contemporary research on empathy, social cognition and "theory of mind" in psychology and neuroscience, including work on mirror neurons, has revived interest in Husserl's account. Phenomenologists such as Dan Zahavi defend a direct-perception account of empathy rooted in this tradition.
+  context: |
+    Husserl developed his account of intersubjectivity in lectures at the Sorbonne in 1929, published in French as Cartesian Meditations in 1931, and in thousands of pages of research
+    manuscripts, published posthumously in three volumes on intersubjectivity.
+
+    The problem was pressing for Husserl because his transcendental phenomenology, starting from the consciousness of the individual, was accused of solipsism. The Fifth Meditation is the longest and most difficult part of the book, and Husserl himself remained dissatisfied with it, continuing to revise his account for the rest of his life. The French translation was prepared with the help of Emmanuel Levinas, who would later develop his own philosophy of the other in critical dialogue with it.
+  contrast: |
+    Descartes, starting from the thinking self, could know other minds only by inference from their behaviour; Husserl argued that others are given in a specific form of experience,
+    not inferred. Edith Stein developed a detailed phenomenology of empathy under Husserl's supervision.
+
+    Sartre described the encounter with the other through "the look", in which I experience myself as an object for another, a more conflictual account than Husserl's pairing. Levinas, Husserl's translator, argued that the other is encountered first as an ethical demand, not constituted by my consciousness.
+  quotes:
+  - text: The Other is a "mirroring" of my own self and yet not a mirroring proper.
+    source: Cartesian Meditations, Fifth Meditation, §44 (tr. Dorion Cairns)
+  - text: The intrinsically first being ... is transcendental intersubjectivity.
+    source: Cartesian Meditations, §64 (tr. Dorion Cairns)
