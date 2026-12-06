@@ -1,0 +1,321 @@
+id: nishida
+name: Nishida Kitarō
+fullName: Nishida Kitarō
+born: 1870
+died: 1945
+group: continental
+wiki: Kitaro Nishida
+sep: nishida-kitaro
+tradition: Kyoto School; Zen-influenced philosophy
+lived: |
+  Born in 1870 in Unoke, a village near Kanazawa on the Sea of Japan coast, to a family of village headmen. He left his school in protest against its authoritarian regime and entered Tokyo Imperial University as a "special student", a lower status that rankled. For years he taught at secondary schools in Kanazawa, practising Zen meditation intensively under several masters, and received the lay name Sunshin. His first book, An Inquiry into the Good (1911), made him famous. He taught at Kyoto Imperial University from 1910 until 1928, where he and his successor Tanabe Hajime founded what became known as the Kyoto School. His daily walks along a canal path gave the "Philosopher's Path" in Kyoto its name. He suffered many personal losses, including the deaths of his wife and several of his children. He died in Kamakura in June 1945, weeks before the end of the war.
+giveaways:
+- nishida
+- kitarō
+- kitaro
+- kyoto school
+- philosopher's path
+- kanazawa
+- an inquiry into the good
+overview: |
+  Nishida Kitarō was the most important Japanese philosopher of the twentieth century and the founder of the Kyoto School. He sought to articulate, in the
+  language of Western philosophy, insights drawn from East Asian traditions, especially Zen Buddhism, and so to create a genuinely world philosophy in which
+  East and West could meet.
+
+  In An Inquiry into the Good (1911), Nishida developed the idea of "pure experience": experience as it is before the division into subject and object, as
+  when one is wholly absorbed in listening to music or in skilled action. Reality, he argued, is fundamentally this undivided experience, and the distinctions
+  of ordinary thought are later abstractions from it. He drew on William James, Bergson and German idealism as well as Zen.
+
+  Nishida later developed the "logic of place" (basho). Western logic, he argued, is a logic of the subject: it asks what things are by predicating
+  properties of subjects. He proposed instead a logic of the place in which things are, culminating in the "place of absolute nothingness", the ultimate
+  context within which all being and consciousness arise. He also spoke of the "self-identity of absolute contradictories", the unity of opposites such as
+  one and many, self and world, which cannot be reduced to one another.
+
+  Nishida's political writings during the war, which spoke of Japan's role in the world, remain controversial. His philosophy influenced Tanabe Hajime,
+  Nishitani Keiji and comparative philosophy worldwide.
+quotes:
+- text: It is not that experience exists because there is an individual, but that an individual exists because there is experience.
+  source: An Inquiry into the Good, Preface (1911), tr. Masao Abe and Christopher Ives
+- text: The deepest religion is that of the person who has realized the unity of God and humanity.
+  source: An Inquiry into the Good, book 4 (paraphrase)
+- text: My life has been very simple. Its first half was spent in front of the blackboard, the latter half behind it.
+  source: Retirement reflection (1928), as commonly translated
+concepts:
+- id: pure-experience
+  title: Experience before subject and object
+  linkName: Pure experience
+  wiki: An Inquiry into the Good
+  distractors:
+  - james
+  - bergson
+  - husserl
+  prompt: |
+    When a musician is completely absorbed in playing a difficult piece, a Japanese philosopher observed, there is no awareness of "I" playing "the music". There is only the playing, one
+    unbroken flow. The same is true when a climber is engrossed in a difficult route, or when we are captivated by a beautiful sound before we have even named it.
+
+    He called this pure experience: experience as it is before any thought has divided it into a subject who experiences and an object that is experienced, before judgement, before
+    reflection. In this moment, he argued, we are in contact with reality itself. The distinctions we normally take for granted, between self and world, mind and matter, are later
+    products of reflection, abstractions from this original unity.
+
+    It is not that experience exists because there is an individual, he wrote. It is that an individual exists because there is experience.
+  statement:
+    text: |
+      To experience means to know facts just as they are, to know in accordance with facts by completely relinquishing one's own fabrications. ... When one directly experiences one's own state of consciousness, there is not yet a subject or an object, and knowing and its object are completely unified.
+    source: An Inquiry into the Good, book 1, ch. 1 (1911), tr. Masao Abe and Christopher Ives
+  meaning: |
+    Pure experience (junsui keiken) is the central concept of Nishida's first major work, An Inquiry into the Good (Zen no kenkyū, 1911). It refers to experience in its immediate,
+    undivided state, prior to the distinction between subject and object and prior to conceptual thought. In pure experience, knower and known, self and world, are one.
+
+    Nishida argued that pure experience is the fundamental reality, not a subjective state of an individual mind. Individuals, objects, and the distinctions between them arise
+    through reflection, which analyses and divides the original unity. Thinking and willing are not opposed to pure experience but are its developments, as a unifying activity
+    unfolds through differentiation and reunification.
+
+    Nishida drew the term from William James, but transformed it with ideas from Zen Buddhism, which emphasises direct, non-dual awareness, and from German idealism's notion of a
+    self-developing whole. He applied the concept to ethics, defining the good as the realisation of the true self through unity with reality, and to religion, as the deepest
+    unity of the self with the universe.
+  interpretations: |
+    An Inquiry into the Good is widely regarded as the first original work of modern Japanese philosophy, and it remains one of the most widely read philosophical books in Japan. Its
+    synthesis of Zen and Western thought inspired later Kyoto School thinkers and comparative philosophers.
+
+    Scholars debate how far Nishida's pure experience derives from Zen practice and how far from Western sources such as James, Bergson and Fichte. D. T. Suzuki, Nishida's lifelong
+    friend, presented Zen to the West in terms close to Nishida's.
+
+    Critics, including Nishida himself in later years, worried that the concept remained too psychological, centred on individual consciousness, which led him to develop the logic of
+    place. Translations into English, German and other languages have made it a classic of world philosophy.
+  context: |
+    Nishida wrote An Inquiry into the Good while teaching at the Fourth Higher School in Kanazawa, during years of intensive Zen practice. Parts were published as articles before the
+    book appeared in 1911, shortly after he moved to Kyoto University.
+
+    The book was written in a Japan rapidly modernising after the Meiji Restoration, when Japanese intellectuals were absorbing Western philosophy and seeking to relate it to their own
+    traditions. Nishida's diaries from these years record long hours of zazen alongside his reading of Western philosophy, and he sometimes doubted whether scholarship and meditation could be reconciled at all.
+  contrast: |
+    William James used "pure experience" for the immediate flux of life prior to reflection, the "primal stuff" of reality, a concept Nishida adopted and transformed. Bergson's
+    intuition of duration grasped reality from within, prior to intellectual analysis, an approach Nishida admired.
+
+    Husserl described consciousness as always intentional, directed at objects, which retains the subject-object structure that Nishida's pure experience sought to go beneath. Nishida's pure experience is thus closer to James's and Bergson's flowing immediacy, but he gave it a metaphysical and religious depth drawn from Zen, treating it as the ground of the self, morality and religion alike.
+  quotes:
+  - text: It is not that experience exists because there is an individual, but that an individual exists because there is experience.
+    source: An Inquiry into the Good, Preface (1911), tr. Masao Abe and Christopher Ives
+  - text: To experience means to know facts just as they are.
+    source: An Inquiry into the Good, book 1, ch. 1 (1911), tr. Masao Abe and Christopher Ives
+- id: basho
+  title: The logic of place
+  linkName: Basho (philosophy)
+  wiki: Basho (philosophy)
+  distractors:
+  - aristotle
+  - plato
+  - heidegger
+  prompt: |
+    Aristotle had defined a substance as that which is always a subject and never a predicate: Socrates can be described as wise or snub-nosed, but nothing can be described as
+    "Socrates". Western logic since then, a Japanese philosopher argued, had been a logic of the subject, asking what things are by attributing properties to them.
+
+    He proposed turning this upside down. Instead of asking about the subject, he asked about the place in which subjects and predicates are found. Every thing exists somewhere, within a
+    context or field that makes it possible. A judgement places a particular within a universal; consciousness is the place in which objects appear. But what is the place of all places?
+
+    It could not itself be a thing or a being, he reasoned, for then it would need a further place. The ultimate place must be a nothingness, an absolute nothingness that embraces both
+    being and non-being.
+  statement:
+    text: |
+      That which is, is in something. ... Being must exist in a place, and the place of being and nothing must be absolute nothingness.
+    source: '"Basho" (Place, 1926), in Nishida Kitarō Zenshū, vol. 4 (paraphrase)'
+  meaning: |
+    The logic of basho, usually translated "place" or "topos", is Nishida's mature attempt to articulate a non-dualistic philosophy. Western logic, he argued, takes the grammatical
+    subject as the basic reality and treats predicates as properties of it. Nishida proposed instead a "predicate logic" or logic of place, which asks about the field or context in which
+    things exist and are determined.
+
+    Nishida described a series of increasingly encompassing places. The place of being is the physical world, where objects exist. The place of relative nothingness is consciousness,
+    in which objects appear and which cannot itself be an object. The place of absolute nothingness is the ultimate context, beyond the distinction between being and non-being, within
+    which consciousness and the world arise.
+
+    Absolute nothingness is not mere emptiness or non-existence, but the dynamic, self-negating ground of all reality, which Nishida related to the Buddhist concept of emptiness
+    (śūnyatā). The true self, he held, is discovered when the self negates itself and finds itself within this place. It is the ground of everything.
+  interpretations: |
+    The logic of basho is considered Nishida's most original philosophical contribution, and it became the foundation of the Kyoto School's philosophy of absolute nothingness, developed
+    by Tanabe Hajime and Nishitani Keiji. Nishitani's Religion and Nothingness (1961) brought these ideas into dialogue with Western nihilism and existentialism.
+
+    Western scholars have compared basho with Plato's chōra, the receptacle in the Timaeus, which Nishida himself cited, with Heidegger's thinking about being and nothing, and with
+    process philosophy.
+
+    Critics find the logic of place obscure, and debate whether it can be formulated as a logic in any rigorous sense. It is now widely discussed in comparative philosophy, environmental philosophy and theories of place, where Nishida's insistence that things are always situated in fields of relation has found new readers, and in Buddhist–Christian dialogue.
+  context: |
+    Nishida introduced the concept in the essay "Basho" (1926), published in the journal Tetsugaku Kenkyū, and developed it in From the Acting to the Seeing (1927) and later works.
+    He explicitly took up Aristotle's definition of substance and Plato's chōra as points of departure.
+
+    The term basho, an ordinary Japanese word for "place" or "location", was given a technical philosophical meaning by Nishida. Contemporaries found the essay extremely difficult, and Tanabe Hajime, Nishida's colleague, published a critique in 1930 accusing it of a quasi-religious mysticism, which began a long debate between the two thinkers that shaped the Kyoto School.
+  contrast: |
+    Aristotle defined substance as a subject that is never a predicate; Nishida reversed the emphasis, seeking a "predicate that is never a subject", the encompassing place. Plato's
+    chōra, the receptacle in which forms appear, offered Nishida a Western precedent for thinking about place.
+
+    Heidegger asked about the meaning of being and the role of nothing in revealing it, a question close to Nishida's, though developed through the analysis of human existence rather
+    than a logic of place. Nishida thus reversed a long Western tradition. It was a bold move.
+  quotes:
+  - text: That which is, is in something.
+    source: '"Basho" (1926), paraphrase'
+  - text: True self-awareness lies in the self seeing itself within itself as absolute nothingness.
+    source: The Self-Aware System of Universals (1930), paraphrase
+- id: absolute-contradictory
+  title: The unity of absolute opposites
+  linkName: Absolute contradictory self-identity
+  wiki: Kitaro Nishida
+  distractors:
+  - hegel
+  - heraclitus
+  - nagarjuna
+  prompt: |
+    Hegel had taught that opposites are reconciled in a higher synthesis, which overcomes their contradiction. A Japanese philosopher of the 1930s thought this missed something essential.
+    Some opposites, he argued, are never resolved into a higher unity. They remain opposites, and yet they are one.
+
+    The one and the many, he observed, are such a pair. The world is one, yet consists of many individuals; each individual is unique, yet exists only in relation to the whole. The self
+    and the world, past and future, time and eternity, the individual and God: each pair is mutually negating, yet each term exists only through the other. Their identity does not cancel
+    their contradiction. It consists in it.
+
+    He coined a paradoxical phrase for this: the self-identity of absolute contradictories.
+  statement:
+    text: |
+      The world of reality is the self-identity of absolute contradictories, of the one and the many. ... The present, as the self-identity of absolute contradictories, is the place where past and future meet in mutual negation.
+    source: '"The Self-Identity of Absolute Contradictories" (1939), paraphrase'
+  meaning: |
+    "Absolute contradictory self-identity" (zettai mujunteki jiko dōitsu) is Nishida's late formula for the structure of reality. It holds that reality consists of opposites that are
+    mutually negating and yet identical, without being reconciled in a higher synthesis.
+
+    The key example is the one and the many. The world is a unity, but a unity of many independent individuals, each of which is unique and self-determining. The one is one only by
+    negating itself into the many, and the many are many only as the self-expression of the one. Neither can be reduced to the other. Similarly, the present moment is where past and
+    future meet and negate one another, and the self exists only in relation to what it is not, the world and other selves.
+
+    Nishida applied the formula to history, which he saw as the self-forming of the world through creative acts of individuals, and to religion, where the relation between the finite
+    self and the absolute is one of "inverse correspondence": the self finds the absolute only by negating itself.
+  interpretations: |
+    Nishida's formula has been compared with Hegel's dialectic, Heraclitus's unity of opposites and the Buddhist logic of emptiness, especially Nāgārjuna's critique of fixed essences.
+    Scholars such as James Heisig and John Maraldo have emphasised that it differs from Hegel's dialectic by refusing any final synthesis.
+
+    The concept has been influential in Japanese philosophy and theology, and in Buddhist–Christian dialogue, where it was used to express the relation between the individual and God.
+
+    Critics find the phrase paradoxical or obscure, and some worry that Nishida's use of it in political writings, to describe the relation between individual and nation, lent itself to
+    nationalist interpretations. It remains among the most debated aspects of his thought, and translators continue to argue over how best to render the phrase in Western languages.
+  context: |
+    Nishida developed the concept in essays of the 1930s, especially "The Self-Identity of Absolute Contradictories" (1939), and in his last essay, "The Logic of Place and the Religious
+    Worldview" (1945), completed shortly before his death.
+
+    During these years, Japan was at war in China and the Pacific, and Nishida, though critical of militarism, was drawn into debates about Japan's role in world history. His late essays were written in failing health, under wartime censorship, and with growing anxiety about the direction of Japanese politics. Some of his texts on the national polity were revised by others, which complicates their interpretation.
+  contrast: |
+    Hegel's dialectic resolves contradictions in a higher synthesis through Aufhebung; Nishida insisted that opposites remain contradictory even in their identity. Heraclitus spoke of the
+    unity of opposites, such as day and night, in an ever-changing cosmos.
+
+    Nāgārjuna's Madhyamaka philosophy showed that all things lack inherent existence and exist only in dependence on others, a Buddhist logic that informed Nishida's thinking. Nishida drew on all three, but insisted that the contradiction never disappears. The present, the self and the world all remain sites of irreducible tension, in which opposites determine one another without one absorbing the other into a final synthesis.
+  quotes:
+  - text: The world of reality is the self-identity of absolute contradictories, of the one and the many.
+    source: '"The Self-Identity of Absolute Contradictories" (1939), paraphrase'
+  - text: The self is a self only in relation to other selves.
+    source: I and Thou (1932), paraphrase
+- id: action-intuition
+  title: Seeing by acting, acting by seeing
+  linkName: Acting intuition
+  wiki: Kitaro Nishida
+  distractors:
+  - dewey
+  - merleau-ponty
+  - aristotle
+  prompt: |
+    Philosophers have often separated knowing from doing: first we see and understand the world, then we act on it. A Japanese philosopher of the 1930s thought this separation
+    artificial.
+
+    Consider a potter shaping a bowl, he suggested, or a painter at the canvas. The artist does not first see the finished form and then make it. Seeing and making happen together:
+    the hand moves, the clay responds, the artist sees what is emerging and moves again. The work forms the artist as much as the artist forms the work. Knowing arises within acting, and
+    acting is guided by what is seen.
+
+    He saw this as the basic structure of human existence in the historical world. We are created things that create, formed by the world even as we form it, seeing things by working
+    with them.
+  statement:
+    text: |
+      We see things by working, and things work on us as we see them. ... From the created to the creating: the world forms itself through us, and we form ourselves by forming the world.
+    source: Fundamental Problems of Philosophy (1933–34), paraphrase
+  meaning: |
+    "Action-intuition" or "acting intuition" (kōiteki chokkan) is Nishida's concept for the unity of action and perception in human existence. Rather than a detached subject observing
+    an external world and then acting on it, the self is always already engaged, seeing through acting and acting through seeing.
+
+    Nishida drew examples from artistic creation and bodily skill, where perception and action form a single process. But he extended the idea to all human activity in the historical
+    world. We are embodied, historical beings, formed by our environment and tools, and through our actions we in turn shape the world. The world is a dialectic "from the created to the
+    creating" (tsukurareta mono kara tsukuru mono e).
+
+    Action-intuition reflects Nishida's move, in his later work, from consciousness toward history, the body and society. The self is no longer understood primarily as a field of
+    experience, but as an acting body in a historical world, in which things are expressive and make demands on us. Knowing, on this view, is always a kind of making.
+  interpretations: |
+    Nishida's concept of action-intuition has been compared with Merleau-Ponty's phenomenology of the body, Heidegger's analysis of practical engagement with tools, and Dewey's
+    pragmatism, all of which reject the image of the detached spectator. Some scholars see it as an anticipation of contemporary "enactive" theories of cognition, which hold that
+    perception is a form of skilled action.
+
+    The concept also connects with East Asian traditions of practice, such as calligraphy, martial arts and Zen training, in which understanding is embodied and achieved through action.
+
+    Critics note that Nishida's writing on this theme is dense and repetitive, making its precise content difficult to pin down. Scholars of Japanese aesthetics also relate it to traditions of craft. Its relevance to embodied cognition is increasingly recognised.
+  context: |
+    Nishida developed the concept in works of the 1930s, including Fundamental Problems of Philosophy (1933–34) and his Philosophical Essays. It marked a shift in his thought toward
+    the historical world, partly in response to criticism from Marxist students and from Tanabe Hajime, who argued that Nishida's philosophy neglected history and society.
+
+    Nishida read Marx and engaged with debates about historical materialism, while rejecting its materialist metaphysics. The shift also reflected his reading of Hegel, Marx and the sociology of his day, and his growing interest in the historical world as a field of action, production and expression rather than only of consciousness.
+  contrast: |
+    Dewey saw knowledge as arising from active inquiry and experimentation, a pragmatist parallel to Nishida's action-intuition. Merleau-Ponty described the body as the subject of
+    perception, perceiving through movement and engagement with the world.
+
+    Aristotle distinguished theoretical contemplation from practical action and production, placing contemplation highest, while Nishida saw seeing and acting as inseparable. Heidegger's account of tools ready-to-hand, encountered in use before they are theoretically observed, offers another close parallel. All three, like Nishida, rejected the picture of a detached knower facing a world of objects, emphasising instead the embodied, practical character of understanding.
+  quotes:
+  - text: We see things by working, and things work on us as we see them.
+    source: Fundamental Problems of Philosophy (1933–34), paraphrase
+  - text: From the created to the creating.
+    source: Philosophical Essays (1930s), Nishida's recurring formula
+- id: inquiry-good
+  title: The good as realising the true self
+  linkName: An Inquiry into the Good
+  wiki: An Inquiry into the Good
+  distractors:
+  - aristotle
+  - kant
+  - mencius
+  prompt: |
+    What is the good? A young Japanese philosopher, writing in a provincial town while practising Zen, rejected answers that placed the good outside the self, in divine command, in
+    external authority or in pleasure.
+
+    The good, he argued, is the realisation of the self: the development and completion of our true personality. But the true self is not the small, isolated ego with its private
+    desires. It is the self that has become one with reality, that has transcended the division between self and other, self and world. When we act from this unity, with sincerity and
+    without self-seeking, we do good.
+
+    At its deepest, he concluded, the good is the same as love: the union of the self with others and with the universe. To love another is to become one with them. And the deepest
+    expression of this unity is religion.
+  statement:
+    text: |
+      The good is the realization of the self; the satisfaction of the demands of our true self. ... Love is the deepest knowledge of things.
+    source: An Inquiry into the Good, books 3 and 4 (1911), paraphrase of tr. Masao Abe and Christopher Ives
+  meaning: |
+    In An Inquiry into the Good, Nishida developed an ethics of self-realisation grounded in his concept of pure experience. He rejected theories that place the good in external
+    authority, whether divine command or social convention, and theories based on pleasure, as heteronomous or shallow.
+
+    For Nishida, the good is the realisation of the true self, the fulfilment of the inner demand for unity that runs through all experience. But the true self is not the
+    individual ego; it is the deeper unifying activity of reality itself, which the individual realises when he transcends selfish desires and acts with complete sincerity. In such
+    action, self and world are one.
+
+    Nishida held that the good, so understood, is inseparable from knowledge and love. To know a thing truly is to become one with it; to love is to unite with another. The highest
+    good is realised in religion, the union of the self with God, understood not as a transcendent person but as the infinite unifying power of reality. Morality and religion thus meet.
+  interpretations: |
+    Nishida's ethics of self-realisation has been compared with Aristotle's eudaimonism, the British idealist T. H. Green's self-realisation ethics, which Nishida studied, and Confucian
+    ideals of sincerity and self-cultivation. Some read it as a synthesis of Zen ideals of selflessness with Western personalism.
+
+    The book was extremely popular among Japanese students in the early twentieth century, many of whom found in it a way to combine modern Western thought with their own spiritual
+    traditions.
+
+    Critics argue that Nishida's identification of the true self with reality as a whole risks dissolving individual moral responsibility, a worry later raised about Kyoto School
+    political thought. Readers today still find in it a bridge between traditions, and it remains in print in Japan. Its influence endures.
+  context: |
+    An Inquiry into the Good has four parts: pure experience, reality, the good and religion. Nishida wrote the parts out of order, beginning with the ethical and religious sections,
+    which he used in lectures at the Fourth Higher School in Kanazawa.
+
+    He was influenced by T. H. Green's Prolegomena to Ethics and by William James, as well as by his Zen practice and his reading of Confucian and Christian texts. The book's preface explains that he hoped to explain everything on the basis of pure experience as the sole reality.
+  contrast: |
+    Aristotle defined the good as the flourishing that comes from realising human capacities in a life of virtue; Nishida defined it as the realisation of the true self in unity with
+    reality. Kant grounded morality in duty and the autonomous rational will, a view Nishida admired but found too formal.
+
+    Mencius taught that human nature is good and that moral cultivation develops innate sprouts of virtue, an East Asian ideal of self-cultivation close to Nishida's. Green's idealist self-realisation ethics also shaped Nishida's view. Zen ideals completed the mix.
+  quotes:
+  - text: The good is the realization of the self.
+    source: An Inquiry into the Good, book 3 (1911), paraphrase
+  - text: Love is the deepest knowledge of things.
+    source: An Inquiry into the Good, book 4 (1911), paraphrase

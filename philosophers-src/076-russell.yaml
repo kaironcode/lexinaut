@@ -1,0 +1,319 @@
+id: russell
+name: Bertrand Russell
+fullName: Bertrand Arthur William Russell, 3rd Earl Russell
+born: 1872
+died: 1970
+group: analytic
+wiki: Bertrand Russell
+sep: russell
+tradition: Analytic philosophy; logicism; logical atomism
+lived: |
+  Born in 1872 at Trellech, Monmouthshire, into an aristocratic Whig family; his grandfather Lord John Russell had twice been Prime Minister. Orphaned young, he was raised by his grandmother at Pembroke Lodge and educated at home. At Trinity College, Cambridge, he studied mathematics and philosophy and became a Fellow. With Alfred North Whitehead he wrote Principia Mathematica (1910–13). A pacifist during the First World War, he lost his Trinity lectureship and was imprisoned for six months in 1918, writing Introduction to Mathematical Philosophy in his cell. He founded an experimental school, married four times, travelled to Soviet Russia and China, and was barred from teaching at City College of New York in 1940. He won the Nobel Prize in Literature in 1950. In old age he led the campaign for nuclear disarmament and was jailed again, aged eighty-nine. He died in Wales in 1970.
+giveaways:
+- russell
+- principia mathematica
+- whitehead
+- trinity
+- pembroke lodge
+- trellech
+overview: |
+  Bertrand Russell was a British philosopher, logician, mathematician, social critic and political activist, one of the founders of analytic philosophy
+  and among the most widely read philosophers of the twentieth century. His work ranged from the foundations of mathematics to marriage, education,
+  religion, politics and the threat of nuclear war.
+
+  In logic and the philosophy of mathematics, Russell discovered the paradox that bears his name, which showed that Frege's system was inconsistent, and with
+  Whitehead attempted to derive mathematics from logic in Principia Mathematica, using a theory of types to avoid paradox. His theory of descriptions, set
+  out in "On Denoting" (1905), showed how apparent references to non-existent things, like "the present King of France", could be analysed away, and became
+  a paradigm of philosophical analysis.
+
+  Russell championed the method of logical analysis: breaking complex propositions into simple components to reveal their true logical form. In his
+  logical atomism, he held that the world consists of atomic facts corresponding to the simplest true propositions. He distinguished knowledge by
+  acquaintance, direct awareness of sense-data and universals, from knowledge by description. His accessible books, such as The Problems of Philosophy
+  (1912) and A History of Western Philosophy (1945), introduced philosophy to millions.
+
+  A lifelong rationalist and sceptic, Russell criticised religion in Why I Am Not a Christian, campaigned against war and nuclear weapons, and defended
+  sexual freedom and liberal education.
+quotes:
+- text: The whole problem with the world is that fools and fanatics are always so certain of themselves, and wiser people so full of doubts.
+  source: '"The Triumph of Stupidity" (1933), paraphrase'
+- text: Three passions, simple but overwhelmingly strong, have governed my life — the longing for love, the search for knowledge, and unbearable
+    pity for the suffering of mankind.
+  source: The Autobiography of Bertrand Russell, Prologue (1967)
+- text: The good life is one inspired by love and guided by knowledge.
+  source: What I Believe, ch. 2 (1925)
+concepts:
+- id: theory-of-descriptions
+  title: The present King of France
+  linkName: Theory of descriptions
+  wiki: Theory of descriptions
+  distractors:
+  - frege
+  - meinong
+  - strawson
+  prompt: |
+    Consider the sentence "The present King of France is bald". In 1905 France was a republic, with no king. Is the sentence true? No: there is no such king to be bald. Is it false?
+    Then "The present King of France is not bald" should be true, which seems equally wrong. Some philosophers concluded that the King of France must exist in some shadowy way, as an
+    object that "subsists" without existing.
+
+    A young English logician thought this absurd. A robust sense of reality, he wrote, would not tolerate such entities. The puzzle arose, he argued, because grammar misleads us. The
+    phrase "the present King of France" looks like a name referring to a person, but it is really a disguised claim. The sentence means: there is one and only one thing that is presently
+    King of France, and that thing is bald.
+
+    Analysed this way, the sentence is simply false, because the first part is false. No mysterious objects are needed.
+  statement:
+    text: |
+      "The present King of France is bald" ... is certainly false; and "the present King of France is not bald" is false if it means "There is an entity which is now King of France and is not bald," but is true if it means "It is false that there is an entity which is now King of France and is bald."
+    source: On Denoting, Mind (1905)
+  meaning: |
+    Russell's theory of descriptions analyses sentences containing definite descriptions, phrases of the form "the so-and-so". Russell argued that such phrases are not referring
+    expressions, like names, but "incomplete symbols" that disappear on analysis. "The F is G" means: there is at least one F, there is at most one F, and whatever is F is G.
+
+    The theory solved several puzzles. Sentences about non-existent things, like "the present King of France", can be meaningful without requiring that their subjects exist in any sense:
+    they are simply false. Negative existentials, such as "the round square does not exist", can be true without referring to anything. And identity statements, like "Scott is the
+    author of Waverley", can be informative without requiring Frege's distinction of sense and reference.
+
+    The theory also showed that the grammatical form of a sentence can differ from its logical form. Philosophical problems often arise from mistaking one for the other, and logical
+    analysis can dissolve them. Good philosophy, on this view, begins with careful analysis. Grammar can mislead us.
+  interpretations: |
+    Frank Ramsey called the theory of descriptions "a paradigm of philosophy", and it became a model for the method of analytic philosophy, showing how logical analysis could resolve
+    metaphysical puzzles. It influenced the early Wittgenstein, Quine and generations of philosophers of language.
+
+    P. F. Strawson, in "On Referring" (1950), criticised Russell, arguing that sentences about the present King of France are neither true nor false, since they presuppose an existence
+    that fails. Keith Donnellan distinguished referential and attributive uses of descriptions, complicating Russell's analysis.
+
+    The theory remains central to debates in philosophy of language and linguistics about definite descriptions, presupposition and reference. Linguists working in formal semantics, from Richard Montague onward, have developed precise treatments of definite descriptions that build on, refine or reject Russell's analysis.
+  context: |
+    "On Denoting" was published in the journal Mind in 1905. It responded to the Austrian philosopher Alexius Meinong, who held that non-existent objects, such as golden mountains and
+    round squares, have a kind of being, and to Frege's theory of sense and reference.
+
+    Russell had earlier accepted a Meinong-like view in his Principles of Mathematics (1903). The theory of descriptions allowed him to adopt a sparser ontology, and it became central to
+    Principia Mathematica. The essay was so original that the editor of Mind thought it absurd.
+  contrast: |
+    Meinong held that every description picks out an object, even if it does not exist, so that the golden mountain has properties though it lacks being; Russell rejected such objects.
+    Frege analysed descriptions using sense and reference, holding that sentences with empty descriptions lack a truth value.
+
+    Strawson argued that Russell confused sentences with their uses, and that using a description presupposes rather than asserts the existence of its object. Donnellan and Kripke later argued that descriptions can be used to refer directly, a challenge to Russell's view.
+  quotes:
+  - text: A robust sense of reality is very necessary in framing a correct analysis of propositions.
+    source: Introduction to Mathematical Philosophy, ch. 16 (1919)
+  - text: Logic must no more admit a unicorn than zoology can.
+    source: Introduction to Mathematical Philosophy, ch. 16 (1919)
+- id: principia
+  title: Mathematics derived from logic
+  linkName: Principia Mathematica
+  wiki: Principia Mathematica
+  distractors:
+  - frege
+  - hilbert
+  - godel
+  prompt: |
+    In 1900, at a congress in Paris, a young Cambridge philosopher heard the Italian mathematician Giuseppe Peano present his symbolic logic, and was dazzled by its precision. He set out,
+    with his former teacher, to show that all of pure mathematics could be derived from a small number of logical principles.
+
+    The work took ten years. The manuscript was so large that the two authors took it to the publisher in a four-wheeled cart. Cambridge University Press estimated it would lose money; the
+    Royal Society contributed a grant, and the authors paid the rest themselves. Over three volumes, in dense symbols, they built arithmetic from logic step by step.
+
+    Famously, the proposition that 1 + 1 = 2 does not appear until well into the second volume, with the dry comment that it is "occasionally useful".
+  statement:
+    text: |
+      From this proposition it will follow, when arithmetical addition has been defined, that 1 + 1 = 2.
+    source: Principia Mathematica, vol. 1, ∗54.43 (1910)
+  meaning: |
+    Principia Mathematica (1910–13), written by Russell and Alfred North Whitehead, was an attempt to carry out the logicist programme: to show that mathematics is reducible to logic. It
+    aimed to define all mathematical concepts, such as number, in purely logical terms, and to derive all mathematical truths from logical axioms by explicit rules of inference.
+
+    To avoid paradoxes like Russell's, Principia used the theory of types, which arranges entities in a hierarchy: individuals, classes of individuals, classes of classes, and so on. A class
+    can contain only members of a lower type, so no class can be a member of itself. The "ramified" theory of types also distinguished orders of propositions to avoid semantic paradoxes.
+
+    The system required axioms whose status as truths of logic was doubtful, such as the axiom of reducibility and the axiom of infinity. Nonetheless, Principia showed that a vast part of
+    mathematics could be developed rigorously in a formal system, and its notation became standard. It remains a monument of symbolic rigour. Few have read it all.
+  interpretations: |
+    Principia Mathematica is regarded as one of the greatest works of logic ever written, and it profoundly influenced mathematical logic, philosophy and computer science. It provided the
+    formal framework that Kurt Gödel used to prove his incompleteness theorems in 1931, showing that no consistent formal system of this kind can prove all arithmetical truths.
+
+    Most philosophers concluded that logicism, in Russell's form, failed, since some axioms are not purely logical and Gödel's results limit any such system. Yet Principia's techniques
+    shaped set theory, type theory and the foundations of programming languages.
+
+    The work's influence was also philosophical, inspiring logical atomism and the Vienna Circle's view of logic and mathematics as analytic. Its influence on computing is direct. It is rarely read today.
+  context: |
+    Russell and Whitehead worked on Principia from about 1901 to 1910. Russell later said that the intellectual strain of the work left him permanently less capable of abstract thought. A
+    planned fourth volume on geometry, to be written by Whitehead, was never completed.
+
+    The work built on Frege's logic and Peano's notation, and responded to the paradoxes that had undermined Frege's system. Russell described the labour in his Autobiography as so exhausting that he sometimes stared at a blank sheet of paper all day. Whitehead's contributions were equally essential, and the collaboration strained but survived their growing personal and philosophical differences. A revised second edition appeared in 1925–27.
+  contrast: |
+    Frege had pioneered logicism and modern logic, but his system was inconsistent; Principia tried to rescue the programme with the theory of types. David Hilbert's formalism treated
+    mathematics as the manipulation of symbols according to rules, aiming to prove consistency by finitary methods.
+
+    Gödel's incompleteness theorems showed that systems like Principia must be either incomplete or inconsistent, undermining the hope of deriving all mathematics from a single formal system. Later type theories, developed by Alonzo Church and others, refined Principia's approach and now underpin modern proof assistants.
+  quotes:
+  - text: From this proposition it will follow, when arithmetical addition has been defined, that 1 + 1 = 2.
+    source: Principia Mathematica, vol. 1, ∗54.43 (1910)
+  - text: Mathematics may be defined as the subject in which we never know what we are talking about, nor whether what we are saying is true.
+    source: '"Recent Work on the Principles of Mathematics" (1901)'
+- id: acquaintance
+  title: Knowing things and knowing about them
+  linkName: Knowledge by acquaintance
+  wiki: Knowledge by acquaintance
+  distractors:
+  - locke
+  - james
+  - moore
+  prompt: |
+    I know the colour of the table in front of me, an English philosopher observed, in a direct and immediate way. I am acquainted with it. But I do not know Bismarck in this way. I know
+    him only as "the first Chancellor of the German Empire", through descriptions, and I know such descriptions are true of someone only by inference from other things I know.
+
+    He proposed that all knowledge, both of things and of truths, rests ultimately on acquaintance. We are directly acquainted with sense-data, the colours, sounds and shapes given in
+    perception; with our own thoughts and feelings; with memories; and with universals, such as whiteness or the relation of being earlier than. Everything else, including physical
+    objects and other people's minds, is known only by description.
+
+    Every proposition which we can understand, he concluded, must be composed wholly of constituents with which we are acquainted.
+  statement:
+    text: |
+      Every proposition which we can understand must be composed wholly of constituents with which we are acquainted.
+    source: The Problems of Philosophy, ch. 5 (1912)
+  meaning: |
+    Russell distinguished two kinds of knowledge of things. Knowledge by acquaintance is direct, unmediated awareness of an object, without any process of inference or knowledge of truths.
+    Knowledge by description is knowledge of an object as "the so-and-so", the thing that uniquely satisfies a certain description.
+
+    According to Russell, we are acquainted with sense-data (the immediate contents of perception), with our own mental states through introspection, with past experiences through
+    memory, possibly with our own selves, and with universals, such as qualities and relations. Physical objects, other minds, and historical figures are known only by description.
+
+    Russell's "principle of acquaintance" held that every proposition we understand must be composed of constituents with which we are acquainted. This connects with his theory of
+    descriptions: when we think about Bismarck, the proposition we actually entertain contains not Bismarck himself, but descriptive concepts built from things we are acquainted with. Acquaintance is the foundation; description is the superstructure built upon it, and all our knowledge of the world beyond our immediate experience rests on inferences from what we are directly acquainted with.
+  interpretations: |
+    The distinction between acquaintance and description has been influential in epistemology, philosophy of mind and philosophy of language. It shaped later debates about reference,
+    singular thought and the nature of perceptual knowledge. Discussions of "what it is like" to experience something, such as Frank Jackson's knowledge argument about Mary the colour
+    scientist, often invoke a kind of acquaintance.
+
+    Critics, including Wittgenstein and later the ordinary language philosophers, rejected Russell's sense-data theory as resting on a mistaken picture of perception. Others question
+    whether we are really acquainted with universals.
+
+    Contemporary philosophers have revived acquaintance theories to explain phenomenal knowledge and singular thought, often without Russell's sense-data. It remains a live topic. Its legacy continues in debates about perception. Debate continues.
+  context: |
+    Russell set out the distinction in "Knowledge by Acquaintance and Knowledge by Description" (1911) and in The Problems of Philosophy (1912), a short introductory book written for the
+    Home University Library, which became one of the most widely read introductions to philosophy.
+
+    The distinction drew on William James's contrast between "knowledge of acquaintance" and "knowledge-about", and on the empiricist tradition of Locke and Hume. The book's final chapter, on the value of philosophy, became one of the most quoted defences of philosophical inquiry, praising the way it enlarges our thoughts and frees them from the tyranny of custom.
+  contrast: |
+    Locke held that all ideas derive from experience, either sensation or reflection, a view Russell's principle of acquaintance updated. William James had distinguished knowledge of
+    acquaintance from knowledge about, a distinction Russell sharpened.
+
+    G. E. Moore, Russell's colleague, also defended sense-data and common sense knowledge of the external world, while debating the relation between sense-data and physical objects. Later philosophers, such as Wilfrid Sellars, attacked the "myth of the given", denying that any knowledge is simply given in experience without concepts, which challenged the foundation of Russell's view.
+  quotes:
+  - text: Every proposition which we can understand must be composed wholly of constituents with which we are acquainted.
+    source: The Problems of Philosophy, ch. 5 (1912)
+  - text: The value of philosophy is, in fact, to be sought largely in its very uncertainty.
+    source: The Problems of Philosophy, ch. 15 (1912)
+- id: logical-atomism
+  title: The world as a collection of atomic facts
+  linkName: Logical atomism
+  wiki: Logical atomism
+  distractors:
+  - wittgenstein
+  - democritus
+  - hume
+  prompt: |
+    In early 1918, shortly before he was sent to prison for writing against the war, an English philosopher gave eight lectures in London. He described a philosophy that he had developed
+    partly through discussions with a brilliant former student, then serving as an artillery officer in the Austrian army.
+
+    The world, he argued, is not a seamless whole, as the idealists claimed, but consists of many separate facts. The simplest facts are atomic: a particular thing having a quality, or
+    two things standing in a relation. Complex facts are built from atomic ones. Language, properly analysed, should mirror this structure: each simple symbol standing for a simple
+    constituent of the world, each atomic proposition corresponding to an atomic fact.
+
+    The task of philosophy, he concluded, is analysis: to break down complex propositions into their simple components, and so to reveal the logical structure of reality.
+  statement:
+    text: |
+      The reason that I call my doctrine logical atomism is because the atoms that I wish to arrive at as the sort of last residue in analysis are logical atoms and not physical atoms.
+    source: The Philosophy of Logical Atomism, Lecture 1 (1918)
+  meaning: |
+    Logical atomism is Russell's metaphysics in the 1910s, developed in close connection with Wittgenstein. It holds that the world consists of facts, and that the simplest facts, atomic
+    facts, consist of particulars having qualities or standing in relations. All other facts are built from these atoms, and all true propositions can be analysed into atomic propositions
+    and logical combinations of them.
+
+    The "atoms" of logical atomism are not physical atoms but logical ones: the simplest constituents revealed by analysis. Russell suggested they might be momentary sense-data and their
+    qualities and relations, though he was uncertain about this.
+
+    Logical atomism opposed the monism of British idealists like F. H. Bradley, who held that reality is a single whole and that relations are unreal. Russell defended the reality of
+    relations and the pluralism of facts. He held that an ideal logical language, such as that of Principia, would mirror the structure of the world, and that philosophy's method is
+    analysis, uncovering this structure. Analysis was the key to all of it. It shaped a generation.
+  interpretations: |
+    Logical atomism was a foundational doctrine of early analytic philosophy, and Wittgenstein's Tractatus Logico-Philosophicus (1921) gave it its most famous and austere form. It
+    influenced the Vienna Circle and the logical positivists, who adopted its emphasis on analysis but rejected its metaphysics.
+
+    Wittgenstein himself later abandoned logical atomism in the Philosophical Investigations, criticising the idea that propositions must be analysable into absolutely simple components.
+    Russell also modified his views, moving toward neutral monism.
+
+    Logical atomism remains historically important as an attempt to connect logic, language and metaphysics systematically. Its ambition to explain how language hooks onto the world remains influential in metaphysics, where truthmaker theorists and defenders of states-of-affairs ontologies, such as David Armstrong, revived atomist themes in new forms.
+  context: |
+    Russell delivered the lectures on "The Philosophy of Logical Atomism" in London in early 1918, shortly before serving six months in Brixton prison for an article opposing the war.
+    They were published in The Monist in 1918–19. He acknowledged that many of the ideas came from his former student Ludwig Wittgenstein, whom he had not heard from since 1914.
+
+    Russell's earlier rebellion with G. E. Moore against British idealism, around 1898, set the stage for his pluralist metaphysics. The lectures were transcribed from shorthand. They remain widely read.
+  contrast: |
+    Wittgenstein's Tractatus developed logical atomism into a picture theory of meaning, with a stricter and more austere metaphysics. Democritus held that the physical world consists of
+    indivisible atoms moving in the void, a materialist atomism quite different from Russell's logical version.
+
+    Hume broke experience into simple impressions and ideas, an empiricist atomism that Russell's sense-data theory echoed. Bradley's monism, which Russell opposed, held that relations are unreal and that reality is a single undivided whole, a view logical atomism was designed to refute. Russell's insistence on external relations was central to the analytic revolt.
+  quotes:
+  - text: The atoms that I wish to arrive at as the sort of last residue in analysis are logical atoms and not physical atoms.
+    source: The Philosophy of Logical Atomism, Lecture 1 (1918)
+  - text: The point of philosophy is to start with something so simple as not to seem worth stating, and to end with something so paradoxical
+      that no one will believe it.
+    source: The Philosophy of Logical Atomism, Lecture 2 (1918)
+- id: teapot
+  title: The celestial teapot
+  linkName: Russell's teapot
+  wiki: Russell's teapot
+  distractors:
+  - hume
+  - clifford
+  - dawkins
+  prompt: |
+    Many orthodox people, an English philosopher wrote in an article for a magazine that never published it, speak as though it were the business of sceptics to disprove received dogmas
+    rather than of dogmatists to prove them. This, he argued, is a mistake.
+
+    Suppose, he wrote, I were to suggest that between the Earth and Mars there is a china teapot revolving about the sun in an elliptical orbit. Nobody would be able to disprove my
+    assertion, provided I were careful to add that the teapot is too small to be revealed even by our most powerful telescopes. But if I went on to say that, since my assertion cannot be
+    disproved, it is intolerable presumption on the part of human reason to doubt it, I should rightly be thought to be talking nonsense.
+
+    If, however, the existence of such a teapot were affirmed in ancient books, taught as sacred truth every Sunday, and instilled in children at school, hesitation to believe in it would
+    become a mark of eccentricity.
+  statement:
+    text: |
+      If I were to suggest that between the Earth and Mars there is a china teapot revolving about the sun in an elliptical orbit, nobody would be able to disprove my assertion ... But if I were to go on to say that, since my assertion cannot be disproved, it is intolerable presumption on the part of human reason to doubt it, I should rightly be thought to be talking nonsense.
+    source: '"Is There a God?" (1952), commissioned by Illustrated magazine'
+  meaning: |
+    Russell's teapot is an analogy illustrating that the burden of proof lies on the person making a claim, not on those who doubt it. The fact that a claim cannot be disproved is no reason
+    to believe it. Many claims, like the existence of a tiny teapot orbiting the sun, are unfalsifiable, yet clearly unworthy of belief.
+
+    Russell applied the analogy to religion. Believers often argue that atheists cannot disprove God's existence. Russell replied that this is irrelevant: the inability to disprove a claim
+    does not make it credible. The burden of proof lies on those who assert that God exists.
+
+    Russell also used the analogy to make a point about social authority. If the teapot were taught in sacred texts and schools, doubt would be treated as eccentric or worse. Religious
+    belief, he suggested, owes its acceptance not to evidence but to tradition and education. Russell described himself as an agnostic in the strict philosophical sense, since he could
+    not prove God's non-existence, but as an atheist for practical purposes, in the same way he would be an "a-teapotist".
+  interpretations: |
+    Russell's teapot has become one of the most famous analogies in debates about religion and the burden of proof. Richard Dawkins and other "New Atheists" have used it frequently, and
+    it has inspired parodies such as the Flying Spaghetti Monster and the Invisible Pink Unicorn.
+
+    Critics argue that the analogy is unfair, since belief in God, unlike belief in a teapot, is supported by arguments, religious experience and its role in explaining the existence and
+    order of the universe. Philosophers such as Alvin Plantinga have argued that belief in God can be "properly basic", rational without evidence.
+
+    The analogy remains a common reference point in discussions of scepticism, falsifiability and the ethics of belief. It is also widely taught in critical thinking courses.
+  context: |
+    Russell wrote "Is There a God?" in 1952 for Illustrated magazine, which commissioned but never published it. It appeared later in his Collected Papers. Russell had long written
+    against religion, most famously in the lecture "Why I Am Not a Christian" (1927).
+
+    His views on religion had caused him serious trouble: in 1940 a New York court annulled his appointment to teach at City College, partly on grounds of his views on religion and sexual
+    morality. The essay is short and witty. It is often anthologised.
+  contrast: |
+    Hume argued that a wise man proportions his belief to the evidence and that extraordinary claims, such as miracles, require extraordinary evidence. W. K. Clifford held that it is wrong
+    always, everywhere and for anyone to believe anything on insufficient evidence.
+
+    Richard Dawkins popularised Russell's teapot in his arguments against religious belief, while theistic philosophers have argued that the analogy misrepresents the nature and grounds of
+    religious belief. Plantinga's reformed epistemology offers a response, arguing that belief in God can be rational without evidence. The debate goes on.
+  quotes:
+  - text: Nobody would be able to disprove my assertion ... But ... I should rightly be thought to be talking nonsense.
+    source: '"Is There a God?" (1952)'
+  - text: I ought to call myself an agnostic; but, for all practical purposes, I am an atheist.
+    source: '"Am I an Atheist or an Agnostic?" (1947), paraphrase'
