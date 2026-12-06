@@ -1,0 +1,330 @@
+id: kierkegaard
+name: Søren Kierkegaard
+fullName: Søren Aabye Kierkegaard
+born: 1813
+died: 1855
+group: existential
+wiki: Søren Kierkegaard
+sep: kierkegaard
+tradition: Christian existentialism; Danish Golden Age
+lived: |
+  Born in 1813 in Copenhagen, the youngest of seven children of a wealthy, devout and melancholy wool merchant, Michael Pedersen Kierkegaard. Five of his siblings and his mother died before he was twenty-one. He studied theology at the University of Copenhagen and wrote a dissertation On the Concept of Irony (1841). In 1840 he became engaged to Regine Olsen, but broke the engagement a year later, an event that haunted him and his writing. Living on his inheritance, he produced an extraordinary series of books in a few years, many under pseudonyms such as Johannes de silentio and Johannes Climacus, including Either/Or (1843), Fear and Trembling (1843), The Concept of Anxiety (1844), Concluding Unscientific Postscript (1846) and The Sickness unto Death (1849). He was mocked in the satirical paper The Corsair, and in his last years attacked the Danish state church. He collapsed in the street and died in 1855, aged forty-two.
+giveaways:
+- kierkegaard
+- regine
+- copenhagen
+- danish
+- either/or
+- fear and trembling
+- climacus
+- de silentio
+overview: |
+  Søren Kierkegaard was a Danish philosopher, theologian and writer, widely regarded as the father of existentialism. Against the grand systems of Hegel and
+  his followers, he insisted that the most important questions are not abstract or objective but personal: how should I live? What does it mean to exist as a
+  single individual before God? Truth, he wrote, is subjectivity: what matters is not only what one believes but how one holds it, with passion and
+  commitment.
+
+  Kierkegaard described three spheres or stages of existence. The aesthetic life seeks pleasure, interest and the avoidance of boredom, but ends in despair.
+  The ethical life commits to duty, marriage and social roles. The religious life involves a relationship to God that may require a "leap of faith" beyond
+  reason and even beyond ethics, as when Abraham was willing to sacrifice Isaac. Christianity, for Kierkegaard, is not a doctrine to be proved but a paradox to
+  be lived, demanding inward transformation and imitation of Christ.
+
+  He explored anxiety, the dizziness of freedom before possibility, and despair, the failure to be oneself, with psychological depth that anticipated modern
+  psychology. He wrote under many pseudonyms, each representing a different point of view, so that readers would have to decide for themselves rather than
+  accept an authority's verdict.
+
+  Kierkegaard criticised the comfortable, conformist Christianity of Denmark and the anonymous "public" of the press. Largely unknown outside Denmark in his
+  lifetime, he was rediscovered in the twentieth century and influenced Heidegger, Sartre, Camus, Barth, Tillich and Wittgenstein.
+quotes:
+- text: Life can only be understood backwards; but it must be lived forwards.
+  source: Journals, 1843 (JJ:167)
+- text: Anxiety is the dizziness of freedom.
+  source: The Concept of Anxiety, ch. 2 (1844)
+- text: The crowd is untruth.
+  source: The Point of View for My Work as an Author, "The Single Individual" (1859)
+concepts:
+- id: leap-of-faith
+  title: Teleological suspension of the ethical
+  linkName: Teleological suspension of the ethical
+  wiki: Fear and Trembling
+  distractors:
+  - hegel
+  - kant
+  - augustine
+  prompt: |
+    In the book of Genesis, God commands Abraham to take his son Isaac, whom he loves, to Mount Moriah and offer him there as a burnt offering. Abraham rises early, saddles
+    his donkey and sets out. Only at the last moment, with the knife raised, does an angel stop his hand.
+
+    A nineteenth-century writer, under a pseudonym meaning "John of silence", could not stop thinking about this story. Preachers praised Abraham as the father of faith, he
+    observed, and their congregations nodded comfortably. But did they understand what they were praising? Ethically, Abraham was preparing to murder his son. If faith is not
+    something higher than ethics, then Abraham is lost, and he is no hero but a murderer.
+
+    Abraham, he wrote, cannot explain himself to anyone. He cannot speak. He acts by virtue of the absurd, trusting that he will both give up Isaac and receive him back.
+    The writer confessed that he could admire Abraham, but could not understand him.
+  statement:
+    text: |
+      Faith is precisely this paradox, that the single individual as the particular is higher than the universal. ... The story of Abraham contains, then, a teleological suspension of the ethical.
+    source: Fear and Trembling, Problema I (tr. Howard and Edna Hong)
+  meaning: |
+    Fear and Trembling (1843), published under the pseudonym Johannes de silentio, uses the story of Abraham and Isaac to explore the nature of faith. Its central question is
+    whether there is a "teleological suspension of the ethical": whether the individual, in relation to God, can stand above the universal ethical demands that bind all.
+
+    For Hegel and for ordinary moral thought, the ethical is the universal: duties apply to everyone and can be expressed and justified publicly. The tragic hero, like Agamemnon
+    sacrificing Iphigenia for the sake of the state, remains within the ethical, since he sacrifices one duty to a higher ethical duty and can explain himself. Abraham cannot. He
+    acts for no ethical end but purely out of his private relationship to God, and so cannot speak or be understood.
+
+    Johannes distinguishes the "knight of infinite resignation", who gives up what he loves and finds peace in eternal consciousness, from the "knight of faith", who gives it up
+    and yet believes, by virtue of the absurd, that he will receive it back in this life. Faith is not a lower stage that philosophy can go beyond, as Hegelians claimed, but a
+    passion that demands a lifetime.
+  interpretations: |
+    Fear and Trembling has been read in many ways: as a defence of religious faith against rationalist ethics, as a critique of the complacent Christianity of Kierkegaard's
+    Denmark, as a reflection on his broken engagement with Regine Olsen, and as a literary exploration of the limits of language and understanding.
+
+    Critics, such as Martin Buber and Emmanuel Levinas, worried that the idea of a suspension of the ethical could justify fanaticism or violence in the name of God. Defenders
+    reply that Kierkegaard presents Abraham's case as terrifying and unique, not as a model, and that the pseudonymous author does not claim to have faith himself.
+
+    Jacques Derrida's The Gift of Death offered an influential reading of the book in terms of responsibility and secrecy.
+  context: |
+    Fear and Trembling was published in October 1843, on the same day as Repetition. It is written under the pseudonym Johannes de silentio, one of many voices Kierkegaard used to
+    present different perspectives without endorsing them directly.
+
+    The book responds to Danish Hegelians, such as Hans Lassen Martensen, who claimed to "go further" than faith in philosophical understanding. Kierkegaard's phrase "leap of faith"
+    is often associated with this book, though he never used exactly that expression; he spoke of the leap (Springet) in other works.
+  contrast: |
+    Hegel subordinated faith to philosophical knowledge and the individual to the universal; Kierkegaard insisted that faith is a paradox that reason cannot master and that the
+    individual can stand above the universal. Kant, in The Conflict of the Faculties, argued that Abraham should have doubted that the voice was God's, since it commanded something
+    immoral.
+
+    Augustine had sought to understand faith through reason, "faith seeking understanding"; Kierkegaard stressed the absurdity of faith and the impossibility of rational justification. Kierkegaard's Abraham remains a figure of fear and trembling, not of reasoned confidence.
+  quotes:
+  - text: Faith is precisely this paradox, that the single individual as the particular is higher than the universal.
+    source: Fear and Trembling, Problema I (tr. Howard and Edna Hong)
+  - text: Faith begins precisely where thought stops.
+    source: Fear and Trembling, Preliminary Expectoration (tr. Howard and Edna Hong)
+- id: three-stages
+  title: Aesthetic, ethical, religious
+  linkName: Stages on Life's Way
+  wiki: Either/Or (Kierkegaard book)
+  distractors:
+  - hegel
+  - nietzsche
+  - sartre
+  prompt: |
+    In 1843 a bookshop sold a strange, two-volume work. Its editor, "Victor Eremita", claimed to have found the papers in a secret drawer of an old desk. The first volume
+    contained the writings of a young man, "A": aphorisms, essays on Mozart's Don Giovanni and on boredom, and the diary of a seducer. The second contained long letters to A from an
+    older friend, Judge William, a happily married magistrate.
+
+    The young aesthete lives for the interesting moment, flees boredom by constantly changing his amusements, and refuses to commit to anything, since every choice closes off
+    possibilities. The judge replies that such a life is despair, though A does not know it. The way out is not another amusement but a choice: to choose oneself, to take
+    responsibility for one's life, to marry, to work, to accept duties.
+
+    The book offered no verdict. The reader was left to decide.
+  statement:
+    text: |
+      Marry, and you will regret it; do not marry, and you will also regret it. ... This, gentlemen, is the sum of all practical wisdom.
+    source: Either/Or, vol. 1, "Diapsalmata" (tr. Howard and Edna Hong)
+  meaning: |
+    Kierkegaard described three "stages" or "spheres" of existence: the aesthetic, the ethical and the religious. They are not developmental phases that everyone passes through
+    automatically, but fundamentally different ways of living, between which one must choose.
+
+    The aesthetic life is oriented toward immediacy, pleasure and the interesting. The aesthete avoids boredom by seeking variety, cultivates moods and possibilities, and avoids
+    binding commitments. Its most refined form, in the young man A or the Seducer, is reflective and ironic. But the aesthetic life is ultimately despair, a failure to become a self,
+    since the aesthete's identity depends on external conditions and passing moods.
+
+    The ethical life, represented by Judge William, consists in choosing oneself, accepting responsibility and committing to universal duties, such as marriage and vocation, which
+    give life continuity. The religious life, explored in later works, goes beyond the ethical, involving the individual's absolute relation to God, suffering, guilt and faith.
+    Religiousness A is a general religiosity of resignation; Religiousness B is specifically Christian, centred on the paradox of the God-man.
+  interpretations: |
+    Kierkegaard's stages have been read as an early existentialist account of the choice between ways of life, influencing Sartre, Heidegger and later existential psychology.
+    Alasdair MacIntyre, in After Virtue, criticised the idea that the choice between the aesthetic and the ethical is groundless, arguing that it exemplifies modern moral
+    arbitrariness.
+
+    Others defend Kierkegaard's view that one cannot be argued into a way of life from outside: the aesthete must come to see his own despair. The pseudonymous form of Either/Or,
+    leaving the reader to decide, enacts this idea.
+
+    The stages have also been compared with Hegel's dialectic, though Kierkegaard emphasised the leap of choice between stages rather than their necessary development. Recent scholars, such as Anthony Rudd, read the stages as forms of self-integration.
+  context: |
+    Either/Or (1843) was Kierkegaard's first major work, published under the pseudonym Victor Eremita. It made him famous in Copenhagen. Stages on Life's Way (1845) revisited the
+    three spheres in a new set of pseudonymous texts, and Concluding Unscientific Postscript (1846) analysed them systematically.
+
+    The theme of choosing marriage reflects Kierkegaard's broken engagement with Regine Olsen, which he had ended in 1841, apparently feeling unable to live the ethical life of a
+    husband. The structure of the book, two volumes by two fictional authors with an editor who refuses to choose between them, was designed to force readers to make their own decision rather than follow an authority.
+  contrast: |
+    Hegel presented the development of spirit as a necessary progression through stages, mediated by reason; Kierkegaard presented the spheres of existence as alternatives requiring
+    a personal choice or leap. Nietzsche, like the aesthete, celebrated creativity and self-fashioning, though he rejected the religious sphere entirely.
+
+    Sartre took up the idea that the self is defined by its choices, but without God, holding that human beings must create their values in radical freedom, with no religious
+    sphere to complete the ethical. For Sartre, the choice itself confers meaning, without any higher sphere.
+  quotes:
+  - text: Marry, and you will regret it; do not marry, and you will also regret it.
+    source: Either/Or, vol. 1, "Diapsalmata" (tr. Howard and Edna Hong)
+  - text: Boredom is the root of all evil.
+    source: Either/Or, vol. 1, "Rotation of Crops" (tr. Howard and Edna Hong)
+- id: anxiety
+  title: The dizziness of freedom
+  linkName: The Concept of Anxiety
+  wiki: The Concept of Anxiety
+  distractors:
+  - heidegger
+  - freud
+  - augustine
+  prompt: |
+    Stand at the edge of a cliff, a nineteenth-century writer suggested, and look down into the abyss. You feel dizzy. But why? Not only because you might fall, but because you
+    might throw yourself over. Nothing prevents you. The dizziness comes as much from your own freedom as from the depth below.
+
+    He called this feeling anxiety, and distinguished it carefully from fear. Fear has a definite object: a wild animal, an enemy, an illness. Anxiety has no object. It is a
+    response to possibility itself, to the nothing that lies ahead, to the fact that I can choose and must choose, and that my choices will make me who I am.
+
+    Anxiety, he argued, is the psychological condition that precedes sin. It is both attractive and repellent, a sympathetic antipathy and an antipathetic sympathy. Whoever has
+    learned to be anxious in the right way has learned the ultimate.
+  statement:
+    text: |
+      Anxiety may be compared with dizziness. He whose eye happens to look down into the yawning abyss becomes dizzy. ... Anxiety is the dizziness of freedom.
+    source: The Concept of Anxiety, ch. 2 (tr. Reidar Thomte)
+  meaning: |
+    The Concept of Anxiety (1844), published under the pseudonym Vigilius Haufniensis, analyses anxiety (Angest) as a fundamental feature of human existence. Unlike fear, which is
+    directed at a specific object, anxiety has no definite object: it is a response to freedom and possibility, to the fact that the self can become many things and must choose.
+
+    Kierkegaard used anxiety to interpret the doctrine of original sin. Adam, in the state of innocence, felt anxiety at the prohibition, which awakened in him the possibility of
+    being able. Anxiety is not itself sin, but the condition in which the "qualitative leap" into sin occurs. Each individual, like Adam, falls through his own leap, not through
+    inheritance alone.
+
+    Anxiety is ambiguous: it attracts and repels, it is "a sympathetic antipathy and an antipathetic sympathy". It can lead to despair and sin, but it can also educate: "whoever has
+    learned to be anxious in the right way has learned the ultimate". Through anxiety, the individual becomes aware of freedom and responsibility, and can be led toward faith.
+  interpretations: |
+    Kierkegaard's analysis of anxiety was a major influence on twentieth-century existentialism and psychology. Heidegger, in Being and Time, made anxiety (Angst) the mood in which
+    Dasein confronts its own being-in-the-world and its possibility of death. Sartre described anguish as the consciousness of radical freedom.
+
+    Existential psychologists such as Rollo May drew on Kierkegaard in distinguishing normal existential anxiety from neurotic anxiety. Some have compared his analysis with Freud's,
+    though Kierkegaard's account is theological and concerned with freedom rather than repressed drives.
+
+    Theologians such as Paul Tillich developed Kierkegaard's ideas in The Courage to Be. Contemporary clinicians sometimes cite Kierkegaard when distinguishing ordinary anxiety about life's open possibilities from clinical anxiety disorders, and philosophers of emotion discuss his account of objectless moods alongside Heidegger's.
+  context: |
+    The Concept of Anxiety was published in June 1844, four days after Philosophical Fragments, under the pseudonym Vigilius Haufniensis, "the watchman of Copenhagen". It is
+    subtitled "A Simple Psychologically Orienting Deliberation on the Dogmatic Issue of Hereditary Sin".
+
+    The Danish word Angest has been translated as "dread" (by Walter Lowrie) and "anxiety" (by Reidar Thomte and later translators). Kierkegaard returned to related themes in The
+    Sickness unto Death (1849). The pseudonym's playful prefaces contrast with the book's heavy subject matter, a typical Kierkegaardian device. The book also contains reflections on the demonic, which Kierkegaard defined as anxiety about the good, a closing-off of the self against freedom.
+  contrast: |
+    Augustine explained sin through the corruption of the will inherited from Adam; Kierkegaard explained it through anxiety and the individual's own leap, emphasising freedom.
+    Freud traced anxiety to repressed instinctual conflicts, a psychological rather than existential account.
+
+    Heidegger secularised Kierkegaard's analysis, making anxiety the mood that reveals human finitude and the possibility of authentic existence, without reference to sin or God. Sartre, in turn, described anguish as the awareness that nothing outside my own choice determines what I will do, a view close to Kierkegaard's image of the abyss but stripped of its religious setting. Kierkegaard himself saw anxiety as a school that leads toward faith.
+  quotes:
+  - text: Anxiety is the dizziness of freedom.
+    source: The Concept of Anxiety, ch. 2 (tr. Reidar Thomte)
+  - text: Whoever has learned to be anxious in the right way has learned the ultimate.
+    source: The Concept of Anxiety, ch. 5 (tr. Reidar Thomte)
+- id: truth-subjectivity
+  title: Truth is subjectivity
+  linkName: Concluding Unscientific Postscript
+  wiki: Concluding Unscientific Postscript to Philosophical Fragments
+  distractors:
+  - hegel
+  - socrates
+  - pascal
+  prompt: |
+    Imagine, wrote a nineteenth-century author under the pseudonym "John the Climber", two people praying. One lives in a Christian country, enters the house of the true God
+    with the true idea of God in his knowledge, and prays, but prays in untruth. The other lives in an idolatrous land, but prays with all the passion of infinity, although his eyes
+    rest on an idol.
+
+    Where, he asked, is there more truth? The one prays in truth to God though he worships an idol; the other prays falsely to the true God and therefore in truth worships an idol.
+
+    He was not denying that there are objective facts. His point was that in matters of existence, of how to live, of one's relationship to God, what matters is not only what one
+    believes but how: the passion, inwardness and commitment with which it is held. An objective approach makes the subject accidental; but here, the subject is everything.
+  statement:
+    text: |
+      An objective uncertainty, held fast through appropriation with the most passionate inwardness, is the truth, the highest truth there is for an existing person.
+    source: Concluding Unscientific Postscript, part 2, sect. 2, ch. 2 (tr. Howard and Edna Hong)
+  meaning: |
+    "Truth is subjectivity" is the central thesis of the Concluding Unscientific Postscript (1846), published under the pseudonym Johannes Climacus. It does not mean that truth is
+    merely personal opinion or that anything one believes is true. It means that for questions concerning existence, especially religious questions, the decisive issue is the
+    individual's relationship to the truth, the "how" rather than the "what".
+
+    Objective thinking, as in science, history or speculative philosophy, abstracts from the thinker and seeks results that anyone can verify. This is appropriate in its own domain.
+    But it cannot settle how I should live, because existence is not a problem to be solved but a task to be lived. Climacus criticised Hegelian philosophy for forgetting that the
+    philosopher himself is an existing individual.
+
+    Faith, in particular, involves holding fast to an objective uncertainty, the paradox that the eternal God became a human being in time, with passionate inwardness. The
+    greater the objective uncertainty, the greater the passion required. Christianity cannot be proved; it must be appropriated. Faith is lived, not concluded.
+  interpretations: |
+    The thesis that truth is subjectivity is often seen as the founding statement of existentialism, emphasising individual existence, commitment and authenticity over abstract
+    system and objective knowledge. It influenced Heidegger, Jaspers, Sartre and Camus, as well as Protestant theologians such as Karl Barth and Rudolf Bultmann.
+
+    Critics have accused Kierkegaard of irrationalism or relativism. Defenders argue that he did not deny objective truth but limited the reach of objective methods in existential
+    and religious matters, and that his view is closer to an ethics of belief than to relativism.
+
+    The Postscript's critique of "the system" has also been read as an early critique of totalising philosophical theories. Philosophers of religion still debate whether passionate commitment can be rational without evidence.
+  context: |
+    Concluding Unscientific Postscript to Philosophical Fragments (1846) is the longest of Kierkegaard's pseudonymous works, written by Johannes Climacus, who claims not to be a
+    Christian himself. Kierkegaard intended it to be his final work, after which he planned to become a country pastor, though he continued writing.
+
+    The book was directed against Danish Hegelians and against the idea, common in Christendom, that one could be a Christian simply by being born into a Christian nation and
+    assenting to its doctrines. Its title mocks the scientific pretensions of systematic philosophy.
+  contrast: |
+    Hegel sought objective, systematic knowledge of the whole, in which individual existence is a moment; Kierkegaard insisted that existence cannot be captured in a system.
+    Socrates, whom Kierkegaard admired, also emphasised the individual's relation to truth and the limits of knowledge, but held that truth can be recollected through reason.
+
+    Pascal's "the heart has its reasons that reason does not know" anticipated Kierkegaard's emphasis on passion and inwardness in faith, though without the same paradoxical emphasis. Kierkegaard admired Pascal, but thought even he conceded too much to apologetic argument.
+  quotes:
+  - text: An objective uncertainty, held fast through appropriation with the most passionate inwardness, is the truth.
+    source: Concluding Unscientific Postscript (tr. Howard and Edna Hong)
+  - text: Subjectivity is truth, subjectivity is actuality.
+    source: Concluding Unscientific Postscript (tr. Howard and Edna Hong)
+- id: despair
+  title: The sickness unto death
+  linkName: The Sickness Unto Death
+  wiki: The Sickness Unto Death
+  distractors:
+  - augustine
+  - heidegger
+  - freud
+  prompt: |
+    When Jesus heard that his friend Lazarus was ill, he said that this sickness was not unto death. Yet Lazarus died. A nineteenth-century Christian writer, under the pseudonym
+    "the opposite of the Climber", took this story as the starting point for an analysis of a sickness that truly is unto death, though not of the body.
+
+    This sickness, he argued, is despair. It is not merely sadness or hopelessness about some particular thing. It is a misrelation within the self, a failure to be the self that one
+    is. Some people despair at not being conscious of having a self at all. Others despair at not willing to be themselves. Others despair in willing defiantly to be themselves,
+    apart from the power that established them.
+
+    Despair is universal, he claimed, but most people do not know they are in it. And the worst form of despair is precisely not to know it.
+  statement:
+    text: |
+      The self is a relation that relates itself to itself, or is the relation's relating itself to itself in the relation. ... Despair is the misrelation in the relation of a synthesis that relates itself to itself.
+    source: The Sickness unto Death, part 1, A (tr. Howard and Edna Hong)
+  meaning: |
+    The Sickness unto Death (1849), published under the pseudonym Anti-Climacus, offers an analysis of the self and of despair. The self, Kierkegaard argues, is a synthesis of
+    opposites: the infinite and the finite, the temporal and the eternal, freedom and necessity. But it is not simply this synthesis; it is the relation's relating itself to itself,
+    that is, a self-conscious activity of becoming oneself. And since the self did not create itself, it must also relate to the power that established it, God.
+
+    Despair is a misrelation in this structure, a failure to become oneself. Kierkegaard distinguishes several forms: despair that is ignorant of being despair, the most common;
+    despair in weakness, not willing to be oneself; and despair in defiance, willing to be oneself without God. Despair can also be classified by which side of the synthesis
+    dominates: infinitude without finitude becomes fantasy; finitude without infinitude becomes narrowness and conformity.
+
+    The only cure for despair is faith: "in relating itself to itself and in willing to be itself, the self rests transparently in the power that established it". Despair is sin,
+    since it is before God.
+  interpretations: |
+    The Sickness unto Death has been influential in philosophy, theology and psychology. Its analysis of the self as a relation that relates itself to itself anticipated existential
+    phenomenology and later theories of self-constitution. Heidegger, Sartre and Jaspers drew on its analysis of despair and inauthenticity.
+
+    Psychologists and psychotherapists have found in Kierkegaard's forms of despair insights into depression, identity and self-deception. Theologians have valued its account of sin
+    as a misrelation to God, rather than primarily as moral wrongdoing.
+
+    The book's notoriously dense opening definition of the self has been the subject of much interpretation and some parody, but it is widely regarded as one of Kierkegaard's most
+    important philosophical contributions. Its account of hidden despair remains strikingly modern. It still repays close reading.
+  context: |
+    The Sickness unto Death was published in 1849 under the pseudonym Anti-Climacus, whom Kierkegaard described as a Christian on an extraordinarily high level, in contrast to
+    Johannes Climacus, who did not claim to be a Christian. Kierkegaard placed his own name on the title page as editor.
+
+    It was followed by Practice in Christianity (1850), also by Anti-Climacus, and prepared the way for Kierkegaard's final attack on the Danish state church in 1854–55. Kierkegaard hesitated for months before publishing it, worried that it set a standard he himself did not meet.
+  contrast: |
+    Augustine described the restless heart that finds rest only in God, a theme close to Kierkegaard's view that the self rests only in the power that established it. Heidegger's
+    concept of inauthenticity, losing oneself in "the they", echoes Kierkegaard's analysis of despair in finitude and conformity.
+
+    Freud analysed psychological disturbance in terms of unconscious conflict and repression, while Kierkegaard saw despair as a spiritual condition involving the self's relation
+    to itself and to God. Kierkegaard's cure is not insight alone, but faith, a resting of the self in God.
+  quotes:
+  - text: The self is a relation that relates itself to itself.
+    source: The Sickness unto Death, part 1, A (tr. Howard and Edna Hong)
+  - text: The specific character of despair is precisely this, that it is unaware of being despair.
+    source: The Sickness unto Death, part 1, C (tr. Howard and Edna Hong)

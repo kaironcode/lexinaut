@@ -1,0 +1,330 @@
+id: marx
+name: Karl Marx
+fullName: Karl Heinrich Marx
+born: 1818
+died: 1883
+group: nineteenth
+wiki: Karl Marx
+sep: marx
+tradition: Marxism; historical materialism; critique of political economy
+lived: |
+  Born in 1818 in Trier, in the Prussian Rhineland, to a Jewish family whose father had converted to Lutheranism to practise law. He studied law and philosophy at Bonn and Berlin, where he joined the Young Hegelians, and earned a doctorate from Jena in 1841 with a thesis on Democritus and Epicurus. Barred from an academic career, he edited the radical Rheinische Zeitung until it was banned. He married Jenny von Westphalen in 1843, moved to Paris, met Friedrich Engels, his lifelong collaborator, and was expelled successively from France, Belgium and Prussia. He wrote The Communist Manifesto with Engels in 1848. From 1849 he lived in London, often in poverty, supported by Engels, researching in the British Museum Reading Room. He published Capital, volume 1, in 1867, and helped lead the International Workingmen's Association. Several of his children died young. He died in London in 1883.
+giveaways:
+- marx
+- marxist
+- marxism
+- engels
+- trier
+- communist manifesto
+- das kapital
+overview: |
+  Karl Marx was a German philosopher, economist, historian and revolutionary, whose ideas shaped the modern world as much as those of any thinker. With
+  Friedrich Engels, he developed historical materialism, a theory of history according to which the way societies organise production, their "mode of
+  production", shapes their politics, law, religion and ideas. History, in this view, is a history of class struggles, driven by conflicts between those who
+  own the means of production and those who work them.
+
+  Marx's major work, Capital, analysed capitalism as a historically specific system in which workers, owning nothing but their labour power, must sell it to
+  capitalists. The value they produce exceeds their wages, and this surplus value is the source of profit. Capitalism, he argued, is enormously productive,
+  revolutionising technology and creating a world market, but it is also driven by competition into crises, concentrates wealth, and alienates workers from
+  their labour, its products, one another and their own human nature.
+
+  Marx believed that capitalism's contradictions would lead to its overthrow by the working class and to a classless, communist society, in which the free
+  development of each would be the condition for the free development of all. He said relatively little about how such a society would work.
+
+  Marx's ideas inspired socialist and communist movements, revolutions and states in the twentieth century, as well as major traditions in sociology,
+  history, economics and philosophy, including the Frankfurt School. His legacy remains intensely contested.
+quotes:
+- text: The philosophers have only interpreted the world, in various ways; the point is to change it.
+  source: Theses on Feuerbach, XI (1845)
+- text: The history of all hitherto existing society is the history of class struggles.
+  source: The Communist Manifesto, ch. 1 (1848)
+- text: From each according to his ability, to each according to his needs!
+  source: Critique of the Gotha Programme, part 1 (1875)
+concepts:
+- id: historical-materialism
+  title: Being determines consciousness
+  linkName: Historical materialism
+  wiki: Historical materialism
+  distractors:
+  - hegel
+  - comte
+  - smith
+  prompt: |
+    Hegel had taught that history is the development of Spirit, of ideas, toward self-knowledge and freedom. A young German exile in the 1840s argued that his teacher had stood
+    history on its head, and that it needed to be turned right side up.
+
+    Human beings, he argued, must first eat, drink, find shelter and clothe themselves before they can pursue politics, science, art or religion. The first historical act is
+    therefore the production of the means to satisfy these needs. In producing their means of life, people enter into definite relations with one another, relations of
+    production, which correspond to a certain stage of development of their productive forces.
+
+    These economic relations form the real foundation of society, on which rise a legal and political superstructure and forms of social consciousness. It is not the consciousness
+    of men that determines their being, he concluded, but their social being that determines their consciousness.
+  statement:
+    text: |
+      The mode of production of material life conditions the general process of social, political and intellectual life. It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness.
+    source: A Contribution to the Critique of Political Economy, Preface (1859)
+  meaning: |
+    Historical materialism is Marx's theory of history. It holds that the fundamental factor in social development is the way human beings produce their material lives. The
+    "productive forces", tools, technology, skills and labour, develop over time. At each stage, they require certain "relations of production", such as master and slave, lord and
+    serf, capitalist and wage-worker, which define who owns and controls the means of production.
+
+    Together these form the economic "base" or "structure" of society. On this base rises a "superstructure" of law, politics, religion, philosophy and art, which reflects and
+    supports the dominant relations of production. The ruling ideas of each age are the ideas of its ruling class.
+
+    Historical change occurs when the productive forces outgrow the existing relations of production, which then become fetters on further development. A period of social revolution
+    follows, in which new relations replace the old. Marx identified a sequence of modes of production, including ancient slavery, feudalism and capitalism, and expected capitalism to
+    give way to socialism. Ideas matter, but they arise from material life.
+  interpretations: |
+    Historical materialism has been interpreted in different ways. "Economic determinist" readings, common in early Marxism, held that the base mechanically determines the
+    superstructure. Engels himself warned against this, insisting that the economic factor is determining only "in the last instance" and that the superstructure has its own
+    influence.
+
+    Twentieth-century Marxists, such as Antonio Gramsci, Georg Lukács and Louis Althusser, emphasised the relative autonomy of culture, ideology and politics. G. A. Cohen's Karl
+    Marx's Theory of History: A Defence (1978) reconstructed historical materialism in analytic terms as a functional explanation.
+
+    Critics, such as Karl Popper and Max Weber, argued that the theory is unfalsifiable or one-sided, ignoring the causal role of ideas, religion and politics. Historians influenced by it, such as E. P. Thompson, stressed lived experience and agency.
+  context: |
+    Marx and Engels developed historical materialism in The German Ideology (written 1845–46, published 1932), and Marx summarised it in the famous Preface to A Contribution to the
+    Critique of Political Economy (1859). It grew out of his critique of Hegel and of the Young Hegelians, especially Ludwig Feuerbach.
+
+    Feuerbach had argued that religion is a projection of human nature; Marx went further, arguing that religion and ideas generally must be explained by the social conditions that
+    produce them. Engels later popularised the theory in Anti-Dühring and in letters clarifying its limits.
+  contrast: |
+    Hegel saw history as the self-development of Spirit through ideas and consciousness; Marx saw it as driven by material production and class struggle. Comte also proposed laws of
+    historical development, but based on intellectual stages rather than modes of production.
+
+    Adam Smith's "four stages" theory of society, hunting, pasturage, agriculture and commerce, anticipated the idea that economic organisation shapes social institutions. Max Weber's
+    The Protestant Ethic argued that religious ideas helped shape capitalism, a deliberate counterpoint to Marx. Weber stressed that causation runs in both directions.
+  quotes:
+  - text: It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness.
+    source: A Contribution to the Critique of Political Economy, Preface (1859)
+  - text: The ideas of the ruling class are in every epoch the ruling ideas.
+    source: The German Ideology, part 1 (1845–46)
+- id: alienation
+  title: Estranged labour
+  linkName: Marx's theory of alienation
+  wiki: Marx's theory of alienation
+  distractors:
+  - hegel
+  - feuerbach
+  - rousseau
+  prompt: |
+    In 1844, a young German radical in Paris filled his notebooks with reflections on economics and philosophy. The worker, he observed, becomes poorer the more wealth he produces.
+    The more commodities he creates, the cheaper a commodity he himself becomes. The world of things grows in value as the world of human beings is devalued.
+
+    Labour, which should be the free expression of human powers, has become something external to the worker. He does not affirm himself in his work but denies himself. He feels at
+    home only outside work, and in his work feels outside himself. His labour is not voluntary but forced; it is not the satisfaction of a need, but merely a means to satisfy needs
+    outside it.
+
+    The result, he wrote, is that man feels himself freely active only in his animal functions, eating, drinking and procreating, while in his human functions he feels himself to be
+    nothing more than an animal.
+  statement:
+    text: |
+      The worker therefore only feels himself outside his work, and in his work feels outside himself. He feels at home when he is not working, and when he is working he does not feel at home. His labour is therefore not voluntary, but coerced; it is forced labour.
+    source: Economic and Philosophic Manuscripts of 1844, "Estranged Labour"
+  meaning: |
+    Marx's theory of alienation (Entfremdung) describes how capitalism estranges workers from essential aspects of their humanity. In the Economic and Philosophic Manuscripts of 1844,
+    he identified four dimensions of alienation.
+
+    First, workers are alienated from the product of their labour, which belongs to the capitalist and confronts them as an alien power. Second, they are alienated from the activity
+    of labour itself, which is forced, monotonous and directed by others rather than an expression of their own creativity. Third, they are alienated from their "species-being"
+    (Gattungswesen), their distinctively human capacity for free, conscious, creative activity, since labour becomes merely a means to survival. Fourth, they are alienated from other
+    human beings, since relations become relations of competition and exchange.
+
+    For Marx, human beings realise themselves through productive activity, transforming nature and creating a world in which they recognise themselves. Under capitalism, this activity
+    is turned against them. Overcoming alienation requires abolishing private ownership of the means of production. Marx imagined that in a free society people could hunt in the morning, fish in the afternoon and criticise after dinner, without being confined to one role.
+  interpretations: |
+    The theory of alienation became central to "humanist" Marxism after the 1844 Manuscripts were published in 1932. Thinkers such as Erich Fromm, Herbert Marcuse and Jean-Paul Sartre
+    emphasised it as the ethical core of Marx's thought, and it influenced the New Left of the 1960s.
+
+    Louis Althusser argued that the concept belonged to the young, Hegelian Marx and that the mature Marx replaced it with a scientific analysis of capitalism, though others see the
+    theme continued in Capital's analysis of commodity fetishism.
+
+    The concept has been widely used in sociology and psychology to describe feelings of powerlessness, meaninglessness and estrangement in modern work and life. Studies of modern workplaces, gig work and automation still draw on the concept, asking whether work can be meaningful under market pressures.
+  context: |
+    The Economic and Philosophic Manuscripts were written in Paris in 1844, when Marx was twenty-six and beginning to study political economy, reading Adam Smith, David Ricardo and
+    Jean-Baptiste Say. They were not published until 1932.
+
+    The concept of alienation came from Hegel, who described Spirit externalising itself, and from Feuerbach, who described God as an alienated projection of human nature. Marx
+    transformed it into a critique of economic relations. Marx's own experience of censorship, exile and poverty sharpened his attention to how institutions can turn human creations into powers that dominate their makers, a theme that runs through his later economic writings.
+  contrast: |
+    Hegel saw alienation as a necessary stage in the self-development of Spirit, overcome in knowledge; Marx saw it as a product of specific social relations, to be overcome by
+    revolution. Feuerbach located alienation in religion; Marx located its roots in labour and economic life.
+
+    Rousseau criticised the corruption and inequality of civilisation, and the dependence of individuals on the opinion of others, anticipating some themes of Marx's critique. Later thinkers, such as Hannah Arendt, distinguished labour, work and action, criticising Marx for treating labour as the essence of human life, while humanist Marxists defended his view of creative activity as central to human flourishing.
+  quotes:
+  - text: The worker therefore only feels himself outside his work, and in his work feels outside himself.
+    source: Economic and Philosophic Manuscripts of 1844, "Estranged Labour"
+  - text: The devaluation of the world of men is in direct proportion to the increasing value of the world of things.
+    source: Economic and Philosophic Manuscripts of 1844, "Estranged Labour"
+- id: surplus-value
+  title: The secret of profit
+  linkName: Surplus value
+  wiki: Surplus value
+  distractors:
+  - smith
+  - ricardo
+  - mill
+  prompt: |
+    Classical economists had shown that commodities exchange according to the labour needed to produce them. A German economist in London asked a question that seemed to follow: if
+    every exchange is an exchange of equivalents, where does profit come from?
+
+    The answer, he argued, lay in one special commodity: the worker's capacity to work, his labour power. Like any commodity, its value is set by what it costs to produce, the
+    food, shelter and clothing the worker needs to keep working and raise a family. But labour power has a unique property: when it is used, it creates more value than it costs.
+
+    Suppose a worker's daily needs can be produced in six hours of labour. His employer pays him the value of those needs, a fair wage by market standards. But the working day lasts
+    twelve hours. For the remaining six, the worker produces value for which he receives nothing. Here, hidden in a perfectly legal contract, lay the secret of profit.
+  statement:
+    text: |
+      The value of labour-power, and the value which that labour-power creates in the labour process, are two entirely different magnitudes; and this difference of the two values was what the capitalist had in view, when he was purchasing the labour-power.
+    source: Capital, vol. 1, ch. 7 (tr. Samuel Moore and Edward Aveling)
+  meaning: |
+    Surplus value is the central concept of Marx's economic theory. Marx accepted the labour theory of value of classical economists like Smith and Ricardo: the value of a commodity
+    is determined by the socially necessary labour time required to produce it. He then asked how profit is possible if commodities exchange at their values.
+
+    His answer was that workers sell not their labour but their labour power, their capacity to work for a period. The value of labour power is the value of the goods needed to
+    reproduce it. But in using labour power, the capitalist obtains labour that produces more value than the wage. The difference is surplus value, appropriated by the capitalist as
+    profit, interest and rent.
+
+    Marx called the ratio of surplus labour to necessary labour the rate of exploitation. Capitalists can increase surplus value by lengthening the working day (absolute surplus
+    value) or by raising productivity so that workers' needs are produced in less time (relative surplus value). Exploitation, in this technical sense, occurs even when wages are
+    fair by market standards and contracts are freely made.
+  interpretations: |
+    The theory of surplus value was the foundation of Marx's critique of capitalism and of Marxist economics. It provided a theoretical basis for the claim that capitalism is
+    inherently exploitative, and it inspired labour movements and socialist politics.
+
+    Mainstream economics abandoned the labour theory of value after the "marginal revolution" of the 1870s, in favour of theories in which value depends on utility and scarcity.
+    Critics, from Eugen von Böhm-Bawerk onward, raised the "transformation problem" of how values relate to market prices. Analytical Marxists, such as John Roemer, reformulated
+    exploitation without the labour theory of value.
+
+    The concept of exploitation as unpaid labour remains influential in social and political theory. Debates over wages, profits and inequality still echo the questions Marx raised.
+  context: |
+    Marx developed the theory of surplus value in the Grundrisse (1857–58) and set it out systematically in Capital, volume 1 (1867). Volumes 2 and 3 were edited by Engels from Marx's
+    manuscripts and published in 1885 and 1894; Theories of Surplus Value, a history of the concept, was published later by Karl Kautsky.
+
+    Marx drew on years of research into British economic reports, including the factory inspectors' reports documenting the long hours and harsh conditions of industrial workers. Marx worked on Capital for decades, and never completed it as planned.
+  contrast: |
+    Adam Smith and David Ricardo developed the labour theory of value but did not draw Marx's conclusion that profit arises from unpaid labour. John Stuart Mill treated distribution
+    as a matter of social choice, subject to reform, rather than of exploitation inherent in capitalism.
+
+    Marginalist economists, such as Jevons, Menger and Walras, rejected the labour theory of value altogether, explaining prices by subjective utility and scarcity, which undermined
+    the foundations of Marx's theory. Contemporary economists such as Thomas Piketty study the long-run share of income going to capital, a different approach that nonetheless revives questions about distribution that Marx placed at the centre of economics.
+  quotes:
+  - text: The value of labour-power, and the value which that labour-power creates in the labour process, are two entirely different magnitudes.
+    source: Capital, vol. 1, ch. 7 (tr. Samuel Moore and Edward Aveling)
+  - text: Capital is dead labour, that, vampire-like, only lives by sucking living labour.
+    source: Capital, vol. 1, ch. 10 (tr. Samuel Moore and Edward Aveling)
+- id: commodity-fetishism
+  title: Things that seem to have a life of their own
+  linkName: Commodity fetishism
+  wiki: Commodity fetishism
+  distractors:
+  - lukacs
+  - smith
+  - feuerbach
+  prompt: |
+    A table, wrote a German economist, seems at first sight a very trivial thing, easily understood. It is made of wood, and it remains wood. But as soon as it steps forth as a
+    commodity, it is changed into something transcendent. It not only stands with its feet on the ground, but, in relation to all other commodities, it stands on its head, and
+    evolves out of its wooden brain grotesque ideas.
+
+    In a market economy, he observed, producers do not meet one another directly. Their labour is social, since each depends on the work of countless others, but this social
+    connection appears only indirectly, through the exchange of their products. As a result, the relations between people take on the fantastic form of relations between things.
+    Prices move as if by their own will, and people find themselves governed by them.
+
+    To find an analogy, he said, we must take flight into the misty realm of religion, where the products of the human brain appear as independent beings.
+  statement:
+    text: |
+      It is nothing but the definite social relation between men themselves which assumes here, for them, the fantastic form of a relation between things. ... This I call the Fetishism which attaches itself to the products of labour, so soon as they are produced as commodities.
+    source: Capital, vol. 1, ch. 1, sect. 4 (tr. Samuel Moore and Edward Aveling)
+  meaning: |
+    Commodity fetishism is Marx's term for the way social relations among producers appear, in a market economy, as relations among things, commodities and money, which seem to
+    possess value and power in themselves. Just as religious believers attribute power to fetishes they have made, people in capitalist society attribute value to commodities, as if
+    it were a natural property of the things rather than a product of human labour and social relations.
+
+    Marx argued that this illusion is not merely a mistake but arises from the real structure of commodity production. Since producers interact only through the exchange of products,
+    their social relations really do take the form of relations between things. The market appears as an impersonal, natural force, governed by laws that individuals cannot control,
+    even though it is a human creation.
+
+    The concept connects Marx's economic analysis with his theory of alienation and ideology: capitalism produces not only goods but also a distorted understanding of social life,
+    which makes its arrangements seem natural and inevitable. Seeing through it is the first step toward change.
+  interpretations: |
+    Commodity fetishism became a central concept for Western Marxism. Georg Lukács, in History and Class Consciousness (1923), developed it into the theory of "reification", the
+    process by which social relations and human qualities are turned into things, pervading all of modern life. The Frankfurt School, especially Adorno, extended it to analyse
+    mass culture and the "culture industry".
+
+    Guy Debord's The Society of the Spectacle (1967) applied the idea to a society dominated by images and consumption. The concept has been widely used in cultural studies,
+    anthropology and critiques of consumerism and branding.
+
+    Critics argue that the concept is too sweeping and that markets are not as mystifying as Marx claimed. Defenders reply that it captures how markets naturalise contingent arrangements, a theme revived in critiques of financial markets.
+  context: |
+    The section on commodity fetishism closes chapter 1 of Capital, volume 1 (1867), which analyses the commodity as the elementary form of wealth in capitalist societies. Marx
+    revised the section considerably for the second edition of 1872.
+
+    The term "fetishism" came from eighteenth-century writings on religion, especially Charles de Brosses's Du culte des dieux fétiches (1760), which described the worship of objects
+    in West African religions. Marx's literary style in this section, full of irony, ghostly imagery and references to religion, Robinson Crusoe and medieval Europe, has made it one of the most quoted and studied passages in Capital, often read on its own.
+  contrast: |
+    Adam Smith saw the market as a system of natural liberty producing beneficial results through exchange; Marx saw it as a system that mystifies social relations and subjects people to
+    impersonal forces. Feuerbach analysed religion as a projection of human powers onto God; Marx applied a similar analysis to commodities and money.
+
+    Lukács generalised commodity fetishism into a theory of reification affecting consciousness, culture and the bureaucratic state, beyond the economy. Debord later extended the idea to images, arguing that in modern society the spectacle mediates social relations as commodities once did.
+  quotes:
+  - text: It is nothing but the definite social relation between men themselves which assumes here, for them, the fantastic form of a relation
+      between things.
+    source: Capital, vol. 1, ch. 1, sect. 4 (tr. Samuel Moore and Edward Aveling)
+  - text: A commodity appears, at first sight, a very trivial thing, and easily understood.
+    source: Capital, vol. 1, ch. 1, sect. 4 (tr. Samuel Moore and Edward Aveling)
+- id: class-struggle
+  title: A spectre haunting Europe
+  linkName: Class conflict
+  wiki: Class conflict
+  distractors:
+  - hegel
+  - proudhon
+  - weber
+  prompt: |
+    In February 1848, weeks before revolutions broke out across Europe, a small pamphlet was published in London in German for a secret society of workers. It began with an image of
+    a ghost: a spectre is haunting Europe. All the powers of old Europe had entered into a holy alliance to exorcise it.
+
+    Its authors told the history of humanity as a history of struggles: freeman and slave, patrician and plebeian, lord and serf, guild-master and journeyman, oppressor and oppressed,
+    in constant opposition. The modern bourgeoisie, they wrote, had itself played a most revolutionary part, destroying feudal ties and creating more massive productive forces than all
+    preceding generations together. But it had also created its own gravediggers: the modern working class.
+
+    The pamphlet ended with a call to the workers of all countries: they had nothing to lose but their chains, and a world to win.
+  statement:
+    text: |
+      The history of all hitherto existing society is the history of class struggles. Freeman and slave, patrician and plebeian, lord and serf, guild-master and journeyman, in a word, oppressor and oppressed, stood in constant opposition to one another.
+    source: The Communist Manifesto, ch. 1 (1848)
+  meaning: |
+    Class struggle is the engine of history in Marx's theory. A class is defined by its relation to the means of production: those who own them, and those who must work for the owners.
+    In every society divided into classes, their interests conflict, and this conflict, sometimes hidden, sometimes open, drives social and political change.
+
+    In capitalism, society increasingly splits into two great classes: the bourgeoisie, owners of capital, and the proletariat, wage workers who own nothing but their labour power.
+    The Manifesto praises the bourgeoisie's revolutionary achievements: it has dissolved traditional hierarchies, created a world market and unleashed enormous productive forces. But
+    its system produces recurrent crises and gathers workers together in factories and cities, where they develop class consciousness and organise.
+
+    Marx and Engels predicted that the proletariat would overthrow the bourgeoisie, abolish private property in the means of production, and create a classless society, in which
+    political power, the organised power of one class for oppressing another, would disappear. This society would be governed, in Marx's later phrase, by the principle from each according to his ability, to each according to his needs.
+  interpretations: |
+    The Communist Manifesto became one of the most widely read political documents in history, inspiring socialist and communist movements worldwide. The concept of class struggle shaped
+    revolutions in Russia, China and elsewhere, and influenced social democratic and labour parties.
+
+    Critics argue that Marx's prediction of increasing polarisation and proletarian revolution in advanced capitalist countries was not borne out, as the middle classes grew and
+    workers' living standards rose. Max Weber developed a more complex theory of class, status and party.
+
+    Sociologists continue to debate the relevance of class analysis, while many historians use the concept of class conflict as an analytical tool without accepting Marx's predictions. Its vivid description of globalisation has been praised by readers across the political spectrum as remarkably prescient.
+  context: |
+    The Communist Manifesto was commissioned by the Communist League, a small organisation of German workers and intellectuals, and written by Marx and Engels in late 1847 and early 1848.
+    It was published in London in February 1848, just before the revolutions of that year, though it had little immediate influence on them.
+
+    Marx's views on class developed in later works, such as The Eighteenth Brumaire of Louis Bonaparte (1852), which analysed the complex role of classes, including the peasantry, in
+    French politics. It was first translated into English in 1850.
+  contrast: |
+    Hegel saw history as driven by the development of Spirit through conflicts of ideas and nations; Marx located the driving conflict in economic classes. Pierre-Joseph Proudhon, a
+    French socialist, advocated mutualism and gradual reform rather than revolution, and Marx attacked him in The Poverty of Philosophy.
+
+    Max Weber argued that social stratification involves not only class but also status and political power, and that bureaucracy, not class struggle, was the defining force of modernity. Social democrats, such as Eduard Bernstein, argued that socialism could be achieved through gradual reform and parliamentary politics rather than revolution.
+  quotes:
+  - text: The history of all hitherto existing society is the history of class struggles.
+    source: The Communist Manifesto, ch. 1 (1848)
+  - text: The proletarians have nothing to lose but their chains. They have a world to win. Working men of all countries, unite!
+    source: The Communist Manifesto, ch. 4 (1848)
