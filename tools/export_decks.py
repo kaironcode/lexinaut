@@ -68,6 +68,9 @@ GROUPS = {'greek': 'Ancient Greece', 'chinese': 'Ancient China', 'hellenistic': 
 pl = OUT / 'Philosophy Lexicon'
 (pl / 'Philosophers').mkdir(parents=True)
 
+def life(p):
+    return f"{p.get('born','?')}–{p['died']}" if p.get('died') else f"born {p.get('born','?')}"
+
 def paras(x):
     return '\n\n'.join(x) if isinstance(x, list) else (x or '')
 
@@ -78,7 +81,7 @@ index_rows = []
 for n, p in enumerate(phils, 1):
     fn = f'{n:03d} {slug(p["name"])}.md'
     out = [f'# {p.get("fullName") or p["name"]}', '',
-           f'**{p.get("lived") and "" or ""}{p.get("born","?")}–{p.get("died","?")}** · {GROUPS.get(p.get("group"), p.get("group",""))}' +
+           f'**{life(p)}** · {GROUPS.get(p.get("group"), p.get("group",""))}' +
            (f' · {p["tradition"]}' if p.get('tradition') else ''), '']
     out += ['## Overview', '', paras(p.get('overview')), '']
     if p.get('quotes'):
@@ -111,7 +114,7 @@ lines = ['# Philosophy Lexicon', '', f'{len(phils)} of 100 philosophers, five co
 cur = None
 for n, p, fn, titles in index_rows:
     g = GROUPS.get(p.get('group'), p.get('group'))
-    lines.append(f'{n}. [{p["name"]}](<Philosophers/{fn}>) ({p.get("born","?")}–{p.get("died","?")}, {g}): ' + '; '.join(titles))
+    lines.append(f'{n}. [{p["name"]}](<Philosophers/{fn}>) ({life(p)}, {g}): ' + '; '.join(titles))
 (pl / 'INDEX.md').write_text('\n'.join(lines) + '\n')
 
 # ---------- Raw game data ----------
