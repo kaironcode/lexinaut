@@ -1,0 +1,318 @@
+id: carnap
+name: Rudolf Carnap
+fullName: Rudolf Carnap
+born: 1891
+died: 1970
+group: analytic
+wiki: Rudolf Carnap
+sep: carnap
+tradition: Logical positivism; logical empiricism; philosophy of science
+lived: |
+  Born in 1891 in Ronsdorf, near Wuppertal in western Germany, into a devout Protestant family of weavers and teachers. He studied physics, mathematics and philosophy at Jena, where he attended Frege's lectures on logic, and at Freiburg. He served on the front in the First World War and was decorated, but became a socialist and pacifist. In 1926 he joined the University of Vienna and became a leading member of the Vienna Circle, with Moritz Schlick and Otto Neurath. He published The Logical Structure of the World (1928) and The Logical Syntax of Language (1934). He taught at the German University in Prague from 1931, and as Nazism spread he emigrated to the United States in 1935, teaching at the University of Chicago, then at UCLA from 1954. He worked on semantics, modal logic and inductive probability. He died in Santa Monica, California, in 1970.
+giveaways:
+- carnap
+- vienna circle
+- ronsdorf
+- logical structure of the world
+- aufbau
+overview: |
+  Rudolf Carnap was a German-American philosopher, a leading member of the Vienna Circle and one of the most important figures of logical positivism, or
+  logical empiricism. He sought to make philosophy scientific, using the tools of modern logic to clarify the language of science and to eliminate
+  meaningless metaphysics.
+
+  In The Logical Structure of the World (Der logische Aufbau der Welt, 1928), Carnap attempted to reconstruct all concepts of science from a basis of
+  elementary experiences, using the logic of Principia Mathematica. He held, with the Vienna Circle, that meaningful statements are either analytic, true by
+  virtue of meaning and logic alone, or empirically verifiable. Metaphysical statements, which are neither, are pseudo-statements, expressing attitudes
+  rather than facts. His 1932 essay attacked Heidegger's "the nothing itself nothings" as an example.
+
+  Carnap later developed the principle of tolerance: there is no single correct logic or language, and philosophers should be free to construct different
+  linguistic frameworks, judging them by their usefulness. In "Empiricism, Semantics, and Ontology" (1950), he distinguished internal questions, asked within
+  a framework, from external questions about whether to adopt the framework at all, which are practical rather than theoretical.
+
+  Carnap also made major contributions to semantics, modal logic and inductive logic, attempting to build a theory of probability as degree of confirmation.
+  His exchanges with Quine shaped the course of analytic philosophy.
+quotes:
+- text: In logic, there are no morals. Everyone is at liberty to build up his own logic, i.e. his own form of language, as he wishes.
+  source: The Logical Syntax of Language, §17 (1934)
+- text: The metaphysician believes that he travels in territory in which truth and falsehood are at stake. In reality, however, he has not asserted
+    anything, but only expressed something, like an artist.
+  source: Overcoming Metaphysics through Logical Analysis of Language, §7 (1932)
+- text: Metaphysicians are musicians without musical ability.
+  source: Overcoming Metaphysics through Logical Analysis of Language, §7 (1932)
+concepts:
+- id: elimination-of-metaphysics
+  title: Metaphysics as meaningless
+  linkName: Verificationism
+  wiki: Verificationism
+  distractors:
+  - ayer
+  - hume
+  - heidegger
+  prompt: |
+    In 1929, a German philosopher gave a lecture in Freiburg in which he declared: "The nothing itself nothings." Three years later, a member of a group of scientifically minded philosophers
+    in Vienna wrote a famous essay using that very sentence as an example of nonsense.
+
+    The meaning of a statement, he argued, lies in the method of its verification: in the observations that would show it true or false. Statements of logic and mathematics are true by
+    virtue of their form alone; they say nothing about the world. Empirical statements are meaningful if experience could confirm or refute them. But "the nothing nothings", "the Absolute is
+    perfect", "being is the ground of all things": no conceivable observation bears on them. They are not false, but meaningless, pseudo-statements that only look like statements.
+
+    Metaphysicians, he concluded, are musicians without musical ability. They express an attitude toward life, but in the wrong medium.
+  statement:
+    text: |
+      In the domain of metaphysics, including all philosophy of value and normative theory, logical analysis yields the negative result that the alleged statements in this domain are entirely meaningless.
+    source: Overcoming Metaphysics through Logical Analysis of Language, §1 (1932), tr. Arthur Pap
+  meaning: |
+    The elimination of metaphysics was a central aim of Carnap and the Vienna Circle. Using the verifiability criterion of meaning, they argued that a statement is cognitively meaningful only
+    if it is either analytic (true or false in virtue of logic and meaning alone, like mathematics) or empirically verifiable (testable by observation). Metaphysical statements, about being,
+    the Absolute, God, essence or nothingness, are neither, and are therefore meaningless.
+
+    In "Overcoming Metaphysics through Logical Analysis of Language" (1932), Carnap identified two kinds of meaningless pseudo-statements. Some contain words without meaning, like "principle"
+    in the metaphysical sense, which cannot be defined by empirical criteria. Others combine meaningful words in ways that violate logical syntax, like Heidegger's sentences about nothing,
+    which treat "nothing" as a name for an object.
+
+    Carnap argued that metaphysics nevertheless serves a purpose: it expresses a general attitude toward life (Lebensgefühl). But art, especially music, expresses such attitudes far better,
+    without pretending to make claims about reality. Clarity was to replace profundity. Philosophy, for Carnap, should become the logic of science.
+  interpretations: |
+    The attack on metaphysics was the most famous doctrine of logical positivism, popularised in English by A. J. Ayer's Language, Truth and Logic (1936). It shaped mid-twentieth-century
+    analytic philosophy and the self-understanding of many scientists.
+
+    The verifiability criterion faced serious objections. It seemed to rule out scientific laws, which cannot be conclusively verified, and the criterion itself appeared to be neither
+    analytic nor empirically verifiable, and so meaningless by its own standard. Carnap repeatedly weakened it, replacing verification with confirmability.
+
+    By the 1960s, most philosophers regarded the verifiability criterion as untenable, and metaphysics revived in analytic philosophy, though Carnap's call for clarity remained influential. Carnap's own later views were more tolerant, treating many metaphysical disputes as disguised choices of language rather than mere nonsense.
+  context: |
+    The essay "Überwindung der Metaphysik durch logische Analyse der Sprache" appeared in 1932 in Erkenntnis, the Vienna Circle's journal. It responded directly to Heidegger's inaugural
+    lecture "What Is Metaphysics?" (1929), which Carnap quoted at length.
+
+    The Vienna Circle's manifesto, "The Scientific Conception of the World" (1929), had proclaimed the aim of a unified science free of metaphysics. Its members included Schlick, Neurath,
+    Hahn, Feigl and Gödel, who attended without sharing their views. Carnap and Heidegger had met at a famous 1929 conference in Davos, where Heidegger debated Ernst Cassirer, and Carnap followed the exchange closely.
+  contrast: |
+    Hume had urged committing to the flames any book of school metaphysics containing neither abstract reasoning about quantity nor experimental reasoning about matter of fact, an ancestor
+    of verificationism. A. J. Ayer popularised the verification principle in English and applied it to ethics, holding that moral judgements express emotions.
+
+    Heidegger, Carnap's target, held that the question of being and nothing is the most fundamental question of philosophy, which logic cannot reach. Many later analytic metaphysicians, such as David Lewis, rejected Carnap's verdict outright. The dispute still echoes.
+  quotes:
+  - text: The alleged statements in this domain are entirely meaningless.
+    source: Overcoming Metaphysics through Logical Analysis of Language, §1 (1932)
+  - text: Metaphysicians are musicians without musical ability.
+    source: Overcoming Metaphysics through Logical Analysis of Language, §7 (1932)
+- id: principle-of-tolerance
+  title: In logic there are no morals
+  linkName: Principle of tolerance
+  wiki: Principle of tolerance
+  distractors:
+  - quine
+  - brouwer
+  - hilbert
+  prompt: |
+    In the early twentieth century, logicians and mathematicians fought bitterly over which logic was correct. Intuitionists, led by the Dutch mathematician Brouwer, rejected the law of the
+    excluded middle for infinite collections; classical logicians defended it; others proposed new systems. Each side accused the others of error.
+
+    A German philosopher in Prague proposed a way to end the war. There is no single correct logic, he argued. A logic is a language, a set of rules, and we are free to construct whatever
+    language we like, provided we state its rules clearly. Questions about which language is "true" make no sense. The only sensible question is which language is more useful for a given
+    purpose.
+
+    It is not our business to set up prohibitions, he wrote, but to arrive at conventions. In logic, there are no morals.
+  statement:
+    text: |
+      In logic, there are no morals. Everyone is at liberty to build up his own logic, i.e. his own form of language, as he wishes. All that is required of him is that, if he wishes to discuss it, he must state his methods clearly, and give syntactical rules instead of philosophical arguments.
+    source: The Logical Syntax of Language, §17 (1934), tr. Amethe Smeaton
+  meaning: |
+    The principle of tolerance, set out in The Logical Syntax of Language (1934), holds that there is no single correct logic or language. Philosophers and logicians are free to construct
+    alternative formal languages with different rules, and the choice among them is a matter of convention and practical utility, not of truth.
+
+    Carnap introduced the principle to resolve disputes in the foundations of mathematics. Instead of arguing about whether classical or intuitionist logic is correct, logicians should
+    describe the syntax of each language precisely and investigate its consequences. Philosophical disputes that seem to be about reality often turn out to be disputes about which
+    language to use.
+
+    The principle reflects Carnap's broader view that philosophy should become the logical analysis of the language of science. Many traditional philosophical questions, he argued, are
+    better understood as proposals for linguistic frameworks, to be evaluated by their fruitfulness, simplicity and clarity. The task of the philosopher, on this view, is not to pronounce on what is real, but to clarify the options, set out the rules of each language, and show what follows from adopting one rather than another.
+  interpretations: |
+    The principle of tolerance has been praised as a liberating idea that anticipated logical pluralism and the free development of non-classical logics, including intuitionist, modal,
+    many-valued and paraconsistent logics. It influenced the conventionalist strand in philosophy of science and mathematics.
+
+    Critics, including Quine, argued that the distinction between conventional choices of language and factual questions cannot be sharply drawn, undermining the principle's basis. Others
+    question whether logic can be entirely conventional, since even choosing a language seems to require logical reasoning.
+
+    Contemporary interest in logical pluralism and in "metaontology" has revived discussion of Carnap's tolerance and his deflationary view of philosophical disputes. It remains a touchstone in debates over logic and ontology. Philosophers of logic still cite it when defending the legitimacy of alternative logics.
+  context: |
+    The Logical Syntax of Language (Logische Syntax der Sprache) was published in 1934, while Carnap was teaching in Prague, and translated into English in 1937. It aimed to show that
+    philosophical questions could be reformulated as questions about the syntax of languages.
+
+    The book was written in the aftermath of Gödel's incompleteness theorems (1931), which Carnap absorbed, and during the "foundations crisis" in mathematics between Hilbert's formalism,
+    Brouwer's intuitionism and Russell's logicism. Carnap described the moment the principle became clear to him as a liberation from fruitless disputes, and he applied it throughout his later work, including his semantics and his inductive logic.
+  contrast: |
+    Brouwer's intuitionism held that classical logic is invalid for infinite domains and that mathematics is mental construction; Carnap treated intuitionist logic as one permissible
+    language among others. Hilbert sought to secure classical mathematics by proving its consistency.
+
+    Quine rejected the sharp distinction between linguistic conventions and factual claims on which Carnap's tolerance relied, arguing that all our beliefs face experience together. Logical pluralists today, such as JC Beall and Greg Restall, argue that there is more than one correct logic, a view inspired in part by Carnap's tolerance, though they defend it on different grounds.
+  quotes:
+  - text: In logic, there are no morals.
+    source: The Logical Syntax of Language, §17 (1934)
+  - text: It is not our business to set up prohibitions, but to arrive at conventions.
+    source: The Logical Syntax of Language, §17 (1934)
+- id: internal-external
+  title: Questions inside and outside a framework
+  linkName: Empiricism, Semantics, and Ontology
+  wiki: Empiricism, Semantics, and Ontology
+  distractors:
+  - quine
+  - plato
+  - kant
+  prompt: |
+    Do numbers exist? Platonists say yes: numbers are real, abstract objects. Nominalists say no: only concrete individual things exist. An American philosopher of German origin argued in 1950
+    that this ancient dispute rested on a confusion.
+
+    Within the language of arithmetic, he pointed out, the question "Is there a prime number greater than a hundred?" has a clear answer: yes. That is an internal question, answered by the
+    rules of the framework. But the philosopher's question, "Do numbers really exist?", is meant as an external question, about the reality of the framework itself. And such a question, he
+    argued, has no cognitive content.
+
+    What remains is a practical question: should we adopt the language of numbers? This is not a question of truth but of expedience, to be decided by asking how useful the framework is.
+  statement:
+    text: |
+      We must distinguish two kinds of questions of existence: first, questions of the existence of certain entities of the new kind within the framework; we call them internal questions; and second, questions concerning the existence or reality of the system of entities as a whole, called external questions.
+    source: Empiricism, Semantics, and Ontology (1950), §2
+  meaning: |
+    In "Empiricism, Semantics, and Ontology" (1950), Carnap proposed a way of dissolving metaphysical disputes about the existence of abstract entities such as numbers, propositions and
+    properties. He distinguished between internal and external questions of existence.
+
+    An internal question is asked within a "linguistic framework", a system of terms and rules for speaking about a certain kind of entity. Within the framework of numbers, "Is there a prime
+    between 10 and 20?" is answered by logical analysis; within the framework of physical things, "Is there a table in the room?" is answered by observation. Such questions are perfectly
+    meaningful.
+
+    An external question asks whether the entities of the framework "really" exist, independently of the framework. Carnap argued that such questions, as philosophers usually intend them,
+    are meaningless, or rather should be reinterpreted as practical questions about whether to adopt the framework. Adopting a framework does not commit us to a metaphysical thesis; it is a
+    choice judged by efficiency, fruitfulness and simplicity. Ontology becomes a matter of choice. It is pragmatic, not factual.
+  interpretations: |
+    Carnap's distinction was famously criticised by Quine, who argued in "On Carnap's Views on Ontology" (1951) and "Two Dogmas of Empiricism" that the choice of a framework cannot be sharply
+    separated from questions of fact, since there is no clear analytic-synthetic distinction. For Quine, ontological questions are continuous with science.
+
+    Quine's view prevailed for decades, and metaphysics revived. But in the early twenty-first century, "neo-Carnapian" metaontology, defended by philosophers such as Amie Thomasson and
+    Huw Price, has revived Carnap's deflationary approach to ontological disputes.
+
+    The essay remains a central text in debates about whether metaphysical questions are substantive or merely verbal. Some argue that Quine and Carnap disagreed less than is often thought, since both treated ontological questions pragmatically. Debate continues.
+  context: |
+    The essay was published in the Revue Internationale de Philosophie in 1950 and reprinted in the second edition of Meaning and Necessity (1956). Carnap wrote it to defend his use of
+    abstract entities in semantics against nominalist critics, who worried that empiricists should not speak of properties or propositions.
+
+    It continued his long-standing project of replacing metaphysical disputes with questions about the choice of languages, inspired by the principle of tolerance. The essay is short, clear and widely anthologised, and it remains one of the most frequently assigned texts in courses on metaphysics.
+  contrast: |
+    Quine argued that ontological questions are settled by asking what our best scientific theories quantify over, rejecting Carnap's distinction between internal and external questions.
+    Plato held that abstract Forms, including numbers, exist independently, the kind of metaphysical claim Carnap regarded as an external pseudo-question.
+
+    Kant also distinguished questions answerable within possible experience from questions about things in themselves, though for different reasons. Contemporary neo-Carnapians, such as Amie Thomasson, defend an "easy ontology" in which existence questions are answered by applying our concepts, reviving Carnap's view.
+  quotes:
+  - text: We must distinguish two kinds of questions of existence.
+    source: Empiricism, Semantics, and Ontology (1950), §2
+  - text: Let us be cautious in making assertions and critical in examining them, but tolerant in permitting linguistic forms.
+    source: Empiricism, Semantics, and Ontology (1950), §5
+- id: aufbau
+  title: Constructing the world from experience
+  linkName: Der logische Aufbau der Welt
+  wiki: Der logische Aufbau der Welt
+  distractors:
+  - russell
+  - mach
+  - husserl
+  prompt: |
+    If all knowledge comes from experience, a young German philosopher reasoned in the 1920s, then it should be possible to show exactly how every concept of science, from physical objects
+    to other minds to cultural institutions, can be built up from experience alone.
+
+    He chose as his basis what he called elementary experiences, momentary total experiences of a single subject, and a single basic relation between them: the recollection of
+    similarity. Using the logic of Russell and Whitehead, he then tried to construct, step by step, concepts of qualities, sense modalities, visual space, colours, physical objects, other
+    people's minds, and finally social and cultural objects.
+
+    The project was an attempt to realise a dream of empiricist philosophers since Locke: a complete, rigorous reconstruction of the world from what is given in experience.
+  statement:
+    text: |
+      The present investigations aim to establish a "constructional system", that is, an epistemic-logical system of objects or concepts. ... The main problem concerns the possibility of the rational reconstruction of the concepts of all fields of knowledge on the basis of concepts that refer to the immediately given.
+    source: The Logical Structure of the World, §1 and Preface (1928), tr. Rolf A. George
+  meaning: |
+    The Logical Structure of the World (Der logische Aufbau der Welt, 1928), usually called the Aufbau, was Carnap's attempt to give a "rational reconstruction" of all scientific concepts on a
+    basis of immediate experience. It applied the logical techniques of Principia Mathematica to the empiricist programme of deriving knowledge from experience.
+
+    Carnap chose a "methodological solipsism": he began with the elementary experiences of a single subject, treating them as indivisible units, and one basic relation, "recollection of
+    similarity". From this he constructed classes and relations, defining qualities, sense fields, colours, visual space and time, then physical objects, other minds and cultural entities,
+    in a hierarchy of levels.
+
+    Carnap emphasised that the construction was not a description of how we actually acquire concepts, but a logical reconstruction showing that all concepts could, in principle, be
+    defined in terms of experience. He also held that the choice of basis was partly conventional; a physicalist basis would be equally possible. It was an ambitious, unfinished edifice. It was a work of remarkable rigour.
+  interpretations: |
+    The Aufbau was a landmark of logical empiricism, admired for its rigour and ambition. Nelson Goodman's The Structure of Appearance (1951) developed and criticised its techniques.
+
+    Quine, in "Two Dogmas of Empiricism", argued that the project failed, since Carnap could not fully reduce statements about physical objects to statements about experience, and that
+    reductionism of this kind is one of the "dogmas" of empiricism. Carnap himself acknowledged gaps in the construction.
+
+    Recent scholars, such as Michael Friedman and Alan Richardson, have emphasised the neo-Kantian aspects of the Aufbau, reading it less as empiricist reductionism than as an account of the
+    objectivity of scientific knowledge through structure. It remains a landmark. Its techniques remain of interest to logicians and historians of philosophy.
+  context: |
+    Carnap wrote the Aufbau in the mid-1920s, partly while living in Buchenbach near Freiburg, and it helped secure his appointment in Vienna in 1926. It was influenced by Russell's call, in Our
+    Knowledge of the External World (1914), to construct physical objects from sense-data.
+
+    The book was also shaped by neo-Kantian philosophy, Husserl's phenomenology and the Gestalt psychology of the time, from which Carnap took the idea of total experiences as basic. The book was admired in Vienna and became a foundational text for the Circle.
+  contrast: |
+    Russell proposed constructing physical objects as logical functions of sense-data, a programme the Aufbau attempted to carry out. Ernst Mach held that physical objects are complexes of
+    sensations, a phenomenalist view that inspired the Vienna Circle.
+
+    Husserl's phenomenology also began from experience, but described its structures intuitively rather than reconstructing concepts in formal logic. Carnap himself soon moved toward physicalism, under Otto Neurath's influence, taking statements about public physical things rather than private experiences as the basis of science, and he later regarded the Aufbau's phenomenalist basis as only one of several possible choices.
+  quotes:
+  - text: The main problem concerns the possibility of the rational reconstruction of the concepts of all fields of knowledge on the basis of
+      concepts that refer to the immediately given.
+    source: The Logical Structure of the World, Preface (1928), tr. Rolf A. George
+  - text: Science, the system of conceptual knowledge, has no limits.
+    source: The Logical Structure of the World, §180 (1928), tr. Rolf A. George
+- id: inductive-logic
+  title: Probability as degree of confirmation
+  linkName: Inductive logic
+  wiki: Inductive reasoning
+  distractors:
+  - popper
+  - keynes
+  - hume
+  prompt: |
+    Scientific theories can never be conclusively proved by observations, since the next observation might always contradict them. But surely evidence can make a hypothesis more or less
+    probable? A philosopher who had emigrated from Europe to Chicago set out, in the 1940s, to make this idea precise.
+
+    He proposed that there are two concepts of probability. One is statistical: the relative frequency of an event in a long series, like the proportion of heads in many coin tosses. The other
+    is logical: the degree to which a body of evidence confirms a hypothesis. This second concept, he argued, could be defined in a formal language, just as deductive logic defines when a
+    conclusion follows necessarily from premises.
+
+    He spent the last decades of his life trying to build such an inductive logic, a precise measure of how strongly evidence supports a theory.
+  statement:
+    text: |
+      Inductive logic is the theory of probability in the logical sense ... the theory of the logical relation between a hypothesis and evidence, the degree of confirmation.
+    source: Logical Foundations of Probability (1950), paraphrase
+  meaning: |
+    Carnap's inductive logic was an attempt to construct a rigorous logic of confirmation: a theory of how strongly a given body of evidence supports a hypothesis. He distinguished two
+    concepts of probability. Probability₁ is logical probability, the degree of confirmation of a hypothesis by evidence. Probability₂ is statistical probability, the relative frequency of
+    an event in a sequence.
+
+    Carnap aimed to define probability₁ for formal languages, so that the degree of confirmation c(h, e) of hypothesis h on evidence e could be calculated, just as deductive logic determines
+    whether a conclusion follows. He proposed confirmation functions based on the logical structure of the language, and later a "continuum of inductive methods" parametrised by a value λ,
+    representing different balances between empirical evidence and logical considerations.
+
+    The project faced difficulties. Universal laws received zero probability in infinite domains, and the choice among confirmation functions seemed arbitrary. Carnap continued to refine the
+    theory until his death. He kept refining it to the end. His aim was to make induction as rigorous as deduction.
+  interpretations: |
+    Carnap's inductive logic was a major contribution to the philosophy of probability and confirmation, and it influenced Bayesian epistemology, decision theory and the foundations of
+    statistics. His work on the λ-continuum anticipated later developments in Bayesian inference and machine learning.
+
+    Karl Popper criticised the entire project, arguing that the probability of any universal theory is zero and that science proceeds by falsification, not confirmation. Nelson Goodman's
+    "new riddle of induction", the grue paradox, showed that purely syntactic approaches to confirmation face deep problems.
+
+    Most philosophers now see Carnap's specific programme as having failed, but his questions continue in formal epistemology. Bayesian philosophers, such as Richard Jeffrey, carried Carnap's project forward in a more subjective form. Its influence persists in formal epistemology.
+  context: |
+    Carnap set out his theory in Logical Foundations of Probability (1950) and The Continuum of Inductive Methods (1952), written at the University of Chicago, and continued working on it at
+    UCLA, collaborating with Richard Jeffrey and others. A posthumous work, Studies in Inductive Logic and Probability, appeared in 1971 and 1980.
+
+    He built on John Maynard Keynes's A Treatise on Probability (1921), which had proposed a logical interpretation of probability. He continued this work into his seventies with great energy. Much remained unpublished at his death.
+  contrast: |
+    Hume showed that induction cannot be justified by deductive reasoning; Carnap sought a formal inductive logic to measure the support evidence gives to hypotheses. Popper rejected
+    inductive logic altogether, holding that scientific theories can be falsified but never confirmed.
+
+    Keynes had proposed that probability is a logical relation between propositions, a view Carnap developed into a formal theory. Goodman's grue paradox showed that confirmation depends on which predicates we use, a problem for Carnap's purely logical approach that has never been fully resolved and remains central to the philosophy of induction.
+  quotes:
+  - text: Inductive logic is the theory of probability in the logical sense.
+    source: Logical Foundations of Probability (1950), paraphrase
+  - text: The degree of confirmation of a hypothesis h on evidence e ... is a logical relation.
+    source: Logical Foundations of Probability (1950), paraphrase

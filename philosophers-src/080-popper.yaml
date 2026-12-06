@@ -1,0 +1,312 @@
+id: popper
+name: Karl Popper
+fullName: Sir Karl Raimund Popper
+born: 1902
+died: 1994
+group: analytic
+wiki: Karl Popper
+sep: popper
+tradition: Critical rationalism; philosophy of science; liberalism
+lived: |
+  Born in 1902 in Vienna to a family of Jewish origin that had converted to Lutheranism; his father was a lawyer with a large library. As a youth he was briefly a Marxist, worked as a cabinetmaker's apprentice and as a social worker with children, and trained as a teacher. He earned a doctorate in psychology in 1928. Though in contact with the Vienna Circle, he was never a member and became its critic. His Logik der Forschung (1934) argued for falsification. Facing the rise of Nazism, he emigrated in 1937 to New Zealand, where he taught at Canterbury University College and wrote The Open Society and Its Enemies (1945). In 1946 he moved to the London School of Economics, where he taught for twenty-three years. He was knighted in 1965 and died in London in 1994.
+giveaways:
+- popper
+- popperian
+- open society
+- logik der forschung
+- canterbury
+- london school of economics
+overview: |
+  Karl Popper was an Austrian-British philosopher, regarded as one of the greatest philosophers of science of the twentieth century and an influential
+  defender of liberal democracy. His central idea, applied both to science and to society, was that knowledge grows not by proving things true but by
+  bold conjectures and rigorous attempts to refute them.
+
+  Popper rejected the inductivism of the logical positivists. No number of observations can prove a universal theory true: however many white swans we see,
+  the next might be black. But a single genuine counterexample can show a theory false. Science therefore advances by proposing falsifiable hypotheses and
+  testing them severely. Falsifiability, not verifiability, is what distinguishes science from non-science. Popper argued that Marxism and psychoanalysis,
+  which could explain any outcome, were not scientific, while Einstein's relativity, which risked refutation, was.
+
+  In politics, Popper defended the "open society", in which institutions can be criticised and changed peacefully, against the "closed society" of
+  totalitarianism. In The Open Society and Its Enemies he attacked Plato, Hegel and Marx as enemies of freedom, and in The Poverty of Historicism he argued
+  that history has no laws that allow us to predict its course. He favoured "piecemeal social engineering" over utopian planning.
+
+  Popper also developed a theory of three worlds, physical, mental and the world of objective ideas, and influenced scientists, politicians and economists,
+  including George Soros, whose Open Society Foundations take their name from his book.
+quotes:
+- text: Science must begin with myths, and with the criticism of myths.
+  source: '"The Philosophy of Science: A Personal Report" (1957)'
+- text: Unlimited tolerance must lead to the disappearance of tolerance.
+  source: The Open Society and Its Enemies, vol. 1, ch. 7, note 4 (1945)
+- text: Our knowledge can only be finite, while our ignorance must necessarily be infinite.
+  source: Conjectures and Refutations, Introduction (1963)
+concepts:
+- id: falsifiability
+  title: All swans are white
+  linkName: Falsifiability
+  wiki: Falsifiability
+  distractors:
+  - hume
+  - carnap
+  - kuhn
+  prompt: |
+    In 1919, a young Viennese student was impressed by three theories that were fashionable among his friends: Marx's theory of history, Freud's psychoanalysis, and Adler's individual
+    psychology. Their admirers saw confirming evidence everywhere. Whatever happened, the theory could explain it. A man who pushes a child into water, and a man who sacrifices himself to save
+    it, could both be explained by Adler's theory.
+
+    That same year, the student learned of Eddington's expedition to observe a solar eclipse and test Einstein's prediction that starlight would be bent by the sun's gravity. Einstein's theory
+    had made a risky prediction: if the light had not bent as predicted, the theory would have been refuted.
+
+    This contrast, he concluded, was the key. A theory that explains everything explains nothing. What makes a theory scientific is not that it is confirmed, but that it could be refuted.
+  statement:
+    text: |
+      The criterion of the scientific status of a theory is its falsifiability, or refutability, or testability.
+    source: 'Conjectures and Refutations, ch. 1, "Science: Conjectures and Refutations" (1963)'
+  meaning: |
+    Falsifiability is Popper's criterion for demarcating science from non-science. A theory is scientific if it can, in principle, be refuted by observation: if there are possible observations
+    that would show it to be false. A theory compatible with every possible observation is not scientific, however much apparent evidence supports it.
+
+    Popper's view rests on a logical asymmetry. No finite number of observations can verify a universal statement such as "all swans are white", since an unobserved black swan might exist.
+    But a single observation of a black swan can falsify it. Science therefore cannot prove theories true, but it can show them false.
+
+    Popper used the criterion to criticise theories he regarded as pseudo-scientific. Marxism, he argued, had made testable predictions that were refuted, but its followers reinterpreted the
+    theory to avoid refutation. Psychoanalysis could explain any behaviour and so could not be tested at all. By contrast, Einstein's general relativity made bold, risky predictions, such as
+    the bending of light, which could have failed. The more a theory forbids, the more it says.
+  interpretations: |
+    Falsifiability became one of the most influential ideas in the philosophy of science, widely adopted by working scientists as a description of good scientific practice, and used in courts
+    and public debates to distinguish science from pseudoscience, for example in the 1982 Arkansas case on teaching creationism.
+
+    Philosophers raised objections. The Duhem–Quine thesis holds that theories are never tested in isolation, so a failed prediction can always be blamed on auxiliary assumptions. Thomas
+    Kuhn argued that scientists do not abandon theories at the first anomaly. Imre Lakatos developed a "sophisticated falsificationism" of research programmes.
+
+    Defenders note that Popper himself recognised these complexities and offered methodological rules against ad hoc rescues of theories. It remains popular among scientists. It still frames debate.
+  context: |
+    Popper set out his view in Logik der Forschung (1934), published in Vienna, and in English, much expanded, as The Logic of Scientific Discovery (1959). He developed it in conscious opposition
+    to the Vienna Circle's verificationism, though he was often mistakenly seen as a logical positivist himself.
+
+    He later described the origins of his view in his memories of 1919 in Vienna, in the essay "Science: Conjectures and Refutations" (1953). The English edition appeared only in 1959, which delayed his influence in English-speaking philosophy. It made his name abroad.
+  contrast: |
+    Hume showed that induction cannot be rationally justified; Popper accepted this and concluded that science does not rely on induction, but on conjecture and refutation. Carnap and the
+    Vienna Circle sought a criterion of meaning based on verification or confirmation; Popper sought a criterion of demarcation for science, not meaning.
+
+    Thomas Kuhn argued that normal science works within paradigms that are not readily abandoned when faced with anomalies, challenging Popper's picture of constant critical testing. Lakatos tried to reconcile Popper and Kuhn. The debate shaped the field.
+  quotes:
+  - text: The criterion of the scientific status of a theory is its falsifiability, or refutability, or testability.
+    source: Conjectures and Refutations, ch. 1 (1963)
+  - text: A theory which is not refutable by any conceivable event is non-scientific.
+    source: Conjectures and Refutations, ch. 1 (1963)
+- id: open-society
+  title: Freedom against its philosophical enemies
+  linkName: The Open Society and Its Enemies
+  wiki: The Open Society and Its Enemies
+  distractors:
+  - plato
+  - hegel
+  - hayek
+  prompt: |
+    In March 1938, news reached a philosopher teaching in New Zealand that Hitler's troops had entered Austria, his homeland. He resolved to write a book as his contribution to the war effort,
+    a defence of freedom against the intellectual roots of totalitarianism.
+
+    He traced those roots to some of the most revered philosophers in history. Plato's Republic, he argued, was a blueprint for a closed, caste-ruled society, in which a philosopher-elite
+    would control every aspect of life. Hegel had glorified the state and history as the march of reason. Marx had prophesied the inevitable course of history, justifying any means to bring
+    it about.
+
+    Against them, he defended a society in which no one claims final truth, in which governments can be removed without bloodshed, and in which institutions are constantly criticised and
+    reformed.
+  statement:
+    text: |
+      The magical or tribal or collectivist society will also be called the closed society, and the society in which individuals are confronted with personal decisions, the open society.
+    source: The Open Society and Its Enemies, vol. 1, ch. 10 (1945)
+  meaning: |
+    The Open Society and Its Enemies (1945) contrasts the "closed society", tribal, collectivist, governed by unchangeable taboos and traditions, with the "open society", in which individuals
+    make their own decisions, institutions can be criticised and changed, and governments can be removed peacefully. Popper saw the transition from closed to open society, begun in ancient
+    Athens, as one of the great revolutions in human history, and also as a source of strain, which led many to long for the security of the closed society.
+
+    Popper attacked thinkers he regarded as enemies of the open society. Plato, he argued, proposed a totalitarian state ruled by philosopher-kings, with censorship, a rigid class system and
+    propaganda. Hegel deified the state and history. Marx, though motivated by humanitarian ideals, offered a false prophecy of historical inevitability.
+
+    Popper proposed redefining democracy not as "rule by the people" but as a system that allows the people to get rid of bad governments without bloodshed. The key question of politics is
+    not "Who should rule?" but "How can we organise institutions so that bad rulers can be prevented from doing too much damage?"
+  interpretations: |
+    The Open Society became one of the most influential works of twentieth-century political philosophy, a classic of liberal anti-totalitarianism during the Cold War. It inspired dissidents in
+    Eastern Europe and the philanthropist George Soros, a former student, whose Open Society Foundations promote democracy and civil society.
+
+    Classical scholars criticised Popper's reading of Plato as anachronistic and unfair, and Hegel scholars, such as Walter Kaufmann, found his treatment of Hegel polemical and inaccurate.
+    Marxists rejected his critique of historical materialism.
+
+    Popper's "paradox of tolerance", that unlimited tolerance can lead to the destruction of tolerance, remains widely discussed in debates about free speech and extremism. Its political ideas remain widely influential in liberal thought. It is still widely read and debated today.
+  context: |
+    Popper wrote The Open Society in New Zealand between 1938 and 1943, calling it his "war work". It was published in London in 1945 with the help of Friedrich Hayek and Ernst Gombrich, and its
+    success led to Popper's appointment at the London School of Economics.
+
+    It was published in two volumes, "The Spell of Plato" and "The High Tide of Prophecy: Hegel, Marx, and the Aftermath". Popper later described writing it as a difficult, isolated task, carried out with limited access to books and in poor health, while teaching heavily in Christchurch.
+  contrast: |
+    Plato designed an ideal state ruled by philosopher-kings, which Popper read as a blueprint for totalitarianism. Hegel saw the state as the actuality of the ethical idea and history as rational
+    progress, views Popper attacked.
+
+    Friedrich Hayek, Popper's friend, argued in The Road to Serfdom (1944) that central planning leads to totalitarianism, a related defence of liberal society focused on economics. Isaiah Berlin, another liberal critic of totalitarian thought, emphasised value pluralism and negative liberty, while Popper emphasised critical rationalism and institutional reform. Both men defended liberalism.
+  quotes:
+  - text: Unlimited tolerance must lead to the disappearance of tolerance.
+    source: The Open Society and Its Enemies, vol. 1, ch. 7, note 4 (1945)
+  - text: We must plan for freedom, and not only for security.
+    source: The Open Society and Its Enemies, vol. 2, ch. 21 (1945)
+- id: poverty-historicism
+  title: History has no laws to predict
+  linkName: The Poverty of Historicism
+  wiki: The Poverty of Historicism
+  distractors:
+  - marx
+  - hegel
+  - comte
+  prompt: |
+    Many thinkers, an Austrian-born philosopher observed, believed that history follows laws of development, like the laws of astronomy, and that social science could therefore predict the
+    future course of history. Marxists claimed to know that capitalism would inevitably give way to socialism; fascists spoke of the destiny of nations.
+
+    He argued that this belief was not only false but dangerous. The course of human history, he pointed out, is strongly influenced by the growth of human knowledge. But we cannot predict
+    the growth of our own knowledge, since if we could, we would already know what we will later discover. Therefore we cannot predict the future course of history.
+
+    He dedicated the book to the memory of the countless men, women and children of all creeds, nations and races who fell victims to the fascist and communist belief in inexorable laws of
+    historical destiny.
+  statement:
+    text: |
+      The course of human history is strongly influenced by the growth of human knowledge. ... We cannot predict, by rational or scientific methods, the future growth of our scientific knowledge. ... We cannot, therefore, predict the future course of human history.
+    source: The Poverty of Historicism, Preface (1957)
+  meaning: |
+    The Poverty of Historicism (1957) is Popper's critique of "historicism", which he defined as the view that the chief aim of the social sciences is historical prediction, based on the
+    discovery of laws or trends underlying the evolution of history. He found historicism in Plato, Hegel, Comte, Mill and especially Marx.
+
+    Popper's central argument was a logical refutation of historicism. Human history is influenced by the growth of knowledge. We cannot predict future knowledge, since to predict a
+    discovery would be to make it. Therefore we cannot predict the course of history. There can be no theory of historical development that serves as a basis for prediction.
+
+    Popper also criticised "holism", the attempt to understand and transform society as a whole, and the utopian social engineering it inspired. He advocated instead "piecemeal social
+    engineering": modest, testable reforms that address specific evils, which can be corrected if they fail. Reformers should aim to minimise suffering rather than to realise an ideal
+    state. Utopias, he warned, tend toward violence. Reform should be gradual.
+  interpretations: |
+    The Poverty of Historicism was influential in the critique of Marxism and of large-scale social planning during the Cold War. Its argument about the unpredictability of knowledge
+    has been widely discussed in philosophy of history and the social sciences.
+
+    Critics argue that Popper defined historicism too broadly, attacking positions few thinkers held, and that Marx's theory was more nuanced than Popper suggested. Others question whether
+    the argument from the growth of knowledge rules out all historical prediction, or only predictions in detail.
+
+    Popper's preference for piecemeal reform has been influential in policy-making and evidence-based approaches to social change. It remains widely read in courses on the philosophy of the social sciences, where it is discussed alongside debates over explanation, prediction and methodological individualism.
+  context: |
+    The work was first published as articles in the journal Economica in 1944–45, during the Second World War, and as a book in 1957. Popper wrote it alongside The Open Society, which develops
+    some of the same themes historically.
+
+    Its dedication to the victims of fascist and communist beliefs in historical destiny reflected Popper's experience of the catastrophes of the twentieth century. Hayek, then editor of Economica, arranged its publication. The book version added a preface containing the refutation of historicism, which Popper regarded as the most important argument of the work.
+  contrast: |
+    Marx claimed to have discovered the laws of motion of capitalist society, which would lead inevitably to socialism; Popper denied that such laws exist. Hegel saw history as the rational
+    self-realisation of Spirit, and Comte proposed laws of historical development through three stages.
+
+    Isaiah Berlin, in "Historical Inevitability" (1954), also criticised deterministic views of history, emphasising human freedom and moral responsibility. Popper's own alternative was methodological individualism, explaining social phenomena through the actions of individuals in situations. Popper thus put individuals at the centre of social explanation.
+  quotes:
+  - text: We cannot, therefore, predict the future course of human history.
+    source: The Poverty of Historicism, Preface (1957)
+  - text: Work for the elimination of concrete evils rather than for the realization of abstract goods.
+    source: Conjectures and Refutations, ch. 18, "Utopia and Violence" (1963)
+- id: three-worlds
+  title: Physical world, mental world, world of ideas
+  linkName: Popper's three worlds
+  wiki: Popper's three worlds
+  distractors:
+  - frege
+  - plato
+  - descartes
+  prompt: |
+    Imagine, a philosopher suggested in 1967, that all our machines and tools are destroyed, together with all our subjective learning, but that libraries and our capacity to learn from them
+    survive. After much suffering, our world may get going again. But now imagine that the libraries are destroyed as well. Then there would be no re-emergence of our civilisation for many
+    millennia.
+
+    This, he argued, shows that the contents of books, theories, problems and arguments have a kind of reality of their own. They are not physical things, though they are recorded in physical
+    objects. They are not mental states, though we grasp them through thinking. They form a third world, alongside the world of physical objects and the world of conscious experiences.
+
+    Once created, he added, these objects take on a life of their own. The number series is our creation, but the existence of prime numbers was a discovery.
+  statement:
+    text: |
+      We may distinguish the following three worlds or universes: first, the world of physical objects or of physical states; secondly, the world of states of consciousness, or of mental states ... and thirdly, the world of objective contents of thought, especially of scientific and poetic thoughts and of works of art.
+    source: '"Epistemology Without a Knowing Subject" (1967), in Objective Knowledge (1972)'
+  meaning: |
+    Popper's theory of three worlds distinguishes three kinds of reality. World 1 is the physical world: material objects, organisms, brains. World 2 is the world of subjective experiences:
+    thoughts, feelings, perceptions, states of consciousness. World 3 is the world of the products of the human mind: theories, problems, arguments, stories, works of art, social institutions.
+
+    World 3 objects are created by human beings, but once created, they have an objective existence and autonomy. A theory may have logical consequences that its inventor never imagined; the
+    number series, invented by us, contains prime numbers whose properties we discover. World 3 objects can be embodied in physical objects, like books, but are not identical with them.
+
+    The three worlds interact. World 3 affects World 1 through World 2: theories in physics, grasped by minds, lead to nuclear reactors. Popper used the theory to argue against both
+    materialism, which reduces everything to World 1, and subjectivism, which reduces knowledge to World 2. Knowledge in the objective sense is "knowledge without a knowing subject".
+  interpretations: |
+    Popper's theory of three worlds has been discussed in epistemology, philosophy of mind and philosophy of mathematics. It was influential among scientists, notably the neuroscientist John
+    Eccles, with whom Popper wrote The Self and Its Brain (1977), defending interactionist dualism.
+
+    Critics argue that World 3 is an unnecessary or obscure addition to ontology, and that its relation to Frege's third realm and Plato's Forms needs clarification. Popper insisted that World
+    3 is human-made and evolving, unlike Plato's eternal Forms.
+
+    The theory has been applied in information science and library science, where World 3 is seen as the domain of recorded knowledge. It remains debated in philosophy of mind and mathematics. Some see it as a useful picture of culture, others as needless metaphysics.
+  context: |
+    Popper set out the theory in lectures from 1967, collected in Objective Knowledge: An Evolutionary Approach (1972), and developed it in The Self and Its Brain (1977) and his Tanner Lecture
+    "Three Worlds" (1978).
+
+    The theory reflected his longstanding concern with the objectivity of scientific knowledge, which he saw as threatened by psychologistic and subjectivist theories of knowledge. Popper presented it as part of an evolutionary epistemology, in which theories, like organisms, are tested and eliminated, and the growth of World 3 is seen as continuous with biological evolution, in which organisms solve problems by trial and error.
+  contrast: |
+    Frege held that thoughts belong to a "third realm" distinct from physical things and mental ideas, a precursor of Popper's World 3, though Frege's thoughts were timeless rather than
+    human-made. Plato's Forms existed eternally and independently of human minds.
+
+    Descartes distinguished only two substances, mind and matter, while Popper added a third world of objective contents of thought. Popper's World 3, unlike Frege's realm or Plato's Forms, grows and changes over time as human beings create new theories, problems and works of art, and it can contain unintended and unforeseen consequences.
+  quotes:
+  - text: We may distinguish the following three worlds or universes.
+    source: '"Epistemology Without a Knowing Subject" (1967)'
+  - text: 'Knowledge in the objective sense is knowledge without a knower: it is knowledge without a knowing subject.'
+    source: '"Epistemology Without a Knowing Subject" (1967)'
+- id: paradox-tolerance
+  title: Tolerance must not tolerate intolerance
+  linkName: Paradox of tolerance
+  wiki: Paradox of tolerance
+  distractors:
+  - locke
+  - mill
+  - rawls
+  prompt: |
+    In a footnote to a book written in New Zealand during the Second World War, an Austrian-born philosopher noted a puzzle that he called less well known than other paradoxes of freedom
+    and democracy.
+
+    If we extend unlimited tolerance even to those who are intolerant, he wrote, if we are not prepared to defend a tolerant society against the onslaught of the intolerant, then the tolerant
+    will be destroyed, and tolerance with them. He did not mean that intolerant philosophies should always be suppressed. As long as we can counter them by rational argument and keep them in
+    check by public opinion, suppression would be most unwise.
+
+    But we should claim the right to suppress them, even by force, if necessary: for they may begin by denouncing all argument, forbidding their followers to listen to rational argument, and
+    teaching them to answer arguments with their fists or pistols.
+  statement:
+    text: |
+      Unlimited tolerance must lead to the disappearance of tolerance. If we extend unlimited tolerance even to those who are intolerant, if we are not prepared to defend a tolerant society against the onslaught of the intolerant, then the tolerant will be destroyed, and tolerance with them.
+    source: The Open Society and Its Enemies, vol. 1, ch. 7, note 4 (1945)
+  meaning: |
+    The paradox of tolerance holds that a society which tolerates everything, including the intolerant, risks being destroyed by them, and so losing tolerance itself. Popper concluded that
+    a tolerant society must reserve the right not to tolerate the intolerant.
+
+    Popper's formulation was carefully qualified. He did not advocate suppressing intolerant views as such. As long as they can be countered by rational argument and kept in check by public
+    opinion, suppression would be unwise. The right to suppress arises when the intolerant refuse argument, forbid their followers to listen to reason, and turn to violence. At that point,
+    they place themselves outside the law, and incitement to intolerance should be treated as criminal, like incitement to murder.
+
+    Popper placed the paradox alongside others: the paradox of freedom, that unlimited freedom allows the strong to enslave the weak, and the paradox of democracy, that a majority might vote for
+    tyranny. Democracy, in short, must be able to defend itself. Popper's point concerns the defence of the conditions of free discussion itself.
+  interpretations: |
+    The paradox of tolerance has become one of Popper's most widely cited ideas, frequently invoked in contemporary debates about free speech, hate speech, extremism and the moderation of online
+    platforms. It is often quoted in shortened form, omitting Popper's qualification that suppression is justified only when the intolerant refuse rational argument.
+
+    John Rawls discussed the toleration of the intolerant in A Theory of Justice, arguing that a just society should tolerate them unless they threaten the security of the institutions of liberty.
+
+    Critics worry that the paradox can be used to justify censorship of unpopular views by labelling them intolerant, while defenders see it as a principle of militant democracy, reflected in
+    constitutions such as Germany's. It is now widely debated.
+  context: |
+    The paradox appears in note 4 to chapter 7 of The Open Society and Its Enemies (1945), in a discussion of Plato's theory of sovereignty and the paradoxes of freedom and democracy.
+
+    Popper wrote it in the shadow of the collapse of the Weimar Republic, which had allowed anti-democratic movements, including the Nazis, to use democratic freedoms to destroy democracy. Popper's Austrian background gave him first-hand experience of political violence and the collapse of democracy in the interwar period, which shaped his concern with how free societies can protect themselves against those who would destroy them.
+  contrast: |
+    Locke argued for religious toleration but excluded atheists and those who owed allegiance to a foreign prince, on the grounds that they threatened civil society. Mill defended near-absolute
+    freedom of expression, limited by the harm principle.
+
+    Rawls held that a just society should tolerate the intolerant as long as it is not endangered by them, a formulation close to Popper's. Militant democracy theorists, such as Karl Loewenstein, argued in the 1930s that democracies must restrict anti-democratic movements, a related idea that influenced postwar European constitutions.
+  quotes:
+  - text: Unlimited tolerance must lead to the disappearance of tolerance.
+    source: The Open Society and Its Enemies, vol. 1, ch. 7, note 4 (1945)
+  - text: We should therefore claim, in the name of tolerance, the right not to tolerate the intolerant.
+    source: The Open Society and Its Enemies, vol. 1, ch. 7, note 4 (1945)
