@@ -1,0 +1,312 @@
+id: kripke
+name: Saul Kripke
+fullName: Saul Aaron Kripke
+born: 1940
+died: 2022
+group: analytic
+wiki: Saul Kripke
+sep: ''
+tradition: Analytic philosophy; logic; philosophy of language
+lived: |
+  Born in 1940 in Bay Shore, New York, and raised in Omaha, Nebraska, where his father was a rabbi. A child prodigy, he taught himself ancient Hebrew at six and read Shakespeare and Descartes before his teens. While still in high school he wrote a completeness theorem for modal logic, published in 1959 when he was nineteen. He studied mathematics at Harvard, and reportedly declined an invitation to apply for a mathematics post there, saying his mother wanted him to finish high school and college first. He taught at Harvard, Rockefeller University and Princeton, where he spent most of his career, and later at the City University of New York Graduate Center, where the Saul Kripke Center preserves his papers. His lectures Naming and Necessity (1970), delivered without notes at Princeton, transformed the philosophy of language. He died in Plainsboro, New Jersey, in 2022.
+giveaways:
+- kripke
+- naming and necessity
+- omaha
+- bay shore
+- kripkenstein
+overview: |
+  Saul Kripke was an American philosopher and logician, widely regarded as one of the most important philosophers of the second half of the twentieth
+  century. His work transformed modal logic, the philosophy of language, metaphysics and the interpretation of Wittgenstein.
+
+  As a teenager, Kripke developed a semantics for modal logic, the logic of necessity and possibility, using the idea of possible worlds and accessibility
+  relations between them. "Kripke semantics" became a standard tool in logic, computer science and philosophy.
+
+  In Naming and Necessity, three lectures delivered in 1970, Kripke attacked the prevailing descriptivist theory of names, associated with Frege and
+  Russell, according to which a name means something like a definite description. He argued instead that proper names are "rigid designators", referring to
+  the same individual in every possible world, and that their reference is fixed by a historical, causal chain of communication going back to an initial
+  "baptism". He also argued that there are necessary truths known only a posteriori, such as "water is H2O", and contingent truths known a priori,
+  overturning the assumed alignment of necessity with the a priori. These ideas revived metaphysics and essentialism in analytic philosophy.
+
+  In Wittgenstein on Rules and Private Language (1982), Kripke presented a sceptical paradox about rule-following and meaning, which he attributed to
+  Wittgenstein, prompting the nickname "Kripkenstein". He also developed an influential theory of truth that addressed the liar paradox.
+quotes:
+- text: Let's call something a rigid designator if in every possible world it designates the same object.
+  source: Naming and Necessity, Lecture 1 (1970/1980)
+- text: Philosophers have come to the opposite conclusion, but I think that the intuitive answer is the right one.
+  source: Naming and Necessity, Lecture 1 (1970/1980), paraphrase
+- text: The "possible worlds" are stipulated, not discovered by powerful telescopes.
+  source: Naming and Necessity, Lecture 1 (1970/1980)
+concepts:
+- id: rigid-designation
+  title: Names that pick out the same thing in every possible world
+  linkName: Rigid designator
+  wiki: Rigid designator
+  distractors:
+  - frege
+  - russell
+  - mill
+  prompt: |
+    What does the name "Aristotle" mean? Philosophers following Frege and Russell had said: something like "the teacher of Alexander the Great", or "the last great philosopher of antiquity". A name, on
+    their view, is shorthand for a description that picks out its bearer.
+
+    But consider, an American philosopher argued in 1970, the statement "Aristotle might not have taught Alexander." It seems obviously true: Aristotle could have chosen another career. Yet if
+    "Aristotle" meant "the teacher of Alexander", the statement would mean "the teacher of Alexander might not have taught Alexander", which sounds contradictory, or at least very different.
+
+    Names, he proposed, do not work like descriptions. They pick out their bearers directly and rigidly: when we imagine Aristotle in some other possible situation, we are still talking about Aristotle,
+    the very same person, whatever he did there.
+  statement:
+    text: |
+      Let's call something a rigid designator if in every possible world it designates the same object, a nonrigid or accidental designator if that is not the case. ... Proper names are rigid designators.
+    source: Naming and Necessity, Lecture 1 (1970/1980)
+  meaning: |
+    A rigid designator, in Kripke's terminology, is an expression that refers to the same object in every possible world in which that object exists. Proper names, such as "Aristotle" or "Nixon", are
+    rigid. Most definite descriptions, such as "the teacher of Alexander" or "the President of the United States in 1970", are not, since in other possible worlds they could pick out different people.
+
+    Kripke used this distinction to argue against the descriptivist theory of names, which held that a name is equivalent to a description or cluster of descriptions associated with it. If names were
+    equivalent to descriptions, then statements like "Aristotle might not have been the teacher of Alexander" would be contradictory or false. But they are clearly true. So names must refer directly,
+    not via descriptions.
+
+    Kripke also offered "modal" and "epistemic" arguments: speakers can use a name successfully even if the descriptions they associate with it are false or fail to pick out the bearer uniquely, as
+    when someone knows of Gödel only as "the man who proved incompleteness", but the proof was actually stolen from someone else.
+  interpretations: |
+    The theory of rigid designation, together with the causal theory of reference, revolutionised the philosophy of language in the 1970s, largely displacing descriptivism. It influenced
+    philosophers such as Hilary Putnam, David Kaplan and Ruth Barcan Marcus, whose earlier work on direct reference anticipated some of Kripke's ideas.
+
+    The theory had major consequences for metaphysics, supporting essentialism and the idea of necessary a posteriori truths, and for philosophy of mind, where Kripke used it to argue against
+    identity theories of mind and brain.
+
+    Critics, such as Gareth Evans, refined the causal theory to handle cases of reference change, and two-dimensional semantics later sought to reconcile Fregean and Kripkean insights. It remains one of the most influential ideas in analytic philosophy, and the lectures are still read in nearly every course on the philosophy of language.
+  context: |
+    Kripke delivered the lectures Naming and Necessity at Princeton University in January 1970, without notes; they were transcribed and published in 1972 in a collection and as a book with a new preface
+    in 1980. They became one of the most influential works of twentieth-century philosophy.
+
+    Kripke's earlier work on the semantics of modal logic, using possible worlds, provided the technical framework for his ideas about names and necessity. The lectures were delivered in a relaxed, conversational style, full of humour and asides, and the published text preserves much of that spoken quality, which has helped make it one of the most readable classics of analytic philosophy.
+  contrast: |
+    Frege held that names have senses, modes of presentation, which determine their reference; Kripke argued that names refer without descriptive senses. Russell held that ordinary names are disguised
+    definite descriptions, a view Kripke rejected.
+
+    John Stuart Mill had held that proper names denote without connoting any attributes, a view Kripke revived and defended against Frege and Russell. Two-dimensional semanticists later tried to reconcile Frege's insight about cognitive significance with Kripke's insight about rigidity, distinguishing two aspects of a name's meaning. The debate remains lively. It shaped decades of work.
+  quotes:
+  - text: Let's call something a rigid designator if in every possible world it designates the same object.
+    source: Naming and Necessity, Lecture 1 (1970/1980)
+  - text: Proper names are rigid designators.
+    source: Naming and Necessity, Lecture 1 (1970/1980)
+- id: causal-theory-reference
+  title: A chain of communication from an initial baptism
+  linkName: Causal theory of reference
+  wiki: Causal theory of reference
+  distractors:
+  - putnam
+  - evans
+  - frege
+  prompt: |
+    Most people who use the name "Richard Feynman", an American philosopher observed, could say little more about him than that he was a famous physicist. They could not uniquely identify him by any
+    description; they might not even be able to distinguish him from Murray Gell-Mann. Yet when they say "Feynman", they refer to Feynman. How?
+
+    He sketched an answer. Someone, let's say, a baby, is born; his parents call him by a certain name. They talk about him to their friends. Other people meet him. Through various sorts of talk the name is
+    spread from link to link as if by a chain. A speaker far down the chain, who has heard about the person from someone else, can refer to him, even without knowing much about him, because his use of
+    the name is connected to the original naming by a historical chain of communication.
+
+    Reference, on this picture, is fixed not by what is in the speaker's head, but by history.
+  statement:
+    text: |
+      Someone, let's say, a baby, is born; his parents call him by a certain name. They talk about him to their friends. Other people meet him. Through various sorts of talk the name is spread from link to link as if by a chain.
+    source: Naming and Necessity, Lecture 2 (1970/1980)
+  meaning: |
+    The causal theory of reference, which Kripke sketched in Naming and Necessity, holds that a name refers to its bearer in virtue of a historical chain of communication linking the speaker's use of
+    the name to an initial "baptism", in which the name was first attached to the object. Each speaker in the chain intends to use the name with the same reference as the person from whom they learned
+    it.
+
+    Kripke offered this as a "picture" rather than a precise theory. Its key claim is that reference is not determined by descriptions in the speaker's mind. Speakers can refer successfully even if they
+    know very little about the bearer, or associate false descriptions with the name. What matters is their place in a social and historical practice of using the name.
+
+    The theory was extended, by Kripke and Hilary Putnam, to natural kind terms, such as "gold", "water" and "tiger". Such terms refer to whatever has the same underlying nature as paradigm samples,
+    discovered by science, even if speakers do not know that nature. This "externalism" about meaning holds that meanings "just ain't in the head", in Putnam's phrase.
+  interpretations: |
+    The causal theory of reference became widely accepted in the philosophy of language and had wide influence in philosophy of mind, metaphysics and philosophy of science. Putnam's "Twin Earth"
+    thought experiment, developed independently, argued similarly that the meaning of "water" depends on the environment, not only on the speaker's mental states.
+
+    Critics, notably Gareth Evans, pointed out that names can change their reference over time, as with "Madagascar", which originally named part of the African mainland, a problem the simple causal
+    picture cannot handle. Others argued that some descriptive content is needed to fix what kind of thing is being named.
+
+    The theory remains a central position in debates about reference, meaning and content. It reshaped the philosophy of language.
+  context: |
+    Kripke presented the causal picture in the second lecture of Naming and Necessity (1970). Similar ideas were developed independently by Keith Donnellan, Hilary Putnam and Ruth Barcan Marcus in the
+    same period, and the "new theory of reference" became a major movement.
+
+    Kripke emphasised that he was offering a better picture than descriptivism, not a reductive analysis of reference in non-semantic terms. The picture was deliberately modest. Kripke warned that he was not offering a complete theory, and acknowledged that the details of how reference is transmitted along the chain would need further work.
+  contrast: |
+    Frege held that reference is determined by sense, a descriptive mode of presentation grasped by the speaker; the causal theory denies this. Hilary Putnam extended causal reference to natural kind
+    terms and argued that meanings are not in the head.
+
+    Gareth Evans proposed a modified causal theory, in which reference depends on the dominant causal source of the information associated with a name, to handle cases of reference change. The disagreement remains central to debates about reference. Both views still have defenders. The debate is ongoing.
+  quotes:
+  - text: Through various sorts of talk the name is spread from link to link as if by a chain.
+    source: Naming and Necessity, Lecture 2 (1970/1980)
+  - text: It is in virtue of our connection with other speakers in the community, going back to the referent himself, that we refer to a certain
+      man.
+    source: Naming and Necessity, Lecture 2 (1970/1980)
+- id: necessary-a-posteriori
+  title: Water is necessarily H2O
+  linkName: A posteriori necessity
+  wiki: Analytic–synthetic distinction
+  distractors:
+  - kant
+  - quine
+  - putnam
+  prompt: |
+    For centuries, philosophers had assumed that necessary truths, which could not have been otherwise, are known a priori, by reason alone, and that truths discovered by experience are contingent, true
+    but possibly otherwise. Kant had built his philosophy on this alignment. An American philosopher argued in 1970 that it was a mistake.
+
+    Consider the discovery that water is H2O, or that Hesperus, the evening star, is Phosphorus, the morning star. These were empirical discoveries, made by observation and experiment. Yet, he argued,
+    once we know them, we see that they are necessary. Given that water is H2O, there is no possible world in which water is not H2O: something with a different chemical composition, however similar it
+    looked, would not be water.
+
+    Necessity is a matter of metaphysics; a priority is a matter of how we know. The two can come apart.
+  statement:
+    text: |
+      Statements representing scientific discoveries about what this stuff is ... are not contingent truths but necessary truths in the strictest possible sense.
+    source: Naming and Necessity, Lecture 3 (1970/1980)
+  meaning: |
+    One of Kripke's most influential claims is that there are necessary truths that can be known only a posteriori, through experience, and contingent truths that can be known a priori. This broke
+    the traditional association between necessity, a metaphysical notion about how things could have been, and a priority, an epistemological notion about how we know.
+
+    Kripke's examples of necessary a posteriori truths include identity statements involving names, such as "Hesperus is Phosphorus", and theoretical identities in science, such as "water is H2O",
+    "gold has atomic number 79" and "heat is molecular motion". Since names and natural kind terms are rigid, if the identity holds in the actual world, it holds in every possible world. But we
+    discovered these identities empirically.
+
+    Conversely, Kripke argued that "the standard metre stick is one metre long" can be known a priori by the person who fixes the reference of "metre" by that stick, yet it is contingent, since the
+    stick could have had a different length. These examples supported a revival of essentialism: the view that things and kinds have essential properties, discovered by science.
+  interpretations: |
+    Kripke's distinction between necessity and a priority, and his examples of the necessary a posteriori, were among the most influential ideas in late twentieth-century analytic philosophy. They
+    revived metaphysics and essentialism, which had been suspect since the logical positivists and Quine.
+
+    Kripke used the distinction to argue against the identity theory of mind, claiming that if pain were identical with a brain state, it would be necessarily so, yet it seems possible to have pain
+    without that brain state. This argument has been widely debated.
+
+    Two-dimensional semanticists, such as David Chalmers and Frank Jackson, have sought to explain the necessary a posteriori in terms of two different dimensions of meaning, while others question
+    whether Kripke's examples are genuine. Debate continues.
+  context: |
+    Kripke presented these ideas in the third lecture of Naming and Necessity (1970), building on his earlier work in modal logic and on discussions with philosophers such as Ruth Barcan Marcus, who
+    had argued for the necessity of identity in the 1940s and 1960s.
+
+    Kripke's work revived interest in Aristotelian essentialism, which Quine had rejected as "metaphysical jungle". The third lecture also contains Kripke's famous argument against the identity theory of mind, which uses the necessity of identity to show that pain cannot be identical to a brain state if it seems possible to have one without the other.
+  contrast: |
+    Kant held that all necessary truths are known a priori and all a posteriori truths are contingent; Kripke separated these notions. Quine rejected the intelligibility of de re necessity and
+    essentialism, positions Kripke's work undermined.
+
+    Hilary Putnam developed the necessary a posteriori status of natural kind identities through his Twin Earth thought experiment. Kripke's work thus restored to analytic philosophy questions about essence that the logical positivists and Quine had tried to banish, and opened the way for the flourishing of analytic metaphysics in the following decades.
+  quotes:
+  - text: Statements representing scientific discoveries about what this stuff is ... are necessary truths in the strictest possible sense.
+    source: Naming and Necessity, Lecture 3 (1970/1980)
+  - text: Hesperus is Phosphorus.
+    source: Naming and Necessity, Lecture 3 (1970/1980), recurring example
+- id: kripkenstein
+  title: The plus and quus puzzle
+  linkName: Wittgenstein on Rules and Private Language
+  wiki: Wittgenstein on Rules and Private Language
+  distractors:
+  - wittgenstein
+  - quine
+  - goodman
+  prompt: |
+    Suppose, an American philosopher wrote, that you have never added numbers larger than 57. Now you are asked to compute 68 + 57. You answer 125, confident that this is what "plus" means. But a
+    bizarre sceptic challenges you. How do you know, he asks, that by "plus" you did not mean "quus", a function that gives the same results as addition for numbers below 57, but gives 5 for all larger
+    numbers? Then the correct answer, by your own past meaning, would be 5.
+
+    Nothing in your past behaviour, your past intentions, your mental images or your dispositions, the philosopher argued, seems to determine that you meant plus rather than quus. Your finite past usage
+    is compatible with both. There seems to be no fact about you that constitutes your meaning one rather than the other.
+
+    He presented this as a problem he found in Wittgenstein's later work: a new form of scepticism, about meaning itself.
+  statement:
+    text: |
+      This, then, is the sceptical paradox. When I respond in one way rather than another to such a problem as "68 + 57", I can have no justification for one response rather than another.
+    source: Wittgenstein on Rules and Private Language, ch. 2 (1982)
+  meaning: |
+    In Wittgenstein on Rules and Private Language (1982), Kripke presented a sceptical argument about meaning and rule-following, which he presented as his reading of Wittgenstein's Philosophical
+    Investigations. The argument uses the example of "quus", a function that agrees with addition for all cases one has computed so far, but diverges for new cases.
+
+    The sceptic asks what fact about a speaker's past determines that they meant addition rather than quaddition by "plus". Kripke considered and rejected several candidate facts: past behaviour, which
+    is finite and compatible with both; mental images or instructions, which themselves need interpreting; dispositions, which are finite and include errors. He concluded that there is no fact that
+    constitutes meaning one thing rather than another.
+
+    Kripke's "sceptical solution", attributed to Wittgenstein, accepts that there is no such fact, but argues that meaning attributions are justified by the role they play in a community. We say that
+    someone means addition when their responses agree with ours. Hence a solitary individual, considered in isolation, cannot be said to follow a rule, which supports Wittgenstein's argument against a
+    private language.
+  interpretations: |
+    Kripke's book provoked an enormous literature on rule-following, meaning and normativity. The reading became known as "Kripkenstein", since many Wittgenstein scholars, such as G. P. Baker, P. M. S.
+    Hacker and John McDowell, argued that it misrepresented Wittgenstein, who did not accept a sceptical paradox.
+
+    Philosophers have proposed many responses to the sceptic, including dispositional, normative and naturalistic accounts of meaning. Others accept that meaning is constituted by social practices.
+
+    The problem has been compared with Goodman's "new riddle of induction" and Quine's indeterminacy of translation, and it remains central in debates about the nature of meaning and content. It is still widely debated, both as a reading of Wittgenstein and as an independent problem about meaning, and its plus-and-quus example has become standard in philosophy courses.
+  context: |
+    Kripke presented the ideas in lectures from the mid-1960s and at a conference in London, Ontario, in 1976, and published them in 1982. He presented the argument "neither as Wittgenstein's nor as my
+    own", but as Wittgenstein's argument as it struck Kripke.
+
+    The book's discussion of the private language argument linked rule-following to the community view of meaning, a position that has been highly influential. The short book became one of the most influential works in the philosophy of language of its decade, and generated a sustained debate among Wittgenstein scholars.
+  contrast: |
+    Wittgenstein discussed rule-following in the Philosophical Investigations, concluding that obeying a rule is a practice, not an interpretation; Kripke read this as a sceptical solution, which many
+    scholars dispute. Nelson Goodman's grue paradox raised a similar problem about projecting predicates into the future.
+
+    Quine's indeterminacy of translation held that there is no fact of the matter about meaning beyond behaviour, a conclusion close to Kripke's sceptic. Kripke presented the argument as a provocation rather than a final view. Its target remains debated. Many scholars dispute his reading.
+  quotes:
+  - text: This, then, is the sceptical paradox.
+    source: Wittgenstein on Rules and Private Language, ch. 2 (1982)
+  - text: The entire idea of meaning vanishes into thin air.
+    source: Wittgenstein on Rules and Private Language, ch. 2 (1982)
+- id: modal-semantics
+  title: Possible worlds and accessibility
+  linkName: Kripke semantics
+  wiki: Kripke semantics
+  distractors:
+  - leibniz
+  - lewis
+  - carnap
+  prompt: |
+    Logicians had developed many systems of modal logic, the logic of "necessarily" and "possibly", but they disagreed about which axioms were correct and lacked a clear account of what the systems
+    meant. In the late 1950s, a teenager from Nebraska, still in high school, found a way to make sense of them all.
+
+    Imagine, he proposed, a collection of possible worlds, ways things might be. A statement is necessarily true at a world if it is true at every world accessible from it; possibly true if it is true
+    at some accessible world. By varying the conditions on the accessibility relation, whether every world can see itself, whether access is symmetric or transitive, one obtains different modal
+    logics, each corresponding to a different set of axioms.
+
+    He proved that these systems were complete with respect to his semantics. His first paper on the subject was published when he was nineteen.
+  statement:
+    text: |
+      A completeness theorem in modal logic.
+    source: Title of Kripke's paper in the Journal of Symbolic Logic (1959)
+  meaning: |
+    Kripke semantics, or relational semantics, is the possible-worlds semantics for modal logic developed by Kripke in the late 1950s and early 1960s, building on work by Rudolf Carnap, Jaakko
+    Hintikka, Stig Kanger and others. It gives a precise meaning to modal operators such as "necessarily" and "possibly".
+
+    In Kripke semantics, a model consists of a set of possible worlds, an accessibility relation between them, and a valuation saying which propositions are true at which worlds. A proposition is
+    necessary at a world if it is true at all worlds accessible from that world, and possible if it is true at some accessible world. Different properties of the accessibility relation, such as
+    reflexivity, symmetry and transitivity, correspond to different modal axioms, yielding systems like T, S4 and S5.
+
+    Kripke proved completeness theorems for these systems, showing that every formula valid in the corresponding class of models is provable. The framework also extended to intuitionistic logic and to
+    quantified modal logic, and became a standard tool in logic and computer science. It became the standard framework.
+  interpretations: |
+    Kripke semantics is one of the most important developments in twentieth-century logic. It unified the study of modal logics and became the basis for applications in philosophy, linguistics and
+    computer science, including epistemic logic, deontic logic, temporal logic and the verification of computer programs.
+
+    Philosophers debated the metaphysical status of possible worlds. David Lewis held that they are concrete realities like our own; Kripke held that they are stipulated, "not discovered by powerful
+    telescopes", and rejected Lewis's realism.
+
+    The story of Kripke's precocity, producing fundamental results in logic as a teenager, has become legendary in the history of philosophy. It is now taught in logic courses worldwide, and its techniques underpin model checking in computer science. It endures. It is foundational.
+  context: |
+    Kripke's first paper, "A Completeness Theorem in Modal Logic", was published in the Journal of Symbolic Logic in 1959, when he was eighteen or nineteen, based on work done in high school. His
+    "Semantical Considerations on Modal Logic" (1963) developed the framework further.
+
+    The idea of possible worlds goes back to Leibniz, who held that God chose the best of all possible worlds, but Kripke gave it a rigorous logical form. Kripke worked out the ideas largely on his own, before entering university. It was a remarkable feat.
+  contrast: |
+    Leibniz introduced the idea of possible worlds in metaphysics and theology; Kripke made it a precise tool of formal semantics. David Lewis developed "modal realism", holding that possible worlds
+    are as real as the actual world, a view Kripke rejected.
+
+    Rudolf Carnap had developed a semantics for modal logic using "state descriptions", a precursor of Kripke's possible worlds without the accessibility relation. Kripke's semantics thus gave a precise technical foundation to ideas that had been discussed philosophically since Leibniz. Its influence is hard to overstate. It was a lasting achievement.
+  quotes:
+  - text: The "possible worlds" are stipulated, not discovered by powerful telescopes.
+    source: Naming and Necessity, Lecture 1 (1970/1980)
+  - text: A possible world is given by the descriptive conditions we associate with it.
+    source: Naming and Necessity, Lecture 1 (1970/1980)

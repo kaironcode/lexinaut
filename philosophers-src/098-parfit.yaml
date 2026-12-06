@@ -1,0 +1,307 @@
+id: parfit
+name: Derek Parfit
+fullName: Derek Antony Parfit
+born: 1942
+died: 2017
+group: analytic
+wiki: Derek Parfit
+sep: parfit
+tradition: Analytic philosophy; ethics; personal identity
+lived: |
+  Born in 1942 in Chengdu, China, where his parents, both doctors, were teaching preventive medicine at missionary hospitals; the family returned to England the following year. He studied modern history at Balliol College, Oxford, and spent two years in the United States as a Harkness Fellow at Columbia and Harvard, where he turned to philosophy. In 1967 he was elected a Prize Fellow of All Souls College, Oxford, where he spent almost his entire career, without ever writing a doctoral thesis. He published Reasons and Persons (1984), and later the three volumes of On What Matters (2011, 2017). A passionate photographer, he travelled repeatedly to Venice and St Petersburg to photograph architecture. In 2010 he married the philosopher Janet Radcliffe Richards. He died in London on 1 January 2017.
+giveaways:
+- parfit
+- reasons and persons
+- on what matters
+- all souls
+- chengdu
+overview: |
+  Derek Parfit was a British philosopher, widely regarded as one of the most important moral philosophers of the late twentieth century. Known for his
+  intense dedication and his ingenious thought experiments, he worked on personal identity, rationality, ethics and our obligations to future generations.
+
+  In Reasons and Persons (1984), Parfit argued that personal identity is not what matters. Using puzzle cases about teleportation, brain division and gradual
+  replacement, he showed that our ordinary belief in a deep, all-or-nothing fact about whether a future person will be me is mistaken. What matters is
+  psychological continuity and connectedness, which can hold to different degrees. Parfit found this liberating: the walls of the glass tunnel in which he
+  had lived disappeared, and he cared less about his own death and more about others.
+
+  Parfit also explored the ethics of future generations, raising the "non-identity problem", that our choices determine who will exist, and the
+  "Repugnant Conclusion", that some theories of population imply that an enormous population with lives barely worth living would be better than a smaller,
+  very happy one. These problems founded the field of population ethics.
+
+  In On What Matters (2011–2017), Parfit defended the objectivity of moral truth and argued that Kantian ethics, contractualism and consequentialism,
+  properly understood, converge, "climbing the same mountain on different sides". He is sometimes cited as an intellectual influence on effective altruism
+  and longtermism.
+quotes:
+- text: My life seemed like a glass tunnel, through which I was moving faster every year, and at the end of which there was darkness.
+  source: Reasons and Persons, §95 (1984)
+- text: Personal identity is not what matters.
+  source: Reasons and Persons, §95 (1984)
+- text: Life can be wonderful as well as terrible, and we shall increasingly have the power to make life good.
+  source: On What Matters, vol. 2, Concluding Remarks (2011)
+concepts:
+- id: identity-not-what-matters
+  title: Personal identity is not what matters
+  linkName: Reasons and Persons
+  wiki: Reasons and Persons
+  distractors:
+  - locke
+  - hume
+  - buddha
+  prompt: |
+    Imagine, a British philosopher proposed, that you enter a teletransporter on Earth. A scanner records the exact state of every cell in your body, destroying your brain and body in the process. The
+    information is transmitted to Mars, where a replicator creates, out of new matter, a body exactly like yours, with your memories, character and plans. The person who wakes on Mars believes he is you.
+
+    Is he? Most people feel that either the person on Mars is you, or he is not, and that there must be a definite answer. But suppose the scanner malfunctions and does not destroy you on Earth, so that
+    there are now two of you. Or suppose your brain is divided and each half transplanted into a different body. Which one would be you?
+
+    These questions, the philosopher argued, may have no answer. And that might not matter. What we really care about, when we care about survival, is not identity, but psychological continuity.
+  statement:
+    text: |
+      Personal identity is not what matters. What fundamentally matters is Relation R: psychological connectedness and/or continuity, with the right kind of cause.
+    source: Reasons and Persons, §95 (1984)
+  meaning: |
+    In part 3 of Reasons and Persons (1984), Parfit challenged the common belief that personal identity is a deep, all-or-nothing fact. Using thought experiments such as teletransportation, fission
+    (where a person's brain is divided and each half placed in a different body) and gradual replacement of cells, he argued that in some cases there is no determinate answer to the question "Will that
+    future person be me?"
+
+    Parfit defended a "reductionist" view: the existence of a person consists in the existence of a brain and body and the occurrence of a series of interrelated physical and mental events. There is no
+    further fact, such as a soul or Cartesian ego, over and above these. Personal identity is therefore not a deep fact, and in puzzle cases it may be an empty question.
+
+    Parfit concluded that identity is not what matters in survival. What matters is "Relation R": psychological connectedness (direct links of memory, intention, belief and character) and continuity
+    (overlapping chains of such connections). In the fission case, each resulting person would have Relation R to me, which is as good as ordinary survival, even though neither would be me.
+  interpretations: |
+    Parfit's arguments about personal identity have been among the most influential and discussed in contemporary philosophy. They revived interest in Locke's psychological account of identity and
+    shaped debates in metaphysics, ethics and philosophy of mind.
+
+    Critics, such as Bernard Williams and Mark Johnston, argued that identity does matter, that we have special concern for our own future, and that Parfit's thought experiments are unreliable guides.
+    Others, such as Eric Olson, defended "animalism", the view that we are biological organisms, not psychological continuers.
+
+    Parfit noted affinities between his view and the Buddhist doctrine of no-self, which he discovered after developing his ideas. The thought experiments, especially teletransportation, have also influenced discussions of mind uploading and science fiction. Debate continues. It remains a touchstone.
+  context: |
+    Reasons and Persons was published in 1984 after many years of work and circulation of papers, including "Personal Identity" (1971). The book is divided into four parts, on self-defeating theories,
+    rationality and time, personal identity, and future generations.
+
+    Parfit's thought experiments drew on science fiction and on philosophical predecessors such as Locke, Hume and Bernard Williams. Parfit wrote that he found his conclusions consoling. The fact that his future would be less deeply connected to him made him care less about his own death and more about the lives of others, since the difference between his life and other lives seemed smaller.
+  contrast: |
+    Locke grounded personal identity in consciousness and memory, an ancestor of Parfit's psychological continuity view. Hume found no simple, enduring self in experience, only a bundle of perceptions,
+    a view close to Parfit's reductionism.
+
+    The Buddha taught anattā, the doctrine of no-self, holding that the self is a convenient designation for a stream of physical and mental events, a parallel Parfit acknowledged. Bernard Williams argued, against psychological views, that we would fear torture in a future body even if our memories were transferred, suggesting identity follows the body.
+  quotes:
+  - text: Personal identity is not what matters.
+    source: Reasons and Persons, §95 (1984)
+  - text: When I believed that my existence was such a further fact, I seemed imprisoned in myself.
+    source: Reasons and Persons, §95 (1984)
+- id: repugnant-conclusion
+  title: The repugnant conclusion
+  linkName: Mere addition paradox
+  wiki: Mere addition paradox
+  distractors:
+  - bentham
+  - sidgwick
+  - singer
+  prompt: |
+    Suppose we could choose between two futures for humanity. In one, ten billion people live extremely good lives. In the other, a vastly larger number of people live lives that are barely worth
+    living, lives of muzak and potatoes, as one philosopher put it, but the total amount of happiness is greater, simply because there are so many more people.
+
+    A British philosopher showed in 1984 that several plausible principles of ethics, applied step by step, lead to the conclusion that the second future is better. Adding people with lives worth
+    living seems not to make things worse; equalising well-being seems to make things better; and repeating these steps leads, by a chain of apparently reasonable moves, to the enormous population of
+    barely worthwhile lives.
+
+    He found this conclusion so hard to accept that he gave it a name: the Repugnant Conclusion.
+  statement:
+    text: |
+      For any possible population of at least ten billion people, all with a very high quality of life, there must be some much larger imaginable population whose existence, if other things are equal, would be better, even though its members have lives that are barely worth living.
+    source: Reasons and Persons, §131 (1984)
+  meaning: |
+    The Repugnant Conclusion is a problem in population ethics, the branch of ethics concerned with choices that affect how many people will exist and who they will be. Parfit showed that total
+    utilitarianism, which holds that the best outcome contains the greatest total sum of well-being, implies that a vast population of people with lives barely worth living could be better than a
+    smaller population of very happy people, provided the total is larger.
+
+    Parfit also showed that the conclusion follows from other, apparently weaker principles, through the "mere addition paradox". Adding extra people whose lives are worth living, without harming
+    anyone, does not seem to make an outcome worse. Equalising well-being while increasing its total seems to make an outcome better. Yet repeating these two steps leads to the Repugnant Conclusion.
+
+    Parfit searched for a "Theory X" that would avoid the conclusion while retaining other plausible principles, but did not find one. Later philosophers proved impossibility theorems showing that no
+    theory can satisfy all the intuitively attractive conditions together.
+  interpretations: |
+    The Repugnant Conclusion founded the field of population ethics and remains one of its central problems. Philosophers have proposed many responses: average utilitarianism, critical-level views,
+    person-affecting views, and lexical views, each facing its own objections.
+
+    Some philosophers, such as Torbjörn Tännsjö and Michael Huemer, have argued that we should accept the Repugnant Conclusion, since our intuitions about large numbers are unreliable. In 2021, a group
+    of philosophers published a joint statement arguing that avoiding the Repugnant Conclusion should not be a necessary condition for a theory of population ethics.
+
+    The problem is relevant to debates about climate change, population policy, existential risk and longtermism. It remains unresolved. No theory has yet won broad agreement among philosophers. Debate continues. It is much discussed.
+  context: |
+    Parfit introduced the Repugnant Conclusion in part 4 of Reasons and Persons (1984), "Future Generations", building on earlier work, including Henry Sidgwick's discussion of total versus average
+    utilitarianism in The Methods of Ethics.
+
+    Gustaf Arrhenius and Yew-Kwang Ng later proved formal impossibility theorems showing that various sets of plausible principles in population ethics are inconsistent. Parfit said the phrase "muzak and potatoes" captured the kind of life he had in mind: worth living, but only barely, without the goods that make lives deeply worthwhile. It stuck.
+  contrast: |
+    Bentham and Sidgwick's classical utilitarianism maximised the total sum of happiness, which leads to the Repugnant Conclusion. Average utilitarianism avoids it, but implies that adding a happy
+    person can make things worse if they are less happy than average.
+
+    Peter Singer has discussed population ethics in relation to his utilitarianism, initially favouring a prior-existence view and later engaging with total views. Critical-level theories, which count only lives above a certain threshold of well-being as adding value, offer another response, though they face their own paradoxes.
+  quotes:
+  - text: There must be some much larger imaginable population whose existence ... would be better, even though its members have lives that are
+      barely worth living.
+    source: Reasons and Persons, §131 (1984)
+  - text: The Repugnant Conclusion is intrinsically repugnant.
+    source: Reasons and Persons, §131 (1984), paraphrase
+- id: non-identity-problem
+  title: Choices that decide who will exist
+  linkName: Non-identity problem
+  wiki: Non-identity problem
+  distractors:
+  - schwartz
+  - kavka
+  - rawls
+  prompt: |
+    Suppose a fourteen-year-old girl decides to have a child. Because she is so young, she gives her child a bad start in life, though the child's life will still be worth living. If she had waited
+    several years, she would have given a better start to a different child, conceived at a different time.
+
+    We might say she has harmed her child. But has she? A British philosopher pointed out that if she had waited, this particular child would never have existed. A different child would have been born
+    instead. The child she actually had cannot complain that he would have been better off had she waited, since he would not have existed at all.
+
+    The same puzzle arises, he argued, for policies that affect future generations. If we choose to deplete resources, the people who will live in a worse world would not have been born under a
+    different policy. Whom, then, do we wrong?
+  statement:
+    text: |
+      If we choose Depletion rather than Conservation, this will lower the quality of life more than two centuries from now. ... But the people who will then live would never have existed if we had chosen Conservation.
+    source: Reasons and Persons, §123 (1984), paraphrase
+  meaning: |
+    The non-identity problem, named by Parfit, arises because many of our choices affect not only the well-being of future people, but also which people will exist. The timing of conception, and so the
+    identity of the person born, depends on countless factors, including large-scale policies. Over time, different policies lead to entirely different populations.
+
+    This creates a puzzle for person-affecting moral principles, which hold that an act is wrong only if it is worse for some particular person. If a policy of depleting resources lowers the quality
+    of life of future people, but those very people would not have existed under a policy of conservation, then the depletion policy is not worse for them. Since their lives are still worth living,
+    it seems they have not been harmed. Yet depletion seems clearly wrong.
+
+    Parfit concluded that we need an impersonal principle, one that compares outcomes regardless of who exists in them, to explain the wrongness of such choices. He called this the "No-Difference View":
+    it makes no moral difference whether our choices affect the identities of future people.
+  interpretations: |
+    The non-identity problem has become one of the central topics in population ethics, bioethics and the ethics of future generations. It arises in debates about climate change, reproductive choices,
+    genetic selection, disability and reparations for historical injustice.
+
+    Philosophers have proposed various responses: some reject person-affecting principles in favour of impersonal ones, as Parfit did; others appeal to rights, harm without comparison, or the wrong of
+    creating people with lives below a threshold. Others, such as David Boonin, have argued that we should accept some counterintuitive implications.
+
+    The problem has also been discussed in law, concerning "wrongful life" claims. It remains a central puzzle in ethics, and it is often the first problem students encounter in discussions of obligations to future generations.
+  context: |
+    Parfit introduced the non-identity problem in part 4 of Reasons and Persons (1984), "Future Generations", following earlier papers in the 1970s. Thomas Schwartz and Gregory Kavka independently
+    discussed similar problems around the same time.
+
+    The problem became increasingly urgent with growing awareness of the long-term effects of human activity, such as climate change and nuclear waste. Parfit illustrated the problem with several examples, including a medical programme that could prevent disabilities in children by testing pregnant women, compared with one that advised women to delay conception, to show how identity-affecting choices differ from ordinary harms.
+  contrast: |
+    Thomas Schwartz argued that we have no obligations to distant future generations, since our policies determine who they will be, a conclusion Parfit rejected. Gregory Kavka discussed the "paradox
+    of future individuals".
+
+    Rawls's theory of justice addressed future generations through a "just savings principle", but did not fully address the non-identity problem. Parfit, by contrast, sought an impersonal principle that would explain why we should still care about the quality of future lives, whoever lives them. The puzzle remains open. Debate continues. It is widely taught.
+  quotes:
+  - text: The people who will then live would never have existed if we had chosen Conservation.
+    source: Reasons and Persons, §123 (1984), paraphrase
+  - text: It makes no moral difference whether our choices affect the identities of future people.
+    source: Reasons and Persons, §134 (1984), paraphrase
+- id: triple-theory
+  title: Climbing the same mountain on different sides
+  linkName: On What Matters
+  wiki: On What Matters
+  distractors:
+  - kant
+  - scanlon
+  - sidgwick
+  prompt: |
+    Moral philosophers have long been divided into rival camps. Kantians say we should act only on principles we could will to be universal laws. Consequentialists say we should do whatever makes things
+    go best. Contractualists say we should act on principles that no one could reasonably reject. Each camp sees the others as fundamentally mistaken.
+
+    A British philosopher spent the last decades of his life arguing that this division was an illusion. If each theory is revised in the right way, he argued, they converge on the same principles.
+    The best form of Kantianism leads to rule consequentialism, which also follows from the best form of contractualism. The three traditions are, as he put it, climbing the same mountain on different
+    sides.
+
+    And if they agree, he suggested, we have reason to believe that there are objective moral truths, which reason can discover.
+  statement:
+    text: |
+      These people are climbing the same mountain on different sides. ... An act is wrong just when such acts are disallowed by some principle that is optimific, uniquely universally willable, and not reasonably rejectable.
+    source: On What Matters, vol. 1 (2011)
+  meaning: |
+    In On What Matters (2011, 2017), Parfit argued that the three main traditions of moral philosophy, Kantian ethics, consequentialism and contractualism, converge when properly understood. He called
+    the result the "Triple Theory": an act is wrong if and only if it is disallowed by principles that are optimific (whose universal acceptance would make things go best), uniquely universally
+    willable (in Kant's sense), and not reasonably rejectable (in T. M. Scanlon's sense).
+
+    Parfit argued that Kant's formula of universal law, when revised, implies that everyone ought to follow the principles whose universal acceptance would make things go best, which is rule
+    consequentialism. Similarly, Scanlon's contractualism, revised, also implies rule consequentialism. The theories, he said, are "climbing the same mountain on different sides".
+
+    Parfit also defended a robust form of moral realism and the objectivity of reasons. There are irreducibly normative truths, about what we have reason to do, which are not natural facts and are not
+    created by our desires or attitudes. He argued that if there were no such truths, nothing would matter, and he devoted much of the work to refuting subjectivist and naturalist theories.
+  interpretations: |
+    On What Matters was one of the most anticipated works of moral philosophy of its time, circulated in draft for years and discussed at length before publication. A volume of critical responses,
+    including by Allen Wood, Barbara Herman, T. M. Scanlon and Susan Wolf, was published alongside it.
+
+    Critics, especially Kantians, argued that Parfit's revisions distorted Kant's ethics beyond recognition, and questioned whether the convergence was genuine. Others, such as Allan Gibbard and Peter
+    Railton, challenged his non-naturalist moral realism.
+
+    The book's defence of the objectivity of ethics and its optimism about moral progress have been influential, and it is sometimes associated with effective altruism. It remains widely debated. Its ambition is widely admired. Debate continues. It is still widely read.
+  context: |
+    On What Matters was published in two volumes in 2011, and a third volume, responding to critics, in 2017, shortly after Parfit's death. The work grew out of his Tanner Lectures at Berkeley in 2002.
+
+    Parfit worked on it for over a decade with legendary intensity, revising drafts in response to hundreds of commentators, and reportedly reducing his life to work, eating the same meals to save time. The third volume, published posthumously, contains his replies to critics. The three volumes together run to nearly two thousand pages.
+  contrast: |
+    Kant formulated the categorical imperative as a test of universal willability, which Parfit revised and argued leads to rule consequentialism. T. M. Scanlon developed contractualism, holding that
+    wrong acts are those disallowed by principles that no one could reasonably reject.
+
+    Henry Sidgwick, whom Parfit admired as the author of the best book on ethics, sought to reconcile egoism and utilitarianism, a predecessor to Parfit's project of convergence. Parfit's ambition was to show that moral disagreement among philosophers is less deep than it seems. Few agreed.
+  quotes:
+  - text: These people are climbing the same mountain on different sides.
+    source: On What Matters, vol. 1 (2011)
+  - text: If there are no such truths, nothing matters.
+    source: On What Matters, vol. 2 (2011), paraphrase
+- id: future-of-humanity
+  title: Why extinction would be far worse than near-extinction
+  linkName: Human extinction
+  wiki: Human extinction
+  distractors:
+  - singer
+  - bostrom
+  - jonas
+  prompt: |
+    Compare three outcomes, a British philosopher proposed: peace; a nuclear war that kills 99 per cent of the world's population; and a nuclear war that kills 100 per cent. Most people believe that the
+    greatest difference is between peace and the first war. But, he suggested, the difference between the second and third is far greater.
+
+    The first war would be a terrible catastrophe, but humanity would recover. The second would destroy not only the present generation but all the people who might have lived in the future. If
+    humanity survives, our descendants might live for billions of years, and the best of human history may still lie ahead. Human extinction would end all of this.
+
+    What matters most, he concluded, is that we avoid ending human history. And we live during the hinge of history, when our choices will determine whether there will be a future at all.
+  statement:
+    text: |
+      I believe that if we destroy mankind, as we now can, this outcome will be much worse than most people think. Compare three outcomes: (1) Peace. (2) A nuclear war that kills 99% of the world's existing population. (3) A nuclear war that kills 100%. (2) would be worse than (1), and (3) would be worse than (2). Which is the greater of these two differences? ... I believe that the difference between (2) and (3) is very much greater.
+    source: Reasons and Persons, §154 (1984)
+  meaning: |
+    At the end of Reasons and Persons, Parfit argued that human extinction would be far worse than most people think. Comparing peace, a war killing 99 per cent of humanity, and a war killing everyone, he
+    suggested that the difference between the last two outcomes is much greater than between the first two, because extinction would destroy the entire future of humanity.
+
+    If humanity survives, Parfit argued, it might continue for billions of years, and future people might achieve extraordinary goods in science, art, morality and well-being. The loss of all these
+    possible lives and achievements would be immense. On some views, especially total utilitarianism, it would be the greatest possible loss.
+
+    In On What Matters, Parfit returned to the theme, writing that we live during the "hinge of history", a period when new technologies give us the power to destroy humanity, and that what now matters
+    most is that we avoid ending human history. He expressed hope that our descendants could make the world much better. He remained an optimist.
+  interpretations: |
+    Parfit's argument became foundational for the study of existential risk and for "longtermism", the view that positively influencing the long-term future is a key moral priority. Philosophers such
+    as Nick Bostrom, Toby Ord and William MacAskill, associated with effective altruism, drew on his ideas.
+
+    Critics have questioned whether merely possible future people count morally in the same way as actual people, and whether the focus on the far future risks neglecting present suffering. Others
+    worry about the speculative nature of claims about the far future.
+
+    The argument has influenced research and policy on nuclear risk, pandemics, climate change and artificial intelligence. It remains highly influential. Its influence on research priorities has been considerable. Debate continues. It is widely read today.
+  context: |
+    Parfit made the argument in the final section of Reasons and Persons (1984), written during the Cold War, when nuclear war seemed a real possibility. He developed it further in On What Matters,
+    volume 2 (2011).
+
+    Parfit's ideas influenced the founding of institutions at Oxford, such as the Future of Humanity Institute and the Global Priorities Institute, where his colleagues pursued related research. His passage on the three outcomes has become one of the most cited in the literature on existential risk and on the moral importance of the long-term future.
+  contrast: |
+    Peter Singer has emphasised obligations to those suffering now, though he has also engaged with long-term concerns. Nick Bostrom developed Parfit's argument into a systematic study of existential risk.
+
+    Hans Jonas, in The Imperative of Responsibility (1979), argued for an ethics of responsibility toward future generations in an age of technology, a different, non-utilitarian approach. Parfit's argument differs from all of these in its stress on the immense value of the possible future, which extinction would lose. The future, for him, mattered enormously. He was hopeful.
+  quotes:
+  - text: I believe that the difference between (2) and (3) is very much greater.
+    source: Reasons and Persons, §154 (1984)
+  - text: What now matters most is that we avoid ending human history.
+    source: On What Matters, vol. 2 (2011)
