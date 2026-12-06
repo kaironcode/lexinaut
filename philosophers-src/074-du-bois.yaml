@@ -1,0 +1,321 @@
+id: du-bois
+name: W. E. B. Du Bois
+fullName: William Edward Burghardt Du Bois
+born: 1868
+died: 1963
+group: nineteenth
+wiki: W. E. B. Du Bois
+sep: dubois
+tradition: Philosophy of race; pragmatism; sociology; Pan-Africanism
+lived: |
+  Born in 1868 in Great Barrington, Massachusetts, and raised by his mother in a small, mostly white town. He studied at Fisk University in Nashville, where he first experienced the segregated South, then at Harvard, where William James was his teacher, and at the University of Berlin. In 1895 he became the first African American to earn a Harvard doctorate. He taught at Wilberforce and Atlanta University and conducted The Philadelphia Negro (1899), a pioneering sociological study. The Souls of Black Folk (1903) made him famous. He co-founded the Niagara Movement and in 1909 the NAACP, editing its magazine The Crisis for twenty-four years. He organised Pan-African Congresses, wrote Black Reconstruction in America (1935), and was indicted, then acquitted, during the McCarthy era. In 1961 he moved to Ghana, where he became a citizen and worked on an Encyclopedia Africana. He died in Accra in 1963, the day before the March on Washington.
+giveaways:
+- du bois
+- dubois
+- great barrington
+- naacp
+- the crisis
+- souls of black folk
+- accra
+- ghana
+overview: |
+  W. E. B. Du Bois was an American sociologist, historian, philosopher and civil rights leader, one of the most important intellectuals of the twentieth
+  century. Over a career of nearly seventy years, he studied the meaning of race, documented the lives of Black Americans, fought against segregation and
+  colonialism, and reshaped how the United States understood its own history.
+
+  In The Souls of Black Folk (1903), Du Bois declared that "the problem of the twentieth century is the problem of the color-line". He described the
+  "double consciousness" of Black Americans, always looking at oneself through the eyes of a world that looks on in contempt, and the "veil" that separated
+  Black and white worlds. He rejected Booker T. Washington's strategy of accommodation, insisting on full civil and political rights and higher education
+  for a "talented tenth" who would lead.
+
+  In "The Conservation of Races" and later works, Du Bois explored what race is, moving from a historical and cultural account toward a view of race as a
+  social and political reality created by racism. In Black Reconstruction in America (1935), he overturned the dominant view of Reconstruction as a failure,
+  showing the agency of freed people and introducing the idea of the "psychological wage" of whiteness that divided white and Black workers.
+
+  Du Bois also championed Pan-Africanism and anti-colonialism, and moved toward socialism. His work is foundational for the philosophy of race, critical race
+  theory, African American studies and sociology.
+quotes:
+- text: The problem of the twentieth century is the problem of the color-line.
+  source: The Souls of Black Folk, "The Forethought" (1903)
+- text: Herein lie buried many things which if read with patience may show the strange meaning of being black here in the dawning of the Twentieth
+    Century.
+  source: The Souls of Black Folk, "The Forethought" (1903)
+- text: Education must not simply teach work — it must teach Life.
+  source: '"The Talented Tenth" (1903)'
+concepts:
+- id: double-consciousness
+  title: Seeing oneself through others' eyes
+  linkName: Double consciousness
+  wiki: Double consciousness
+  distractors:
+  - hegel
+  - fanon
+  - james
+  prompt: |
+    Between me and the other world, a young sociologist wrote in 1903, there is ever an unasked question: How does it feel to be a problem? He remembered the day, as a schoolboy in New
+    England, when a new girl refused his visiting card with a glance. It dawned on him then that he was different from the others, shut out from their world by a vast veil.
+
+    Born into a society that regarded people like him with amused contempt and pity, he described a peculiar sensation: a sense of always looking at one's self through the eyes of
+    others, of measuring one's soul by the tape of a world that looks on in contempt and pity. One ever feels his twoness: two souls, two thoughts, two unreconciled strivings; two
+    warring ideals in one dark body, whose dogged strength alone keeps it from being torn asunder.
+
+    The history of such a people, he wrote, is the history of this strife: the longing to merge the double self into a better and truer self, without losing either of the older selves.
+  statement:
+    text: |
+      It is a peculiar sensation, this double-consciousness, this sense of always looking at one's self through the eyes of others, of measuring one's soul by the tape of a world that looks on in amused contempt and pity. One ever feels his twoness, — an American, a Negro; two souls, two thoughts, two unreconciled strivings.
+    source: The Souls of Black Folk, ch. 1, "Of Our Spiritual Strivings" (1903)
+  meaning: |
+    Double consciousness is Du Bois's term for the divided self-awareness of Black Americans in a racist society. It has two dimensions. First, Black Americans are forced to see
+    themselves through the eyes of a white world that regards them with contempt or pity, internalising its gaze. Second, they experience a conflict between two identities, being
+    American and being Black, which the society around them treats as incompatible.
+
+    Du Bois connected double consciousness with the image of the "veil", the barrier that separates Black and white worlds. Those behind the veil can see the white world, but are
+    not seen by it as full human beings. The veil also gives a kind of "second-sight", an insight into American society unavailable to those on the other side.
+
+    Du Bois did not want Black Americans to abandon either identity. He hoped for a future in which it would be possible to be both a Negro and an American without being cursed and spat
+    upon, and in which the distinctive gifts of Black culture, including its music, the "sorrow songs", would be recognised as contributions to American life.
+  interpretations: |
+    Double consciousness has become one of the most influential concepts in the study of race, identity and colonialism. Frantz Fanon's analysis of the colonised subject's
+    self-alienation in Black Skin, White Masks has been compared with it, and Paul Gilroy's The Black Atlantic extended it to the African diaspora.
+
+    Scholars have traced its sources to William James's psychology of the divided self, to Hegel's dialectic of recognition and to the language of nineteenth-century psychology and
+    Transcendentalism, which Du Bois would have known.
+
+    The concept has been applied to the experiences of immigrants, colonised peoples, women and other groups who must navigate between their own self-understanding and a dominant
+    society's view of them. It remains a central concept in African American studies.
+  context: |
+    The concept appears in the first chapter of The Souls of Black Folk (1903), which revised an article, "Strivings of the Negro People", published in The Atlantic Monthly in 1897.
+    Each chapter of the book begins with lines of European poetry and a few bars of a spiritual, the "sorrow songs", embodying the duality it describes.
+
+    Du Bois wrote at a time of intensifying segregation, disenfranchisement and lynching in the American South, after the Supreme Court's Plessy v. Ferguson decision of 1896 upheld
+    "separate but equal".
+  contrast: |
+    Hegel's master–slave dialectic analysed how self-consciousness depends on recognition by others, a theme Du Bois, who studied in Berlin, may have drawn on. William James described
+    the divided self in religious experience and psychology.
+
+    Frantz Fanon described the colonised Black subject who comes to see himself through the white gaze, a development of Du Bois's insight in the context of colonialism and
+    psychoanalysis. Contemporary philosophers such as Linda Martín Alcoff and George Yancy have developed phenomenologies of racial embodiment that build directly on Du Bois's account of being seen as a problem, and on his idea that the veil also confers second-sight.
+  quotes:
+  - text: How does it feel to be a problem?
+    source: The Souls of Black Folk, ch. 1 (1903)
+  - text: One ever feels his twoness, — an American, a Negro; two souls, two thoughts, two unreconciled strivings.
+    source: The Souls of Black Folk, ch. 1 (1903)
+- id: color-line
+  title: The problem of the twentieth century
+  linkName: The Souls of Black Folk
+  wiki: The Souls of Black Folk
+  distractors:
+  - douglass
+  - washington
+  - king
+  prompt: |
+    In 1900, at the first Pan-African Conference in London, a young American sociologist addressed the nations of the world. Three years later he repeated the words at the start of his
+    most famous book.
+
+    The problem of the twentieth century, he declared, is the problem of the color-line: the relation of the darker to the lighter races of men in Asia and Africa, in America and the
+    islands of the sea. It was not only an American problem of segregation and lynching, but a global one, bound up with European empires that ruled most of the world's
+    non-white peoples.
+
+    He refused to accept that the color-line was natural or permanent. It was a human creation, maintained by law, custom, violence and ideas, and it could be studied scientifically,
+    exposed, and fought.
+  statement:
+    text: |
+      The problem of the twentieth century is the problem of the color-line, — the relation of the darker to the lighter races of men in Asia and Africa, in America and the islands of the sea.
+    source: The Souls of Black Folk, ch. 2, "Of the Dawn of Freedom" (1903)
+  meaning: |
+    Du Bois's statement that "the problem of the twentieth century is the problem of the color-line" identified racial division as the central issue of the modern world. The
+    color-line meant the boundary between white and non-white peoples, enforced through segregation, disenfranchisement, economic exploitation, violence and colonial rule.
+
+    Du Bois saw the color-line as global. In the United States, it took the form of Jim Crow laws and the denial of rights to Black citizens after the end of Reconstruction.
+    Internationally, it was embodied in European imperialism, which ruled most of Africa and Asia and justified itself through racist ideologies. Du Bois linked the two, arguing that
+    the struggle against American racism was part of a worldwide struggle against white supremacy.
+
+    The phrase also implies that race is a matter of social relations and power, not merely of biological difference. The color-line is drawn, maintained and enforced by human beings,
+    and can therefore be challenged and abolished. He spent his life tracing how it was drawn. He hoped to see it erased within his lifetime.
+  interpretations: |
+    Du Bois's phrase became one of the most quoted predictions of the twentieth century, foreshadowing the civil rights movement, decolonisation and the anti-apartheid struggle.
+    Historians and social scientists have used it to frame the history of race in the modern world.
+
+    Some scholars note that Du Bois himself later broadened his analysis, connecting the color-line with capitalism and class exploitation. Others have asked whether the problem of the
+    color-line persists in the twenty-first century, in new forms of racial inequality, migration and global economic division.
+
+    The phrase has also been criticised for its binary framing, which may obscure the complex racial hierarchies of societies outside the United States. The phrase is still invoked today. It is still widely quoted. Its relevance endures.
+  context: |
+    Du Bois first used the phrase in his "Address to the Nations of the World" at the Pan-African Conference in London in July 1900, and repeated it in The Souls of Black Folk (1903).
+    The book collected essays on Black history, education, religion, music and the experience of segregation.
+
+    It also contained Du Bois's famous critique of Booker T. Washington's "Atlanta Compromise", which accepted segregation in exchange for economic opportunity. It was praised by many readers and attacked by others, and established Du Bois as a leading voice for Black civil rights, a status confirmed when he co-founded the NAACP six years later.
+  contrast: |
+    Frederick Douglass fought slavery and argued for the full citizenship of Black Americans, laying the foundation for Du Bois's struggle. Booker T. Washington urged Black Americans to
+    focus on vocational training and economic self-help, accepting segregation for the time being, a strategy Du Bois rejected.
+
+    Martin Luther King Jr., a generation later, led the civil rights movement that dismantled legal segregation, drawing on the tradition Du Bois helped build. Du Bois combined the scholar's analysis with the activist's demand for change, a combination these leaders shared.
+  quotes:
+  - text: The problem of the twentieth century is the problem of the color-line.
+    source: The Souls of Black Folk, ch. 2 (1903)
+  - text: I sit with Shakespeare and he winces not. Across the color line I move arm in arm with Balzac and Dumas.
+    source: The Souls of Black Folk, ch. 6, "Of the Training of Black Men" (1903)
+- id: conservation-of-races
+  title: What is a race?
+  linkName: The Conservation of Races
+  wiki: The Conservation of Races
+  distractors:
+  - appiah
+  - kant
+  - fanon
+  prompt: |
+    In 1897, a young scholar addressed the newly founded American Negro Academy in Washington on a question that most scientists of his day thought they had already answered: what
+    is a race? The scientists, he observed, could not agree. Colour, hair, skull shape and language all failed to divide humanity into clear groups.
+
+    Yet races, he argued, are real, though not chiefly in the way the scientists supposed. A race is a vast family of human beings, generally of common blood and language, always of
+    common history, traditions and impulses, who are both voluntarily and involuntarily striving together for the accomplishment of certain more or less vividly conceived ideals of life.
+
+    Each race, he suggested, had a distinctive message to give to the world. Black Americans should therefore not seek to dissolve into white America, but to preserve and develop their
+    own gifts.
+  statement:
+    text: |
+      What, then, is a race? It is a vast family of human beings, generally of common blood and language, always of common history, traditions and impulses, who are both voluntarily and involuntarily striving together for the accomplishment of certain more or less vividly conceived ideals of life.
+    source: The Conservation of Races (1897)
+  meaning: |
+    In "The Conservation of Races" (1897), Du Bois examined the concept of race. He noted that scientific attempts to define races by physical characteristics had failed, since
+    features such as colour, hair and skull shape vary continuously and do not coincide. Physical differences, he argued, are not the essence of race.
+
+    Instead, Du Bois proposed a "sociohistorical" conception: races are groups united by common history, traditions and impulses, striving together toward shared ideals. Each race, he
+    claimed, has a distinctive "message" for humanity. He argued that Black Americans, as a group with a common history, should organise themselves and preserve their identity, rather
+    than assimilate, in order to make their contribution to civilisation.
+
+    Over his career, Du Bois's view evolved. In later works, such as Dusk of Dawn (1940), he described race as a matter of shared experience of oppression: the Black man is a person
+    who must ride "Jim Crow" in Georgia. Race became, for him, primarily a social and political reality created by racism. His thinking about race thus moved steadily away from biology.
+  interpretations: |
+    "The Conservation of Races" is a founding text in the philosophy of race. Kwame Anthony Appiah, in an influential critique, argued that Du Bois's sociohistorical definition still
+    relied on a biological notion of descent, and that there are no races in the sense Du Bois claimed. Others, such as Lucius Outlaw and Tommie Shelby, have defended or reconstructed
+    aspects of Du Bois's view.
+
+    The essay is central to debates between racial eliminativists, who argue that race should be abandoned as a concept, and social constructionists, who hold that races are real but
+    socially created.
+
+    Its call for Black solidarity and institution-building has also been read as an early statement of Black nationalism and cultural pluralism. It remains widely debated. Debate continues.
+  context: |
+    Du Bois delivered the essay as the second Occasional Paper of the American Negro Academy, an organisation of Black intellectuals founded by Alexander Crummell in 1897. He was
+    twenty-nine and had recently completed his doctorate.
+
+    The essay engaged with the "race science" of the late nineteenth century, which sought to classify humanity into fixed racial types, often to justify hierarchy, and with debates
+    among Black intellectuals about assimilation and separatism. Du Bois was already gathering data for The Philadelphia Negro, and his empirical research shaped his growing scepticism about biological accounts of racial difference.
+  contrast: |
+    Kant contributed to early theories of race, classifying human races by physical characteristics and ranking them, a view Du Bois's approach implicitly challenged. Kwame Anthony
+    Appiah argued that the concept of race has no scientific basis and should be replaced by concepts of culture and identity.
+
+    Frantz Fanon described race as constituted by the colonial gaze and the experience of being seen as Black, a phenomenological view related to Du Bois's later position. Contemporary social constructionists, such as Sally Haslanger, define race by social position.
+  quotes:
+  - text: What, then, is a race? It is a vast family of human beings ... striving together for the accomplishment of certain more or less vividly
+      conceived ideals of life.
+    source: The Conservation of Races (1897)
+  - text: We are Americans, not only by birth and by citizenship, but by our political ideals, our language, our religion.
+    source: The Conservation of Races (1897)
+- id: wages-of-whiteness
+  title: The psychological wage
+  linkName: Black Reconstruction in America
+  wiki: Black Reconstruction in America
+  distractors:
+  - marx
+  - douglass
+  - baldwin
+  prompt: |
+    Why, a historian asked in 1935, did white and Black workers in the American South, both poor, both exploited, so rarely unite against the planters and industrialists who profited
+    from them? Economic theory suggested they had common interests. Yet again and again, white workers sided with their employers against Black workers.
+
+    Part of the answer, he argued, was that white workers were compensated in part by a sort of public and psychological wage. Though their money wages were low, they were given public
+    deference and titles of courtesy. They were admitted freely to public functions and parks. The police were drawn from their ranks. Their votes selected public officials. Their
+    children attended the best schools.
+
+    This wage of whiteness, he argued, bought the loyalty of poor whites to a system that impoverished them, and divided the working class along the color-line.
+  statement:
+    text: |
+      It must be remembered that the white group of laborers, while they received a low wage, were compensated in part by a sort of public and psychological wage. They were given public deference and titles of courtesy because they were white.
+    source: Black Reconstruction in America, ch. 16 (1935)
+  meaning: |
+    In Black Reconstruction in America (1935), Du Bois argued that racial division among workers was sustained not only by economic interests but by a "public and psychological
+    wage" paid to white workers: social status, deference, access to public goods and political power, granted simply because they were white.
+
+    This wage helped explain why poor white Southerners, though economically exploited, identified with planters and employers rather than with Black workers. It allowed the ruling
+    class to divide the working class along racial lines, preventing a united labour movement and preserving low wages for all.
+
+    The concept was part of Du Bois's broader reinterpretation of Reconstruction (1865–77). Against historians who portrayed it as a corrupt failure caused by Black incompetence, Du Bois
+    showed that freed people actively shaped their freedom, through the "general strike" of enslaved people who fled plantations during the Civil War and through democratic
+    reforms, including public schools, and that Reconstruction was overthrown by violence and the abandonment of Black citizens. That violence, he argued, shaped the country's history.
+  interpretations: |
+    Black Reconstruction was largely ignored or dismissed by professional historians at first but is now recognised as a landmark of American historiography, anticipating the
+    revisionist histories of Reconstruction by Eric Foner and others.
+
+    The concept of the "psychological wage" inspired the field of "whiteness studies", especially David Roediger's The Wages of Whiteness (1991), which analysed how white working-class
+    identity was formed in opposition to Black Americans. It has also been used to analyse contemporary politics and the persistence of racial divisions among workers.
+
+    Scholars debate the relative weight of economic and psychological factors in Du Bois's account, and how it relates to Marxist class analysis. Its account of the general strike of enslaved people has also been influential among labour historians, who see in it an early recognition that enslaved people were workers and political actors in their own right.
+  context: |
+    Black Reconstruction in America, 1860–1880 was published in 1935, during the Great Depression, when Du Bois was moving closer to Marxism. Its final chapter, "The Propaganda of
+    History", attacked the dominant Dunning School of historians, who had portrayed Reconstruction as a disaster.
+
+    Du Bois drew on extensive archival research and on Marx's analysis of capitalism and class, while insisting that race shaped class relations in ways orthodox Marxism neglected. The book runs to over seven hundred pages and was written while Du Bois was in his sixties, after he had left the NAACP over disagreements about strategy. He wrote it largely without institutional support.
+  contrast: |
+    Marx analysed class struggle between capital and labour, but said relatively little about race; Du Bois showed how racial division shaped and weakened the American working class.
+    Frederick Douglass had observed how slaveholders turned poor whites against enslaved Black people.
+
+    James Baldwin later wrote about the psychological costs of whiteness for white Americans themselves, developing Du Bois's insight in literary and moral terms. Later historians, such as David Roediger and Nell Irvin Painter, built on Du Bois to show how whiteness was constructed historically, and how working-class identity in the United States became bound up with race.
+  quotes:
+  - text: The white group of laborers ... were compensated in part by a sort of public and psychological wage.
+    source: Black Reconstruction in America, ch. 16 (1935)
+  - text: The slave went free; stood a brief moment in the sun; then moved back again toward slavery.
+    source: Black Reconstruction in America, ch. 1 (1935)
+- id: talented-tenth
+  title: Higher education for leadership
+  linkName: The Talented Tenth
+  wiki: The Talented Tenth
+  distractors:
+  - washington
+  - plato
+  - dewey
+  prompt: |
+    In 1895, the most powerful Black leader in America told a white audience in Atlanta that his people should accept segregation for now, concentrate on industrial and agricultural
+    training, and win respect through hard work. A young Harvard-trained scholar disagreed sharply.
+
+    The race, he wrote, will be saved by its exceptional men. Vocational training had its place, but a people who aspired to full citizenship needed leaders educated in history,
+    science, philosophy and the liberal arts, leaders capable of guiding the masses away from the contamination and death of the worst in their own and other races.
+
+    Education, he insisted, must not simply teach work. It must teach life. Without college-trained teachers, ministers, lawyers and doctors, the people would never rise.
+  statement:
+    text: |
+      The Negro race, like all races, is going to be saved by its exceptional men. The problem of education, then, among Negroes must first of all deal with the Talented Tenth.
+    source: '"The Talented Tenth", in The Negro Problem (1903)'
+  meaning: |
+    "The Talented Tenth" is Du Bois's argument for the higher education of an elite of Black Americans who would provide leadership for their community. Published in 1903, it was a
+    direct challenge to Booker T. Washington's emphasis on industrial education and accommodation to segregation.
+
+    Du Bois argued that vocational training alone could not lift a people. Black Americans needed teachers for their schools, ministers for their churches, doctors, lawyers and
+    intellectuals to articulate their interests and defend their rights. These leaders required the best liberal education available, in colleges and universities. Trained in
+    history, science and philosophy, they would guide the masses toward progress and civic equality.
+
+    Du Bois's argument was also about the purpose of education. It should not merely train workers for jobs, but cultivate human beings capable of judgement, culture and leadership.
+    "Education must not simply teach work, it must teach Life." Du Bois also expected those who received such education to accept a duty of service: the talented tenth were to be leaders and teachers of their people, not a class apart. Their education was a trust, not a privilege to be enjoyed for its own sake, and their success would be measured by the uplift of the whole community.
+  interpretations: |
+    The essay helped shape the strategy of the early civil rights movement, emphasising education, leadership and legal challenges to discrimination. Historically Black colleges and
+    universities trained many of the leaders who would later dismantle segregation.
+
+    Critics have found the concept elitist. Du Bois himself revised it in 1948, in "The Talented Tenth Memorial Address", acknowledging that he had assumed the educated elite would
+    selflessly serve the masses, and calling instead for a "Guiding Hundredth" committed to economic justice for all.
+
+    The debate between Du Bois and Washington continues to frame discussions of education, economic development and political strategy in African American thought. Contemporary discussions of elite education and representation still cite it. Its legacy remains debated. It still provokes argument today.
+  context: |
+    "The Talented Tenth" was published in The Negro Problem (1903), a collection of essays by Black leaders that also included a contribution by Booker T. Washington. The phrase had been
+    used earlier by the white philanthropist Henry Lyman Morehouse.
+
+    Du Bois wrote it the same year as The Souls of Black Folk, which contained his critique of Washington's 1895 "Atlanta Compromise" speech. Du Bois himself exemplified the ideal he described: educated at Fisk, Harvard and Berlin, he devoted his scholarship to the cause of Black Americans, building institutions, editing journals and training a generation of leaders.
+  contrast: |
+    Booker T. Washington emphasised industrial education, economic self-help and accommodation to segregation as a path to eventual equality; Du Bois insisted on higher education and
+    full civil rights. Plato proposed that the best-educated should rule as philosopher-kings, an elitism Du Bois partly echoed.
+
+    John Dewey argued for an education for all citizens grounded in experience and democracy, a more egalitarian vision than Du Bois's early emphasis on an elite. Du Bois later moved toward a more democratic and socialist vision of uplift. The debate shaped a century.
+  quotes:
+  - text: The Negro race, like all races, is going to be saved by its exceptional men.
+    source: '"The Talented Tenth" (1903)'
+  - text: Education must not simply teach work — it must teach Life.
+    source: '"The Talented Tenth" (1903)'

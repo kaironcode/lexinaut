@@ -1,0 +1,324 @@
+id: dewey
+name: John Dewey
+fullName: John Dewey
+born: 1859
+died: 1952
+group: pragmatist
+wiki: John Dewey
+sep: dewey
+tradition: Pragmatism; instrumentalism; progressive education
+lived: |
+  Born in 1859 in Burlington, Vermont, the son of a grocer. He studied at the University of Vermont, taught school in Pennsylvania and Vermont, and earned a doctorate at Johns Hopkins in 1884, where he attended Peirce's logic classes and was drawn to Hegel. He taught at Michigan and Minnesota, then at the University of Chicago from 1894, where he founded the Laboratory School to test his ideas about education. In 1904 he moved to Columbia University, where he taught until 1930. He lectured in Japan and spent two years in China (1919–21), and visited Turkey, Mexico and the Soviet Union. He helped found the American Civil Liberties Union and the American Association of University Professors, and in 1937 chaired the commission that investigated the Moscow Trials' charges against Leon Trotsky. Remarkably prolific, he published until his death in New York in 1952, aged ninety-two.
+giveaways:
+- dewey
+- burlington
+- laboratory school
+- columbia
+- democracy and education
+- trotsky
+overview: |
+  John Dewey was an American philosopher, psychologist and educational reformer, and with Peirce and James one of the three founders of pragmatism. Over a
+  career of seventy years he wrote on nearly every area of philosophy, as well as on education, politics, art and religion, and became the leading public
+  intellectual of the progressive era in America.
+
+  Dewey called his version of pragmatism instrumentalism or experimentalism. Ideas, he argued, are tools for solving problems; knowledge arises from inquiry,
+  an active process in which an organism transforms an indeterminate, troubled situation into a settled one. He rejected the "spectator theory of
+  knowledge", which pictured the mind as passively contemplating a fixed reality, and the quest for certainty that had dominated philosophy since the Greeks.
+  Instead of truth, he preferred to speak of "warranted assertibility".
+
+  In education, Dewey argued that children learn best by doing: through active engagement with real problems, in schools organised as democratic
+  communities. His Democracy and Education (1916) became a classic, and his ideas shaped progressive education worldwide, though he criticised some of its
+  excesses.
+
+  For Dewey, democracy was more than a form of government. It was a way of life, a mode of associated living in which every person participates in shaping
+  shared experience, and he saw the method of intelligence, inquiry and public discussion as democracy's essence. His Art as Experience (1934) treated
+  aesthetic experience as continuous with everyday life.
+quotes:
+- text: The self is not something ready-made, but something in continuous formation through choice of action.
+  source: Democracy and Education, ch. 26 (1916)
+- text: Democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience.
+  source: Democracy and Education, ch. 7 (1916)
+- text: Every great advance in science has issued from a new audacity of imagination.
+  source: The Quest for Certainty, ch. 11 (1929)
+concepts:
+- id: learning-by-doing
+  title: The school as a community of inquiry
+  linkName: Progressive education
+  wiki: Progressive education
+  distractors:
+  - rousseau
+  - montessori
+  - locke
+  prompt: |
+    In the 1890s, most American schoolchildren sat in fixed rows of desks, memorising facts from textbooks and reciting them back to the teacher. A philosophy professor in Chicago
+    thought this was a disaster. Such schools, he wrote, are built for listening, and the children's attitude is one of passivity.
+
+    He founded an experimental school attached to his university. There, children cooked, sewed, built, gardened and worked with wood, and through these activities learned arithmetic,
+    chemistry, history and geography. They planned projects together and solved real problems. The teacher was not a dispenser of knowledge but a guide, arranging experiences that
+    would lead to growth.
+
+    Education, he argued, is not preparation for some future life. It is a process of living. The school should be a miniature community, an embryonic society, in which children learn
+    the habits of cooperation and inquiry that democracy needs.
+  statement:
+    text: |
+      I believe that education, therefore, is a process of living and not a preparation for future living. I believe that the school must represent present life — life as real and vital to the child as that which he carries on in the home, in the neighborhood, or on the playground.
+    source: My Pedagogic Creed, Article 2 (1897)
+  meaning: |
+    Dewey's philosophy of education holds that learning is an active process rooted in experience. Children are not empty vessels to be filled with information, but active,
+    curious organisms who learn by engaging with problems that matter to them. Education should begin with the child's interests and experiences and lead them gradually toward
+    organised knowledge.
+
+    Dewey criticised traditional education for imposing adult knowledge on passive pupils through rote memorisation and external discipline. But he also criticised "child-centred"
+    progressives who simply followed children's whims. The teacher's task is to select and organise experiences that lead to growth, connecting present activities with the
+    accumulated knowledge of the culture.
+
+    The school, for Dewey, should be a democratic community in miniature. Through cooperative projects, children learn to communicate, share purposes and solve problems together,
+    developing the intelligence and social habits needed for democratic citizenship. Education is thus inseparable from democracy, and its aim is growth itself. Subjects such as history and science, on this view, are best learned when they grow out of activities that make them meaningful, so that knowledge is experienced as a tool for understanding and acting, not as a set of facts to memorise.
+  interpretations: |
+    Dewey's ideas were enormously influential in the progressive education movement in the United States and abroad, shaping curricula, teacher training and educational theory in the
+    twentieth century. They influenced reformers in China, Japan, Turkey, Mexico and the Soviet Union in its early years.
+
+    Critics have blamed progressive education for declining academic standards, accusing it of neglecting knowledge and discipline in favour of activities. Dewey himself, in
+    Experience and Education (1938), criticised progressives who misunderstood him, insisting that not all experiences are educative.
+
+    Today, project-based learning, inquiry-based science education and experiential learning all draw on Dewey's legacy. Debates between "traditional" and "progressive" education, over knowledge versus skills and teacher authority versus student activity, still invoke Dewey on both sides, often with little attention to what he actually wrote.
+  context: |
+    Dewey founded the University of Chicago Laboratory School in 1896 with his wife, Alice Chipman Dewey, as an experiment in applying psychology and philosophy to education. He
+    described it in The School and Society (1899) and The Child and the Curriculum (1902).
+
+    His ideas responded to the industrialisation and urbanisation of America, which had removed children from the practical, cooperative work of farm and household that had once
+    educated them. The school became famous and attracted visitors from many countries, though Dewey left Chicago in 1904 after disputes with the university administration over its management.
+  contrast: |
+    Rousseau's Emile proposed an education following the child's natural development, away from society; Dewey sought an education that was natural but also social, preparing children
+    for democratic community. Maria Montessori developed child-centred methods using specially designed materials, focusing more on individual development.
+
+    Locke's Some Thoughts Concerning Education emphasised habit, character and practical learning, anticipating some of Dewey's concerns, though within a more traditional framework. Contemporary constructivist theories of learning, associated with Jean Piaget and Lev Vygotsky, share Dewey's view that learners actively build knowledge through experience and social interaction, though they developed it with more detailed psychological research.
+  quotes:
+  - text: Education ... is a process of living and not a preparation for future living.
+    source: My Pedagogic Creed, Article 2 (1897)
+  - text: The school must represent present life — life as real and vital to the child as that which he carries on in the home, in the neighborhood,
+      or on the playground.
+    source: My Pedagogic Creed, Article 2 (1897)
+- id: inquiry
+  title: From a troubled situation to a settled one
+  linkName: Instrumentalism
+  wiki: Instrumentalism
+  distractors:
+  - peirce
+  - james
+  - popper
+  prompt: |
+    Philosophers since Plato, an American thinker complained, had pictured knowledge as a kind of seeing: the mind as a spectator gazing at a fixed, finished reality. But this picture
+    misdescribes how knowledge actually arises.
+
+    Knowledge, he argued, begins when something goes wrong. A situation becomes indeterminate: doubtful, confused, troubled. We do not know how to act. We then define the problem,
+    propose hypotheses as possible solutions, reason out their implications, and test them by action, observation and experiment. If successful, the situation is transformed into
+    a unified, settled whole. Ideas are not copies of reality but plans of action, instruments for reconstructing experience.
+
+    Every scientist, he noted, works this way. Philosophy should stop seeking eternal certainties and instead apply the method of intelligence to the problems of human life.
+  statement:
+    text: |
+      Inquiry is the controlled or directed transformation of an indeterminate situation into one that is so determinate in its constituent distinctions and relations as to convert the elements of the original situation into a unified whole.
+    source: 'Logic: The Theory of Inquiry, ch. 6 (1938)'
+  meaning: |
+    Dewey's theory of inquiry is the core of his instrumentalism. Inquiry is the process by which an organism, faced with a problematic situation, transforms it into a settled one.
+    It begins not with abstract doubt but with a real disturbance in experience, an "indeterminate situation" in which habits fail and we do not know how to proceed.
+
+    Dewey described the stages of inquiry: the felt difficulty; the formulation of the problem; the suggestion of possible solutions or hypotheses; the reasoning out of their
+    implications; and the testing of hypotheses by observation and experiment. Ideas function as instruments in this process, guiding action toward a resolution.
+
+    Dewey rejected the "spectator theory of knowledge" and the "quest for certainty". Knowledge is not passive contemplation of an unchanging reality, but the outcome of active
+    experimentation. Its products are always fallible and provisional. Dewey preferred "warranted assertibility" to "truth", since inquiry yields conclusions warranted by its methods,
+    always open to further inquiry. Inquiry is thus as much practical as theoretical. Thinking, for Dewey, is a form of doing.
+  interpretations: |
+    Dewey's theory of inquiry influenced philosophy of science, education, social science and public policy, and it shaped the self-understanding of American social scientists in the
+    early twentieth century. Richard Rorty, Hilary Putnam and Philip Kitcher drew on Dewey's anti-foundationalism and naturalism.
+
+    Bertrand Russell criticised Dewey's logic for confusing truth with successful action and for dissolving the distinction between knowing and doing. Their debate became a classic
+    exchange between analytic philosophy and pragmatism.
+
+    Dewey's model of problem-solving has been applied to design thinking, policy analysis and the study of democratic deliberation, and it informs contemporary "experimentalist"
+    approaches to governance. Recent pragmatists defend his view that facts and values can both be objects of intelligent inquiry, against the sharp fact-value distinction of logical positivism, and apply it to ethics and politics.
+  context: |
+    Dewey developed his theory of inquiry over decades, from Studies in Logical Theory (1903) and How We Think (1910) to The Quest for Certainty (1929) and Logic: The Theory of Inquiry
+    (1938), written when he was nearly eighty.
+
+    He built on Peirce's belief-doubt model of inquiry and on Darwin's view of organisms adapting to their environments, which he saw as having transformed philosophy by replacing
+    fixed essences with processes of change. He wrote the Logic in his late seventies, as a summation of decades of reflection.
+  contrast: |
+    Peirce described inquiry as moving from doubt to belief and defined truth as the final opinion of inquirers; Dewey extended the model to all areas of life and preferred warranted
+    assertibility to truth. William James emphasised the personal and practical value of beliefs, while Dewey focused on social, experimental inquiry.
+
+    Karl Popper also saw science as problem-solving through conjecture and refutation, but rejected Dewey's instrumentalism, insisting that theories aim at truth, not merely at
+    successful action. The difference between them concerns the aim of inquiry, not its method.
+  quotes:
+  - text: Inquiry is the controlled or directed transformation of an indeterminate situation into one that is so determinate ... as to convert
+      the elements of the original situation into a unified whole.
+    source: 'Logic: The Theory of Inquiry, ch. 6 (1938)'
+  - text: A problem well put is half-solved.
+    source: 'Logic: The Theory of Inquiry, ch. 6 (1938)'
+- id: democracy-way-of-life
+  title: Democracy as a way of life
+  linkName: Democracy and Education
+  wiki: Democracy and Education
+  distractors:
+  - mill
+  - rousseau
+  - tocqueville
+  prompt: |
+    Most people, an American philosopher observed, think of democracy as a set of political institutions: elections, parliaments, majority rule. He thought this view far too narrow.
+
+    Democracy, he argued, is more than a form of government. It is a mode of associated living, of shared, communicated experience. A society is democratic to the extent that it
+    provides for participation in its good by all its members on equal terms, and that its groups interact freely and fully with one another. Such a society needs citizens who can
+    think for themselves, communicate, and solve problems together.
+
+    Democracy, he believed, must therefore be learned and practised everywhere: in schools, workplaces, families and communities. Its essence is not the vote but the method of free
+    inquiry, discussion and persuasion, applied to common problems.
+  statement:
+    text: |
+      A democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience.
+    source: Democracy and Education, ch. 7 (1916)
+  meaning: |
+    Dewey's conception of democracy holds that it is not merely a set of political procedures but an ethical ideal and a way of life. Democracy means that each individual can
+    participate in shaping the common life and develop their capacities through such participation. It requires free communication, shared interests and interaction among diverse
+    groups.
+
+    Dewey offered two criteria for evaluating a society: how numerous and varied are the interests consciously shared by its members, and how full and free is the interplay with other
+    groups. A democratic society scores high on both. A society divided into classes or cliques, or isolated from others, scores low.
+
+    Democracy is closely connected with education and inquiry. Citizens need the habits of intelligent inquiry to deal with common problems. Dewey saw the experimental method of
+    science, with its openness, cooperation and willingness to revise beliefs, as the model for democratic deliberation. In The Public and Its Problems (1927), he argued that modern
+    democracy's challenge is to enable a scattered public to find and recognise itself.
+  interpretations: |
+    Dewey's conception of democracy has been influential in political theory, education and civic life. Theorists of deliberative and participatory democracy, such as Benjamin Barber
+    and Robert Westbrook, drew on his work, and he influenced the civil rights movement and community organising.
+
+    Critics have argued that Dewey was too optimistic about the capacity of ordinary citizens for informed participation. His debate with Walter Lippmann in the 1920s, after
+    Lippmann's Public Opinion argued that the public could not understand complex modern issues and should defer to experts, remains a touchstone in democratic theory.
+
+    Others have found Dewey's ideal vague, or criticised his relative neglect of power and conflict. Contemporary debates about expertise and populism echo it. His ideal remains widely discussed. Debate continues.
+  context: |
+    Democracy and Education (1916) was Dewey's most systematic statement of his educational philosophy, written during the First World War. He later developed his political ideas in
+    The Public and Its Problems (1927), Individualism Old and New (1930) and Liberalism and Social Action (1935).
+
+    Dewey was active in public life, supporting women's suffrage, labour rights and civil liberties, and helping to found the NAACP in 1909 as one of its signatories. He also lectured widely abroad, and his visit to China in 1919–21 coincided with the May Fourth Movement, whose reformers took his ideas on education and democracy seriously.
+  contrast: |
+    John Stuart Mill defended representative government and individual liberty, emphasising protection from the tyranny of the majority; Dewey emphasised democracy as shared experience
+    and participation. Rousseau grounded democracy in the general will of a unified people.
+
+    Tocqueville observed the role of voluntary associations and local self-government in American democracy, a theme that Dewey developed in his emphasis on community and participation. Walter Lippmann, his contemporary, doubted that the public could govern itself, and proposed that experts should guide policy, a view Dewey answered in The Public and Its Problems by calling for better communication and public inquiry.
+  quotes:
+  - text: A democracy is more than a form of government; it is primarily a mode of associated living, of conjoint communicated experience.
+    source: Democracy and Education, ch. 7 (1916)
+  - text: The cure for the ailments of democracy is more democracy.
+    source: The Public and Its Problems, ch. 5 (1927)
+- id: art-as-experience
+  title: Art continuous with everyday life
+  linkName: Art as Experience
+  wiki: Art as Experience
+  distractors:
+  - kant
+  - tolstoy
+  - collingwood
+  prompt: |
+    Museums, an American philosopher complained in 1934, have set art apart from life. Paintings hang on walls in special buildings, viewed reverently by connoisseurs, as if art were a
+    rarefied thing with no connection to ordinary experience. This, he argued, is a historical accident, linked to nationalism, imperialism and capitalism, not a feature of art itself.
+
+    Consider, he suggested, the sources of aesthetic experience in everyday life: the fire-engine rushing by, the machines excavating enormous holes in the earth, the housewife tending
+    her plants, the skilled mechanic absorbed in his work. Whenever experience reaches a kind of fulfilment, a rhythm of tension and resolution, a unity, we have the seeds of art.
+
+    The task of aesthetics, he proposed, is to restore continuity between the refined experiences that are works of art and the everyday events that are recognised to constitute experience.
+  statement:
+    text: |
+      The task is to restore continuity between the refined and intensified forms of experience that are works of art and the everyday events, doings, and sufferings that are universally recognized to constitute experience.
+    source: Art as Experience, ch. 1 (1934)
+  meaning: |
+    Art as Experience (1934) presents Dewey's aesthetics, which treats art not as a set of objects but as a kind of experience continuous with ordinary life. Dewey argued that the
+    separation of fine art from everyday life, embodied in the museum, is a modern development that obscures art's roots in human experience.
+
+    Central to Dewey's account is the idea of "an experience": a distinctive episode that has unity, development and fulfilment, standing out from the stream of ordinary experience.
+    A meal in a Paris restaurant, a storm at sea, a conversation that ends in understanding can all be "an experience". Such experiences have an aesthetic quality, a rhythm of tension
+    and resolution, doing and undergoing.
+
+    Works of art are refined and intensified expressions of this quality. Their value lies not in the physical object but in the experience they make possible. Art clarifies and
+    concentrates meanings found in ordinary experience and communicates them, and it is therefore deeply social. Art, for Dewey, is experience at its most complete. It completes what everyday life begins.
+  interpretations: |
+    Art as Experience was initially neglected by analytic aestheticians, who focused on the definition of art and the logic of aesthetic judgements. It was rediscovered in the late
+    twentieth century and is now regarded as a classic of aesthetics.
+
+    Richard Shusterman developed Dewey's ideas into "pragmatist aesthetics", applying them to popular arts such as rap music and to "somaesthetics", the aesthetics of bodily experience.
+    Dewey's ideas also influenced the Black Mountain College artists, Abstract Expressionism and arts education.
+
+    The book is also an important source for "everyday aesthetics", which studies aesthetic dimensions of ordinary activities. Its emphasis on the experience of the audience, not only the work, anticipated reception theory in literary studies, and its attention to craft, rhythm and the qualities of materials has appealed to designers, architects and craftspeople as well as artists.
+  context: |
+    Art as Experience was based on the William James Lectures delivered at Harvard in 1931. Dewey was influenced by his friendship with the collector Albert C. Barnes, whose
+    foundation near Philadelphia he visited frequently and to whom the book is dedicated.
+
+    The book reflected Dewey's lifelong opposition to dualisms, such as mind and body, theory and practice, and art and life. Barnes, a wealthy chemist and collector of Impressionist and Post-Impressionist art, shared Dewey's interest in education and invited him to help shape the teaching programme of his foundation. Dewey drew many examples from paintings in the Barnes collection.
+  contrast: |
+    Kant defined aesthetic judgement as disinterested contemplation, separate from practical concerns; Dewey rejected this separation, rooting aesthetic experience in practical life.
+    Tolstoy, in What Is Art?, defined art as the communication of feeling, a view Dewey partly shared.
+
+    R. G. Collingwood held that art is the expression and clarification of emotion in the artist's imagination, an expressivist theory that, like Dewey's, emphasised experience over
+    objects. Clive Bell's formalism held that art is defined by "significant form", a quality detached from everyday emotions; Dewey rejected such formalism as another way of cutting art off from life.
+  quotes:
+  - text: The task is to restore continuity between the refined and intensified forms of experience that are works of art and the everyday events.
+    source: Art as Experience, ch. 1 (1934)
+  - text: Art is the most effective mode of communication that exists.
+    source: Art as Experience, ch. 14 (1934)
+- id: habit
+  title: Habits as the stuff of character
+  linkName: Human Nature and Conduct
+  wiki: Human Nature and Conduct
+  distractors:
+  - aristotle
+  - james
+  - hume
+  prompt: |
+    In 1918, an American philosopher gave a series of lectures at Stanford on the psychology of conduct. He argued that human beings are neither bundles of fixed instincts nor pure
+    rational wills, but creatures of habit.
+
+    Habits, he said, are not merely mechanical routines. They are acquired predispositions to ways of responding, formed through interaction with an environment, and they constitute
+    the self. All virtues and vices are habits. We cannot change our conduct by an act of will alone, any more than we can stand straight simply by deciding to; we must change the
+    conditions that form our habits.
+
+    When habits fail, because the situation changes, impulses are released and thought begins. Intelligence, he argued, is the capacity to reconstruct habits in response to new
+    problems. Moral life is not obedience to fixed rules but the intelligent growth of habits.
+  statement:
+    text: |
+      Habits may be profitably compared to physiological functions, like breathing, digesting. ... All virtues and vices are habits which incorporate objective forces. They are interactions of elements contributed by the make-up of an individual with elements supplied by the out-door world.
+    source: Human Nature and Conduct, part 1, sect. 1 (1922)
+  meaning: |
+    In Human Nature and Conduct (1922), Dewey placed habit at the centre of his social psychology and ethics. Habits are acquired dispositions, formed through interaction between an
+    organism and its environment, that shape how we perceive, feel and act. They are not merely individual but social, since they are formed in and by social environments.
+
+    Dewey distinguished three elements of conduct: habit, impulse and intelligence. Habits are the stable, organised part of the self. Impulses are relatively unformed native
+    tendencies, which become meaningful only as they are organised into habits. Intelligence arises when habits conflict or fail, prompting reflection and the reconstruction of habit.
+
+    This view led Dewey to an ethics of growth rather than fixed ends. Moral deliberation is a "dramatic rehearsal" in imagination of possible courses of action. The good is not a fixed
+    goal but the continued growth and enrichment of experience. Social reform requires changing institutions and environments that shape habits, not merely exhorting individuals. Change thus begins with conditions. We are, in large part, what our habits make us.
+  interpretations: |
+    Dewey's theory of habit has influenced social psychology, sociology and philosophy of action. It anticipated later theories of embodied cognition and practice, such as Pierre
+    Bourdieu's concept of habitus, and has been revived by philosophers interested in the role of habit in perception, skill and moral character.
+
+    Pragmatist ethics, as developed by Hilary Putnam, Elizabeth Anderson and others, draws on Dewey's view of moral inquiry as experimental and problem-solving rather than as applying
+    fixed principles.
+
+    Critics argue that Dewey's ethics of growth lacks clear criteria for distinguishing good from bad growth, a charge Dewey addressed but never fully resolved. Feminist philosophers, such as Shannon Sullivan, have used it to analyse how racism and sexism persist as embodied habits rather than conscious beliefs, and how they might be reconstructed.
+  context: |
+    Human Nature and Conduct grew out of lectures at Stanford University in 1918 and was published in 1922. It was written in the aftermath of the First World War, when many
+    intellectuals blamed instincts such as aggression for human conflict.
+
+    Dewey drew on William James's chapter on habit in The Principles of Psychology and on Darwinian biology, as well as on the work of the social psychologist George Herbert Mead, his
+    close friend and colleague. It is one of his most readable books. It also influenced psychology.
+  contrast: |
+    Aristotle held that virtues are habits formed by practice, a view Dewey admired; but Dewey rejected Aristotle's fixed human ends. William James described habit as "the enormous
+    flywheel of society", emphasising its conservative force.
+
+    Hume held that custom or habit is the great guide of human life, explaining inductive inference; Dewey extended habit to all of conduct and character, and emphasised its
+    reconstruction through intelligence. Bourdieu's habitus, though developed independently in sociology, describes socially formed dispositions in a strikingly similar way, as structures that generate practices.
+  quotes:
+  - text: All virtues and vices are habits which incorporate objective forces.
+    source: Human Nature and Conduct, part 1, sect. 1 (1922)
+  - text: Deliberation is a dramatic rehearsal (in imagination) of various competing possible lines of action.
+    source: Human Nature and Conduct, part 3, sect. 4 (1922)
