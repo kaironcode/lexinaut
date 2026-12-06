@@ -1,0 +1,309 @@
+id: derrida
+name: Jacques Derrida
+fullName: Jacques Derrida
+born: 1930
+died: 2004
+group: continental
+wiki: Jacques Derrida
+sep: derrida
+tradition: Deconstruction; post-structuralism; phenomenology
+lived: |
+  Born in 1930 in El Biar, near Algiers, in French Algeria, into a Sephardic Jewish family. In 1942, under the Vichy regime's antisemitic laws, he was expelled from his lycée, an experience of exclusion that marked him. He moved to Paris in 1949 and, after failing twice, entered the École Normale Supérieure, where he later taught for twenty years. He spent a year at Harvard and did military service teaching in Algeria. In 1967 he published three books, Of Grammatology, Writing and Difference, and Speech and Phenomena, which launched deconstruction. He taught regularly at Johns Hopkins, Yale and the University of California, Irvine, and became famous in America. In 1992 a proposal to award him an honorary degree at Cambridge provoked a public protest by philosophers, though the degree was approved by vote. He died of pancreatic cancer in Paris in 2004.
+giveaways:
+- derrida
+- deconstruction
+- différance
+- grammatology
+- el biar
+- algiers
+overview: |
+  Jacques Derrida was a French philosopher, the founder of "deconstruction", and one of the most famous, influential and controversial thinkers of the late
+  twentieth century. His work, written in a dense, playful and allusive style, transformed literary theory, philosophy, architecture, law and theology.
+
+  Derrida argued that Western philosophy since Plato has been a "metaphysics of presence", privileging what is immediately present, such as speech over
+  writing, the original over the copy, the inside over the outside, presence over absence. Such thinking organises the world into hierarchical oppositions,
+  in which one term is valued and the other subordinated. Deconstruction is a way of reading texts that reveals how these hierarchies are unstable,
+  showing that the subordinated term is in fact presupposed by the privileged one.
+
+  In Of Grammatology (1967), Derrida challenged the traditional priority of speech over writing, arguing that the features usually attributed to writing,
+  such as absence, repetition and dependence on a system of differences, are present in all language. He coined the term "différance", combining
+  difference and deferral, to describe how meaning is never fully present but always produced by differences and postponed in a chain of signs. His remark
+  that "there is nothing outside the text" became notorious.
+
+  In his later work, Derrida turned to ethics, politics and religion, writing on justice, hospitality, forgiveness, the gift, friendship, democracy "to come",
+  and Marx. His influence remains vast, though critics accused him of obscurity and relativism.
+quotes:
+- text: There is nothing outside the text.
+  source: Of Grammatology, part 2, ch. 2 (1967), tr. Gayatri Chakravorty Spivak
+- text: Deconstruction is justice.
+  source: '"Force of Law: The ''Mystical Foundation of Authority''" (1990)'
+- text: Every other is every bit other.
+  source: The Gift of Death, ch. 4 (1992), translating "tout autre est tout autre"
+concepts:
+- id: deconstruction
+  title: Unsettling the hierarchies of a text
+  linkName: Deconstruction
+  wiki: Deconstruction
+  distractors:
+  - heidegger
+  - saussure
+  - nietzsche
+  prompt: |
+    Philosophers, a French thinker argued in the 1960s, have always organised their thought through pairs of opposites: speech and writing, presence and absence, nature and culture, inside and
+    outside, male and female, literal and metaphorical. In each pair, one term is treated as primary, original, superior; the other as secondary, derivative, a fall from the first.
+
+    He proposed a way of reading that would show these hierarchies to be unstable. By examining a text closely, attending to its margins, footnotes, metaphors and contradictions, one could show that
+    the supposedly secondary term was in fact necessary to the primary one, that the text undermined its own oppositions. The point was not to reverse the hierarchy simply, nor to destroy the text, but
+    to reveal the hidden work it does.
+
+    He borrowed a word from Heidegger's "destruction" of metaphysics, and gave it a new form.
+  statement:
+    text: |
+      In a classical philosophical opposition we are not dealing with the peaceful coexistence of a vis-à-vis, but rather with a violent hierarchy. One of the two terms governs the other. ... To deconstruct the opposition, first of all, is to overturn the hierarchy at a given moment.
+    source: Positions, interview with Jean-Louis Houdebine and Guy Scarpetta (1972), tr. Alan Bass
+  meaning: |
+    Deconstruction is Derrida's practice of reading philosophical and literary texts to reveal the unstable foundations of their concepts and oppositions. Western thought, he argued, is structured
+    by binary oppositions in which one term is privileged: speech over writing, presence over absence, reason over emotion, mind over body. These are "violent hierarchies".
+
+    Deconstruction proceeds in two moves. First, it overturns the hierarchy, showing how the privileged term depends on the subordinated one. Second, it displaces the opposition altogether,
+    introducing new concepts, such as différance, trace, supplement or pharmakon, that cannot be contained within the old binary. Derrida insisted that deconstruction is not a method that can be
+    applied mechanically, nor a destruction, but a careful, rigorous reading that works within the text it examines.
+
+    Derrida often focused on marginal elements, such as footnotes, metaphors and apparently minor words, to show how texts exceed their authors' intentions. He argued that deconstruction is always
+    already at work in texts themselves: the instability it reveals is internal to them. It is a patient, attentive kind of reading.
+  interpretations: |
+    Deconstruction became enormously influential in literary studies in the United States, especially at Yale, where Paul de Man, Geoffrey Hartman and J. Hillis Miller developed deconstructive
+    criticism. It also influenced architecture, law (critical legal studies), feminist theory, postcolonial theory and theology.
+
+    Critics, including John Searle, accused Derrida of obscurity, wordplay and relativism. In 1992, a group of philosophers protested against his honorary degree at Cambridge, claiming his work did
+    not meet accepted standards of clarity and rigour. Derrida's defenders argued that his work was rigorous and widely misunderstood.
+
+    The term "deconstruction" has entered everyday language, often loosely meaning critical analysis or taking apart. Architects such as Peter Eisenman and Bernard Tschumi collaborated with Derrida, and "deconstructivist" architecture became a recognised movement in the 1980s.
+  context: |
+    Derrida introduced deconstruction in his three books of 1967: Of Grammatology, Writing and Difference, and Speech and Phenomena. His 1966 lecture "Structure, Sign, and Play" at Johns Hopkins
+    University, at a conference on structuralism, introduced his ideas to American audiences and is often seen as the beginning of post-structuralism.
+
+    The term was a translation of Heidegger's Destruktion and Abbau of the history of ontology. Derrida emphasised that deconstruction is not something done to texts from outside, but something that happens within them. He resisted attempts to define it, saying in one letter that every sentence of the form "deconstruction is X" misses the point.
+  contrast: |
+    Heidegger sought to "destroy" the history of metaphysics to recover the question of being; Derrida radicalised this, arguing that even Heidegger remained within the metaphysics of presence.
+    Ferdinand de Saussure showed that meaning arises from differences within a system of signs, an insight Derrida developed and pushed further.
+
+    Nietzsche's critique of truth and his perspectivism anticipated Derrida's suspicion of stable meanings and foundations. Derrida's approach was thus closer to a close reading of texts than to any system, and it refused to settle into a final position of its own.
+  quotes:
+  - text: In a classical philosophical opposition we are not dealing with the peaceful coexistence of a vis-à-vis, but rather with a violent hierarchy.
+    source: Positions (1972), tr. Alan Bass
+  - text: Deconstruction is not a method and cannot be transformed into one.
+    source: '"Letter to a Japanese Friend" (1983)'
+- id: differance
+  title: Difference and deferral
+  linkName: Différance
+  wiki: Différance
+  distractors:
+  - saussure
+  - hegel
+  - levinas
+  prompt: |
+    In 1968, a French philosopher gave a lecture to the French Society of Philosophy about a word he had invented by changing a single letter. The French word différence, meaning difference, acquired
+    an a in place of its second e. In spoken French, the two words sound exactly the same. The difference could only be seen in writing.
+
+    The new word, he explained, combined two meanings of the French verb différer: to differ, and to defer or postpone. Meaning, he argued, works in both ways. A sign means something only by differing
+    from other signs, as the linguist Saussure had shown: "cat" means what it does because it is not "bat" or "cot". And meaning is never fully present: each sign refers to other signs, which refer to
+    others, in an endless chain, so that final meaning is always deferred.
+
+    The silent a, he noted, was itself a demonstration that writing is not a mere copy of speech.
+  statement:
+    text: |
+      Différance is the systematic play of differences, of the traces of differences, of the spacing by means of which elements are related to each other.
+    source: Positions, interview with Julia Kristeva (1968), tr. Alan Bass
+  meaning: |
+    Différance is a neologism coined by Derrida to name the process by which meaning is produced. It combines two senses of the French verb différer: to differ, in space, and to defer, in time.
+    The word is spelled with an a, a difference that cannot be heard in speech, only seen in writing, illustrating Derrida's claim that writing is not simply a representation of speech.
+
+    Drawing on Saussure, Derrida held that signs have meaning only through their differences from other signs, not through a positive relation to things or ideas. But he went further: since every
+    sign refers to other signs, meaning is never fully present in any single sign or moment. It is always deferred, carried by "traces" of other signs, absent yet active. There is no final signified,
+    no transcendental meaning that would end the chain.
+
+    Différance is neither a word nor a concept in the ordinary sense, Derrida insisted, since it is the condition of possibility of all words and concepts. It undermines the "metaphysics of presence",
+    the idea that meaning, truth or being can be fully present to consciousness.
+  interpretations: |
+    Différance became one of the most famous and discussed concepts of post-structuralism. It was influential in literary theory, where it supported the view that texts have no single, fixed meaning,
+    and in philosophy of language, where it challenged theories of meaning based on reference or intention.
+
+    Critics argued that différance implies that communication is impossible or that meaning is arbitrary, a view Derrida rejected: he insisted that meaning is not abolished but never final, and that
+    contexts stabilise it provisionally. Others compared différance with Wittgenstein's view of meaning as use and with Quine's indeterminacy.
+
+    The concept has been discussed in theology, as a kind of negative theology, which Derrida both acknowledged and resisted. It remains one of his signature ideas.
+  context: |
+    Derrida delivered the lecture "La différance" to the Société française de philosophie in January 1968. It was published in Margins of Philosophy (1972). The concept had appeared in his earlier work,
+    including Of Grammatology and Speech and Phenomena (1967), which analysed Husserl's theory of signs.
+
+    Derrida drew on Saussure's linguistics, Husserl's phenomenology of time, Heidegger's ontological difference, Nietzsche and Freud. The lecture was delivered in a sober academic setting, but its style, playful and self-questioning, was unlike anything the Society had heard. Derrida began by saying that he would speak of a letter, the first letter of the alphabet, and its silent work.
+  contrast: |
+    Saussure held that in language there are only differences without positive terms, a principle Derrida extended to all meaning and thought. Hegel sought a final synthesis in which differences are
+    overcome in absolute knowledge; Derrida denied any such final presence.
+
+    Levinas emphasised the irreducible otherness of the other person, a theme Derrida engaged with closely, connecting différance with ethics. Derrida's différance thus combines Saussure's insight into difference with a temporal dimension of deferral, denying that meaning is ever complete or fully present to consciousness. It is his own coinage.
+  quotes:
+  - text: Différance is the systematic play of differences, of the traces of differences.
+    source: Positions (1972), tr. Alan Bass
+  - text: Différance is neither a word nor a concept.
+    source: '"Différance" (1968), in Margins of Philosophy, tr. Alan Bass'
+- id: nothing-outside-text
+  title: There is nothing outside the text
+  linkName: Of Grammatology
+  wiki: Of Grammatology
+  distractors:
+  - rousseau
+  - saussure
+  - levi-strauss
+  prompt: |
+    Jean-Jacques Rousseau, in his Confessions and his essay on the origin of languages, praised speech as natural, immediate and full of presence, and condemned writing as artificial, a dangerous
+    supplement to speech, a source of corruption. Yet Rousseau himself, a French philosopher pointed out in 1967, spent his life writing, and confessed that he could only show his true self in writing.
+
+    The philosopher read Rousseau's texts closely, showing how the "supplement" that Rousseau despised turned out to be necessary to the very nature he praised. Writing was not a fall from speech; the
+    features of writing were already present in speech itself. There was no pure, original presence before signs.
+
+    In the course of this reading, he wrote a sentence that would become one of the most quoted, and misquoted, in modern philosophy.
+  statement:
+    text: |
+      There is nothing outside of the text [there is no outside-text; il n'y a pas de hors-texte]. ... What we have tried to show ... is that in what one calls the real life of these existences "of flesh and bone," beyond and behind what one believes can be circumscribed as Rousseau's text, there has never been anything but writing.
+    source: Of Grammatology, part 2, ch. 2 (1967), tr. Gayatri Chakravorty Spivak
+  meaning: |
+    Of Grammatology (1967) is Derrida's major early work, a critique of the privileging of speech over writing, which he called "phonocentrism", and a broader critique of "logocentrism", the belief in
+    a presence of meaning, truth or reason prior to signs. The book's second part is a long reading of Rousseau's Essay on the Origin of Languages and Confessions.
+
+    Derrida analysed Rousseau's notion of the "supplement": writing supplements speech, education supplements nature, masturbation supplements sexual relations. Rousseau treated supplements as
+    dangerous additions to an original plenitude. Derrida showed that the supplement also fills a lack in the origin, revealing that there was never a pure, self-sufficient origin to begin with.
+
+    The phrase "il n'y a pas de hors-texte" ("there is no outside-text") has often been misread as a claim that nothing exists except texts. Derrida later explained that he meant that there is no
+    access to reality that is not mediated by signs, interpretation and context, and that "text" refers to the whole network of differential traces, not only to books.
+  interpretations: |
+    Of Grammatology, translated into English by Gayatri Chakravorty Spivak in 1976 with a long and influential preface, became a foundational text of literary theory in the English-speaking world.
+
+    The phrase "there is nothing outside the text" became a symbol of post-structuralism and was attacked by critics as linguistic idealism, denying the existence of reality, history and suffering.
+    Derrida repeatedly rejected this interpretation, clarifying that he meant there is nothing outside context.
+
+    The book's critique of phonocentrism and logocentrism influenced feminist theory (in the concept of "phallogocentrism"), postcolonial studies and the history of writing. Spivak's translation and preface were themselves influential in shaping postcolonial theory, and the book remains one of the most widely read works of twentieth-century French philosophy in the English-speaking world.
+  context: |
+    Of Grammatology (De la grammatologie) was published in 1967. Its first part outlines a "science of writing" and critiques Saussure, Lévi-Strauss and the history of metaphysics; its second part reads
+    Rousseau.
+
+    Derrida engaged critically with structuralism, then dominant in France, especially Lévi-Strauss's anthropology, which he accused of reproducing Rousseau's nostalgia for natural, unwritten societies. Its readings of Rousseau and Lévi-Strauss are among Derrida's most detailed, combining philosophical argument with close attention to the language, metaphors and contradictions of the texts, a method that became the model for deconstructive criticism in literary studies.
+  contrast: |
+    Rousseau praised speech and nature as original and condemned writing as a corrupting supplement, the view Derrida deconstructed. Saussure treated writing as a mere representation of speech, excluding
+    it from linguistics.
+
+    Claude Lévi-Strauss, in Tristes Tropiques, described writing as an instrument of domination introduced to the Nambikwara, a view Derrida criticised as Rousseauian. Derrida argued that both Rousseau and Lévi-Strauss shared a nostalgia for a lost origin of pure presence, before writing, that his reading aimed to expose. Both, he suggested, idealised speech. He read them closely.
+  quotes:
+  - text: There is nothing outside of the text [il n'y a pas de hors-texte].
+    source: Of Grammatology, part 2, ch. 2 (tr. Gayatri Chakravorty Spivak)
+  - text: There has never been anything but writing.
+    source: Of Grammatology, part 2, ch. 2 (tr. Gayatri Chakravorty Spivak)
+- id: hospitality
+  title: Unconditional hospitality
+  linkName: Of Hospitality
+  wiki: Jacques Derrida
+  distractors:
+  - kant
+  - levinas
+  - arendt
+  prompt: |
+    Kant had proposed that strangers have a right to hospitality: a right not to be treated with hostility when they arrive in another country. But only a right to visit, not to stay, and only under
+    conditions. A French philosopher of the late twentieth century, himself born in a colony and once excluded from school as a Jew, asked whether such conditional hospitality is truly hospitality.
+
+    Absolute hospitality, he argued, would mean opening one's home to the stranger without asking their name, without demanding that they speak our language, without conditions or expectation of
+    return, even at the risk that the guest may become hostile. Such unconditional hospitality is impossible to practise in full. Yet without it, our laws of hospitality, immigration rules and
+    asylum policies would have no meaning or direction.
+
+    We must, he argued, live in the tension between the unconditional and the conditional.
+  statement:
+    text: |
+      Absolute hospitality requires that I open up my home and that I give not only to the foreigner ... but to the absolute, unknown, anonymous other, and that I give place to them, that I let them come, that I let them arrive, and take place in the place I offer them, without asking of them either reciprocity ... or even their names.
+    source: Of Hospitality (1997), tr. Rachel Bowlby
+  meaning: |
+    In his later work, especially Of Hospitality (1997) and On Cosmopolitanism and Forgiveness (1997), Derrida explored the concept of hospitality. He distinguished between conditional hospitality,
+    governed by laws and rights that specify who may enter, for how long and on what terms, and unconditional or absolute hospitality, which welcomes the other without conditions, questions or
+    expectations.
+
+    Derrida argued that the two are heterogeneous yet inseparable. Unconditional hospitality is impossible to realise, since any actual hospitality requires a host who owns the home and decides whom to
+    welcome. Yet the laws of conditional hospitality would lose their meaning without the ideal of unconditional hospitality that inspires and exceeds them. Hospitality is always haunted by its own
+    impossibility, and by "hostipitality", the closeness of hospitality to hostility.
+
+    Derrida connected these reflections with political questions of immigration, asylum and refugees, as well as with Levinas's ethics of welcoming the other and with religious traditions of
+    hospitality. Hospitality is always unfinished. The tension between the two cannot be resolved once and for all, only negotiated case by case.
+  interpretations: |
+    Derrida's writings on hospitality have been influential in political theory, ethics, migration studies, theology and cultural studies. They have been invoked in debates about refugees, asylum,
+    citizenship and cosmopolitanism, and have inspired movements such as "cities of refuge".
+
+    Critics have found the concept of unconditional hospitality impractical or politically unhelpful, while defenders argue that its value lies in exposing the limits and exclusions of actual policies
+    and in keeping them open to revision.
+
+    The writings are part of Derrida's "ethical turn", alongside his work on the gift, forgiveness, justice and friendship, which he saw as structured by similar aporias. Contemporary discussions of the ethics of migration, sanctuary cities and the obligations of states toward refugees frequently draw on Derrida's distinction between conditional and unconditional welcome.
+  context: |
+    Derrida's reflections on hospitality emerged from seminars in Paris in the mid-1990s, published as Of Hospitality (1997), with Anne Dufourmantelle. He was involved in campaigns for the rights of
+    undocumented immigrants (sans-papiers) in France and in the International Parliament of Writers' "cities of refuge" initiative.
+
+    His own experience as a Jewish child in Algeria, stripped of French citizenship under Vichy, informed his concern with exclusion, belonging and the foreigner. The seminars were given in Paris in 1996. They were published the following year. Derrida spoke widely on the topic.
+  contrast: |
+    Kant's cosmopolitan right limited hospitality to a right of visitation, not residence; Derrida pushed toward an unconditional hospitality that exceeds law. Levinas described ethics as welcoming the
+    face of the other, a key source for Derrida.
+
+    Hannah Arendt analysed the plight of refugees and stateless people who lost the "right to have rights", a political analysis related to Derrida's concerns. Derrida's hospitality thus combines Kant's legal framework with Levinas's ethics, keeping the tension between them open. It remains a demanding ideal. Many find it inspiring.
+  quotes:
+  - text: Absolute hospitality requires that I open up my home.
+    source: Of Hospitality (1997), tr. Rachel Bowlby
+  - text: Let us say yes to who or what turns up.
+    source: Of Hospitality (1997), tr. Rachel Bowlby
+- id: justice-law
+  title: Law and the justice beyond it
+  linkName: Force of Law
+  wiki: Jacques Derrida
+  distractors:
+  - benjamin
+  - kant
+  - schmitt
+  prompt: |
+    In 1989, at a conference at a law school in New York on the possibility of justice, a French philosopher was asked whether his way of reading, with its emphasis on the instability
+    of meaning, could say anything about justice. Critics had accused it of relativism and political irresponsibility.
+
+    His answer surprised them. Law, he argued, can be taken apart: it is constructed, historical, founded on acts of force that cannot themselves be justified by the law they create. But justice is
+    not law. Justice is infinite, incalculable, always to come. It demands that each case be judged in its singularity, while law requires general rules. Every just decision must both follow a rule
+    and reinvent it.
+
+    His way of reading, he declared, was not opposed to justice. It was justice itself.
+  statement:
+    text: |
+      Law (droit) is essentially deconstructible ... The deconstructibility of law ... makes deconstruction possible. Justice in itself, if such a thing exists, outside or beyond law, is not deconstructible. No more than deconstruction itself, if such a thing exists. Deconstruction is justice.
+    source: '"Force of Law: The ''Mystical Foundation of Authority''" (1990), tr. Mary Quaintance'
+  meaning: |
+    "Force of Law" (1990) is Derrida's most important essay on law and justice. It distinguishes law (droit), the system of legal rules, institutions and decisions, from justice, which exceeds any legal
+    system. Law is constructed and therefore deconstructible: it is founded on a "mystical" act of force, the founding moment of a legal order, which cannot be justified by the law it establishes.
+
+    Justice, by contrast, is not deconstructible. It is an infinite demand that cannot be fully realised in any law or decision. Derrida described several "aporias" of justice. A just decision must
+    follow a rule but also be a fresh, free judgement, not mere calculation. It must take place under the urgency of decision, without waiting for complete knowledge. Justice is always "to come".
+
+    Derrida concluded that deconstruction, by exposing the contingency and violence of law in the name of an infinite justice, is itself a form of justice. The essay's second part reads Walter
+    Benjamin's "Critique of Violence". Justice is never simply achieved. It is always to come.
+  interpretations: |
+    "Force of Law" was a turning point in Derrida's reception, answering critics who claimed deconstruction was apolitical or nihilistic. It influenced critical legal studies, legal theory, political
+    philosophy and human rights discourse.
+
+    Critics questioned whether Derrida's notion of an infinite, incalculable justice can guide actual legal and political decisions, or whether it remains too abstract. Others found his reading of
+    Benjamin controversial, especially its concluding reflections on the Holocaust.
+
+    The essay is often read alongside Derrida's Specters of Marx (1993) and Politics of Friendship (1994), in which he developed the idea of a "democracy to come". Legal theorists continue to debate its implications for adjudication and the rule of law. It remains widely read. Its influence remains strong today. It endures.
+  context: |
+    Derrida delivered the first part of "Force of Law" as the keynote at the colloquium "Deconstruction and the Possibility of Justice" at the Benjamin N. Cardozo School of Law in New York in October 1989,
+    and the second part at a conference on Nazism and the Final Solution in Los Angeles in 1990.
+
+    The lecture was given at a time when deconstruction was influential in American law schools, through the critical legal studies movement. It quickly became one of his most cited essays. It is widely taught.
+  contrast: |
+    Walter Benjamin distinguished law-making and law-preserving violence from "divine violence", a text Derrida read closely. Kant grounded law in reason and the categorical imperative, seeking a
+    rational foundation that Derrida argued is always haunted by force.
+
+    Carl Schmitt held that the sovereign is he who decides on the exception, emphasising the decision at the foundation of law, a theme Derrida engaged critically. Derrida's distinction between law and justice remains central to debates about whether law can ever be fully just. The debate continues in legal theory.
+  quotes:
+  - text: Deconstruction is justice.
+    source: '"Force of Law" (1990), tr. Mary Quaintance'
+  - text: Justice remains, is yet, to come.
+    source: '"Force of Law" (1990), tr. Mary Quaintance'

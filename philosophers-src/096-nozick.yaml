@@ -1,0 +1,307 @@
+id: nozick
+name: Robert Nozick
+fullName: Robert Nozick
+born: 1938
+died: 2002
+group: political
+wiki: Robert Nozick
+sep: nozick
+tradition: Libertarianism; analytic philosophy
+lived: |
+  Born in 1938 in Brooklyn, New York, the son of a Jewish entrepreneur from Russia. As a student at Columbia College he was briefly a member of a socialist student group. He earned his doctorate at Princeton with a thesis on decision theory, and taught at Princeton and Rockefeller University before joining Harvard in 1969, where he spent the rest of his career, becoming one of its youngest full professors. Conversations and reading, including the work of Friedrich Hayek and Ludwig von Mises, turned him toward libertarianism. Anarchy, State, and Utopia (1974) won the National Book Award. He later wrote Philosophical Explanations (1981), The Examined Life (1989) and Invariances (2001), refusing to repeat himself. Diagnosed with stomach cancer in 1994, he continued teaching and writing until his death in Cambridge, Massachusetts, in 2002.
+giveaways:
+- nozick
+- anarchy state and utopia
+- brooklyn
+- wilt chamberlain
+- experience machine
+- entitlement theory
+overview: |
+  Robert Nozick was an American philosopher, best known for Anarchy, State, and Utopia (1974), the most influential philosophical defence of libertarianism of
+  the twentieth century. A brilliant, restless thinker, he also made important contributions to epistemology, decision theory, metaphysics and the
+  philosophy of life.
+
+  Anarchy, State, and Utopia was a response to John Rawls's A Theory of Justice. Nozick began with the premise that individuals have rights, and that there are
+  things no person or group may do to them without violating their rights. From this he argued that only a minimal state, limited to protecting people
+  against force, theft and fraud and enforcing contracts, is justified. Any more extensive state, such as one that redistributes wealth through taxation,
+  violates people's rights. "Taxation of earnings from labor", he wrote, "is on a par with forced labor."
+
+  Nozick proposed an "entitlement theory" of justice: a distribution is just if it arises from just acquisition and just transfer, whatever pattern it
+  produces. He illustrated it with the famous example of the basketball player Wilt Chamberlain. He also argued that a minimal state could arise from anarchy
+  without violating anyone's rights, and that it offered a "framework for utopia", in which people could form diverse voluntary communities.
+
+  In other work, Nozick devised the "experience machine" thought experiment against hedonism, proposed a "tracking" theory of knowledge, and formulated
+  Newcomb's problem as a puzzle in decision theory. He later distanced himself from some of his libertarian views.
+quotes:
+- text: Individuals have rights, and there are things no person or group may do to them (without violating their rights).
+  source: Anarchy, State, and Utopia, Preface (1974)
+- text: Taxation of earnings from labor is on a par with forced labor.
+  source: Anarchy, State, and Utopia, ch. 7 (1974)
+- text: There is no moral outweighing of one of our lives by others so as to lead to a greater overall social good.
+  source: Anarchy, State, and Utopia, ch. 3 (1974)
+concepts:
+- id: entitlement-theory
+  title: Justice in holdings
+  linkName: Entitlement theory
+  wiki: Entitlement theory
+  distractors:
+  - rawls
+  - locke
+  - marx
+  prompt: |
+    Most theories of distributive justice, an American philosopher observed in 1974, ask what pattern of distribution is just: equal shares, shares according to need, according to merit, or arranged to
+    benefit the worst off. They look at the result, like a snapshot of who has what.
+
+    He proposed a different approach. Whether a distribution is just, he argued, depends on how it came about. If people acquired things justly in the first place, for example by working on unowned
+    land, and transferred them justly, by gift, trade or exchange, then the resulting distribution is just, whatever it looks like. If injustice occurred along the way, through theft or fraud, it must be
+    rectified.
+
+    Justice, on this view, is historical, not a matter of end-state patterns. Whatever arises from a just situation by just steps is itself just.
+  statement:
+    text: |
+      The complete principle of distributive justice would say simply that a distribution is just if everyone is entitled to the holdings they possess under the distribution. ... Whatever arises from a just situation by just steps is itself just.
+    source: Anarchy, State, and Utopia, ch. 7 (1974)
+  meaning: |
+    Nozick's entitlement theory of justice holds that the justice of a distribution of property depends on its history, not on its pattern. It has three principles. The principle of justice in
+    acquisition governs how people may justly come to own previously unowned things. The principle of justice in transfer governs how holdings may justly pass from one person to another, by voluntary
+    exchange, gift or bequest. The principle of rectification addresses past injustices in acquisition or transfer.
+
+    A distribution is just if everyone is entitled to what they have under these principles. Nozick contrasted this "historical" theory with "end-state" theories, such as utilitarianism, which judge
+    distributions by their results, and "patterned" theories, such as distribution according to need, merit or Rawls's difference principle, which require holdings to fit a particular pattern.
+
+    Nozick argued that patterned and end-state theories cannot be maintained without continual interference in people's lives, since free exchanges will constantly upset any pattern. His theory
+    implies that redistributive taxation violates rights, unless it serves to rectify past injustices.
+  interpretations: |
+    The entitlement theory became the most influential philosophical statement of libertarianism, and it shaped debates about property, taxation and the welfare state. It provided a philosophical
+    alternative to Rawls's egalitarian liberalism, and the Rawls–Nozick contrast became a staple of political philosophy courses.
+
+    Critics argued that Nozick's principle of just acquisition, based on Locke's proviso that enough and as good must be left for others, is vague and that almost all existing holdings have unjust
+    histories, including conquest, slavery and colonialism, so that rectification could require massive redistribution. G. A. Cohen criticised Nozick's assumption of self-ownership.
+
+    Nozick himself later wrote that his earlier libertarian position seemed "seriously inadequate", though he did not fully renounce it. It remains the leading statement of libertarian justice.
+  context: |
+    Anarchy, State, and Utopia was published in 1974, three years after Rawls's A Theory of Justice; both authors were colleagues at Harvard. Nozick wrote the book partly in response to Rawls, and partly
+    to explore libertarian ideas he had encountered through conversations with the libertarian economist Murray Rothbard and others.
+
+    The book won the National Book Award in 1975 and has been named one of the most influential books since the Second World War. Nozick wrote with unusual wit. It is still widely read. It changed the field.
+  contrast: |
+    Rawls's difference principle permits inequalities only if they benefit the least advantaged, a patterned principle Nozick rejected. Locke held that individuals acquire property by mixing their labour
+    with unowned resources, a theory of acquisition Nozick adopted with modifications.
+
+    Marx argued that capitalist property relations are based on exploitation, a view diametrically opposed to Nozick's defence of voluntary exchange. The contrast between Nozick's historical theory and Rawls's patterned principles remains one of the most important divides in contemporary political philosophy, framing debates about taxation and redistribution.
+  quotes:
+  - text: Whatever arises from a just situation by just steps is itself just.
+    source: Anarchy, State, and Utopia, ch. 7 (1974)
+  - text: From each as they choose, to each as they are chosen.
+    source: Anarchy, State, and Utopia, ch. 7 (1974)
+- id: wilt-chamberlain
+  title: The basketball player's fortune
+  linkName: Wilt Chamberlain argument
+  wiki: Anarchy, State, and Utopia
+  distractors:
+  - rawls
+  - cohen
+  - hayek
+  prompt: |
+    Suppose, an American philosopher wrote in 1974, that society has achieved whatever distribution of wealth you consider just: perfect equality, or distribution according to need, whatever you favour.
+    Call it D1. Now suppose a famous basketball player, in great demand, signs a contract: twenty-five cents of the price of every ticket to his home games will go directly to him.
+
+    The season starts, and people cheerfully attend his games, dropping their quarters into a special box. In the course of a season, a million people attend, and he ends up with a quarter of a million
+    dollars, far more than anyone else. The new distribution, D2, is unequal. Is it unjust?
+
+    Each person freely chose to give him their money, the philosopher pointed out. If D1 was just, and people moved from it to D2 voluntarily, how could D2 be unjust? Liberty upsets patterns.
+  statement:
+    text: |
+      The general point illustrated by the Wilt Chamberlain example ... is that no end-state principle or distributional patterned principle of justice can be continuously realized without continuous interference with people's lives.
+    source: Anarchy, State, and Utopia, ch. 7 (1974)
+  meaning: |
+    The Wilt Chamberlain argument is Nozick's famous illustration of how liberty upsets patterns. Start with any distribution of resources that is just according to a patterned theory, such as
+    equality. Then allow people to make free exchanges: they choose to pay Chamberlain, a popular basketball player, a small sum each to watch him play. The result is a highly unequal distribution.
+
+    Nozick argued that if the starting distribution was just, and each transfer was voluntary, the resulting distribution must also be just. People were entitled to the resources they had in the first
+    distribution, so they were free to spend them as they chose. To restore the original pattern, the state would have to take money from Chamberlain, or forbid such exchanges.
+
+    The general lesson, according to Nozick, is that patterned principles of justice cannot be maintained without continual interference in people's lives: forbidding "capitalist acts between consenting
+    adults", or repeatedly redistributing the results of free choices. He concluded that justice must be historical, depending on how holdings arose, not on their pattern.
+  interpretations: |
+    The Wilt Chamberlain argument is one of the most famous thought experiments in political philosophy and is widely taught as a challenge to egalitarian theories of justice.
+
+    Critics have responded in various ways. G. A. Cohen argued that the argument assumes that the people in the initial distribution have full ownership rights over their shares, including the right to
+    transfer them without taxation, which begs the question. Others pointed out that the spectators may not have foreseen or consented to the cumulative effects of their choices, such as the power that
+    great wealth confers.
+
+    Defenders see the argument as a powerful demonstration of the tension between liberty and equality. It is now standard in political philosophy teaching. It endures. It is much discussed.
+  context: |
+    The argument appears in chapter 7 of Anarchy, State, and Utopia (1974), "Distributive Justice". Wilt Chamberlain was one of the most famous basketball players of the time, who played for the
+    Philadelphia Warriors, the Los Angeles Lakers and other teams, and set many records.
+
+    Nozick used vivid examples throughout the book, writing with a wit and informality unusual in academic philosophy. The example has entered popular discussion of inequality, and is often updated with contemporary celebrities, from footballers to tech entrepreneurs, to test intuitions about whether great fortunes earned through voluntary exchange can be unjust.
+  contrast: |
+    Rawls held that the basic structure of society should be arranged to benefit the least advantaged, which might require taxing incomes like Chamberlain's. G. A. Cohen, a Marxist philosopher, wrote
+    extensive critiques of the Chamberlain argument.
+
+    Friedrich Hayek argued that the idea of social justice is a "mirage", since market outcomes are not the result of anyone's design, a view related to Nozick's. Libertarians and egalitarians still debate the argument today. Few thought experiments in political philosophy have provoked so much discussion. The disagreement is fundamental.
+  quotes:
+  - text: Liberty upsets patterns.
+    source: Anarchy, State, and Utopia, ch. 7 (1974)
+  - text: The socialist society would have to forbid capitalist acts between consenting adults.
+    source: Anarchy, State, and Utopia, ch. 7 (1974)
+- id: experience-machine
+  title: Would you plug in?
+  linkName: Experience machine
+  wiki: Experience machine
+  distractors:
+  - bentham
+  - mill
+  - descartes
+  prompt: |
+    Suppose, an American philosopher proposed, there were a machine that would give you any experience you desired. Superduper neuropsychologists could stimulate your brain so that you would
+    think and feel you were writing a great novel, or making a friend, or reading an interesting book. All the time you would be floating in a tank, with electrodes attached to your brain.
+
+    Should you plug into this machine for life, preprogramming your life's experiences? You could choose a lifetime of the most wonderful experiences, and once inside, you would not know you were in the
+    machine; you would think it was all actually happening.
+
+    Most people, he observed, would not plug in. And if not, he argued, then something matters to us other than how our lives feel from the inside.
+  statement:
+    text: |
+      Suppose there were an experience machine that would give you any experience you desired. ... Should you plug into this machine for life, preprogramming your life's experiences? ... What else can matter to us, other than how our lives feel from the inside?
+    source: Anarchy, State, and Utopia, ch. 3 (1974)
+  meaning: |
+    The experience machine is Nozick's thought experiment against hedonism, the view that pleasure or pleasant experience is the only thing that is intrinsically good. If hedonism were true, a life
+    in the experience machine, filled with the most pleasurable experiences, would be the best possible life, and everyone should want to plug in.
+
+    Nozick argued that most people would refuse, and that this reveals that we care about things other than experiences. First, we want to do certain things, not just have the experience of doing them.
+    Second, we want to be a certain sort of person, with real character and qualities, not "an indeterminate blob" floating in a tank. Third, plugging in limits us to a man-made reality, cutting us off
+    from contact with any deeper reality.
+
+    The thought experiment suggests that well-being involves more than pleasure: it involves achievement, authenticity, real relationships and contact with reality. Nozick used it in a discussion of the
+    moral status of animals and of utilitarianism. Reality matters to us. So does real achievement.
+  interpretations: |
+    The experience machine became one of the most famous thought experiments in ethics and is widely used to challenge hedonism and mental-state theories of well-being. It supports "objective list"
+    theories, which hold that knowledge, friendship and achievement are good in themselves.
+
+    Some critics argue that our intuitions about the machine are distorted by status quo bias: people are reluctant to leave their actual lives, as experiments by Felipe De Brigard showed, in which
+    people asked whether they would unplug from a machine they were already in were also reluctant to change.
+
+    The thought experiment has gained new relevance in discussions of virtual reality, social media and the simulation hypothesis. It is now standard in ethics teaching. Debate continues. It is often cited.
+  context: |
+    The experience machine appears briefly in chapter 3 of Anarchy, State, and Utopia (1974), in a discussion of moral constraints and animals, and was developed further in The Examined Life (1989).
+
+    It belongs to a tradition of thought experiments about illusion and reality, including Descartes's evil demon and later the "brain in a vat" scenario popularised by Hilary Putnam. In The Examined Life, Nozick added further reflections on the machine, including variants that would give us the experience of being a different person, and discussed what our reactions reveal about the value of reality.
+  contrast: |
+    Bentham held that pleasure and pain are the only things good or bad in themselves, a hedonism the experience machine challenges. Mill distinguished higher and lower pleasures, but remained a hedonist.
+
+    Descartes imagined an evil demon deceiving him about the external world, raising the sceptical question of whether we could know if our experiences were real. Nozick's thought experiment, unlike Descartes's demon, was designed not to raise doubt about the world but to test what we value. It asks what we want, not what we can know.
+  quotes:
+  - text: Suppose there were an experience machine that would give you any experience you desired.
+    source: Anarchy, State, and Utopia, ch. 3 (1974)
+  - text: We want to do certain things, and not just have the experience of doing them.
+    source: Anarchy, State, and Utopia, ch. 3 (1974)
+- id: minimal-state
+  title: The night-watchman state
+  linkName: Night-watchman state
+  wiki: Night-watchman state
+  distractors:
+  - locke
+  - hobbes
+  - rothbard
+  prompt: |
+    Anarchists argue that every state violates individual rights, since it claims a monopoly on force and taxes people without their consent. An American philosopher in 1974 took this objection
+    seriously, and set out to answer it.
+
+    Imagine, he said, a state of nature in which people have rights but no government. To protect themselves, they would join private protective associations. Through competition and the logic of
+    conflict, one dominant agency would emerge in each territory. It would need to protect even those who did not join, compensating them for prohibiting their own private enforcement. Without anyone's
+    rights being violated, this process, guided as if by an invisible hand, would produce something like a minimal state.
+
+    But only a minimal state. Any state more extensive than this, he argued, would violate people's rights.
+  statement:
+    text: |
+      Our main conclusions about the state are that a minimal state, limited to the narrow functions of protection against force, theft, fraud, enforcement of contracts, and so on, is justified; that any more extensive state will violate persons' rights not to be forced to do certain things, and is unjustified.
+    source: Anarchy, State, and Utopia, Preface (1974)
+  meaning: |
+    Part 1 of Anarchy, State, and Utopia argues against anarchism that a minimal state can be justified without violating anyone's rights. Nozick began with a Lockean state of nature, in which individuals
+    have rights to life, liberty and property. To enforce these rights, people would form protective associations. Over time, a dominant protective association would emerge in each area.
+
+    Nozick argued that this association could legitimately prohibit independents from enforcing their own rights by risky procedures, provided it compensated them by extending its protection to them.
+    In doing so, it would become a minimal state: a monopoly on protection serving everyone in its territory. This "invisible-hand explanation" shows how a state could arise without anyone intending
+    it and without violating rights.
+
+    Part 2 argues that no state more extensive than the minimal state is justified. Redistribution, paternalistic laws and public provision of goods beyond protection would violate rights. Part 3
+    presents the minimal state as a "framework for utopia", within which people can form diverse voluntary communities according to their own ideals.
+  interpretations: |
+    Nozick's defence of the minimal state became a key text for libertarian political philosophy and influenced political debates about the size and role of government in the 1970s and 1980s,
+    though Nozick himself was not a political activist.
+
+    Anarchist libertarians, such as Murray Rothbard, argued that Nozick's invisible-hand argument failed and that even a minimal state violates rights. Critics on the left argued that the starting
+    assumptions about rights and property were too strong and unjustified.
+
+    Part 3, on utopia, has been praised as one of the most imaginative parts of the book, defending pluralism and voluntary communities. It is still the classic statement of the minimal state. Its invisible-hand argument remains debated by political philosophers and economists. Debate continues.
+  context: |
+    Anarchy, State, and Utopia (1974) was written while Nozick was at the Center for Advanced Study in the Behavioral Sciences at Stanford in 1971–72. The book's title reflects its three parts.
+
+    The term "night-watchman state" was coined by the German socialist Ferdinand Lassalle in the nineteenth century as a derisive description of a minimal liberal state. The book became a bestseller, rare for a work of academic philosophy, and Nozick's lively style, with examples drawn from sport, science fiction and economics, helped it reach a wide audience beyond the academy.
+  contrast: |
+    Locke described a state of nature governed by natural law and a social contract creating government to protect rights; Nozick replaced the contract with an invisible-hand process. Hobbes justified
+    an absolute sovereign as necessary to escape the war of all against all.
+
+    Murray Rothbard argued for anarcho-capitalism, in which all services, including protection and courts, would be provided by private firms, rejecting even the minimal state. Nozick's position lies between these two. He defended a state, but only the smallest one he thought justifiable. It is a middle path.
+  quotes:
+  - text: A minimal state, limited to the narrow functions of protection against force, theft, fraud, enforcement of contracts, and so on, is
+      justified.
+    source: Anarchy, State, and Utopia, Preface (1974)
+  - text: The minimal state is the most extensive state that can be justified.
+    source: Anarchy, State, and Utopia, ch. 10 (1974)
+- id: tracking-knowledge
+  title: Knowledge as tracking the truth
+  linkName: Truth-tracking
+  wiki: Robert Nozick
+  distractors:
+  - gettier
+  - descartes
+  - plato
+  prompt: |
+    In 1963, Edmund Gettier published a three-page paper showing that a person could have a justified true belief that was not knowledge, because it was true only by luck. Philosophers scrambled for a
+    better definition. An American philosopher, in a long book published in 1981, proposed an elegant solution.
+
+    To know something, he suggested, it is not enough that your belief is true and justified. Your belief must track the truth. If the thing were not true, you would not believe it; and if it were true,
+    in slightly different circumstances, you would still believe it. Your belief must be sensitive to how the world is.
+
+    The theory had a striking consequence. You can know that you are reading this, even though you cannot know that you are not a brain in a vat being fed false experiences. Knowledge, he concluded, is
+    not closed under known logical implication.
+  statement:
+    text: |
+      S knows that p if and only if (1) p is true; (2) S believes that p; (3) if p weren't true, S wouldn't believe that p; (4) if p were true, S would believe that p.
+    source: Philosophical Explanations, ch. 3 (1981), paraphrased formulation
+  meaning: |
+    In Philosophical Explanations (1981), Nozick proposed a "tracking" or "counterfactual" theory of knowledge. A person knows a proposition if their belief is true and "tracks" the truth: if the
+    proposition were false, they would not believe it (the sensitivity condition), and if it were true in slightly different circumstances, they would still believe it (the adherence condition).
+
+    The theory was designed to handle Gettier cases, in which beliefs are true and justified but only by luck. In such cases, the believer would have held the belief even if it had been false, so their
+    belief does not track the truth and is not knowledge.
+
+    Nozick drew a surprising consequence about scepticism. I know that I have hands, since if I didn't, I wouldn't believe I did. But I don't know that I am not a brain in a vat, since if I were, I would
+    still believe I wasn't. So I can know an ordinary proposition without knowing that the sceptical scenario is false, even though one implies the other. Knowledge, Nozick concluded, is not closed under
+    known logical implication.
+  interpretations: |
+    Nozick's tracking theory was highly influential in epistemology and contributed to the development of "externalist" theories of knowledge, which hold that knowledge depends on the relation between
+    belief and the world rather than on internal justification. It is related to Fred Dretske's "relevant alternatives" theory.
+
+    Critics argued that rejecting closure is too high a price, since it seems absurd to know that one has hands but not to know that one is not a handless brain in a vat. Saul Kripke presented
+    counterexamples. Philosophers such as Ernest Sosa proposed "safety" conditions as an alternative to sensitivity.
+
+    The theory remains a central reference point in debates about knowledge, scepticism and closure. Its rejection of closure remains controversial. Debate continues. It is still discussed.
+  context: |
+    Philosophical Explanations (1981) is a long, wide-ranging book covering personal identity, knowledge and scepticism, free will, why there is something rather than nothing, and the meaning of life.
+    Nozick presented his views as "explanations" rather than proofs, seeking understanding rather than coercive arguments.
+
+    The theory of knowledge responded to the debate initiated by Edmund Gettier's 1963 paper "Is Justified True Belief Knowledge?" It runs to over seven hundred pages and ranges widely, reflecting Nozick's belief that philosophy should explore possibilities rather than force assent. It is ambitious.
+  contrast: |
+    Edmund Gettier showed that justified true belief is not sufficient for knowledge, launching the debate Nozick's theory addressed. Descartes sought certainty against sceptical doubt, while Nozick
+    accepted that we cannot refute scepticism but argued that we can still have ordinary knowledge.
+
+    Plato defined knowledge in the Theaetetus as true belief with an account, a precursor of the justified true belief analysis. Nozick's theory is one of several attempts to repair the analysis of knowledge after Gettier. Others include reliabilism and safety. None has won consensus.
+  quotes:
+  - text: If p weren't true, S wouldn't believe that p.
+    source: Philosophical Explanations, ch. 3 (1981)
+  - text: Knowledge is a real factual relation, subjunctively specifiable.
+    source: Philosophical Explanations, ch. 3 (1981), paraphrase
