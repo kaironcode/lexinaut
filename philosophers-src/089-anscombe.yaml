@@ -1,0 +1,312 @@
+id: anscombe
+name: G. E. M. Anscombe
+fullName: Gertrude Elizabeth Margaret Anscombe
+born: 1919
+died: 2001
+group: analytic
+wiki: G. E. M. Anscombe
+sep: anscombe
+tradition: Analytic philosophy; virtue ethics; action theory; Catholic philosophy
+lived: |
+  Born in 1919 in Limerick, Ireland, where her father, a schoolmaster, was serving with the British army; she grew up in London. As a teenager she converted to Roman Catholicism, and at St Hugh's College, Oxford, she studied classics and philosophy. In 1941 she married the philosopher Peter Geach; they had seven children. At Cambridge she became a student and close friend of Wittgenstein, who named her one of his literary executors; she translated his Philosophical Investigations (1953). In 1956 she publicly opposed Oxford's award of an honorary degree to President Truman, on the grounds that he had ordered the atomic bombing of Hiroshima and Nagasaki. She published Intention (1957) and "Modern Moral Philosophy" (1958), taught at Oxford, and from 1970 held Wittgenstein's old chair at Cambridge. She was arrested protesting outside an abortion clinic in her seventies. She died in Cambridge in 2001.
+giveaways:
+- anscombe
+- geach
+- intention
+- modern moral philosophy
+- limerick
+- truman
+overview: |
+  Elizabeth Anscombe was a British philosopher, one of the most important of the twentieth century, whose work transformed moral philosophy and the
+  philosophy of action. A student of Wittgenstein and his translator, she brought a formidable, uncompromising intelligence to questions about intention,
+  causation, ethics and the mind.
+
+  In Intention (1957), described by Donald Davidson as the most important treatment of action since Aristotle, Anscombe asked what distinguishes intentional
+  actions from mere events. Her answer was that intentional actions are those to which a certain sense of the question "Why?" applies, one that asks for
+  reasons rather than causes. She also argued that we have "practical knowledge" of what we are doing, a knowledge that is not based on observation.
+
+  In "Modern Moral Philosophy" (1958), Anscombe argued that the concepts of moral obligation and moral "ought" were survivals from a religious law conception
+  of ethics, which no longer made sense without belief in a divine lawgiver. She called for a return to Aristotelian ethics of virtue and flourishing, and for a
+  sound philosophy of psychology, helping to launch the revival of virtue ethics. She also coined the term "consequentialism", which she attacked.
+
+  Anscombe was a committed Catholic who applied her philosophy to public questions: she opposed the bombing of civilians in war, and wrote on contraception,
+  abortion and the ethics of killing. She also made important contributions to the philosophy of causation and of the first person.
+quotes:
+- text: It is not profitable for us at present to do moral philosophy; that should be laid aside at any rate until we have an adequate philosophy
+    of psychology.
+  source: '"Modern Moral Philosophy" (1958)'
+- text: For men to choose to kill the innocent as a means to their ends is always murder.
+  source: '"Mr Truman''s Degree" (1956)'
+- text: The answer to the question "Why?" may be a reason for acting.
+  source: Intention, §5 (1957), paraphrase
+concepts:
+- id: modern-moral-philosophy
+  title: Moral obligation without a lawgiver
+  linkName: Modern Moral Philosophy
+  wiki: Modern Moral Philosophy
+  distractors:
+  - macintyre
+  - aristotle
+  - kant
+  prompt: |
+    In 1958, a Cambridge-trained philosopher published an essay that began with three bold theses. First, that it was not profitable to do moral philosophy at all until we had an adequate
+    philosophy of psychology. Second, that the concepts of moral obligation and moral duty, and of what is morally right and wrong, and of the moral sense of "ought", should be jettisoned if
+    psychologically possible. Third, that the differences between English moral philosophers since Sidgwick were of little importance.
+
+    Her argument was historical. The moral "ought", she claimed, had meaning in a culture that believed in a divine law, where to be obliged was to be bound by the commands of God. Once that belief
+    had faded, the word survived with a special emphatic force, but without its foundation, like the word "criminal" in a society that had abolished criminal law.
+
+    Instead, she urged, philosophers should return to Aristotle: to the concepts of virtue, character and human flourishing.
+  statement:
+    text: |
+      The concepts of obligation, and duty — moral obligation and moral duty, that is to say — and of what is morally right and wrong, and of the moral sense of "ought", ought to be jettisoned if this is psychologically possible; because they are survivals, or derivatives from survivals, from an earlier conception of ethics which no longer generally survives.
+    source: '"Modern Moral Philosophy", Philosophy 33 (1958)'
+  meaning: |
+    "Modern Moral Philosophy" (1958) is one of the most influential essays in twentieth-century ethics. Anscombe argued that modern moral philosophy, both Kantian and utilitarian, relied on
+    concepts of moral obligation, duty and the moral "ought" that had lost their foundation.
+
+    These concepts, she claimed, derived from the "law conception of ethics", rooted in Judaism and Christianity, in which morality is understood as obedience to divine law. In such a framework,
+    to say one "ought" to do something is to say one is bound by a law, and laws require a lawgiver. Modern philosophers had abandoned belief in a divine legislator but kept the concepts, which now
+    had only a "mesmeric force", a psychological impressiveness without content.
+
+    Anscombe proposed that philosophers should set aside the moral "ought" and instead develop a philosophy of psychology, studying concepts such as action, intention, pleasure and wanting, and
+    eventually virtue and human flourishing, as Aristotle had done. She also coined the term "consequentialism" for theories that judge actions solely by their consequences, which she condemned
+    for permitting anything, even the judicial execution of the innocent, if the consequences were good enough.
+  interpretations: |
+    "Modern Moral Philosophy" is widely credited with launching the revival of virtue ethics in analytic philosophy. Philippa Foot, Alasdair MacIntyre, Rosalind Hursthouse and others developed
+    Aristotelian virtue ethics in its wake, and MacIntyre's After Virtue (1981) extended Anscombe's historical diagnosis of modern moral discourse.
+
+    The essay's coining of "consequentialism" gave a name to a family of theories that has been central to ethics ever since. Some have questioned Anscombe's history of the "ought", arguing that
+    Greek ethics also had concepts of obligation.
+
+    Interpreters debate whether Anscombe intended to abandon the moral "ought" entirely, or to show that it requires a theistic foundation, which she herself accepted. It is among the most cited ethics papers of the century. Its influence endures.
+  context: |
+    The essay was published in the journal Philosophy in 1958. Anscombe wrote it after being asked to teach moral philosophy at Oxford, and after reading contemporary English moral philosophers,
+    whom she found shallow.
+
+    It also reflected her controversy over Truman's honorary degree in 1956, in which she had been struck by the willingness of Oxford dons to justify the killing of civilians on consequentialist
+    grounds. Anscombe was a devout Catholic, and some readers see the essay as a challenge to secular philosophers: either recover a divine lawgiver or abandon the language of moral obligation in favour of virtue.
+  contrast: |
+    Aristotle grounded ethics in virtue and human flourishing, without a concept of moral obligation in the modern sense; Anscombe urged a return to his approach. Kant made duty and the moral law
+    central, the kind of law conception Anscombe argued had lost its foundation.
+
+    Alasdair MacIntyre developed Anscombe's diagnosis in After Virtue, arguing that modern moral language consists of fragments of older traditions, incoherently combined. Philippa Foot, her friend, developed a naturalistic virtue ethics grounded in facts about human life, answering Anscombe's call without relying on religion.
+  quotes:
+  - text: The concepts of obligation, and duty ... ought to be jettisoned if this is psychologically possible.
+    source: '"Modern Moral Philosophy" (1958)'
+  - text: It is not profitable for us at present to do moral philosophy.
+    source: '"Modern Moral Philosophy" (1958)'
+- id: intention
+  title: Under a description
+  linkName: Intention (book)
+  wiki: Intention (book)
+  distractors:
+  - davidson
+  - aristotle
+  - wittgenstein
+  prompt: |
+    A man is pumping water into the cistern of a house. He is moving his arm up and down; he is operating the pump; he is replenishing the water supply; and, as it happens, he is poisoning the
+    inhabitants, since the water has been contaminated. Is he doing one thing, or four?
+
+    A British philosopher used this example to analyse what it means to act intentionally. What marks an intentional action, she argued, is that a certain sense of the question "Why?" applies to it:
+    a question asking for the agent's reasons, not merely for causes. "Why are you moving your arm?" "To pump water." "Why are you pumping water?" "To fill the cistern." The chain of answers reveals
+    the structure of the action.
+
+    The same movement, she showed, can be intentional under one description and not under another. The man may intend to pump water without intending to poison anyone, or he may intend both.
+  statement:
+    text: |
+      What distinguishes actions which are intentional from those which are not? The answer that I shall suggest is that they are the actions to which a certain sense of the question "Why?" is given application; the sense is of course that in which the answer, if positive, gives a reason for acting.
+    source: Intention, §5 (1957)
+  meaning: |
+    Intention (1957) is Anscombe's short, dense monograph on intentional action, which became a foundational text in the philosophy of action. She asked what distinguishes intentional actions from
+    events that merely happen, and how we know what we are doing.
+
+    Anscombe's central idea is that intentional actions are those to which a special sense of the question "Why?" applies: a question that asks for reasons, such as "in order to" or "because",
+    rather than for causes or evidence. If someone answers "I didn't know I was doing that", or gives a mere cause, the question in this sense is refused, and the action is not intentional under
+    that description.
+
+    Anscombe stressed that actions are intentional "under a description". The same bodily movement may be described as moving an arm, pumping water, replenishing a supply or poisoning people. The
+    agent may act intentionally under some of these descriptions and not others. The descriptions often form a means-end series, revealing the order of practical reasoning, which Anscombe
+    connected with Aristotle's practical syllogism. Intention is thus a matter of description and reasons.
+  interpretations: |
+    Intention is often regarded as the most important work in the philosophy of action of the twentieth century. Donald Davidson, though he disagreed with Anscombe's denial that reasons are causes,
+    built his theory of action on her concept of actions under a description.
+
+    Michael Thompson, Kieran Setiya, Richard Moran and others have revived and developed Anscombe's ideas, especially her account of practical knowledge, in a movement sometimes called "neo-Anscombean"
+    action theory.
+
+    Critics have found the book difficult and compressed, but its examples, such as the man pumping water and the shopping list, have become standard in the field. Its compressed style rewards slow reading, and many philosophers have devoted entire books to interpreting its ninety-three pages. It is a modern classic.
+  context: |
+    Intention grew out of lectures Anscombe gave at Oxford and was published in 1957. It was written in part in response to her opposition to Truman's honorary degree, since she wanted to clarify the
+    concept of intention to make sense of the moral distinction between intending and foreseeing deaths.
+
+    The book reflects Wittgenstein's influence in its method of examining concepts through examples and ordinary language, and Aristotle's and Aquinas's in its account of practical reason. It is a very short book. It is often reread.
+  contrast: |
+    Donald Davidson argued that reasons are causes of actions, explaining actions causally; Anscombe distinguished reasons from causes. Aristotle described practical reasoning through the practical
+    syllogism, which Anscombe reinterpreted.
+
+    Wittgenstein's Philosophical Investigations explored the grammar of psychological concepts such as intention and willing, a method Anscombe extended into a systematic study. The debate between causal and non-causal theories of action, framed by Anscombe and Davidson, still shapes the philosophy of action, with neo-Anscombeans defending a teleological account in which reasons explain actions by showing their point rather than their causes.
+  quotes:
+  - text: What distinguishes actions which are intentional from those which are not?
+    source: Intention, §5 (1957)
+  - text: A man is pumping water into the cistern which supplies the drinking water of a house.
+    source: Intention, §23 (1957)
+- id: practical-knowledge
+  title: Knowing what you are doing without observation
+  linkName: Practical knowledge
+  wiki: Intention (book)
+  distractors:
+  - ryle
+  - descartes
+  - aristotle
+  prompt: |
+    Imagine a man going round a town with a shopping list in his hand, a British philosopher suggested. A detective follows him, writing down a list of everything he buys. If the two lists do not
+    agree, where does the mistake lie?
+
+    If the detective's list differs from what the man bought, the detective has made an error: his list should match the facts. But if what the man bought differs from his shopping list, the mistake
+    is not in the list but in his performance: the facts should have matched the list. The same list of words can relate to the world in two opposite directions.
+
+    Knowledge of what we are doing intentionally, she argued, is like the shopping list. We know what we are doing not by observing ourselves, like the detective, but because our knowledge is the
+    cause of what it understands.
+  statement:
+    text: |
+      Practical knowledge is "the cause of what it understands", unlike "speculative" knowledge, which "is derived from the objects known".
+    source: Intention, §48 (1957), quoting Aquinas
+  meaning: |
+    Anscombe argued that an agent acting intentionally knows what they are doing, and that this knowledge is distinctive. It is "knowledge without observation": I know that I am writing my name or
+    opening a window without having to look and see, unlike my knowledge of what other people are doing, or of facts about the world.
+
+    Anscombe called this "practical knowledge", following Aquinas, who distinguished practical knowledge, which is the cause of what it understands, from speculative knowledge, which is derived
+    from the objects known. When I act intentionally, my knowledge of what I am doing is not a report of an independent fact, but part of what makes the action the action it is.
+
+    The shopping list example illustrates the "direction of fit". A list used as a record must fit the world; a list used as an instruction requires the world to fit it. Intentions and orders
+    have the second direction of fit; beliefs and reports have the first. Anscombe's example inspired the widely used distinction between mind-to-world and world-to-mind direction of fit.
+  interpretations: |
+    Anscombe's concept of practical knowledge has become a major topic in contemporary philosophy of action and epistemology. Philosophers such as Kieran Setiya, Sarah Paul and Richard Moran have
+    debated how agents can know what they are doing without observation, and how such knowledge relates to belief and evidence.
+
+    The concept of "direction of fit", derived from the shopping list example, was developed by John Searle and others and is now standard in philosophy of mind and language.
+
+    Critics question whether Anscombe's claim that practical knowledge causes its object is coherent, and how agents can be said to know what they are doing when their actions fail. It is now one of the liveliest areas of action theory. Debate continues. It is much discussed.
+  context: |
+    The discussion of practical knowledge occupies the final sections of Intention (1957). Anscombe drew on Aquinas's Summa Theologiae and on Aristotle's account of practical reason, which she
+    thought modern philosophy had forgotten under the influence of empiricism.
+
+    She claimed that modern philosophy had an "incorrigibly contemplative conception of knowledge", unable to understand knowledge that is practical. Her claim was pointed: philosophers since Descartes had assumed that all knowledge is a kind of contemplation of facts, and so could not make sense of the agent's knowledge of what she is doing, which is not a report but a part of the doing itself.
+  contrast: |
+    Gilbert Ryle distinguished "knowing how" from "knowing that", a related distinction between practical and theoretical knowledge, though Anscombe's practical knowledge is knowledge of what one is
+    doing, not a skill. Descartes modelled self-knowledge on introspection of mental states.
+
+    Aristotle distinguished theoretical from practical reason, and Aquinas described practical knowledge as the cause of its object, ideas Anscombe revived. Contemporary philosophers, such as Kieran Setiya and Sebastian Rödl, have developed Anscombe's view in different directions, debating whether practical knowledge is a form of belief or something distinct.
+  quotes:
+  - text: Practical knowledge is "the cause of what it understands".
+    source: Intention, §48 (1957), quoting Aquinas
+  - text: Modern philosophy has an incorrigibly contemplative conception of knowledge.
+    source: Intention, §32 (1957), paraphrase
+- id: double-effect
+  title: Intending and foreseeing
+  linkName: Principle of double effect
+  wiki: Principle of double effect
+  distractors:
+  - aquinas
+  - foot
+  - bentham
+  prompt: |
+    In 1956, the University of Oxford proposed to award an honorary degree to the former American president who had ordered the atomic bombing of Hiroshima and Nagasaki. Only a few
+    dons objected. One, a young philosopher and mother of several children, stood up in the assembly and spoke against it.
+
+    For men to choose to kill the innocent as a means to their ends, she argued, is always murder. The bombing of cities, deliberately targeting civilians to break the enemy's will, was the choice
+    to kill the innocent. The president had committed mass murder, and Oxford should not honour him.
+
+    She drew on an old principle from Catholic moral theology. There is a difference, she argued, between intending a death as a means to one's end, and foreseeing it as a side effect of an action
+    aimed at something else.
+  statement:
+    text: |
+      For men to choose to kill the innocent as a means to their ends is always murder, and murder is one of the worst of human actions.
+    source: '"Mr Truman''s Degree" (1956)'
+  meaning: |
+    Anscombe defended and clarified the principle of double effect, a principle of moral reasoning derived from Thomas Aquinas. It holds that it can sometimes be permissible to perform an action
+    that has a bad effect, such as the death of innocents, as a foreseen side effect, when it would never be permissible to bring about that effect intentionally, as a means or an end.
+
+    In "Mr Truman's Degree" (1956), Anscombe argued that the atomic bombings of Hiroshima and Nagasaki were not legitimate acts of war but the deliberate killing of civilians to coerce Japan's
+    surrender, and therefore murder. She contrasted this with military actions aimed at combatants, in which civilian deaths may be foreseen but not intended.
+
+    Her analysis of intention in Intention (1957) was partly motivated by the need to make this distinction precise. She also criticised those who abused the principle, claiming to "direct their
+    intention" away from obvious consequences, which she regarded as a corruption of moral reasoning. Intention, not only outcome, matters morally. She took it very seriously.
+  interpretations: |
+    Anscombe's defence of the principle of double effect has been influential in just war theory, medical ethics and moral philosophy. It is central to debates about civilian casualties in war,
+    palliative care that hastens death, and abortion.
+
+    Philippa Foot, Anscombe's friend and colleague, introduced the trolley problem in 1967 partly to examine the doctrine of double effect, launching a vast literature. Judith Jarvis Thomson and
+    others developed the problem further.
+
+    Critics argue that the distinction between intending and foreseeing is unclear or morally irrelevant, while defenders, including Warren Quinn and Thomas Nagel, have sought to explain its
+    significance. Philosophers continue to debate the principle's role in the ethics of war and medicine, and it remains part of international humanitarian law's distinction between combatants and civilians.
+  context: |
+    Anscombe's pamphlet "Mr Truman's Degree" was published privately in 1956, after Oxford's Convocation voted to award the honorary degree despite her objection. Only a handful of others voted
+    with her.
+
+    She had earlier, as an undergraduate in 1939, co-written a pamphlet arguing that Britain's entry into the war might be unjust because of the likely bombing of civilians and the war aims. The episode made her famous, and she remained proud of it. She later wrote that the vote showed how readily educated people would accept consequentialist reasoning when it came to killing.
+  contrast: |
+    Aquinas formulated the principle in his discussion of self-defence, holding that killing an attacker may be permissible if the intention is to save one's own life. Philippa Foot examined the
+    principle using the trolley problem.
+
+    Bentham's utilitarianism judges actions only by their consequences, making no moral distinction between intended and foreseen effects, a view Anscombe called consequentialism and rejected. Contemporary consequentialists continue to reject the moral significance of the intention-foresight distinction, while deontologists defend it. The disagreement is one of the deepest in normative ethics, and the trolley problem keeps it alive.
+  quotes:
+  - text: For men to choose to kill the innocent as a means to their ends is always murder.
+    source: '"Mr Truman''s Degree" (1956)'
+  - text: I determined to oppose the proposal to give Mr Truman an honorary degree.
+    source: '"Mr Truman''s Degree" (1956), paraphrase'
+- id: first-person
+  title: The word "I" does not refer
+  linkName: The First Person
+  wiki: G. E. M. Anscombe
+  distractors:
+  - descartes
+  - wittgenstein
+  - frege
+  prompt: |
+    Descartes concluded that he was a thinking thing, distinct from his body, because he could doubt the existence of his body but not the existence of himself as the one doing the doubting. A
+    British philosopher asked a deceptively simple question: what does the word "I" refer to?
+
+    If "I" is a referring expression, like a name, she argued, it must pick out some object. But what? Not the body, since I can use "I" without knowing anything about my body. Then it seems it must
+    be a Cartesian ego, a thinking substance. That conclusion, she thought, was absurd.
+
+    She proposed a radical alternative. "I" is not a referring expression at all. It does not name or pick out anything, whether a body or a soul. Its use is governed by different rules from those of
+    names, and the illusion that it refers is the source of Cartesian dualism.
+  statement:
+    text: |
+      "I" is neither a name nor another kind of expression whose logical role is to make a reference, at all.
+    source: '"The First Person" (1975)'
+  meaning: |
+    In "The First Person" (1975), Anscombe argued that the word "I" is not a referring expression. Philosophers had generally assumed that "I" refers to the speaker, like a name or demonstrative.
+    Anscombe argued that this assumption leads to Cartesian dualism.
+
+    If "I" refers, what guarantees that it always refers successfully, and to the right object? Unlike names or descriptions, "I" cannot fail to refer, and the speaker cannot be mistaken about
+    which object it picks out. Anscombe argued that no account of reference can explain this guarantee except one in which "I" refers to a Cartesian ego, an immaterial self immediately present to
+    consciousness. Since she rejected such egos, she concluded that "I" does not refer at all.
+
+    Instead, "I" expresses a special kind of self-consciousness, involved in thoughts like "I am standing" or "I am in pain", which are known without observation. Anscombe used the example of a
+    society in which everyone uses their own name instead of "I", to show that something would be missing: genuine self-consciousness. Self-consciousness is not reference.
+  interpretations: |
+    "The First Person" is one of Anscombe's most controversial papers. Most philosophers reject its conclusion that "I" does not refer, and theorists of indexicals, such as David Kaplan, provided
+    accounts of "I" as directly referring to the speaker.
+
+    However, the paper has been influential in debates about self-knowledge, self-consciousness and immunity to error through misidentification, developed by Sydney Shoemaker and Gareth Evans. It
+    raised the question of what is distinctive about first-person thought.
+
+    Some scholars argue that Anscombe's view is more defensible than it first appears, connecting it with Wittgenstein's remarks on the use of "I". Some find its conclusion absurd, others profound, and it continues to provoke debate about the nature of self-reference and self-knowledge. It remains a classic.
+  context: |
+    "The First Person" was presented as a lecture and published in Mind and Language, edited by Samuel Guttenplan, in 1975, and reprinted in her Collected Philosophical Papers (1981).
+
+    It reflects Wittgenstein's influence, especially his remarks in the Blue Book on the use of "I" as subject, and his suggestion that "I" does not denote a possessor. The paper is short but famously difficult. It sets out an argument, through a series of thought experiments, that has puzzled readers for decades, including the example of a person in a sensory deprivation tank who still knows what "I" means.
+  contrast: |
+    Descartes concluded from the cogito that the self is a thinking substance distinct from the body; Anscombe argued that this conclusion arises from treating "I" as a referring expression.
+    Wittgenstein distinguished the use of "I" as subject from its use as object.
+
+    Frege held that everyone is presented to himself in a special and primitive way, in which he is presented to no one else, an account of first-person thought Anscombe discussed. Most philosophers today side with Kaplan. But the puzzle she raised remains. Debate continues.
+  quotes:
+  - text: '"I" is neither a name nor another kind of expression whose logical role is to make a reference, at all.'
+    source: '"The First Person" (1975)'
+  - text: Getting hold of the wrong object is excluded, and that makes us think that getting hold of the right object is guaranteed.
+    source: '"The First Person" (1975)'

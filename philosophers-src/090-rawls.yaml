@@ -1,0 +1,312 @@
+id: rawls
+name: John Rawls
+fullName: John Bordley Rawls
+born: 1921
+died: 2002
+group: political
+wiki: John Rawls
+sep: rawls
+tradition: Liberalism; social contract theory; political philosophy
+lived: |
+  Born in 1921 in Baltimore, Maryland, the second of five sons of a successful lawyer; two of his younger brothers died in childhood of illnesses they caught from him. He studied at Princeton, considering the priesthood, and served as an infantryman in the Pacific in the Second World War, an experience, including seeing the aftermath of Hiroshima, that ended his religious faith. He earned his doctorate at Princeton, studied at Oxford with H. L. A. Hart and Isaiah Berlin, and taught at Cornell and MIT before moving to Harvard in 1962, where he spent the rest of his career. A Theory of Justice (1971) made him the most influential political philosopher of his time. He later published Political Liberalism (1993) and The Law of Peoples (1999). Shy and modest, with a stammer, he died in Lexington, Massachusetts, in 2002.
+giveaways:
+- rawls
+- rawlsian
+- theory of justice
+- original position
+- veil of ignorance
+- baltimore
+overview: |
+  John Rawls was an American philosopher, widely regarded as the most important political philosopher of the twentieth century. His A Theory of Justice
+  (1971) revived political philosophy in the English-speaking world and set the terms of debate for decades.
+
+  Rawls sought an alternative to utilitarianism, which he believed failed to take seriously the distinction between persons, allowing the sacrifice of some
+  for the greater good of others. Drawing on the social contract tradition of Locke, Rousseau and Kant, he proposed "justice as fairness". The principles of
+  justice are those that free and equal persons would choose in an "original position", behind a "veil of ignorance" that hides their own place in society,
+  their talents and their conception of the good.
+
+  Rawls argued that they would choose two principles. First, each person has an equal right to the most extensive scheme of basic liberties compatible with
+  the same liberties for all. Second, social and economic inequalities are permissible only if they are attached to positions open to all under fair
+  equality of opportunity, and if they are to the greatest benefit of the least advantaged members of society: the "difference principle".
+
+  In Political Liberalism, Rawls addressed how a stable, just society is possible among citizens deeply divided by religious and philosophical doctrines,
+  through an "overlapping consensus" and "public reason". His work influenced law, economics, public policy and debates about global justice.
+quotes:
+- text: Justice is the first virtue of social institutions, as truth is of systems of thought.
+  source: A Theory of Justice, §1 (1971)
+- text: Each person possesses an inviolability founded on justice that even the welfare of society as a whole cannot override.
+  source: A Theory of Justice, §1 (1971)
+- text: The natural distribution is neither just nor unjust. ... These are simply natural facts. What is just and unjust is the way that institutions
+    deal with these facts.
+  source: A Theory of Justice, §17 (1971)
+concepts:
+- id: veil-of-ignorance
+  title: Choosing principles without knowing who you will be
+  linkName: Original position
+  wiki: Original position
+  distractors:
+  - hobbes
+  - harsanyi
+  - kant
+  prompt: |
+    How can we decide fairly what principles should govern a society, when everyone has their own interests? The rich will favour low taxes, the talented will favour rewards for talent, the
+    religious majority will favour its own faith. An American philosopher proposed a thought experiment.
+
+    Imagine, he said, that you must choose the basic principles of your society, but behind a veil that hides from you all knowledge of your own position. You do not know whether you will be rich
+    or poor, talented or not, healthy or sick, male or female, of which race, religion or generation. You know general facts about human society, but nothing about yourself.
+
+    What principles would you choose? Since you might end up in any position, he argued, you would choose principles that are fair to everyone, and especially to those worst off.
+  statement:
+    text: |
+      No one knows his place in society, his class position or social status, nor does any one know his fortune in the distribution of natural assets and abilities, his intelligence, strength, and the like. ... The principles of justice are chosen behind a veil of ignorance.
+    source: A Theory of Justice, §3 (1971)
+  meaning: |
+    The original position is Rawls's thought experiment for identifying the principles of justice. It imagines rational persons choosing the basic principles that will govern their society, under
+    conditions that guarantee fairness. The key condition is the "veil of ignorance": the parties do not know their own social position, natural talents, race, gender, conception of the good, or
+    even the generation to which they belong.
+
+    The veil ensures that no one can tailor the principles to favour their own situation. Since everyone is similarly placed, the principles chosen will be fair to all. Rawls called his theory
+    "justice as fairness" because the fairness of the choice situation transfers to the principles chosen.
+
+    Rawls argued that parties in the original position, facing great uncertainty about their own fate and high stakes, would reason cautiously, following a "maximin" rule: choose the alternative whose
+    worst outcome is best. This would lead them to choose his two principles of justice, which guarantee basic liberties and protect the least advantaged. Fairness in the procedure guarantees fairness in the result.
+  interpretations: |
+    The veil of ignorance has become one of the most famous thought experiments in philosophy, widely used in ethics, law, economics and public debate as a test of fairness.
+
+    Critics have challenged Rawls's argument from several directions. The economist John Harsanyi argued that rational choosers behind a veil would maximise average utility, not follow maximin.
+    Communitarians, such as Michael Sandel, argued that the parties are "unencumbered selves", stripped of the commitments that constitute real persons. Feminists, such as Susan Moller Okin, argued
+    that Rawls neglected justice within the family.
+
+    Others question whether a hypothetical agreement can generate real obligations, or whether the original position simply builds in Rawls's own egalitarian assumptions. Psychologists have also tested it experimentally. Debate continues. It endures.
+  context: |
+    Rawls developed the idea in papers from the 1950s, especially "Justice as Fairness" (1958), and set it out fully in A Theory of Justice (1971), which went through many drafts over two decades.
+
+    The original position was Rawls's version of the "state of nature" of social contract theorists such as Locke and Rousseau, and was inspired by Kant's idea of autonomous rational agents
+    legislating for a kingdom of ends. Rawls revised the book in 1975 and later restated the theory in Justice as Fairness: A Restatement (2001), clarifying how the original position should be understood.
+  contrast: |
+    Hobbes imagined a state of nature in which self-interested individuals agree to a sovereign for their security; Rawls's parties choose principles under fair conditions. Kant held that moral
+    principles must be those that rational beings could will as universal laws, an idea Rawls's original position models.
+
+    John Harsanyi used a similar veil of ignorance to argue for average utilitarianism, showing that the choice of principles depends on assumptions about rational choice under uncertainty. The debate turns on how risky the choice is. Rawls thought the stakes demanded caution.
+  quotes:
+  - text: The principles of justice are chosen behind a veil of ignorance.
+    source: A Theory of Justice, §3 (1971)
+  - text: This ensures that no one is advantaged or disadvantaged in the choice of principles by the outcome of natural chance or the contingency
+      of social circumstances.
+    source: A Theory of Justice, §3 (1971)
+- id: difference-principle
+  title: Inequalities that benefit the least advantaged
+  linkName: Difference principle
+  wiki: Difference principle
+  distractors:
+  - nozick
+  - marx
+  - bentham
+  prompt: |
+    Should a just society be perfectly equal? An American philosopher thought not necessarily. Suppose that paying doctors and engineers more encouraged people to train for these demanding jobs, and
+    that as a result everyone, including the poorest, was better off than they would be under strict equality. Would such inequality be unjust?
+
+    He proposed a principle. Social and economic inequalities are justified only if they work to the greatest benefit of the least advantaged members of society. Inequalities that make the rich
+    richer while leaving the poor no better off, or worse off, are unjust. But inequalities that raise the position of the worst off are permissible, even required.
+
+    No one, he argued, deserves their greater natural talents or their starting place in society. These are matters of luck. A just society arranges its institutions so that the fortunate gain only
+    in ways that also help those who have lost out.
+  statement:
+    text: |
+      Social and economic inequalities are to be arranged so that they are both (a) to the greatest benefit of the least advantaged ... and (b) attached to offices and positions open to all under conditions of fair equality of opportunity.
+    source: A Theory of Justice, §46 (1971)
+  meaning: |
+    The difference principle is part of Rawls's second principle of justice. It holds that social and economic inequalities are just only if they benefit the least advantaged members of society.
+    Inequalities are not forbidden as such, but they must be justified to those at the bottom: the worst-off group must be better off than it would be under any alternative arrangement.
+
+    Rawls grounded the principle in the moral arbitrariness of natural and social fortune. No one deserves their natural talents, their family background or their social class; these are
+    results of a "natural lottery". A just society should not allow these arbitrary factors to determine people's life prospects. Instead, the basic structure of society should treat natural talents
+    as a common asset, allowing the talented to benefit only in ways that also benefit those less fortunate.
+
+    The difference principle is subordinate to Rawls's first principle, equal basic liberties, and to fair equality of opportunity. Liberty cannot be sacrificed for economic gains. Together, the
+    principles describe what Rawls called a "property-owning democracy" or liberal socialism, not a welfare state that merely alleviates poverty.
+  interpretations: |
+    The difference principle is one of the most discussed ideas in contemporary political philosophy and economics. It has been invoked in debates about taxation, inequality, welfare policy and
+    education.
+
+    Robert Nozick, in Anarchy, State, and Utopia (1974), criticised it from the libertarian right, arguing that it violates people's rights to what they have justly acquired. G. A. Cohen criticised it
+    from the left, arguing that it allows incentives for the talented that a truly egalitarian ethos would not require.
+
+    Luck egalitarians, such as Ronald Dworkin, developed Rawls's emphasis on the moral arbitrariness of luck in different directions. Economists have studied its implications, connecting it with welfare economics, and politicians and policymakers have cited it in debates about the fairness of tax and benefit systems, often loosely.
+  context: |
+    Rawls set out the difference principle in A Theory of Justice (1971), drawing on welfare economics and decision theory, which he studied extensively. He presented it as an interpretation of the
+    ideal of fraternity, the least emphasised element of the French Revolution's liberty, equality and fraternity.
+
+    The principle was developed during the 1950s and 1960s, a period of debate in America about civil rights, poverty and the welfare state. Rawls insisted that the principle applies to the basic structure of society, its major institutions, not to individual choices.
+  contrast: |
+    Robert Nozick held that justice concerns how holdings were acquired and transferred, not their pattern, rejecting the difference principle. Marx's formula "from each according to his ability, to
+    each according to his needs" envisaged a society beyond justice and scarcity.
+
+    Bentham's utilitarianism would maximise total happiness, allowing the poor to be sacrificed if the total increased; the difference principle prioritises the worst off. Amartya Sen proposed focusing on people's capabilities, what they can do and be, rather than on Rawls's primary goods, as the measure of advantage.
+  quotes:
+  - text: Social and economic inequalities are to be arranged so that they are ... to the greatest benefit of the least advantaged.
+    source: A Theory of Justice, §46 (1971)
+  - text: The difference principle represents, in effect, an agreement to regard the distribution of natural talents as a common asset.
+    source: A Theory of Justice, §17 (1971)
+- id: separateness-of-persons
+  title: Utilitarianism ignores the distinction between persons
+  linkName: Separateness of persons
+  wiki: A Theory of Justice
+  distractors:
+  - bentham
+  - mill
+  - williams
+  prompt: |
+    An individual, an American philosopher observed, may rationally accept a sacrifice now for a greater benefit later: studying hard in youth to enjoy a better life in middle age. Utilitarianism,
+    he argued, extends this reasoning to society as a whole, treating society as if it were a single person, whose total happiness can be maximised by balancing gains and losses across individuals.
+
+    But society is not a single person. The losses of one person are not compensated by the gains of another. If the happiness of the majority can be increased by imposing great suffering on a
+    minority, the minority does not share in the gains. Utilitarianism, he wrote, does not take seriously the distinction between persons.
+
+    Justice, he declared, is the first virtue of social institutions. Each person possesses an inviolability founded on justice that even the welfare of society as a whole cannot override.
+  statement:
+    text: |
+      Utilitarianism does not take seriously the distinction between persons.
+    source: A Theory of Justice, §5 (1971)
+  meaning: |
+    Rawls's critique of utilitarianism centres on the "separateness of persons". Classical utilitarianism holds that the right action or institution is the one that maximises the total or average
+    happiness of all individuals. Rawls argued that this approach treats society as if it were one person, whose interests can be summed and balanced, like an individual weighing present against
+    future pleasures.
+
+    But individuals are separate. There is no social entity that experiences the sum of everyone's happiness. When one person suffers so that others may gain, the sufferer is not compensated by
+    the gains of others. Utilitarianism therefore permits sacrificing the rights and interests of some for the greater benefit of others, which Rawls regarded as fundamentally unjust.
+
+    Rawls opened A Theory of Justice by declaring that justice is the first virtue of social institutions, and that laws and institutions, however efficient, must be reformed or abolished if they are
+    unjust. Each person has an inviolability that the welfare of society cannot override. His theory of justice aimed to provide a systematic alternative to utilitarianism that respects this.
+  interpretations: |
+    Rawls's critique of utilitarianism for ignoring the separateness of persons has been enormously influential, and the phrase has become a standard objection to utilitarianism. Robert Nozick
+    made a similar argument from a libertarian standpoint, and Bernard Williams criticised utilitarianism for ignoring integrity.
+
+    Utilitarians have replied in various ways. Some argue that the objection begs the question against aggregation, or that Rawls's own principles also involve trade-offs between persons. Derek Parfit
+    argued that the separateness of persons is less deep than Rawls assumed, given his view of personal identity.
+
+    The debate about whether and how to aggregate interests across persons remains central in ethics and political philosophy. It is now a standard reference in ethics courses. Debate continues. It is widely cited.
+  context: |
+    The critique appears in the opening chapter of A Theory of Justice (1971), where Rawls presents justice as fairness as an alternative to utilitarianism and to intuitionism, which he thought
+    lacked systematic principles.
+
+    Utilitarianism dominated English-speaking moral and political philosophy in the mid-twentieth century, and Rawls's critique helped end that dominance. Rawls's opening declaration that justice is the first virtue of institutions became one of the most famous sentences in modern political philosophy. His critique of utilitarianism framed the whole book, which presents justice as fairness as a systematic rival that can match utilitarianism's precision while respecting individual rights.
+  contrast: |
+    Bentham and Mill developed utilitarianism, which judges actions and institutions by their contribution to overall happiness. Bernard Williams criticised utilitarianism for ignoring the
+    integrity of agents and their personal projects.
+
+    Robert Nozick shared Rawls's objection to sacrificing individuals, using it to defend libertarian side-constraints rather than Rawls's egalitarian principles. Utilitarians such as R. M. Hare and Peter Singer replied that impartial concern for all persons is itself a way of respecting them, and that Rawls's principles also require trading off the interests of some against others. Parfit's work on personal identity further complicated the debate.
+  quotes:
+  - text: Utilitarianism does not take seriously the distinction between persons.
+    source: A Theory of Justice, §5 (1971)
+  - text: Justice is the first virtue of social institutions, as truth is of systems of thought.
+    source: A Theory of Justice, §1 (1971)
+- id: overlapping-consensus
+  title: Agreement amid deep disagreement
+  linkName: Overlapping consensus
+  wiki: Overlapping consensus
+  distractors:
+  - locke
+  - habermas
+  - hobbes
+  prompt: |
+    Modern democratic societies, an American philosopher observed in the 1990s, are marked by deep and permanent disagreement. Citizens hold different religions, philosophies and moral
+    doctrines, each comprehensive, each sincerely believed, and these differences will not disappear under free institutions. How, then, can such a society be stable and just?
+
+    He proposed that citizens need not agree on the ultimate foundations of justice. A Catholic, a Kantian, a utilitarian and a secular humanist might each accept the same principles of justice,
+    each for reasons drawn from their own doctrine. Their reasons differ, but their conclusions overlap.
+
+    Justice, he argued, should be political, not metaphysical: it should be presented as a freestanding view, not derived from any single comprehensive doctrine, so that all reasonable citizens
+    could endorse it.
+  statement:
+    text: |
+      In such a consensus, the reasonable doctrines endorse the political conception, each from its own point of view.
+    source: Political Liberalism, Lecture 4 (1993)
+  meaning: |
+    The overlapping consensus is a central idea of Rawls's Political Liberalism (1993). Rawls came to believe that A Theory of Justice had relied on a "comprehensive" liberal doctrine, which not all
+    reasonable citizens could accept. In free societies, "reasonable pluralism" is inevitable: citizens will hold different and incompatible religious, philosophical and moral doctrines.
+
+    Rawls proposed that a just and stable society requires not agreement on a comprehensive doctrine but an "overlapping consensus" on a political conception of justice. Each reasonable comprehensive
+    doctrine endorses the political conception from its own point of view, for its own reasons. The political conception is "freestanding", presented independently of any comprehensive doctrine,
+    drawing on ideas implicit in the public political culture of a democracy.
+
+    Rawls distinguished an overlapping consensus from a mere modus vivendi, a truce based on a balance of power. An overlapping consensus is stable "for the right reasons", because citizens
+    genuinely endorse the political conception, not merely tolerate it out of necessity. Legitimacy rests on shared reasons. Stability comes from genuine endorsement.
+  interpretations: |
+    Political Liberalism and the idea of overlapping consensus have been central to debates about pluralism, toleration and the role of religion in public life. Rawls's related idea of "public
+    reason", which requires citizens to justify basic political decisions in terms others can reasonably accept, has been widely discussed.
+
+    Jürgen Habermas debated Rawls in 1995, questioning whether political liberalism could avoid relying on substantive moral truth. Critics argue that Rawls's account excludes religious citizens
+    from public debate or that it is too thin to secure justice.
+
+    Others see political liberalism as a valuable framework for diverse societies, and it has influenced constitutional theory and debates about secularism. It continues to shape debates over religion and politics. Its relevance has grown. It is much debated.
+  context: |
+    Rawls developed the idea in papers of the 1980s, such as "Justice as Fairness: Political not Metaphysical" (1985) and "The Idea of an Overlapping Consensus" (1987), and in Political Liberalism
+    (1993). He added "The Idea of Public Reason Revisited" (1997).
+
+    The shift responded to criticisms of A Theory of Justice, especially from communitarians, and to Rawls's growing concern with the stability of liberal societies under pluralism. Rawls saw the American constitutional tradition, with its Supreme Court as an exemplar of public reason, as an example of how a political conception can be shared by citizens of diverse faiths.
+  contrast: |
+    Locke argued for religious toleration on the grounds that the state cannot coerce belief, an early response to religious pluralism. Hobbes sought peace through an absolute sovereign, a modus
+    vivendi Rawls considered insufficient.
+
+    Habermas grounded legitimacy in discourse among free and equal citizens, an approach close to Rawls's but more willing to appeal to universal rational norms. Critics on both sides have questioned whether the line between political and comprehensive views can hold, and whether Rawls's liberalism is as neutral as he hoped. The debate continues.
+  quotes:
+  - text: In such a consensus, the reasonable doctrines endorse the political conception, each from its own point of view.
+    source: Political Liberalism, Lecture 4 (1993)
+  - text: Political liberalism ... aims for a political conception of justice as a freestanding view.
+    source: Political Liberalism, Lecture 1 (1993)
+- id: law-of-peoples
+  title: Justice among peoples
+  linkName: The Law of Peoples
+  wiki: The Law of Peoples
+  distractors:
+  - kant
+  - singer
+  - grotius
+  prompt: |
+    An American philosopher who had spent his career working out the principles of justice for a single democratic society turned, near the end of his life, to the world as a whole. What principles,
+    he asked, should govern relations among peoples?
+
+    He imagined a second hypothetical bargaining situation, in which representatives of liberal peoples, and then of "decent" non-liberal peoples, choose principles for a society of peoples. They would agree, he
+    argued, to respect one another's independence, to keep treaties, to observe a duty of non-intervention, to honour human rights, to restrict war to self-defence, and to assist "burdened"
+    societies that lack the conditions for a just regime.
+
+    But he refused to extend his principle of distributive justice to the whole world. Global inequality, he thought, was not in itself unjust.
+  statement:
+    text: |
+      Peoples are free and independent, and their freedom and independence are to be respected by other peoples. ... Peoples have a duty to assist other peoples living under unfavorable conditions that prevent their having a just or decent political and social regime.
+    source: The Law of Peoples, §4 (1999)
+  meaning: |
+    The Law of Peoples (1999) extends Rawls's theory of justice to international relations. Instead of individuals, the parties in a second original position represent "peoples", and choose principles
+    to govern a "Society of Peoples". Rawls deliberately spoke of peoples rather than states, to emphasise moral character rather than sovereignty and power.
+
+    Rawls proposed eight principles, including respect for the independence of peoples, the keeping of treaties, equality of peoples, non-intervention, the right to self-defence, respect for human
+    rights, restrictions on the conduct of war, and a duty to assist burdened societies. He held that "decent hierarchical peoples", non-liberal societies that respect human rights and consult their
+    members, should be tolerated as members in good standing.
+
+    Controversially, Rawls rejected a global difference principle. He argued that the wealth of a society depends primarily on its political culture and institutions, not on resources, and that the
+    duty of assistance ends once burdened societies can sustain just institutions. Its aim is a realistic utopia for the world. Peace and decency come first. Order first.
+  interpretations: |
+    The Law of Peoples has been widely debated in international political theory. Cosmopolitan critics, such as Charles Beitz, Thomas Pogge and Peter Singer, argued that Rawls's own principles,
+    applied consistently, require global distributive justice, since national membership is as morally arbitrary as class or talent.
+
+    Defenders, such as David Miller and Samuel Freeman, argued that distributive justice applies only within political communities with shared institutions. The debate between cosmopolitans and
+    statists has become a central topic in political philosophy.
+
+    Rawls's toleration of decent non-liberal peoples has also been criticised as too permissive, while others praise its respect for cultural diversity. It remains a central text in global justice debates. It also shaped discussions of humanitarian intervention. It remains widely read.
+  context: |
+    Rawls first presented "The Law of Peoples" as an Oxford Amnesty Lecture in 1993 and expanded it into a book in 1999, published with "The Idea of Public Reason Revisited". He wrote it in his late
+    seventies, after suffering a series of strokes.
+
+    The book drew on Kant's Toward Perpetual Peace, which Rawls admired, and on the tradition of just war theory. It includes a discussion criticising the bombing of Hiroshima and of German cities as
+    grave wrongs. It was his last major book. It was published in 1999.
+  contrast: |
+    Kant proposed a federation of free states as the basis for perpetual peace, an idea Rawls developed into his Society of Peoples. Peter Singer argued that we have demanding obligations to help
+    the global poor, regardless of national boundaries.
+
+    Hugo Grotius developed the modern law of nations, regulating war and relations between sovereign states, a tradition Rawls drew upon. Cosmopolitans such as Charles Beitz and Thomas Pogge argued that Rawls should have applied his principles of justice globally, while statists defended his more limited view of international obligations.
+  quotes:
+  - text: Peoples are free and independent, and their freedom and independence are to be respected by other peoples.
+    source: The Law of Peoples, §4 (1999)
+  - text: Peoples have a duty to assist other peoples living under unfavorable conditions.
+    source: The Law of Peoples, §4 (1999)
