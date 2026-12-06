@@ -1,0 +1,306 @@
+id: levinas
+name: Emmanuel Levinas
+fullName: Emmanuel Levinas
+born: 1906
+died: 1995
+group: continental
+wiki: Emmanuel Levinas
+sep: levinas
+tradition: Phenomenology; Jewish philosophy; ethics
+lived: |
+  Born in 1906 in Kaunas, Lithuania, then part of the Russian Empire, into a Jewish family; he grew up reading the Hebrew Bible and Russian literature. In 1923 he went to Strasbourg to study philosophy, and in 1928–29 studied in Freiburg with Husserl and heard Heidegger, whose Being and Time overwhelmed him. He helped translate Husserl's Cartesian Meditations into French. He became a French citizen in 1931. Serving as an interpreter in the French army, he was captured in 1940 and spent the war in a prisoner-of-war camp for Jewish soldiers, protected by his French uniform, while most of his family in Lithuania was murdered. After the war he directed a Jewish teachers' college in Paris and studied the Talmud. He published Totality and Infinity (1961), taught at Poitiers, Nanterre and the Sorbonne, and died in Paris in 1995.
+giveaways:
+- levinas
+- levinasian
+- kaunas
+- totality and infinity
+- otherwise than being
+overview: |
+  Emmanuel Levinas was a French philosopher of Lithuanian-Jewish origin whose work placed ethics at the centre of philosophy. Against a tradition that,
+  from the Greeks to Heidegger, had made ontology, the study of being, the first philosophy, Levinas argued that ethics comes first: our responsibility
+  for the other person precedes and grounds all knowledge and all understanding of being.
+
+  Levinas's central concept is the face of the other. When I encounter another person face to face, I am confronted with someone who cannot be reduced to
+  an object of my knowledge or a part of my world. The face expresses vulnerability and makes a demand: "Thou shalt not kill." This encounter calls my
+  freedom into question and makes me responsible for the other, before any choice or contract.
+
+  In Totality and Infinity (1961), Levinas contrasted totality, the attempt of thought and politics to grasp everything within a single system, with
+  infinity, the irreducible otherness of the other person, which overflows every concept. Western philosophy, he argued, had been a philosophy of the Same,
+  reducing the other to the self. In Otherwise than Being (1974), he described subjectivity itself as responsibility, even substitution for the other.
+
+  Shaped by the Holocaust, which he dedicated his later work to, and by Jewish tradition, which he studied in Talmudic readings, Levinas influenced Derrida,
+  theology, ethics, and fields as diverse as medicine, law and education.
+quotes:
+- text: The face is what forbids us to kill.
+  source: Ethics and Infinity, ch. 7 (1982)
+- text: Ethics is first philosophy.
+  source: '"Ethics as First Philosophy" (1984)'
+- text: To be human means to live as if one were not a being among beings.
+  source: Is It Righteous to Be?, interviews (paraphrase)
+concepts:
+- id: face-of-the-other
+  title: Thou shalt not kill
+  linkName: The face (Levinas)
+  wiki: Emmanuel Levinas
+  distractors:
+  - buber
+  - sartre
+  - husserl
+  prompt: |
+    What happens, a philosopher who had survived the war as a prisoner asked, when I meet another person face to face? I can describe the colour of their eyes, the shape of their nose. But then
+    I am treating them as an object, a thing in my world. The best way of encountering the other, he suggested, is not even to notice the colour of their eyes.
+
+    The face, he argued, is not a set of features. It is the other person's presence, exposed, defenceless, vulnerable, looking at me. It is the one thing in the world that I could want to kill,
+    and yet the face resists, not by force, but by an ethical appeal. Its first word, he said, is "Thou shalt not kill."
+
+    In that encounter, before any choice or agreement, I am already responsible for the other.
+  statement:
+    text: |
+      The face is what one cannot kill, or at least it is that whose meaning consists in saying: "thou shalt not kill."
+    source: Ethics and Infinity, ch. 7 (1982), tr. Richard A. Cohen
+  meaning: |
+    The face (le visage) is Levinas's central concept. It refers not to the physical features of a person, but to the way the other person presents themselves to me as irreducibly other, beyond
+    any concept, image or category I might use to grasp them. The face signifies by itself, without needing to be interpreted.
+
+    The face is marked by nakedness and vulnerability. It is exposed to violence, and it is the only thing I could want to murder. Yet it opposes my power with an ethical resistance: it commands,
+    "Thou shalt not kill." This command is not a rule I adopt, but a summons that precedes my freedom, calling me to responsibility.
+
+    For Levinas, this encounter is the origin of ethics. Before I know the other, before I understand being, before I enter any contract or community, I am already responsible for the other who
+    faces me. This responsibility is asymmetrical: the other has a claim on me that I cannot demand in return. The face also brings with it the "third", the other others, which gives rise to
+    justice and the need for institutions.
+  interpretations: |
+    Levinas's ethics of the face has been widely influential in continental philosophy, theology, literary theory and applied ethics. Jacques Derrida engaged deeply with Levinas, first in a
+    critical essay, "Violence and Metaphysics" (1964), and later in work on hospitality and responsibility. Care ethicists, nurses and physicians have found in Levinas a language for the
+    ethical demand of patients.
+
+    Critics ask whether the face extends to animals, a question Levinas answered hesitantly, and whether his asymmetrical ethics can ground mutual justice. Some feminist readers criticised his
+    treatment of the feminine, while others developed his ideas.
+
+    The concept also raised political questions after Levinas made controversial remarks about the Israeli-Palestinian conflict. It remains one of the most cited ideas in twentieth-century ethics.
+  context: |
+    Levinas developed the concept of the face in Totality and Infinity (1961), his doctoral thesis, and returned to it throughout his later work, including the radio interviews published as Ethics
+    and Infinity (1982).
+
+    His thought was shaped by phenomenology, which he helped introduce into France, by Jewish tradition, and by the experience of the Holocaust, in which most of his family was killed. Levinas rarely mentioned his own losses directly, but scholars see the war and the destruction of Lithuanian Jewry behind his insistence that ethics must begin with the vulnerable other, and his dedication of his later work to the victims of Nazi hatred.
+  contrast: |
+    Martin Buber described the I-Thou relation as a reciprocal encounter between persons; Levinas emphasised the asymmetry of the ethical relation, in which the other commands me from a height.
+    Sartre described the look of the other as a threat that objectifies me; Levinas saw the face as an ethical summons.
+
+    Husserl tried to constitute the other through empathy and pairing, starting from the ego; Levinas argued that the other exceeds any such constitution. For Levinas, the face is never simply seen; it speaks and commands.
+  quotes:
+  - text: The face is what one cannot kill, or at least it is that whose meaning consists in saying, "thou shalt not kill."
+    source: Ethics and Infinity, ch. 7 (tr. Richard A. Cohen)
+  - text: The best way of encountering the Other is not even to notice the colour of his eyes.
+    source: Ethics and Infinity, ch. 7 (tr. Richard A. Cohen)
+- id: ethics-first
+  title: Ethics as first philosophy
+  linkName: Ethics as first philosophy
+  wiki: Ethics
+  distractors:
+  - aristotle
+  - heidegger
+  - kant
+  prompt: |
+    Aristotle had called the study of being as being "first philosophy". Descartes gave the title to his meditations on the foundations of knowledge. Heidegger, in the twentieth century, made
+    the question of being the fundamental question of thought. A French philosopher who had studied with Heidegger came to believe that all of them had gone wrong at the very start.
+
+    Before I can know anything, before I can ask about being, he argued, I am already in relation with other people. And this relation is not first of all knowledge, but responsibility. The
+    other person calls me into question, makes demands on me, and holds me responsible before I have chosen anything.
+
+    Philosophy had always tried to reduce the other to the same, to understand and grasp it. Ethics, he concluded, not ontology, must be first philosophy.
+  statement:
+    text: |
+      Morality is not a branch of philosophy, but first philosophy.
+    source: Totality and Infinity, section 4, conclusions (1961), tr. Alphonso Lingis
+  meaning: |
+    Levinas's claim that ethics is first philosophy reverses the traditional order of philosophical inquiry. Since Aristotle, metaphysics or ontology, the study of being, had been regarded as the
+    foundation of philosophy, with ethics as a later, derivative inquiry. Levinas argued that the ethical relation to the other person is more fundamental than any knowledge or understanding of
+    being.
+
+    He criticised Western philosophy as a "philosophy of the Same", which seeks to reduce everything other to concepts, categories and systems that the knowing subject can master. Even
+    Heidegger's ontology, he argued, subordinated the relation with the other person to the understanding of being, and so made ethics secondary.
+
+    For Levinas, the encounter with the face of the other comes before all this. It calls into question my spontaneity and freedom, and institutes a responsibility that I did not choose. Knowledge,
+    language and reason themselves arise from this ethical relation. Language, in particular, begins as address to the other, not as description of the world. Ethics, for Levinas, is the condition of all meaning.
+  interpretations: |
+    Levinas's claim has been influential in continental philosophy, theology and ethics, and it shaped Derrida's later work on hospitality, justice and responsibility. It has been taken up in
+    fields such as education, psychotherapy and medicine, where practitioners emphasise the ethical demand of the person in front of them.
+
+    Critics have asked whether ethics can really be prior to all knowledge, since we must recognise the other as a person in order to respond to them. Others question whether Levinas offers any
+    practical guidance, given his refusal to provide rules or principles.
+
+    Analytic philosophers have largely ignored Levinas, though some have compared his ideas with second-personal theories of moral obligation, such as Stephen Darwall's. It remains a provocative challenge. Debate continues.
+  context: |
+    Levinas set out the claim in Totality and Infinity (1961) and in the essay "Ethics as First Philosophy" (1984). It grew from his critical engagement with Heidegger, whom he had admired but whose
+    Nazism he regarded as revealing the dangers of a philosophy that placed being above the ethical relation to the other.
+
+    Levinas's postwar writing was also informed by his Talmudic studies with the mysterious teacher Monsieur Chouchani in Paris. He presented his position as a renewal of the biblical and Talmudic emphasis on justice and care for the stranger, the widow and the orphan, expressed in the language of phenomenology.
+  contrast: |
+    Aristotle called metaphysics, the study of being as being, first philosophy; Levinas gave this title to ethics. Heidegger made the question of being primary, a priority Levinas rejected as
+    potentially indifferent to the suffering of others.
+
+    Kant grounded ethics in the autonomous rational will, which gives itself the moral law; Levinas located the source of obligation outside the self, in the other who commands me. Levinas's ethics is thus heteronomous rather than autonomous: the law comes from outside the self, from the face of another person who calls me to answer.
+  quotes:
+  - text: Morality is not a branch of philosophy, but first philosophy.
+    source: Totality and Infinity, section 4 (tr. Alphonso Lingis)
+  - text: The calling into question of the same by the other is ethics.
+    source: Totality and Infinity, section 1 (tr. Alphonso Lingis)
+- id: totality-infinity
+  title: The other overflows every concept
+  linkName: Totality and Infinity
+  wiki: Totality and Infinity
+  distractors:
+  - hegel
+  - descartes
+  - rosenzweig
+  prompt: |
+    Descartes, a twentieth-century French philosopher recalled, found in his mind the idea of an infinite God, and concluded that this idea could not have come from himself, a finite being. The
+    idea of the infinite contained more than he could think.
+
+    The philosopher saw in this a model for the encounter with another person. When I meet the other, I find someone who exceeds every idea I could form of them. The other is infinite, not in
+    the sense of being endless, but in the sense of overflowing my capacity to comprehend. Every attempt to capture them in a concept, a category, a system, does violence to them.
+
+    Philosophy and politics, he argued, have always sought totality: to bring everything into one system, one whole, from which nothing escapes. War is the purest expression of totality. Against
+    it, he set the idea of infinity, revealed in the face.
+  statement:
+    text: |
+      The way in which the other presents himself, exceeding the idea of the other in me, we here name face.
+    source: Totality and Infinity, section 1 (1961), tr. Alphonso Lingis
+  meaning: |
+    Totality and Infinity (1961), Levinas's first major work, contrasts two fundamental orientations. Totality is the drive of thought, and of political power, to bring everything into a single
+    comprehensive system, in which every individual is defined by its place in the whole. Levinas saw this drive in Western philosophy, from Parmenides to Hegel, and in its most extreme form in war
+    and totalitarianism, which reduce individuals to parts of a totality.
+
+    Infinity refers to what escapes and overflows totality: the absolute otherness of the other person. Levinas borrowed from Descartes the idea of the infinite, an idea that contains more than the
+    mind that thinks it. The face of the other is such an idea: it breaks through every concept I could form, and presents itself as beyond my powers.
+
+    Levinas described the relation to infinity as "metaphysical desire", a desire for what is absolutely other, which, unlike need, can never be satisfied. Ethics, he argued, is the relation to
+    infinity, which resists totality and makes peace possible. Peace begins with the face.
+  interpretations: |
+    Totality and Infinity is regarded as one of the major philosophical works of the twentieth century. Derrida's essay "Violence and Metaphysics" (1964) argued that Levinas could not escape the
+    language of the philosophy he criticised, and Levinas's later work, Otherwise than Being (1974), responded by developing a new style of writing.
+
+    The book's critique of totality has been read in light of the Holocaust and of totalitarianism, and compared with Adorno's critique of identity thinking. Theologians have drawn on its idea of
+    infinity in thinking about God.
+
+    Critics find the book difficult and its claims sometimes obscure, and question whether the other can be as wholly other as Levinas claims. It remains a central text of twentieth-century ethics. It is still widely read.
+  context: |
+    Totality and Infinity: An Essay on Exteriority was published in 1961 as Levinas's state doctoral thesis, defended at the Sorbonne. It was influenced by Franz Rosenzweig's The Star of Redemption,
+    which Levinas said was too often present in the book to be cited.
+
+    The book opens with a reflection on war, in which Levinas wrote that the state of war suspends morality and reveals being as war. Its examiners included Gabriel Marcel and Jean Wahl, and it established Levinas as a major philosopher, though recognition came slowly and he was over fifty-five when it appeared.
+  contrast: |
+    Hegel's philosophy sought to comprehend everything in the totality of absolute spirit; Levinas criticised this as the paradigm of totalising thought. Descartes found in his mind the idea of
+    the infinite, which he argued must come from God; Levinas transposed this idea to the encounter with the other person.
+
+    Franz Rosenzweig criticised Hegel's totality from the standpoint of the individual's mortality and of revelation, a critique Levinas developed. Adorno, working independently, criticised the totalising tendency of Western reason in his own way, in Negative Dialectics.
+  quotes:
+  - text: The way in which the other presents himself, exceeding the idea of the other in me, we here name face.
+    source: Totality and Infinity, section 1 (tr. Alphonso Lingis)
+  - text: Everyone will readily agree that it is of the highest importance to know whether we are not duped by morality.
+    source: Totality and Infinity, Preface (tr. Alphonso Lingis)
+- id: responsibility
+  title: Responsible for the other, even for their responsibility
+  linkName: Otherwise than Being
+  wiki: Otherwise than Being
+  distractors:
+  - dostoevsky
+  - kant
+  - kierkegaard
+  prompt: |
+    A character in Dostoevsky's The Brothers Karamazov says: "We are all guilty of all and for all men before all, and I more than the others." A French philosopher often quoted this line, and
+    made it the heart of his ethics.
+
+    My responsibility for the other person, he argued, is not limited by what I have done or by what I have agreed to. It is infinite, increasing the more I fulfil it. I am responsible for the
+    other even for their faults, even for their responsibility. I cannot hand it over to anyone else; no one can replace me. It is my responsibility that makes me unique.
+
+    He went further. To be a self at all, he argued, is to be a hostage to the other, to bear their weight, even to substitute myself for them.
+  statement:
+    text: |
+      The subject is a hostage. ... Responsibility for the other ... goes beyond what I may or may not have done to the other or whatever acts I may or may not have committed, as if I were devoted to the other man before being devoted to myself.
+    source: Otherwise than Being or Beyond Essence, ch. 4 (1974), tr. Alphonso Lingis; Ethics and Infinity, ch. 8
+  meaning: |
+    Levinas's concept of responsibility is radically asymmetrical and infinite. I am responsible for the other person not because of any contract, choice or past action, but simply because the
+    other faces me. This responsibility precedes my freedom: I am responsible before I decide to be.
+
+    In Otherwise than Being or Beyond Essence (1974), Levinas pushed this idea further, describing subjectivity as "substitution": the self is constituted by its responsibility for the other, to the
+    point of being "hostage" to the other and bearing their suffering and even their faults. The more I answer, the more I am responsible; the debt increases as it is paid.
+
+    Responsibility is also what makes me unique. No one can take my place in responding to the other. Levinas quoted Dostoevsky's line that each of us is guilty before all, and I more than the
+    others, to express this asymmetry. Justice, institutions and equality arise when the "third party" enters, requiring comparison and limits to this infinite responsibility. It is a demand that never ends.
+  interpretations: |
+    Levinas's account of infinite responsibility has been both admired and criticised. Admirers find it a powerful expression of the moral demand that the suffering of others places on us, and
+    it has influenced ethics of care, theology, social work and medicine.
+
+    Critics argue that infinite, asymmetrical responsibility is impossible to fulfil and may be oppressive, especially for those already expected to sacrifice themselves, such as women and
+    caregivers. Others worry that it neglects self-respect and reciprocity.
+
+    Derrida took up the theme of an infinite responsibility that can never be fully discharged in his work on hospitality, forgiveness and the gift. Readers continue to ask how such an ethics can be lived. Some find it inspiring, others impossible, and many both at once.
+  context: |
+    Otherwise than Being or Beyond Essence (1974) is Levinas's second major work, written in a more difficult, poetic style than Totality and Infinity, partly in response to Derrida's critique. It is
+    dedicated to the memory of those closest to him among the six million murdered by the Nazis, and of millions of all confessions and nations victims of the same hatred.
+
+    Levinas discussed his ideas accessibly in a series of radio interviews with Philippe Nemo, published as Ethics and Infinity (1982). It is his most demanding book.
+  contrast: |
+    Dostoevsky's Father Zosima taught that each person is responsible for all, a religious ideal Levinas made philosophical. Kant grounded duties in universal laws that apply equally to all, a
+    symmetrical ethics that Levinas contrasted with his asymmetrical responsibility.
+
+    Kierkegaard emphasised the single individual's relation to God, while Levinas emphasised the relation to the human other as the site of the ethical and the religious. Care ethicists, such as Nel Noddings, emphasise responsiveness to particular others, a theme close to Levinas, though usually with more attention to reciprocity and the limits of care.
+  quotes:
+  - text: The subject is a hostage.
+    source: Otherwise than Being or Beyond Essence, ch. 4 (tr. Alphonso Lingis)
+  - text: I am responsible for a total responsibility, which answers for all the others and for all in the others.
+    source: Ethics and Infinity, ch. 8 (tr. Richard A. Cohen)
+- id: il-y-a
+  title: The anonymous rumbling of being
+  linkName: There is (Levinas)
+  wiki: Emmanuel Levinas
+  distractors:
+  - heidegger
+  - sartre
+  - blanchot
+  prompt: |
+    Imagine, a French philosopher wrote in a book composed largely in a prisoner-of-war camp, that all things, beings and persons returned to nothingness. What would remain? Not pure nothing, he
+    suggested, but the sheer fact that "there is": an impersonal, anonymous presence, like a field of forces, without anyone or anything.
+
+    It is like the experience of insomnia, he wrote. Lying awake at night, you are not watching anything in particular. There is simply the dark, the silence, the rustling of being that will not
+    stop, that you cannot escape. It is not anxiety before nothingness, as Heidegger said, but horror before being, being that cannot be refused, that holds you even when you would rather not be.
+
+    To escape this anonymous being, he argued, there must arise a subject, an existent who takes up existence, and ultimately a relation to another person.
+  statement:
+    text: |
+      This impersonal, anonymous, yet inextinguishable "consummation" of being, which murmurs in the depths of nothingness itself we shall designate by the term there is.
+    source: Existence and Existents, ch. 3 (1947), tr. Alphonso Lingis
+  meaning: |
+    The "there is" (il y a) is Levinas's term for impersonal, anonymous being, existence without existents. He described it as what would remain if everything that exists were removed: not nothing,
+    but a dense, oppressive presence, a murmuring of being that cannot be escaped.
+
+    Levinas illustrated it with insomnia, in which consciousness is held awake without object or purpose, and with the night, in which forms dissolve into a menacing presence. Against Heidegger,
+    who described anxiety before nothingness, Levinas described horror before being: the horror not of death but of the impossibility of escaping existence.
+
+    The "there is" set the stage for Levinas's ethics. The subject emerges by taking a position, by "hypostasis", breaking with anonymous being. But this subject is solitary and burdened with
+    itself. True escape from being, Levinas argued, comes only through the relation with the other person, through time and fecundity, and ultimately through the ethical relation, which opens
+    something "otherwise than being". It was the starting point of his whole philosophy. Ethics, in this sense, is an exodus.
+  interpretations: |
+    The concept of the "there is" is one of Levinas's most striking early ideas, and it influenced the writer Maurice Blanchot, Levinas's close friend since Strasbourg, whose work on the neutral and
+    the night developed similar themes.
+
+    Scholars have read the "there is" as a response to Heidegger's ontology and to the experience of war and captivity, and as a phenomenology of depression, insomnia and trauma. Some see it as
+    a key to understanding why Levinas sought an "escape" from being in ethics.
+
+    The concept has been discussed in literary theory and in studies of horror and the uncanny. It has also been discussed by psychologists studying sleeplessness, and by philosophers interested in boredom and the weight of existence. Debate continues.
+  context: |
+    Levinas developed the concept in Existence and Existents (1947), much of which he wrote as a prisoner of war in Germany, and in the lectures Time and the Other (1947). An earlier essay,
+    On Escape (1935), already described the desire to get out of being.
+
+    The concept reflects Levinas's dialogue with Heidegger's analysis of anxiety and with the atmosphere of postwar French existentialism. He later recalled that the experience of the camp, the monotony and the night, contributed to these reflections, and he wrote in notebooks that have since been published as his Captivity Notebooks.
+  contrast: |
+    Heidegger described anxiety as the mood that reveals nothingness and our finitude; Levinas described horror before the impossibility of escaping anonymous being. Sartre described the nausea
+    provoked by the brute existence of things, a related experience.
+
+    Maurice Blanchot developed a literary meditation on the night, the neutral and the impersonal, closely connected with Levinas's "there is". Levinas thus turned Heidegger's question around: the problem is not that being might end, but that it cannot be escaped, and the way out lies in the encounter with another person.
+  quotes:
+  - text: This impersonal, anonymous, yet inextinguishable "consummation" of being ... we shall designate by the term there is.
+    source: Existence and Existents, ch. 3 (tr. Alphonso Lingis)
+  - text: Insomnia is constituted by the consciousness that it will never finish.
+    source: Existence and Existents, ch. 3 (tr. Alphonso Lingis), paraphrase

@@ -1,0 +1,307 @@
+id: beauvoir
+name: Simone de Beauvoir
+fullName: Simone Lucie Ernestine Marie Bertrand de Beauvoir
+born: 1908
+died: 1986
+group: existential
+wiki: Simone de Beauvoir
+sep: beauvoir
+tradition: Existentialism; feminism; phenomenology
+lived: |
+  Born in 1908 in Paris into a bourgeois Catholic family whose fortunes declined after the First World War. A brilliant student, she studied philosophy at the Sorbonne, and in 1929, aged twenty-one, came second in the competitive national examination in philosophy, narrowly behind Jean-Paul Sartre, whom she had just met and with whom she formed a lifelong, unconventional partnership. She taught philosophy at lycées in Marseille, Rouen and Paris until 1943. Her novel She Came to Stay (1943) was followed by The Ethics of Ambiguity (1947) and The Second Sex (1949), which the Vatican placed on its Index of Prohibited Books. Her novel The Mandarins won the Prix Goncourt in 1954. She wrote a celebrated series of memoirs, travelled widely, and was active in the women's movement of the 1970s. She died in Paris in 1986 and was buried beside Sartre at Montparnasse.
+giveaways:
+- beauvoir
+- second sex
+- mandarins
+- montparnasse
+- ethics of ambiguity
+overview: |
+  Simone de Beauvoir was a French philosopher, novelist and memoirist, a central figure of existentialism and one of the founders of modern feminism. Long
+  treated as a follower of Sartre, she is now recognised as an original philosopher in her own right, whose work on freedom, ambiguity, oppression, the
+  body and old age reshaped philosophy and the understanding of women's lives.
+
+  In The Ethics of Ambiguity (1947), Beauvoir argued that human existence is fundamentally ambiguous: we are both free subjects and embodied objects, both
+  individuals and members of a world shared with others. My freedom, she insisted, requires the freedom of others. To will oneself free is also to will
+  others free, so oppression is a denial of the conditions of genuine freedom.
+
+  The Second Sex (1949) asked: what is a woman? Beauvoir answered that woman has been defined as the Other, relative to man, who is taken as the absolute
+  human type. Drawing on biology, psychoanalysis, history, myth and literature, she showed how women are made into the Other by social, economic and cultural
+  structures. "One is not born, but rather becomes, a woman": womanhood is not a natural destiny but a situation shaped by society, which women can
+  transcend.
+
+  Beauvoir's later works include The Coming of Age (1970), a pioneering study of old age, and the autobiographical volumes Memoirs of a Dutiful Daughter, The
+  Prime of Life and Force of Circumstance. Her work inspired second-wave feminism and continues to influence philosophy and gender studies.
+quotes:
+- text: One is not born, but rather becomes, a woman.
+  source: The Second Sex, vol. 2, part 1, ch. 1 (1949)
+- text: To will oneself free is also to will others free.
+  source: The Ethics of Ambiguity, ch. 3 (1947)
+- text: I am too intelligent, too demanding, and too resourceful for anyone to be able to take charge of me entirely.
+  source: Diary of a Philosophy Student, 1927 (paraphrase)
+concepts:
+- id: becomes-a-woman
+  title: One is not born a woman
+  linkName: The Second Sex
+  wiki: The Second Sex
+  distractors:
+  - wollstonecraft
+  - mill
+  - butler
+  prompt: |
+    In 1949, a French philosopher and novelist published a two-volume study that began with a deceptively simple question: what is a woman? Biology could describe female bodies. But being a woman,
+    she argued, is something more than having a certain body.
+
+    No biological, psychological or economic destiny, she wrote, determines the figure that the human female presents in society. It is civilisation as a whole that produces this creature,
+    intermediate between male and eunuch, which is described as feminine. From infancy, girls are treated differently from boys: dressed differently, praised for different qualities, taught to
+    be passive, pleasing, modest, to see themselves as objects for others' eyes.
+
+    Femininity, she concluded, is not a natural essence but a situation, constructed by society and lived by women. Her most famous sentence summed it up.
+  statement:
+    text: |
+      One is not born, but rather becomes, a woman. No biological, psychological, or economic fate determines the figure that the human female presents in society; it is civilization as a whole that produces this creature.
+    source: The Second Sex, vol. 2, part 1, ch. 1 (1949), tr. Constance Borde and Sheila Malovany-Chevallier
+  meaning: |
+    Beauvoir's famous statement expresses her central thesis in The Second Sex: that being a woman is not a natural fact determined by biology, but a social and historical situation. Women become
+    women through upbringing, education, social expectations, economic dependence, and cultural myths that define femininity.
+
+    Beauvoir applied the existentialist principle that existence precedes essence to women. There is no "eternal feminine", no fixed female nature. Yet society treats women as if they had such a
+    nature, and trains them from childhood to conform to it: to be passive, dependent, focused on appearance, marriage and motherhood. Women internalise these expectations and may come to see
+    them as their destiny.
+
+    Beauvoir did not deny biological differences, which she discussed at length. But she argued that biology does not determine their meaning, which depends on social context. If femininity is
+    made, it can be remade: women can recognise their situation and transcend it through work, economic independence and collective action. Liberation is possible because the situation is made. Women can make their own lives.
+  interpretations: |
+    Beauvoir's sentence became one of the most famous in feminist thought, often read as the origin of the distinction between sex (biological) and gender (social), developed by later feminists,
+    though Beauvoir herself did not use that terminology.
+
+    Judith Butler, in Gender Trouble (1990), built on Beauvoir to argue that gender is performative, constituted through repeated acts, and questioned whether sex itself is natural. Others, such
+    as Toril Moi, argued that Beauvoir's concept of the lived body avoids the sex-gender split.
+
+    The statement remains central in debates about gender, identity and biology, and is invoked across the political spectrum. The sentence has also been misquoted, as "One is not born a woman, one becomes one", and philosophers continue to debate the best translation of Beauvoir's French.
+  context: |
+    The Second Sex (Le Deuxième Sexe) was published in two volumes in 1949: the first, "Facts and Myths", examined biology, psychoanalysis, historical materialism, history and myths; the second,
+    "Lived Experience", traced the life of women from childhood to old age. The book sold twenty-two thousand copies in its first week and caused a scandal.
+
+    The first English translation, by the zoologist Howard Parshley in 1953, was heavily abridged and philosophically inaccurate; a complete new translation appeared in 2009. It sold widely and has never gone out of print.
+  contrast: |
+    Mary Wollstonecraft argued that women's apparent inferiority results from their education; Beauvoir extended this into a comprehensive account of how women are made by society. John Stuart
+    Mill described women's nature as "an eminently artificial thing".
+
+    Judith Butler radicalised Beauvoir's insight, arguing that gender is performed rather than possessed, and that even sex is shaped by social norms. Contemporary debates about gender identity, sex and social construction all return to Beauvoir's sentence, with very different conclusions drawn from it. Her influence remains vast. Debate continues.
+  quotes:
+  - text: One is not born, but rather becomes, a woman.
+    source: The Second Sex, vol. 2, part 1, ch. 1 (1949)
+  - text: It is civilization as a whole that produces this creature.
+    source: The Second Sex, vol. 2, part 1, ch. 1 (1949)
+- id: woman-as-other
+  title: He is the Subject; she is the Other
+  linkName: Othering
+  wiki: Other (philosophy)
+  distractors:
+  - hegel
+  - levinas
+  - said
+  prompt: |
+    A man, a French writer observed, never begins by presenting himself as an individual of a certain sex: it goes without saying that he is a man. A woman who wants to define herself must first
+    declare, "I am a woman." The terms masculine and feminine are not symmetrical, like positive and negative poles. Man represents both the positive and the neutral, as in the use of "man" for
+    human beings in general.
+
+    Humanity, she argued, is male, and man defines woman not in herself but relative to him. She is the incidental, the inessential, as opposed to the essential. He is the Subject, he is the
+    Absolute; she is the Other.
+
+    Why, she asked, have women accepted this? Why have they not, like other oppressed groups, risen up to assert themselves as subjects?
+  statement:
+    text: |
+      She is defined and differentiated with reference to man and not he with reference to her; she is the incidental, the inessential as opposed to the essential. He is the Subject, he is the Absolute — she is the Other.
+    source: The Second Sex, Introduction (1949), tr. H. M. Parshley
+  meaning: |
+    In the introduction to The Second Sex, Beauvoir argued that woman has been constituted as "the Other" in relation to man, who takes himself as the essential, the norm, the Subject. Drawing on
+    Hegel's account of how self-consciousness constitutes itself in opposition to another, she observed that every group defines itself against an Other. But usually this relation is reciprocal:
+    each group sees the other as Other. Women, uniquely, have been made Other without reciprocity.
+
+    Woman is defined by her difference from man: as lacking, as relative, as the sex. Man is the human type, the neutral standard; woman is a deviation from it. This asymmetry runs through
+    language, law, religion, science and myth.
+
+    Beauvoir asked why women have accepted this position. She pointed to their dispersal among men, their lack of a common history or territory, their economic dependence, and the comforts and
+    complicity that otherness can bring, which make it tempting to avoid the risks of freedom. Liberation requires that women assert themselves as subjects. Women must claim subjectivity.
+  interpretations: |
+    Beauvoir's analysis of woman as Other became a foundational idea in feminist theory and in the study of oppression more broadly. It influenced theories of how dominant groups construct
+    subordinate ones, including Edward Said's Orientalism, which analysed how the West constructed the "Orient" as its Other, and postcolonial and critical race theory.
+
+    Later feminists, such as Luce Irigaray, criticised Beauvoir for accepting a male standard of subjectivity and seeking equality with men rather than affirming sexual difference.
+
+    Others have extended Beauvoir's analysis to show how race, class and sexuality intersect with gender in constructing otherness. The idea of the "male as norm" has also been studied empirically in psychology and linguistics, confirming many of Beauvoir's observations about language and defaults.
+  context: |
+    The introduction to The Second Sex sets out the book's central question and framework. Beauvoir drew on Hegel's master–slave dialectic, on Sartre's analysis of the look and on Lévi-Strauss's
+    structural anthropology, whose work on kinship she read in manuscript.
+
+    She wrote at a time when French women had only just gained the right to vote, in 1944, and when married women still faced legal restrictions. Beauvoir also drew on her own experience as a woman philosopher in a male-dominated academic world, and on extensive reading in history, literature and anthropology, gathered over several years in the Bibliothèque Nationale.
+  contrast: |
+    Hegel described self-consciousness as constituting itself through a struggle with another self-consciousness, ending in master and slave; Beauvoir applied this to the relation between the
+    sexes, noting its lack of reciprocity. Levinas, in his early work, described the feminine as the Other, a passage Beauvoir criticised.
+
+    Edward Said analysed how Western scholarship constructed the Orient as its Other, extending Beauvoir's insight to colonialism and culture. Beauvoir's analysis was distinctive in emphasising the complicity that can bind the Other to her situation. That insight was her own.
+  quotes:
+  - text: He is the Subject, he is the Absolute — she is the Other.
+    source: The Second Sex, Introduction (1949)
+  - text: Representation of the world, like the world itself, is the work of men; they describe it from their own point of view.
+    source: The Second Sex, vol. 1, part 3 (1949)
+- id: ethics-of-ambiguity
+  title: To will oneself free is to will others free
+  linkName: The Ethics of Ambiguity
+  wiki: The Ethics of Ambiguity
+  distractors:
+  - sartre
+  - kant
+  - merleau-ponty
+  prompt: |
+    Critics accused existentialism of having no ethics: if there are no given values, and each person is radically free, then anything is permitted. A French philosopher, writing in 1946, replied
+    that the opposite is true.
+
+    Human existence, she argued, is fundamentally ambiguous. We are free, yet we are embodied, bound by our situation, our past and our mortality. We are separate individuals, yet we exist in a
+    world shared with others. Every attempt to escape this ambiguity, to become a pure thing or a pure spirit, is a flight from the human condition.
+
+    Freedom, rightly understood, cannot be exercised alone. My freedom needs the freedom of others: I need others to take up my projects, to give them meaning, to continue them. To will oneself free
+    is also to will others free. Oppression, therefore, is not merely harmful to its victims. It contradicts the very nature of freedom.
+  statement:
+    text: |
+      To will oneself free is also to will others free. ... No existence can be validly fulfilled if it is limited to itself.
+    source: The Ethics of Ambiguity, ch. 3 (1947), tr. Bernard Frechtman
+  meaning: |
+    The Ethics of Ambiguity (1947) is Beauvoir's attempt to develop an existentialist ethics. She argued that human existence is ambiguous: we are both subject and object, free and situated, mind
+    and body, individual and social. Morality begins with accepting this ambiguity rather than fleeing from it into illusions of pure freedom or pure determinism.
+
+    Beauvoir described various ways of evading freedom. The "sub-man" refuses to engage with the world; the "serious man" submits to ready-made values, such as the nation, the party or wealth, as if
+    they were absolute; the "nihilist" denies all value; the "adventurer" pursues action for its own sake; the "passionate man" fixes on a single object. Each fails to recognise freedom properly.
+
+    Genuine freedom, Beauvoir argued, requires the freedom of others. Since we need others to give our projects meaning and future, we must will their freedom along with our own. This leads to a
+    critique of oppression, which denies others the possibility of freedom, and to a political commitment to liberation. Freedom is shared or it is not freedom.
+  interpretations: |
+    The Ethics of Ambiguity is now regarded as one of the most important works of existentialist ethics, and many scholars see it as more successful than anything Sartre wrote on ethics. Its
+    emphasis on the interdependence of freedoms and on the situated, embodied subject distinguished Beauvoir's existentialism from Sartre's early individualism.
+
+    Feminist philosophers, such as Debra Bergoffen and Sonia Kruks, have argued that Beauvoir's ethics anticipated care ethics and relational accounts of autonomy. Critics have questioned whether
+    her ethics gives concrete guidance in hard cases, such as political violence, which the book discusses.
+
+    The book's analysis of the serious man has been applied to fanaticism and ideological thinking. It has enjoyed a strong revival. It is now widely taught as a classic.
+  context: |
+    The Ethics of Ambiguity (Pour une morale de l'ambiguïté) was first published in instalments in Les Temps modernes in 1946 and as a book in 1947. It followed Beauvoir's essay Pyrrhus and Cinéas
+    (1944), which had also addressed the ethics of freedom and action.
+
+    Beauvoir wrote in the aftermath of the Second World War and the Occupation, when questions of collaboration, resistance and political violence were urgent. It is short, lucid and among her most accessible philosophical works. It was written very quickly. It is widely taught.
+  contrast: |
+    Sartre's Being and Nothingness had emphasised individual freedom and conflict between consciousnesses, promising an ethics that he never completed; Beauvoir developed one, emphasising
+    reciprocity. Kant grounded ethics in universal law and respect for persons as ends.
+
+    Merleau-Ponty also emphasised ambiguity and embodiment, and Beauvoir's ethics shares much with his phenomenology of the body and his view of freedom as situated. Beauvoir's emphasis on the freedom of others placed her closer to Kant's ideal of a kingdom of ends than to Sartre's early picture of human relations as conflict.
+  quotes:
+  - text: To will oneself free is also to will others free.
+    source: The Ethics of Ambiguity, ch. 3 (tr. Bernard Frechtman)
+  - text: Let us try to assume our fundamental ambiguity.
+    source: The Ethics of Ambiguity, ch. 1 (tr. Bernard Frechtman)
+- id: coming-of-age
+  title: Old age as a social condition
+  linkName: The Coming of Age
+  wiki: The Coming of Age
+  distractors:
+  - cicero
+  - montaigne
+  - seneca
+  prompt: |
+    Twenty years after writing a landmark study of women, a French philosopher turned to another group that society made invisible: the old. When she raised the subject, she found that people
+    fell silent. Old age, she observed, was a shameful secret, something no one wanted to talk about.
+
+    She examined how different societies had treated the elderly, from nomadic tribes that abandoned them to cultures that venerated them. She described the biological facts of ageing, and the
+    inner experience of discovering that one has become old, often first through the eyes of others. And she exposed the way modern capitalist societies discarded people once they were no
+    longer productive, leaving them poor, isolated and treated as objects.
+
+    Old age, she concluded, is not merely a biological fate. It is a social condition, and its miseries are largely produced by society.
+  statement:
+    text: |
+      Old age exposes the failure of our entire civilization. ... Once we have understood what the state of the aged really is, we cannot satisfy ourselves with calling for a more generous "old age policy". ... It is the whole system that is at issue.
+    source: The Coming of Age (La Vieillesse), Conclusion (1970), tr. Patrick O'Brian
+  meaning: |
+    The Coming of Age (La Vieillesse, 1970) is Beauvoir's comprehensive study of old age, applying to the elderly the methods she had used for women in The Second Sex. It combines biology,
+    anthropology, history and literature with a phenomenology of the lived experience of ageing.
+
+    Beauvoir argued that old age, like womanhood, is not a purely natural fact but a social situation. Although ageing is biological, the meaning of old age, and the treatment of the old, vary
+    enormously across societies. Modern industrial societies, she argued, value people only for their productivity, and discard the old as useless, condemning them to poverty, loneliness and
+    contempt.
+
+    Beauvoir also described the inner experience of ageing: the strange discovery that one has become old, which often comes from others' reactions rather than from inner feeling. She argued that
+    old age is the "Other within us", which we cannot fully realise from the inside. The way a society treats its old, she concluded, reveals the truth of its values. It was a call for change.
+  interpretations: |
+    The Coming of Age is regarded as a pioneering work in the study of ageing, anticipating the field of critical gerontology and the analysis of ageism. It has been rediscovered by scholars of
+    age studies, disability studies and care ethics.
+
+    Some critics found the book unrelentingly bleak, emphasising decline and loss over the possibilities of later life. Others note that Beauvoir, then in her sixties, wrote partly from personal
+    experience, which she also explored in her memoirs.
+
+    Its call for systemic change, rather than mere charity, has influenced debates about pensions, care homes and the place of the elderly in society. Its relevance has grown with ageing populations. Scholars of care homes and ageism continue to draw on its analysis.
+  context: |
+    Beauvoir published La Vieillesse in 1970, when she was sixty-two. It was translated into English as Old Age in Britain and The Coming of Age in the United States in 1972.
+
+    She had earlier written A Very Easy Death (1964), about her mother's death from cancer, and would later write Adieux (1981), about Sartre's final years, both of which addressed ageing and dying. Beauvoir gathered testimonies and statistics on retirement, pensions and care homes in France, and drew on writers such as Chateaubriand, Victor Hugo and Gide for accounts of growing old.
+  contrast: |
+    Cicero's On Old Age presented an idealised portrait of a dignified, wise old age; Beauvoir criticised such consolations as masking the social realities of ageing. Montaigne reflected candidly on
+    his own ageing and death in his essays.
+
+    Seneca's letters offered Stoic advice on accepting age and death with equanimity, an individual approach very different from Beauvoir's social critique. Contemporary scholars in age studies, such as Margaret Morganroth Gullette, credit Beauvoir with showing that we are "aged by culture" as much as by biology. Her influence endures.
+  quotes:
+  - text: Old age exposes the failure of our entire civilization.
+    source: The Coming of Age, Conclusion (1970)
+  - text: It is the whole system that is at issue.
+    source: The Coming of Age, Conclusion (1970)
+- id: memoirs
+  title: Philosophy lived in a life
+  linkName: Memoirs of a Dutiful Daughter
+  wiki: Memoirs of a Dutiful Daughter
+  distractors:
+  - augustine
+  - rousseau
+  - montaigne
+  prompt: |
+    A French philosopher once wrote that she had wanted, since girlhood, to write a book about her own life that would explain how a dutiful daughter of a respectable Catholic family became a free
+    woman and a writer. She published the first volume at fifty.
+
+    Over four volumes she told the story: a pious childhood in Paris, the loss of faith at fourteen, the discovery of philosophy, the friendship with a brilliant classmate who died young, the meeting
+    with a fellow student who became her lifelong partner, the years of teaching, the war and occupation, the postwar fame, the political commitments, travels to America, China and the Soviet
+    Union, and the slow coming of age.
+
+    The memoirs, she believed, were not separate from her philosophy. They showed what it meant to live freedom in a concrete situation, a woman's life in her time.
+  statement:
+    text: |
+      I was born at four o'clock in the morning on the 9th of January 1908 in a room fitted with white-enamelled furniture and overlooking the boulevard Raspail.
+    source: Memoirs of a Dutiful Daughter, part 1 (1958), tr. James Kirkup
+  meaning: |
+    Beauvoir's autobiographical writings, published in four main volumes, Memoirs of a Dutiful Daughter (1958), The Prime of Life (1960), Force of Circumstance (1963) and All Said and Done (1972),
+    are among the most important memoirs of the twentieth century. They trace her life from childhood to her sixties and offer a panorama of French intellectual and political life.
+
+    Beauvoir saw autobiography as a form of philosophical inquiry. Her memoirs show how an individual freedom develops within a concrete situation, shaped by class, religion, gender, history and
+    relationships. They describe her break with her bourgeois Catholic upbringing, her intellectual awakening, her partnership with Sartre and her friendships and loves.
+
+    The memoirs also illustrate themes from her philosophy: the struggle to become a subject rather than an object, the ambiguity of existence, the passage of time and the approach of old age.
+    Beauvoir insisted on writing truthfully about her life, including its failures, and her frankness about her relationships was unusual for her time. Her life became her most widely read work.
+  interpretations: |
+    Beauvoir's memoirs were widely read and influenced generations of women, many of whom found in them a model of an independent intellectual life. Scholars of autobiography regard them as
+    major contributions to the genre, comparable to Rousseau's Confessions.
+
+    Feminist scholars have studied the memoirs as philosophical texts, showing how Beauvoir used narrative to explore freedom, embodiment and situation. Later publications of her letters and diaries
+    revealed aspects of her life, including relationships with women, that the memoirs had concealed, prompting re-evaluation.
+
+    The memoirs also raise questions about Beauvoir's representation of Sartre and of her own role as a philosopher. They remain her most popular works. They are also prized as a portrait of Parisian intellectual life in the mid-twentieth century.
+  context: |
+    Beauvoir began writing her memoirs in the mid-1950s, after the success of The Second Sex and The Mandarins. Memoirs of a Dutiful Daughter (Mémoires d'une jeune fille rangée) was published in
+    1958 and was an immediate success.
+
+    The memoirs include her account of her friendship with Élisabeth Lacoin ("Zaza"), whose early death she attributed partly to the constraints of bourgeois morality. Later volumes covered the war, the Occupation and the Algerian War, during which Beauvoir campaigned against the French army's use of torture and supported the cause of Djamila Boupacha.
+  contrast: |
+    Augustine's Confessions narrated a conversion to God; Beauvoir's memoirs narrated a conversion away from faith to freedom and philosophy. Rousseau's Confessions sought to reveal a self in all its
+    truth, a model of candid autobiography.
+
+    Montaigne's essays explored the self through reflection rather than narrative, but shared Beauvoir's view that examining one's own life can illuminate the human condition. Beauvoir's memoirs differ from all three in placing a woman's situation and the history of her time at the centre. They remain unique. They are widely read.
+  quotes:
+  - text: I was born at four o'clock in the morning on the 9th of January 1908.
+    source: Memoirs of a Dutiful Daughter, part 1 (tr. James Kirkup)
+  - text: I wanted to be loved, I wanted to be admired; but above all I wanted to know.
+    source: The Prime of Life (1960), paraphrase
