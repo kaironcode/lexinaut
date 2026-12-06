@@ -1,0 +1,314 @@
+id: wittgenstein
+name: Ludwig Wittgenstein
+fullName: Ludwig Josef Johann Wittgenstein
+born: 1889
+died: 1951
+group: analytic
+wiki: Ludwig Wittgenstein
+sep: wittgenstein
+tradition: Analytic philosophy; philosophy of language; ordinary language philosophy
+lived: |
+  Born in 1889 in Vienna into one of the richest families in Austria-Hungary, the youngest of eight children of the steel magnate Karl Wittgenstein; three of his brothers took their own lives. He studied engineering in Berlin and aeronautics in Manchester before going to Cambridge in 1911 to study with Russell. He served in the Austrian army in the First World War, writing the Tractatus Logico-Philosophicus in the trenches and in an Italian prisoner-of-war camp. Believing he had solved philosophy's problems, he gave away his fortune and worked as a schoolteacher in rural Austria, as a gardener at a monastery, and as the architect of a house in Vienna for his sister. He returned to Cambridge in 1929, became professor in 1939, and worked as a hospital porter in London during the Second World War. He died of cancer in Cambridge in 1951; his last words were reportedly "Tell them I've had a wonderful life."
+giveaways:
+- wittgenstein
+- wittgensteinian
+- tractatus
+- philosophical investigations
+- vienna
+overview: |
+  Ludwig Wittgenstein was an Austrian-British philosopher, one of the most influential of the twentieth century, who produced two very different
+  philosophies, each of which transformed the field. Intense, ascetic and demanding, he published only one philosophical book in his lifetime, yet his
+  ideas shaped analytic philosophy, the philosophy of language and mind, and much else.
+
+  In the Tractatus Logico-Philosophicus (1921), Wittgenstein argued that language pictures the world. The world consists of facts; a proposition is a logical
+  picture of a possible fact, and the structure of language mirrors the structure of reality. What can be said at all can be said clearly; what cannot be
+  said, ethics, aesthetics, the meaning of life, the mystical, can only be shown. The book ends: "Whereof one cannot speak, thereof one must be silent."
+
+  After years away from philosophy, Wittgenstein rejected many of the Tractatus's ideas. In the Philosophical Investigations, published posthumously in 1953,
+  he argued that the meaning of a word is its use in the language, and that language consists of many "language games" embedded in "forms of life".
+  Words like "game" have no common essence, only "family resemblances". He argued that a purely private language, intelligible only to its speaker, is
+  impossible, and examined what it is to follow a rule.
+
+  For the later Wittgenstein, philosophical problems arise when "language goes on holiday": they are confusions produced by misunderstanding the workings of
+  our language, and the task of philosophy is to dissolve them, to "show the fly the way out of the fly-bottle".
+quotes:
+- text: The limits of my language mean the limits of my world.
+  source: Tractatus Logico-Philosophicus, 5.6 (1921)
+- text: Philosophy is a battle against the bewitchment of our intelligence by means of language.
+  source: Philosophical Investigations, §109 (1953)
+- text: What is your aim in philosophy? — To show the fly the way out of the fly-bottle.
+  source: Philosophical Investigations, §309 (1953)
+concepts:
+- id: picture-theory
+  title: A proposition is a picture of reality
+  linkName: Picture theory of language
+  wiki: Picture theory of language
+  distractors:
+  - russell
+  - frege
+  - aristotle
+  prompt: |
+    In 1914, a young Austrian soldier read in a magazine about a court case in Paris over a traffic accident. The lawyers had used a model, with toy cars and dolls, to represent the
+    accident. It struck him that the model could represent the accident because its parts corresponded to the real cars and people, and the arrangement of the parts corresponded to their
+    arrangement in the event.
+
+    Perhaps, he thought, a proposition works in the same way. A proposition is a picture of reality. Its elements, names, stand for objects; and the way the names are combined shows how
+    the objects are combined in a possible state of affairs. If the objects really are arranged that way, the proposition is true; if not, false.
+
+    A picture cannot depict its own form of representation, he added. It can only display it. And so there are things that cannot be said, but only shown.
+  statement:
+    text: |
+      A proposition is a picture of reality. A proposition is a model of reality as we imagine it.
+    source: Tractatus Logico-Philosophicus, 4.01 (1921), tr. D. F. Pears and B. F. McGuinness
+  meaning: |
+    The picture theory is the central idea of Wittgenstein's Tractatus Logico-Philosophicus. It holds that a meaningful proposition is a logical picture of a possible state of affairs. Just
+    as a picture represents a scene by sharing its structure, a proposition represents a fact by sharing its logical form.
+
+    According to the Tractatus, the world is the totality of facts, not of things. Facts are composed of atomic facts, combinations of simple objects. Language consists of propositions,
+    which are truth-functions of elementary propositions, which in turn are combinations of names standing for simple objects. An elementary proposition is true if the objects are
+    combined as the names are.
+
+    The theory has a striking consequence. A proposition can show its logical form, but cannot say it. Logic, ethics, aesthetics and the meaning of life cannot be expressed in meaningful
+    propositions; they can only be shown. Even the propositions of the Tractatus itself are, strictly speaking, nonsense, a ladder that must be thrown away after one has climbed it. It is a theory of extraordinary austerity.
+  interpretations: |
+    The Tractatus influenced the Vienna Circle, whose members read it as supporting their view that metaphysics is meaningless, though Wittgenstein disagreed with their positivist reading,
+    insisting that what cannot be said is often what matters most.
+
+    The "resolute" or "New Wittgenstein" reading, developed by Cora Diamond and James Conant, holds that the Tractatus's propositions are to be recognised as plain nonsense, and that the
+    book's aim is therapeutic, not doctrinal. Traditional readers hold that Wittgenstein meant to convey ineffable insights.
+
+    The picture theory itself was abandoned by Wittgenstein, who later criticised the idea that all language works by representing facts. Philosophers of science and cognitive scientists have revived the general idea of representation by structural similarity, or isomorphism, in theories of scientific models and mental maps, without adopting the full metaphysics of the Tractatus.
+  context: |
+    Wittgenstein composed the Tractatus during the First World War, while serving in the Austrian army on the Eastern and Italian fronts, and completed it in 1918. He sent the manuscript to
+    Russell from an Italian prisoner-of-war camp. It was published in German in 1921 and in an English translation, with Russell's introduction, in 1922.
+
+    The work built on Frege's and Russell's logic, but went beyond them in claiming that logic reveals the limits of what can be said. It was the only book he published.
+  contrast: |
+    Russell's logical atomism also held that language mirrors the structure of the world, but Russell was less concerned with what cannot be said and disagreed with Wittgenstein about the
+    ineffable. Frege distinguished sense and reference and held that thoughts are objective; Wittgenstein's picture theory focused on the shared form of language and reality.
+
+    Aristotle held that spoken words are symbols of mental experiences, which are likenesses of things, an early representational theory of meaning. The later Wittgenstein criticised all such theories. He called it a grave mistake.
+  quotes:
+  - text: A proposition is a picture of reality.
+    source: Tractatus Logico-Philosophicus, 4.01 (tr. Pears and McGuinness)
+  - text: What can be shown, cannot be said.
+    source: Tractatus Logico-Philosophicus, 4.1212 (tr. Pears and McGuinness)
+- id: whereof-silent
+  title: What we cannot speak about
+  linkName: Tractatus Logico-Philosophicus
+  wiki: Tractatus Logico-Philosophicus
+  distractors:
+  - kant
+  - carnap
+  - pseudo-dionysius
+  prompt: |
+    A slim book, composed in numbered propositions during the First World War, claimed in its preface to have solved the problems of philosophy, while adding that this showed how little is
+    achieved when these problems are solved.
+
+    Its author argued that meaningful language can only describe facts in the world. But the most important things are not facts in the world: the meaning of life, the value of things,
+    what is good and beautiful, the existence of the world itself. These cannot be expressed in meaningful propositions. Not how the world is, he wrote, is the mystical, but that it is.
+
+    The book's own propositions, he admitted, were an attempt to say what can only be shown. Anyone who understood him would recognise them as nonsense, and throw away the ladder after
+    climbing up it. The book ended with a single sentence.
+  statement:
+    text: |
+      My propositions serve as elucidations in the following way: anyone who understands me eventually recognizes them as nonsensical, when he has used them — as steps — to climb up beyond them. ... What we cannot speak about we must pass over in silence.
+    source: Tractatus Logico-Philosophicus, 6.54 and 7 (1921), tr. D. F. Pears and B. F. McGuinness
+  meaning: |
+    The final propositions of the Tractatus draw the consequences of its theory of language. If meaningful propositions are pictures of possible facts, then whatever is not a fact cannot be
+    meaningfully said. This includes ethics and aesthetics, which concern value rather than facts; the meaning of life; the metaphysical subject; and the mystical, the feeling of the world
+    as a limited whole.
+
+    Wittgenstein did not mean that these things are unimportant. On the contrary, he wrote to a publisher that the book's point was ethical, and that it consisted of two parts: what was
+    written, and what was not written, and that the second part was the important one. The limits of language mark out the realm of the sayable from the inside, leaving the most important
+    matters to be shown in how one lives.
+
+    The Tractatus even applies this to itself. Its own propositions attempt to say what can only be shown, and are therefore nonsensical. They are a ladder to be thrown away. The book ends with
+    the famous proposition 7: "Whereof one cannot speak, thereof one must be silent."
+  interpretations: |
+    The closing propositions of the Tractatus have been read in sharply different ways. The logical positivists took them as a dismissal of metaphysics and ethics as meaningless. Others,
+    including Paul Engelmann, Wittgenstein's friend, emphasised that Wittgenstein regarded the unsayable as supremely important, an attitude close to religious mysticism.
+
+    The resolute readers argue that the book's own propositions are simply nonsense and that its aim is to free us from the illusion that there are ineffable truths. Others find this
+    reading implausible given Wittgenstein's remarks about the mystical.
+
+    The final proposition has become one of the most quoted lines in philosophy, and has been set to music and cited in art and literature. It remains a central puzzle in Wittgenstein scholarship.
+  context: |
+    Wittgenstein wrote to the publisher Ludwig von Ficker in 1919 that the book's point was ethical. His wartime notebooks combine logical reflections with entries on God, the meaning of life
+    and the will, written under fire on the Eastern Front, where he volunteered for the most dangerous posts.
+
+    He was influenced by Schopenhauer, Tolstoy's religious writings, Kierkegaard and the Viennese culture of his time, including the writer Karl Kraus and the architect Adolf Loos. He believed the book finished philosophy and left it behind for over a decade.
+  contrast: |
+    Kant limited knowledge to appearances to make room for faith, a parallel to Wittgenstein's limiting of the sayable to make room for the unsayable. Rudolf Carnap and the Vienna Circle
+    took the limits of language as showing that metaphysics is meaningless, ignoring Wittgenstein's reverence for the inexpressible.
+
+    Negative theologians, such as Pseudo-Dionysius, held that God transcends all concepts and can be approached only by negation and silence. The later Wittgenstein, by contrast, abandoned the sharp line between saying and showing, turning to the many ordinary uses of language.
+  quotes:
+  - text: What we cannot speak about we must pass over in silence.
+    source: Tractatus Logico-Philosophicus, 7 (tr. Pears and McGuinness)
+  - text: It is not how things are in the world that is mystical, but that it exists.
+    source: Tractatus Logico-Philosophicus, 6.44 (tr. Pears and McGuinness)
+- id: language-games
+  title: Meaning as use
+  linkName: Language game (philosophy)
+  wiki: Language game (philosophy)
+  distractors:
+  - augustine
+  - austin
+  - frege
+  prompt: |
+    Imagine, a philosopher suggested, a builder and his assistant. The builder calls out "Slab!", and the assistant brings a slab. "Block!", and he brings a block. "Pillar!", and he brings
+    a pillar. This is a complete primitive language. The words do not describe anything; they are part of an activity. Their meaning lies in what is done with them.
+
+    Now think, he wrote, of how many different things we do with words: giving orders and obeying them, describing an object, reporting an event, telling a joke, asking, thanking,
+    cursing, greeting, praying. The idea that all words name things, and all sentences describe facts, is like thinking that all the tools in a toolbox do the same job.
+
+    For a large class of cases, he proposed, the meaning of a word is its use in the language. And to imagine a language is to imagine a form of life.
+  statement:
+    text: |
+      For a large class of cases — though not for all — in which we employ the word "meaning" it can be defined thus: the meaning of a word is its use in the language.
+    source: Philosophical Investigations, §43 (1953), tr. G. E. M. Anscombe
+  meaning: |
+    In the Philosophical Investigations, Wittgenstein rejected the picture of language he had held in the Tractatus, and that he traced back to Augustine: the view that words name objects
+    and that sentences are combinations of names. Instead, he argued that meaning is use: to understand a word is to know how to use it within the activities in which it plays a role.
+
+    He introduced the concept of "language games" (Sprachspiele) to highlight the variety of these activities. A language game is a pattern of linguistic and non-linguistic activity, such as
+    the builders' game, giving orders, describing, telling stories, making jokes. Language is not a single system with a single function, but a motley of games, like a city with old and new
+    quarters.
+
+    Language games are embedded in "forms of life" (Lebensformen), the shared practices, customs and natural reactions of a community. Speaking a language is part of an activity, a form of
+    life. Understanding meaning, therefore, requires attending to the role words play in human life, not seeking hidden mental or logical essences.
+  interpretations: |
+    The idea that meaning is use was enormously influential in mid-twentieth-century philosophy, especially in Oxford "ordinary language philosophy", represented by J. L. Austin, Gilbert Ryle
+    and P. F. Strawson, and it influenced speech act theory, pragmatics and sociolinguistics.
+
+    Critics have argued that "meaning is use" is too vague to serve as a theory of meaning, and that systematic semantics, as developed by Donald Davidson and formal semanticists, is needed.
+    Defenders reply that Wittgenstein did not intend a theory, but a corrective to philosophical confusion.
+
+    The concept of language games has been applied in sociology, anthropology, literary theory and by Jean-François Lyotard in his account of postmodernity. Robert Brandom's inferentialism and Michael Dummett's theory of meaning developed use-based views more systematically.
+  context: |
+    The Philosophical Investigations was published in 1953, two years after Wittgenstein's death, in a German–English edition translated by his student Elizabeth Anscombe. It begins with
+    a quotation from Augustine's Confessions describing how he learned language by being shown objects, which Wittgenstein used to represent the picture of language he rejected.
+
+    Wittgenstein developed these ideas in lectures at Cambridge from the 1930s, recorded in The Blue and Brown Books. Wittgenstein worked on the manuscript for over a decade and was never satisfied with it. He kept revising it.
+  contrast: |
+    Augustine described learning language as learning the names of objects pointed out by adults, the picture Wittgenstein criticised. Frege held that words have senses that determine their
+    reference, and that meaning is objective and independent of use.
+
+    J. L. Austin, influenced by similar ideas, developed speech act theory, distinguishing what we do in saying something, such as promising or warning, a systematic version of Wittgenstein's
+    insight. Later pragmatists, such as Robert Brandom, developed systematic use-based theories of meaning, which Wittgenstein himself might have resisted as too theoretical.
+  quotes:
+  - text: The meaning of a word is its use in the language.
+    source: Philosophical Investigations, §43 (tr. G. E. M. Anscombe)
+  - text: To imagine a language means to imagine a form of life.
+    source: Philosophical Investigations, §19 (tr. G. E. M. Anscombe)
+- id: family-resemblance
+  title: What all games have in common
+  linkName: Family resemblance
+  wiki: Family resemblance
+  distractors:
+  - plato
+  - socrates
+  - aristotle
+  prompt: |
+    Consider, an Austrian philosopher wrote, the proceedings that we call "games": board games, card games, ball games, Olympic games, and so on. What is common to them all? Don't say,
+    "There must be something common, or they would not be called games", but look and see whether there is anything common to all.
+
+    Are they all amusing? Compare chess with noughts and crosses. Is there always winning and losing, or competition between players? Think of patience. Is skill involved? Think of games
+    of pure chance. If you look, you will not see something common to all, but similarities, relationships, and a whole series of them at that.
+
+    We see, he wrote, a complicated network of similarities overlapping and criss-crossing, like the resemblances between members of a family: build, features, colour of eyes, gait,
+    temperament.
+  statement:
+    text: |
+      I can think of no better expression to characterize these similarities than "family resemblances"; for the various resemblances between members of a family: build, features, colour of eyes, gait, temperament, etc. etc. overlap and criss-cross in the same way. — And I shall say: "games" form a family.
+    source: Philosophical Investigations, §67 (1953), tr. G. E. M. Anscombe
+  meaning: |
+    Family resemblance is Wittgenstein's term for the way many concepts are unified not by a single common feature, an essence shared by all instances, but by a network of overlapping
+    similarities. Some games share competition; others share skill or luck or amusement; but no single feature runs through all of them. Like members of a family, games resemble one another
+    in different ways.
+
+    This idea challenged a long philosophical tradition, going back to Socrates and Plato, that to understand a concept is to find its definition, the necessary and sufficient conditions
+    for its application. Wittgenstein argued that this "craving for generality" leads philosophers astray, since many concepts, such as game, language, number and art, do not have such
+    definitions.
+
+    Concepts with blurred edges, he added, are still concepts. We use the word "game" competently without a definition, extending it to new cases by analogy. Demanding sharp boundaries
+    everywhere misunderstands how our concepts work. An instance can belong to a family without sharing any one feature with every other member. What holds the concept together is the overlapping pattern, like a thread spun of many fibres, none of which runs its whole length.
+  interpretations: |
+    The concept of family resemblance has been influential in philosophy and beyond. Morris Weitz applied it to aesthetics, arguing that "art" is an open concept that cannot be defined.
+    Cognitive psychologists, especially Eleanor Rosch, developed "prototype theory", showing that people categorise objects by similarity to typical examples rather than by definitions.
+
+    Critics argue that family resemblance is too permissive: anything resembles anything in some respect, so the concept needs constraints. Others, such as Bernard Suits, attempted to show
+    that games can be defined after all.
+
+    The idea is also used in debates about the definition of religion, culture and other contested concepts. Its influence extends across philosophy and cognitive science. Philosophers of biology have applied it to the concept of species.
+  context: |
+    The discussion of family resemblance appears in sections 65–71 of the Philosophical Investigations, in response to an imagined objection that Wittgenstein has failed to say what the
+    essence of a language game, and hence of language, is.
+
+    Wittgenstein had already discussed the "craving for generality" and the contempt for the particular case in The Blue Book (1933–34), dictated to his Cambridge students. He illustrated the idea with the image of a thread, whose strength lies not in one fibre running through its whole length, but in the overlapping of many fibres. The discussion is among the most often cited passages of the book.
+  contrast: |
+    Socrates sought definitions of concepts such as courage and justice, assuming that all instances share a common essence; Wittgenstein argued that many concepts lack such essences. Plato
+    held that things are what they are by participating in a single Form.
+
+    Aristotle defined things by genus and difference, specifying essential properties, a model of definition Wittgenstein's family resemblance challenged. Prototype theorists in psychology, like Eleanor Rosch, later found empirical support for Wittgenstein's view, showing that people judge category membership by similarity to typical members, not by checking definitions.
+  quotes:
+  - text: Don't think, but look!
+    source: Philosophical Investigations, §66 (tr. G. E. M. Anscombe)
+  - text: And I shall say, "games" form a family.
+    source: Philosophical Investigations, §67 (tr. G. E. M. Anscombe)
+- id: private-language
+  title: The beetle in the box
+  linkName: Private language argument
+  wiki: Private language argument
+  distractors:
+  - descartes
+  - locke
+  - ryle
+  prompt: |
+    Suppose, a philosopher wrote, everyone had a box with something in it, which we call a "beetle". No one can look into anyone else's box, and everyone says he knows what a beetle is only
+    by looking at his own. It would be quite possible for everyone to have something different in his box. One might even imagine such a thing constantly changing. Or the box might even be
+    empty.
+
+    Yet the word "beetle" would still have a use in these people's language. And if so, he argued, the thing in the box has no place in the language game at all, not even as a something,
+    for the box might be empty. It cancels out, whatever it is.
+
+    He applied this to sensations like pain. If "pain" meant a private inner object, known only to its owner, it would be like the beetle. But we do talk meaningfully about pain, so its meaning
+    cannot depend on a private object.
+  statement:
+    text: |
+      Suppose everyone had a box with something in it: we call it a "beetle". No one can look into anyone else's box, and everyone says he knows what a beetle is only by looking at his beetle. ... The thing in the box has no place in the language-game at all; not even as a something: for the box might even be empty.
+    source: Philosophical Investigations, §293 (1953), tr. G. E. M. Anscombe
+  meaning: |
+    The private language argument is Wittgenstein's critique of the idea that there could be a language whose words refer to the speaker's private sensations, intelligible only to the speaker.
+    This idea seems natural: I know what "pain" means because I feel pain, and no one else can feel my pain.
+
+    Wittgenstein argued that such a language is impossible. Imagine trying to name a private sensation "S" by concentrating on it and writing "S" in a diary whenever it recurs. There would be
+    no criterion of correctness: whatever seemed right would be right, which means we cannot speak of "right" at all. Meaning requires public criteria, rules whose application can be checked.
+
+    The beetle in the box illustrates the point. If the meaning of "pain" depended on a private object, that object would drop out as irrelevant. Our sensation words, Wittgenstein suggested,
+    are learned and used in connection with public behaviour and circumstances: "pain" replaces and extends natural expressions such as crying. Inner states are real, but their concepts are
+    public.
+  interpretations: |
+    The private language argument is one of the most discussed arguments in twentieth-century philosophy. It was taken to undermine Cartesian views of the mind, in which each person has
+    privileged, private access to their own mental states, and the empiricist view that meanings are private ideas.
+
+    Some read it as supporting behaviourism, though Wittgenstein denied being a behaviourist. Saul Kripke, in Wittgenstein on Rules and Private Language (1982), interpreted it as a sceptical
+    argument about rule-following in general, arguing that meaning depends on a community's agreement. Kripke's reading is controversial but extremely influential.
+
+    The argument continues to shape debates in philosophy of mind about qualia, consciousness and self-knowledge. Its interpretation remains disputed. It is still debated in philosophy of mind.
+  context: |
+    The private language argument occupies sections 243–315 of the Philosophical Investigations, following the discussion of rule-following in sections 138–242, to which it is closely connected.
+    Wittgenstein had discussed related ideas in his lectures in the 1930s.
+
+    The argument targeted not only Cartesian dualism, but also the sense-data theories of Russell and others, and Wittgenstein's own earlier views. Scholars disagree about where exactly the argument begins and ends, and whether it is one argument or several, because Wittgenstein's remarks are scattered, dialogical and often posed as questions rather than claims. The beetle example has become a standard illustration in philosophy courses.
+  contrast: |
+    Descartes held that the mind knows its own states directly and with certainty, while the external world and other minds are known only indirectly; Wittgenstein argued that our concepts
+    of mental states are essentially public. Locke held that words signify ideas in the mind of the speaker.
+
+    Gilbert Ryle, in The Concept of Mind (1949), attacked the "ghost in the machine", the Cartesian picture of the mind as a private inner theatre, in a spirit close to Wittgenstein's. Contemporary qualia theorists defend private experience. The debate continues.
+  quotes:
+  - text: The thing in the box has no place in the language-game at all.
+    source: Philosophical Investigations, §293 (tr. G. E. M. Anscombe)
+  - text: An "inner process" stands in need of outward criteria.
+    source: Philosophical Investigations, §580 (tr. G. E. M. Anscombe)

@@ -1,0 +1,321 @@
+id: heidegger
+name: Martin Heidegger
+fullName: Martin Heidegger
+born: 1889
+died: 1976
+group: continental
+wiki: Martin Heidegger
+sep: heidegger
+tradition: Phenomenology; existential and hermeneutic philosophy
+lived: |
+  Born in 1889 in Messkirch, a small Catholic town in Baden, the son of a sexton. Intended for the priesthood, he studied theology and then philosophy at Freiburg, where he became Husserl's assistant. He taught at Marburg from 1923, where he had an affair with his student Hannah Arendt, and published Being and Time in 1927, which made him famous. He succeeded Husserl at Freiburg in 1928. In 1933 he joined the Nazi Party and became rector of the university, giving speeches supporting the regime; he resigned the rectorship after a year but remained a party member until 1945. After the war, a denazification committee banned him from teaching until 1951. He spent much time at his hut in Todtnauberg in the Black Forest, writing on technology, language, poetry and dwelling. His private "Black Notebooks", published from 2014, revealed antisemitic passages. He died in Freiburg in 1976 and was buried in Messkirch.
+giveaways:
+- heidegger
+- heideggerian
+- dasein
+- being and time
+- messkirch
+- todtnauberg
+- black forest
+overview: |
+  Martin Heidegger was a German philosopher, widely considered one of the most original and influential thinkers of the twentieth century, and one of the
+  most controversial because of his involvement with National Socialism. His work transformed phenomenology and shaped existentialism, hermeneutics,
+  deconstruction and much of continental philosophy.
+
+  Heidegger's central question was the question of being: what does it mean for something to be? He argued that Western philosophy since Plato had forgotten
+  this question, treating being as just another thing, the highest being or the most general property. In Being and Time (1927), he approached the question
+  through an analysis of the being that asks it: human existence, which he called Dasein, "being-there".
+
+  Dasein is not a subject contemplating objects, but being-in-the-world, always already engaged with things and others in practical activity. Tools are
+  first encountered as "ready-to-hand", in use, not as objects with properties. Dasein is thrown into a world it did not choose, usually lives in the
+  anonymous mode of "the they", but can become authentic by facing its own death and taking responsibility for its existence. Time, not eternity, is the
+  horizon of being.
+
+  In his later thought, Heidegger turned to the history of being, language, poetry and technology. He argued that modern technology reveals everything as
+  "standing-reserve", resources to be ordered and exploited, and sought a more meditative relation to things. His influence is vast, though his Nazism and
+  antisemitism remain deeply troubling.
+quotes:
+- text: Language is the house of being. In its home man dwells.
+  source: Letter on Humanism (1947)
+- text: Every question is a seeking.
+  source: Being and Time, §2 (1927)
+- text: Only a god can save us.
+  source: Interview with Der Spiegel (1966, published 1976)
+concepts:
+- id: being-in-the-world
+  title: Being-in-the-world
+  linkName: Being-in-the-world
+  wiki: Being-in-the-world
+  distractors:
+  - descartes
+  - husserl
+  - merleau-ponty
+  prompt: |
+    Descartes had pictured the self as a thinking thing, a mind locked inside itself, facing an external world whose very existence needed to be proved. A German philosopher, in a
+    book published in 1927, declared that this whole picture was a mistake. The scandal of philosophy, he wrote, was not that no proof of the external world had yet been given, but that
+    such proofs were expected and attempted again and again.
+
+    We are not, he argued, isolated subjects who must somehow reach out to a world. We are always already in the world, absorbed in it, dealing with things and other people. The
+    carpenter does not first perceive a hammer as an object with properties and then decide to use it. He simply hammers, and the hammer is there for him in its use, almost
+    invisible, part of a web of tasks and purposes.
+
+    Only when the hammer breaks does it stand out as an object to be looked at.
+  statement:
+    text: |
+      The "scandal of philosophy" is not that this proof has yet to be given, but that such proofs are expected and attempted again and again.
+    source: Being and Time, §43 (1927), tr. John Macquarrie and Edward Robinson
+  meaning: |
+    Being-in-the-world (In-der-Welt-sein) is Heidegger's term for the basic structure of human existence, which he called Dasein. It is a unified phenomenon: there is no self apart from a
+    world, and no world apart from the self that inhabits it. Dasein is always already involved with things, others and tasks, rather than first existing as a mind and then relating to
+    external objects.
+
+    Heidegger distinguished two ways in which things show up. Most primordially, things are "ready-to-hand" (zuhanden): equipment encountered in use, defined by its role in practical
+    activity, like a hammer used in building. Things can also be "present-at-hand" (vorhanden): objects observed theoretically, with properties, as in science. The present-at-hand
+    becomes salient especially when equipment breaks down or fails.
+
+    Philosophy since Descartes, Heidegger argued, had wrongly taken the present-at-hand as basic, picturing the world as a collection of objects observed by a detached subject. This
+    made the problem of the external world seem real. Being-in-the-world shows it to be a pseudo-problem, since we are never outside the world to begin with.
+  interpretations: |
+    Heidegger's analysis of being-in-the-world has been enormously influential in philosophy and beyond. Hubert Dreyfus used it to criticise artificial intelligence research that
+    modelled thinking as the manipulation of symbols, arguing that human intelligence depends on embodied, practical skills and background understanding.
+
+    It shaped existentialism, especially Sartre, and Merleau-Ponty's phenomenology of the body. It influenced theories of embodied and situated cognition in cognitive science, and
+    design theory, through Terry Winograd and Fernando Flores.
+
+    Critics argue that Heidegger neglects the body, despite emphasising practical involvement, and that his account of practical life is drawn too narrowly from crafts and tools. Philosophers of mind working on extended and enactive cognition, such as Andy Clark and Alva Noë, frequently cite Heidegger's broken hammer as an early insight into how tools become part of our cognitive and practical lives.
+  context: |
+    The analysis appears in Division One of Being and Time (1927), dedicated to Husserl, which was published in Husserl's phenomenological yearbook. Heidegger presented it as preparatory
+    to the question of the meaning of being, which the book never completed; only the first two of six planned divisions appeared.
+
+    Heidegger's emphasis on practical involvement drew on Aristotle's account of practical wisdom, on Dilthey's philosophy of life, and on his critique of Husserl's focus on
+    consciousness. The book was written quickly, partly to secure his promotion to a professorship.
+  contrast: |
+    Descartes separated the thinking mind from extended matter, creating the problem of how the mind can know the world; Heidegger dissolved this problem by starting with being-in-the-world.
+    Husserl analysed consciousness and its intentional acts, while Heidegger argued that practical engagement precedes conscious representation.
+
+    Merleau-Ponty developed Heidegger's insights by emphasising the lived body as the medium of our being-in-the-world, an aspect he thought Heidegger had neglected. Contemporary analytic philosophers, such as John Haugeland and Mark Wrathall, have reconstructed Heidegger's account in terms of social norms and skilled coping, bringing it into dialogue with Wittgenstein and pragmatism.
+  quotes:
+  - text: The "scandal of philosophy" is not that this proof has yet to be given, but that such proofs are expected and attempted again and again.
+    source: Being and Time, §43 (tr. Macquarrie and Robinson)
+  - text: The less we just stare at the hammer-Thing, and the more we seize hold of it and use it, the more primordial does our relationship to
+      it become.
+    source: Being and Time, §15 (tr. Macquarrie and Robinson)
+- id: being-toward-death
+  title: Being-toward-death
+  linkName: Being-toward-death
+  wiki: Being-toward-death
+  distractors:
+  - epicurus
+  - kierkegaard
+  - sartre
+  prompt: |
+    Everyone knows that people die, a German philosopher observed. We say "one dies", as if death were an event that happens to others, a public fact, something that will come eventually
+    but not yet. This way of talking, he argued, is an evasion. It tranquillises us and hides the truth.
+
+    My death, he insisted, is my ownmost possibility. No one can die for me. It is certain, yet its moment is indefinite; it could come at any time. It is the possibility of the
+    impossibility of any existence at all. And it individualises me: in facing it, I am thrown back on myself, torn away from the comfortable opinions of everyone else.
+
+    Only by anticipating death, by living in the clear awareness of my own finitude, he argued, can I take hold of my existence as a whole and live authentically, rather than drifting
+    through life as anyone and no one.
+  statement:
+    text: |
+      Death is Dasein's ownmost possibility. Being towards this possibility discloses to Dasein its ownmost potentiality-for-Being, in which its very Being is the issue.
+    source: Being and Time, §53 (1927), tr. John Macquarrie and Edward Robinson
+  meaning: |
+    Being-toward-death (Sein zum Tode) is Heidegger's analysis of how human existence relates to its own finitude. Death is not merely the biological end of life, an event in the future,
+    but a possibility that shapes existence throughout. Dasein is always "being-toward" its end.
+
+    Heidegger characterised death as Dasein's "ownmost" possibility, since no one can die for another; as "non-relational", since in facing it all relations to others are severed; as
+    "certain" yet "indefinite", since we know it will come but not when; and as "not to be outstripped", since it is the final possibility. It is the possibility of the impossibility of
+    existence.
+
+    In everyday life, Dasein flees from death into "the they" (das Man), the anonymous public, saying "one dies" and treating death as someone else's affair. Authentic being-toward-death,
+    by contrast, involves "anticipation" (Vorlaufen): facing death with resolute clarity. This frees Dasein from the dominance of public opinion and allows it to grasp its existence as a
+    whole and choose its own possibilities. Mortality, for Heidegger, gives life its shape.
+  interpretations: |
+    Heidegger's analysis of death influenced existentialism, theology and psychology. Sartre, however, disagreed, arguing that death is absurd and comes from outside, robbing life of
+    meaning rather than conferring it. Emmanuel Levinas argued that the death of the other, not my own death, is ethically primary.
+
+    Existential psychotherapists, such as Irvin Yalom, drew on Heidegger's idea that confronting mortality can lead to a more authentic life. Theologians, including Rudolf Bultmann,
+    used it to interpret Christian ideas of faith and decision.
+
+    Critics have found the analysis bleak or abstract, and some have connected Heidegger's rhetoric of resoluteness with his political choices in 1933. Contemporary philosophers of death, such as Samuel Scheffler, have revisited the question of how mortality gives structure and value to human projects, often in critical dialogue with Heidegger's account.
+  context: |
+    The analysis of being-toward-death appears in Division Two of Being and Time, in the chapter "Dasein's Possibility of Being-a-Whole, and Being-towards-Death". It follows the analysis
+    of anxiety, in which Dasein confronts the nothingness of its existence.
+
+    Heidegger drew on Kierkegaard's analysis of anxiety and on Tolstoy's The Death of Ivan Ilyich, which he cited as a depiction of the everyday evasion of death. Heidegger argued that death must be understood existentially, as a way of being, not biologically as the end of an organism, and that only this existential understanding can ground the medical and biological concepts of death. The analysis forms the turning point of the book.
+  contrast: |
+    Epicurus argued that death is nothing to us, since when we are, death is not, and when death is, we are not; Heidegger held that death shapes existence throughout. Kierkegaard
+    emphasised the individual's relation to death and eternity in religious terms.
+
+    Sartre rejected Heidegger's view, arguing that death is an external, absurd fact that cannot be my own possibility, since it removes all possibilities and turns my life over to others. Levinas, Heidegger's former student, placed the death of the other at the centre. The debate continues.
+  quotes:
+  - text: Death is Dasein's ownmost possibility.
+    source: Being and Time, §53 (tr. Macquarrie and Robinson)
+  - text: As soon as man comes to life, he is at once old enough to die.
+    source: Being and Time, §48 (tr. Macquarrie and Robinson), quoting a medieval saying
+- id: das-man
+  title: Living as anyone and no one
+  linkName: Das Man
+  wiki: Das Man
+  distractors:
+  - kierkegaard
+  - nietzsche
+  - tocqueville
+  prompt: |
+    We take pleasure and enjoy ourselves as they take pleasure, a German philosopher wrote in 1927. We read, see and judge about literature and art as they see and judge. We find
+    shocking what they find shocking. But who are "they"? Not this person or that, not some definite group, not the sum of all. The "they" is nobody in particular, and yet it prescribes
+    the kind of being of everydayness.
+
+    In everyday life, he argued, we are not really ourselves. We do what one does, think what one thinks, say what one says. Public opinion relieves us of responsibility; it makes every
+    decision for us and takes away our burden. This is comfortable, but it levels down every possibility, every originality, into the average.
+
+    Everyone is the other, he wrote, and no one is himself.
+  statement:
+    text: |
+      We take pleasure and enjoy ourselves as they take pleasure; we read, see, and judge about literature and art as they see and judge. ... The "they", which is nothing definite, and which all are, though not as the sum, prescribes the kind of Being of everydayness.
+    source: Being and Time, §27 (1927), tr. John Macquarrie and Edward Robinson
+  meaning: |
+    Das Man, translated as "the they" or "the one", is Heidegger's term for the anonymous public self that dominates everyday existence. In daily life, Dasein understands itself and its
+    possibilities in terms of what "one" does: one dresses this way, one holds these opinions, one finds this shocking. The "they" is not any specific group of people, but an impersonal
+    normativity in which everyone participates.
+
+    Heidegger described several features of the "they". It levels down all possibilities to the average. It disburdens Dasein of responsibility, since no one in particular decides. It
+    tranquillises, giving the impression that everything is in order. Its modes of discourse are "idle talk" (Gerede), curiosity and ambiguity: chatter about things without genuine
+    understanding.
+
+    Living in the "they" is inauthentic, but it is not simply a moral failing. It is the normal condition of everyday life, a necessary structure of being-with-others. Authenticity does not
+    escape the "they" entirely, but is a modification of it, achieved by taking up one's possibilities as one's own. We are all, at first, the they.
+  interpretations: |
+    Heidegger's analysis of das Man has been read as a powerful critique of conformity, mass society and public opinion, comparable to Kierkegaard's critique of "the public" and
+    Nietzsche's attack on herd morality. It influenced Sartre's notion of bad faith and critiques of consumer culture and mass media.
+
+    Some critics see in it an elitist contempt for ordinary people and democracy, linked to Heidegger's political views. Others, such as Hubert Dreyfus, emphasise that the "they" is also
+    the source of shared norms and intelligibility, without which no meaningful world would be possible.
+
+    The concept remains influential in social philosophy and in discussions of authenticity and social media. Contemporary critics of digital culture have also revived Heidegger's account of idle talk and curiosity to describe online chatter and endless scrolling.
+  context: |
+    The analysis of das Man appears in Division One of Being and Time, in the chapter on "Being-with" and "Being-one's-Self". Heidegger wrote in Weimar Germany, a period of rapid
+    urbanisation, mass media and political turmoil, which many intellectuals experienced as a crisis of culture.
+
+    The analysis drew on Kierkegaard's critique of "the public" and "the crowd" in The Present Age, which Heidegger read closely. Heidegger insisted, however, that his analysis was descriptive and ontological, not moralising, and that the they is a positive structure of existence, not merely a decline, a claim many readers have found difficult to reconcile with his evidently critical tone.
+  contrast: |
+    Kierkegaard criticised "the public" as an abstraction that levels individuals, a forerunner of Heidegger's das Man. Nietzsche attacked herd morality and the conformity of modern
+    culture, calling for individuals who create their own values.
+
+    Tocqueville warned that democratic societies tend toward a soft despotism of conformity and the tyranny of majority opinion, an earlier analysis of the same phenomenon. Sartre's analysis of bad faith, the flight from freedom into fixed roles and the opinions of others, developed Heidegger's account into a sharper moral critique, as did David Riesman's sociological study of other-directed character in The Lonely Crowd.
+  quotes:
+  - text: Everyone is the other, and no one is himself.
+    source: Being and Time, §27 (tr. Macquarrie and Robinson)
+  - text: The "they", which is nothing definite, and which all are ... prescribes the kind of Being of everydayness.
+    source: Being and Time, §27 (tr. Macquarrie and Robinson)
+- id: question-concerning-technology
+  title: Everything as standing-reserve
+  linkName: The Question Concerning Technology
+  wiki: The Question Concerning Technology
+  distractors:
+  - marx
+  - ellul
+  - adorno
+  prompt: |
+    An old wooden bridge over the Rhine, a German philosopher observed in 1953, lets the river flow on as a river. But a hydroelectric plant set into the Rhine transforms it. The river
+    becomes a water-power supplier, a source of energy to be extracted, stored and distributed. Even the river as landscape becomes an object on call for inspection by a tour group
+    ordered there by the vacation industry.
+
+    The essence of modern technology, he argued, is not machines or tools. It is a way of revealing the world, in which everything shows up as a resource, "standing-reserve", waiting
+    to be ordered, optimised and used. Forests become timber, rivers become power, and human beings themselves become human resources.
+
+    The danger, he warned, is not that machines might break down or explode. It is that this way of seeing could become the only one, blocking every other way in which things might be.
+  statement:
+    text: |
+      The revealing that rules in modern technology is a challenging, which puts to nature the unreasonable demand that it supply energy that can be extracted and stored as such.
+    source: The Question Concerning Technology (1954), tr. William Lovitt
+  meaning: |
+    "The Question Concerning Technology" (1954) is Heidegger's most influential essay on modern technology. He argued that technology is not merely a set of instruments or a means to
+    human ends, but a way of "revealing" (Entbergen) the world, a mode in which things come to presence.
+
+    Ancient craft, like the silversmith making a chalice, "brought forth" things, letting them emerge in cooperation with nature. Modern technology, by contrast, "challenges forth"
+    (herausfordern) nature, demanding that it yield energy and resources. Under this mode of revealing, everything appears as "standing-reserve" (Bestand), stock to be ordered and
+    used. Heidegger called the essence of technology Gestell, usually translated "enframing", the framework that orders everything as resource.
+
+    The supreme danger of enframing is that it may conceal all other ways of revealing, so that human beings come to see themselves, too, as mere resources. Yet Heidegger quoted
+    Hölderlin: "where danger is, grows the saving power also". By reflecting on the essence of technology and attending to art and poetry, we might open a freer relationship to it.
+  interpretations: |
+    Heidegger's essay has been influential in philosophy of technology, environmental philosophy and media theory. Thinkers such as Albert Borgmann, Hubert Dreyfus and Don Ihde
+    developed or criticised his views, and his ideas resonate with critiques of the exploitation of nature and the commodification of human life.
+
+    Critics argue that Heidegger's account is too sweeping and pessimistic, treating technology as a single destiny and neglecting its diversity and its emancipatory potential. Some
+    object that his romantic image of pre-modern craft is nostalgic.
+
+    Others have pointed out uncomfortable passages in his lectures comparing mechanised agriculture to the manufacture of corpses in gas chambers, a comparison widely condemned. Today it is widely read in debates about digital technology and artificial intelligence. Its influence keeps growing.
+  context: |
+    The essay grew out of lectures given in Bremen in 1949, under the title "Insight into That Which Is", and was delivered in revised form in Munich in 1953 and published in 1954. It
+    belongs to Heidegger's later thought, after the "turn" (Kehre) from the analysis of Dasein to the history of being.
+
+    Heidegger wrote in the aftermath of the Second World War, at the beginning of the nuclear age and of rapid technological transformation in Germany. The Bremen lectures were his first public talks after the ban on teaching.
+  contrast: |
+    Marx analysed technology within the capitalist mode of production, as a means of increasing surplus value and dominating labour; Heidegger saw technology as a mode of revealing beyond
+    economics. Jacques Ellul described "technique" as an autonomous force shaping all of modern society, a view close to Heidegger's.
+
+    Adorno and Horkheimer analysed "instrumental reason" as the domination of nature and humans, a parallel critique within the Marxist tradition of the Frankfurt School. Later philosophers of technology, such as Andrew Feenberg, sought a more democratic and pluralistic account of how technology could be reshaped by those who use it.
+  quotes:
+  - text: The essence of technology is by no means anything technological.
+    source: The Question Concerning Technology (1954), tr. William Lovitt
+  - text: But where danger is, grows the saving power also.
+    source: The Question Concerning Technology (1954), quoting Hölderlin
+- id: question-of-being
+  title: Why is there something rather than nothing?
+  linkName: Ontological difference
+  wiki: Ontological difference
+  distractors:
+  - parmenides
+  - leibniz
+  - aquinas
+  prompt: |
+    Do we in our time have an answer to the question of what we really mean by the word "being"? Not at all, a German philosopher wrote at the start of his most famous book. So it is fitting
+    that we should raise anew the question of the meaning of being. But are we nowadays even perplexed at our inability to understand it? Not at all.
+
+    Philosophy since the Greeks, he argued, had forgotten this question. It had studied beings, things that are, and sought the highest being or the most general features of all beings.
+    But it had never asked what being itself means, what it is for anything to be at all. Being is not a being, not a thing among things, not even God. Yet we always already understand it,
+    vaguely, whenever we say "is".
+
+    This forgetting, he thought, shaped the whole history of the West, down to the age of technology.
+  statement:
+    text: |
+      Do we in our time have an answer to the question of what we really mean by the word "being"? Not at all. So it is fitting that we should raise anew the question of the meaning of Being.
+    source: Being and Time, Introduction (1927), tr. John Macquarrie and Edward Robinson
+  meaning: |
+    The question of being (Seinsfrage) is the central question of Heidegger's philosophy. He distinguished between beings (Seiendes), the things that are, and being (Sein) itself, what it
+    means for anything to be. He called this distinction the "ontological difference". Being is not a property, not a thing, not the highest being, but the horizon within which beings
+    show up as beings at all.
+
+    Heidegger argued that Western metaphysics since Plato had forgotten being, treating it as a being: as the Forms, God, substance, subject, will or power. This "forgetfulness of being"
+    culminated in modern technology, which treats everything as resource. Being and Time approached the question through Dasein, the being for whom its own being is an issue, and
+    suggested that being must be understood in terms of time.
+
+    In his later thought, Heidegger turned to the history of being, the different ways being has been understood in Western history, and emphasised language and poetry as the place
+    where being is disclosed. He also returned to Leibniz's question: "Why are there beings at all, rather than nothing?"
+  interpretations: |
+    Heidegger's question of being has been immensely influential in continental philosophy, shaping hermeneutics (Gadamer), deconstruction (Derrida), and postmodern critiques of
+    metaphysics. Derrida's critique of the "metaphysics of presence" developed Heidegger's diagnosis of Western thought.
+
+    Analytic philosophers have often been sceptical. Rudolf Carnap's 1932 essay "Overcoming Metaphysics through Logical Analysis of Language" attacked Heidegger's sentence "the nothing
+    itself nothings" as a paradigm of meaningless metaphysics. Others, like Richard Rorty, saw Heidegger's critique of metaphysics as converging with pragmatism.
+
+    Scholars still debate what Heidegger meant by being and whether the question is meaningful or answerable. Emmanuel Levinas, a student of Heidegger, argued that ethics, not ontology, is first philosophy, and that Heidegger's preoccupation with being neglected the ethical relation to the other person, a critique with growing weight after Heidegger's Nazi involvement became better known.
+  context: |
+    Being and Time opens with a quotation from Plato's Sophist about perplexity over the meaning of "being", and states the aim of working out the question of the meaning of being. The
+    projected answer, in a part titled "Time and Being", was never published as planned.
+
+    Heidegger's 1929 lecture "What Is Metaphysics?" addressed the nothing, and his 1935 lecture course Introduction to Metaphysics began with Leibniz's question. The later Heidegger wrote of the history of being as a series of epochs, each with its own understanding of what it is to be, from the Greek physis to the modern standing-reserve, and suggested that the task of thinking is to prepare for another beginning.
+  contrast: |
+    Parmenides held that being is one, eternal and unchanging, and that non-being cannot be thought, beginning the tradition Heidegger sought to rethink. Leibniz asked why there is
+    something rather than nothing, and answered by appeal to God's sufficient reason.
+
+    Aquinas identified God with being itself (ipsum esse subsistens), a view Heidegger regarded as a form of onto-theology, treating being as the highest being. Carnap regarded the whole question as a pseudo-problem arising from the misuse of language, while Quine treated ontology as the question of what our best theories require to exist, a deflationary approach far from Heidegger's.
+  quotes:
+  - text: Why are there beings at all, rather than nothing?
+    source: Introduction to Metaphysics, ch. 1 (1935), tr. Gregory Fried and Richard Polt
+  - text: The Being of entities "is" not itself an entity.
+    source: Being and Time, §2 (tr. Macquarrie and Robinson)
