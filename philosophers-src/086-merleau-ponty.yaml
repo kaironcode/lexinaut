@@ -1,0 +1,303 @@
+id: merleau-ponty
+name: Maurice Merleau-Ponty
+fullName: Maurice Jean Jacques Merleau-Ponty
+born: 1908
+died: 1961
+group: continental
+wiki: Maurice Merleau-Ponty
+sep: merleau-ponty
+tradition: Phenomenology; existentialism
+lived: |
+  Born in 1908 in Rochefort-sur-Mer, on the Atlantic coast of France; his father, an artillery officer, died when he was five, and he later described an incomparably happy childhood with his mother. He studied at the École Normale Supérieure, where he met Sartre and Simone de Beauvoir, and taught at lycées. He served as an infantry officer in 1939–40 and took part in the Resistance. His Phenomenology of Perception (1945) established his reputation. He co-founded and co-edited Les Temps modernes with Sartre, but broke with him in 1953 over Marxism and the Soviet Union. He taught child psychology at the Sorbonne and in 1952 became, at forty-four, the youngest holder of the chair of philosophy at the Collège de France. He died suddenly of a heart attack in Paris in 1961, aged fifty-three, leaving The Visible and the Invisible unfinished.
+giveaways:
+- merleau-ponty
+- phenomenology of perception
+- visible and the invisible
+- rochefort
+overview: |
+  Maurice Merleau-Ponty was a French phenomenologist, one of the major philosophers of the twentieth century, who placed the body and perception at the
+  centre of philosophy. Against both intellectualism, which treated the mind as a pure thinking subject, and empiricism, which treated perception as the
+  passive reception of sensations, he argued that we experience the world first of all through our living, moving bodies.
+
+  In Phenomenology of Perception (1945), Merleau-Ponty showed that the body is not merely an object among others, but the subject of perception: we perceive
+  and understand through bodily skills, habits and orientations. A blind man's cane becomes part of his body; a typist knows where the keys are in her
+  fingers, not in her head. Perception is not the construction of a picture inside the mind, but an active, embodied engagement with a meaningful world,
+  which always exceeds what we can make explicit. The primacy of perception means that all knowledge is rooted in this pre-reflective experience.
+
+  Merleau-Ponty also wrote on painting, especially Cézanne, on language, on history and politics. In Humanism and Terror (1947) he defended a qualified
+  Marxism, which he later abandoned in Adventures of the Dialectic (1955). In his last, unfinished work, The Visible and the Invisible, he developed the concept
+  of "flesh", the common element of perceiver and perceived.
+
+  His work influenced phenomenology, cognitive science, psychology, feminist philosophy, art theory and the philosophy of embodiment.
+quotes:
+- text: The world is not what I think, but what I live through.
+  source: Phenomenology of Perception, Preface (1945)
+- text: The body is our general medium for having a world.
+  source: Phenomenology of Perception, part 1, ch. 3 (1945)
+- text: We are condemned to meaning.
+  source: Phenomenology of Perception, Preface (1945)
+concepts:
+- id: body-subject
+  title: The body as our way of having a world
+  linkName: Embodied cognition
+  wiki: Phenomenology of Perception
+  distractors:
+  - descartes
+  - husserl
+  - sartre
+  prompt: |
+    Descartes had divided the human being into a thinking mind and a body that was merely an extended machine. A French phenomenologist of the twentieth century argued that this division
+    falsified our experience at its root.
+
+    Consider, he said, a typist who knows where the keys are without having to think about it. Ask her to point to a letter and she may hesitate; but her fingers find it immediately. Or a blind
+    man with a cane: he does not feel the cane pressing against his hand, but feels the pavement at its tip. The cane has become part of his body, an extension of his perception.
+
+    The body, he concluded, is not an object that I have, like a piece of furniture. It is the very means by which I have a world at all: the subject of perception, not its instrument.
+  statement:
+    text: |
+      The body is our general medium for having a world. ... I am not in front of my body, I am in it, or rather I am it.
+    source: Phenomenology of Perception, part 1, chs. 3 and 4 (1945), tr. Colin Smith
+  meaning: |
+    Merleau-Ponty's concept of the "body-subject" or "lived body" (corps propre) holds that the body is not merely a physical object, but the subject of perception and action. We do not perceive the
+    world through a mind that uses the body as an instrument; rather, perceiving is something the body does, through its skills, habits and movements.
+
+    Merleau-Ponty described the body's "motor intentionality": its directedness toward the world in action, prior to explicit thought. We reach for a cup, walk through a doorway, or type on a keyboard
+    without representing these actions to ourselves. Our bodies have a practical understanding of the world, a "body schema", that orients us in space and incorporates tools and habits.
+
+    Merleau-Ponty drew on case studies from neurology and psychology, especially the patient Schneider, who after a brain injury could perform habitual movements but not abstract ones on command.
+    He argued that both empiricism and intellectualism failed to explain such cases, which revealed the body's own intelligence. Thinking, for Merleau-Ponty, is grounded in moving. The body, in short, knows its world.
+  interpretations: |
+    Merleau-Ponty's account of the lived body has been enormously influential in phenomenology, philosophy of mind and cognitive science. It inspired the "embodied cognition" movement, which holds
+    that cognition depends on the body and its interaction with the environment, developed by Francisco Varela, Evan Thompson, Shaun Gallagher and others.
+
+    Hubert Dreyfus used Merleau-Ponty's ideas in criticising classical artificial intelligence and in his account of skill acquisition. Feminist philosophers, such as Iris Marion Young in "Throwing
+    Like a Girl", applied his phenomenology to gendered bodily experience.
+
+    Critics argue that Merleau-Ponty generalised from a male, able-bodied norm, though disability scholars have also drawn on his work. Sports scientists and dancers have also drawn on his account of skill. It remains highly influential. Debate continues.
+  context: |
+    Phenomenology of Perception (Phénoménologie de la perception) was published in 1945, just after the liberation of France. It drew on Husserl's late manuscripts, which Merleau-Ponty had studied
+    at the Husserl Archives in Leuven in 1939, on Heidegger, and on Gestalt psychology and neurology.
+
+    Merleau-Ponty's earlier book, The Structure of Behaviour (1942), had criticised behaviourism and reflex theories of behaviour. The book's discussions of phantom limbs, the case of Schneider, sexuality, speech and space made it unusually rich in empirical detail for a work of philosophy, and it remains a standard text for courses on phenomenology and the philosophy of mind.
+  contrast: |
+    Descartes separated the thinking mind from the mechanical body; Merleau-Ponty argued that the body itself is a subject. Husserl had analysed the lived body (Leib) in his late manuscripts, which
+    Merleau-Ponty developed further.
+
+    Sartre, in Being and Nothingness, sharply distinguished consciousness from the body as in-itself; Merleau-Ponty rejected this dualism, emphasising ambiguity and embodiment. Contemporary enactivists, such as Alva Noë, argue that perception is a kind of skilful bodily activity, developing Merleau-Ponty's account with evidence from cognitive science and the study of sensorimotor contingencies. His influence is wide.
+  quotes:
+  - text: The body is our general medium for having a world.
+    source: Phenomenology of Perception, part 1, ch. 3 (tr. Colin Smith)
+  - text: Consciousness is in the first place not a matter of "I think that" but of "I can".
+    source: Phenomenology of Perception, part 1, ch. 3 (tr. Colin Smith)
+- id: primacy-of-perception
+  title: The primacy of perception
+  linkName: Primacy of perception
+  wiki: The Primacy of Perception
+  distractors:
+  - descartes
+  - locke
+  - galileo
+  prompt: |
+    Science tells us that the world consists of particles, fields and wavelengths, and that colours, sounds and textures are merely the brain's way of representing them. A French philosopher in
+    1946 replied that this gets things backwards.
+
+    All the universe of science, he argued, is built upon the world as directly experienced. Scientists can only measure wavelengths because they first perceive coloured lights; they can only
+    describe atoms because they first live in a world of things with shapes and textures. Science is a second-order expression of that perceived world, a highly refined abstraction from it.
+
+    Perception, then, is not a confused version of scientific knowledge. It is the ground on which all knowledge rests, the original contact with the world that every theory presupposes.
+  statement:
+    text: |
+      All my knowledge of the world, even my scientific knowledge, is gained from my own particular point of view, or from some experience of the world without which the symbols of science would be meaningless.
+    source: Phenomenology of Perception, Preface (1945), tr. Colin Smith
+  meaning: |
+    The primacy of perception is Merleau-Ponty's thesis that perception is the foundational layer of all human experience and knowledge. Before we think, judge or theorise, we perceive, and the
+    perceived world is always already meaningful, organised into figures and backgrounds, things and spaces, oriented around our bodies.
+
+    Merleau-Ponty argued that both empiricism and intellectualism misunderstand perception. Empiricism treats it as the passive reception of atomic sensations, later combined. Intellectualism treats
+    it as a kind of judgement or interpretation by the mind. Both miss the fact that perception is a bodily, pre-reflective engagement with a world that is meaningful from the start, as Gestalt
+    psychology showed.
+
+    Because science is built upon perception, it cannot explain perception away. The scientific picture of the world is an abstraction that presupposes the lived world of perception. Merleau-Ponty did
+    not reject science, but insisted that philosophy must return to the perceived world, the "lifeworld" in Husserl's term, to understand the origins and limits of scientific knowledge. Philosophy begins with seeing. Science, for him, grows out of perception.
+  interpretations: |
+    The primacy of perception has influenced phenomenology, psychology, philosophy of science and art theory. It resonates with ecological psychology, such as J. J. Gibson's theory of affordances,
+    which emphasises that we perceive possibilities for action in the environment.
+
+    Critics have argued that Merleau-Ponty underestimated the extent to which perception is shaped by concepts and language, a point he addressed in later work. Others question whether perception
+    can be as foundational as he claimed, given the influence of scientific knowledge on how we see.
+
+    The thesis has also been influential in architecture and design, where it supports attention to embodied, multisensory experience of space. It has also influenced theories of virtual reality and human-computer interaction. It remains an important reference point.
+  context: |
+    Merleau-Ponty set out the thesis in Phenomenology of Perception (1945) and defended it in a lecture to the Société française de philosophie in 1946, published as "The Primacy of Perception and
+    Its Philosophical Consequences". The lecture prompted debate with philosophers who accused him of relativism.
+
+    His view drew on Gestalt psychology, especially the work of Wolfgang Köhler and Kurt Goldstein, and on Husserl's late concept of the lifeworld. Some critics accused him of confusing philosophy with psychology. He replied that perception already has its own logic.
+  contrast: |
+    Descartes regarded sense perception as confused and unreliable compared with clear and distinct ideas of reason; Merleau-Ponty saw perception as the foundation of all knowledge. Locke treated
+    perception as the reception of simple ideas, an atomistic empiricism Merleau-Ponty rejected.
+
+    Galileo distinguished primary qualities, measurable and real, from secondary qualities, such as colour, which exist only in the perceiver, a distinction Merleau-Ponty criticised. Gibson's ecological psychology developed a similar view independently, holding that perception is direct contact with a meaningful environment, not inference from sensations. Both rejected atomism.
+  quotes:
+  - text: The world is not what I think, but what I live through.
+    source: Phenomenology of Perception, Preface (tr. Colin Smith)
+  - text: To return to things themselves is to return to that world which precedes knowledge.
+    source: Phenomenology of Perception, Preface (tr. Colin Smith)
+- id: cezannes-doubt
+  title: The painter who made visible how the world touches us
+  linkName: Cézanne's Doubt
+  wiki: Paul Cézanne
+  distractors:
+  - kandinsky
+  - heidegger
+  - kant
+  prompt: |
+    Paul Cézanne, a French philosopher recalled, needed one hundred working sessions for a still life and one hundred and fifty sittings for a portrait. Up to his last days he doubted whether his
+    painting had any value, whether it was the work of a genius or the product of a visual disorder.
+
+    The philosopher saw in Cézanne a fellow inquirer. The painter wanted to depict not the world as scientists or traditional painters represented it, with neat outlines and geometric perspective,
+    but the world as it is actually perceived: things emerging, taking shape before our eyes, their colours and forms inseparable, their depth felt rather than calculated. He wanted to paint
+    nature in the process of appearing.
+
+    What Cézanne attempted with paint, the philosopher thought, phenomenology attempted with words: to return to the primordial world of perception.
+  statement:
+    text: |
+      We live in the midst of man-made objects ... Cézanne's painting suspends these habits of thought and reveals the base of inhuman nature upon which man has installed himself.
+    source: '"Cézanne''s Doubt" (1945), tr. Hubert and Patricia Dreyfus'
+  meaning: |
+    In "Cézanne's Doubt" (1945), Merleau-Ponty presented the painter Paul Cézanne as an exemplar of phenomenological vision. Cézanne, he argued, sought to paint the world as it appears in perception,
+    before it is organised by concepts, habits and scientific conventions.
+
+    Traditional painting represented objects with clear outlines and linear perspective, as if seen by a detached geometrical eye. Cézanne abandoned these conventions. His distortions of
+    perspective, his modulation of colour, his refusal to outline objects, captured the way things actually emerge in lived perception: as wholes, with depth, texture and weight, from a particular
+    embodied point of view. He sought to paint "nature" before it is reduced to objects.
+
+    Merleau-Ponty also used Cézanne to reflect on freedom and creativity. Cézanne's art was shaped by his temperament and life, but not determined by them; it was a free response to his situation.
+    The essay thus combined phenomenology of perception with a philosophy of expression and of the relation between life and work. Painting, for him, could do philosophy. It could show how vision works.
+  interpretations: |
+    "Cézanne's Doubt" is one of the most influential essays in the philosophy of art and the phenomenology of painting. It shaped art criticism and theory and inspired painters and critics interested
+    in perception, depth and embodiment.
+
+    Merleau-Ponty developed his reflections on painting in "Eye and Mind" (1961), his last published work, where he argued that the painter "takes his body with him" and that painting reveals how
+    the visible world is born in vision.
+
+    Art historians have debated whether Merleau-Ponty's reading of Cézanne is historically accurate, but it remains a classic of philosophical engagement with art. Painters such as Robert Motherwell and critics such as Clement Greenberg engaged with phenomenological ideas of this kind, and the essay remains widely read in art schools and courses on aesthetics.
+  context: |
+    "Cézanne's Doubt" ("Le doute de Cézanne") was published in 1945 in the journal Fontaine and later in Sense and Non-Sense (1948). It drew on letters and conversations recorded by Cézanne's
+    friends, including Émile Bernard and Joachim Gasquet.
+
+    Merleau-Ponty also discussed Cézanne in Phenomenology of Perception and in his lectures, where painting served as a model for philosophical inquiry into perception. Cézanne's famous remark that he wanted to make of Impressionism something solid and lasting, like the art of museums, informed Merleau-Ponty's reading, as did the painter's reported claim that the landscape thinks itself in him.
+  contrast: |
+    Kant treated aesthetic judgement as disinterested contemplation; Merleau-Ponty saw painting as a form of inquiry into the nature of perception. Heidegger, in "The Origin of the Work of Art",
+    analysed art as a happening of truth, illustrated by Van Gogh's painting of shoes.
+
+    Wassily Kandinsky saw painting as the expression of inner spiritual states through abstract form and colour, while Merleau-Ponty saw Cézanne's painting as revealing the perceived world. Merleau-Ponty's essay thus treats the painter as a researcher of vision. Few philosophers have written about painting so closely.
+  quotes:
+  - text: Cézanne's painting suspends these habits of thought and reveals the base of inhuman nature upon which man has installed himself.
+    source: '"Cézanne''s Doubt" (1945)'
+  - text: The painter "takes his body with him".
+    source: '"Eye and Mind" (1961), quoting Paul Valéry'
+- id: flesh
+  title: The flesh of the world
+  linkName: The Visible and the Invisible
+  wiki: The Visible and the Invisible
+  distractors:
+  - husserl
+  - heidegger
+  - spinoza
+  prompt: |
+    When I touch my right hand with my left, a French philosopher observed, something strange happens. My left hand is touching; my right hand is touched. But at any moment the roles can reverse:
+    the right hand can become the one that touches, the left the one that is touched. The two never quite coincide; just as one is about to feel itself touching, it becomes touched.
+
+    He saw in this reversibility a clue to the nature of perception. The one who perceives is also perceptible: I see, but I am also visible; I touch, but I am also tangible. The perceiver is not a
+    pure mind looking out at the world, but is made of the same stuff as the world it perceives.
+
+    He looked for a word for this common element and found none in philosophy. So he called it the flesh.
+  statement:
+    text: |
+      The flesh is not matter, is not mind, is not substance. To designate it, we should need the old term "element", in the sense it was used to speak of water, air, earth, and fire.
+    source: The Visible and the Invisible, ch. 4 (1964), tr. Alphonso Lingis
+  meaning: |
+    "Flesh" (la chair) is the central concept of Merleau-Ponty's unfinished final work, The Visible and the Invisible (published posthumously in 1964). It names the common "element" or texture shared
+    by the perceiving body and the perceived world, which makes perception possible. It is neither matter nor mind, but a fundamental reality from which both emerge.
+
+    Merleau-Ponty illustrated it with the example of one hand touching another. The touching hand is also touchable; the seeing body is also visible. There is a "reversibility" between perceiver and
+    perceived, a "chiasm" or crossing-over, which shows that the perceiver belongs to the world it perceives. The body is a "sensible sentient", both subject and object of sensation.
+
+    Through the concept of flesh, Merleau-Ponty sought to overcome the dualisms that had persisted even in his earlier work: subject and object, consciousness and world. The visible world is
+    interwoven with the invisible, with meanings, ideas and the depth of what is not seen, which are not opposed to the visible but its lining. Perceiver and perceived are made of one stuff.
+  interpretations: |
+    The concept of flesh has been influential in later continental philosophy, phenomenology and theology. Philosophers such as Michel Henry, Jean-Luc Marion and Renaud Barbaras developed
+    phenomenologies of the flesh, and Gilles Deleuze discussed it critically.
+
+    Feminist philosophers, including Luce Irigaray, criticised and developed the concept, questioning whether its reversibility neglected sexual difference. Ecophenomenologists, such as David Abram,
+    have used the flesh to articulate the interconnection of human beings and nature.
+
+    Because the book is unfinished, scholars debate how the concept should be understood and how it relates to Merleau-Ponty's earlier work. The concept has also appeared in architecture theory, notably in the work of Juhani Pallasmaa and Steven Holl, who emphasise the multisensory, embodied experience of buildings and spaces, and in dance studies.
+  context: |
+    The Visible and the Invisible was left unfinished at Merleau-Ponty's sudden death in 1961. It was edited from his manuscripts and working notes by his friend Claude Lefort and published in 1964.
+
+    The concept of flesh developed from Husserl's analysis of double sensation in touch, which Merleau-Ponty had discussed in Phenomenology of Perception, and from his reading of Heidegger's later
+    philosophy. Lefort's edition includes Merleau-Ponty's dense working notes, which reveal a thinker in mid-transformation, and scholars debate how far the published text represents the direction he would have taken had he lived.
+  contrast: |
+    Husserl had described the double sensation of touching one's own hand as revealing the body as both physical thing and lived body; Merleau-Ponty developed this into a general ontology. Heidegger's
+    later thought sought to overcome the subject-object relation through a meditation on being.
+
+    Spinoza held that mind and body are two attributes of a single substance, a monism with which Merleau-Ponty's flesh has sometimes been compared. Merleau-Ponty's flesh, however, is not a substance but an element. It names a shared texture of world and body, a medium in which seeing and being seen intertwine.
+  quotes:
+  - text: The flesh is not matter, is not mind, is not substance.
+    source: The Visible and the Invisible, ch. 4 (tr. Alphonso Lingis)
+  - text: The seer is caught up in what he sees.
+    source: The Visible and the Invisible, ch. 4 (tr. Alphonso Lingis)
+- id: ambiguity-freedom
+  title: Freedom always in a situation
+  linkName: Phenomenology of Perception
+  wiki: Phenomenology of Perception
+  distractors:
+  - sartre
+  - beauvoir
+  - spinoza
+  prompt: |
+    Sartre had declared that human beings are absolutely free, condemned to freedom, and that even a prisoner in chains is free to choose his attitude. His old friend from the École Normale thought
+    this was an exaggeration.
+
+    Freedom, he argued, is real, but it is always situated. We are born into a body, a language, a social class, a history, which give our lives a shape before we choose anything. Our habits, our
+    past and the world's resistance constrain what we can do. A choice that begins from nothing would be no choice at all, since it would have no motive and no direction.
+
+    Yet we are not simply determined either. We take up our situation, give it meaning and transform it. Human existence, he concluded, is fundamentally ambiguous: neither pure freedom nor pure
+    necessity, but always both at once.
+  statement:
+    text: |
+      We are involved in the world and with others in an inextricable tangle. ... Nothing determines me from outside, not because nothing acts upon me, but, on the contrary, because I am from the start outside myself and open to the world.
+    source: Phenomenology of Perception, part 3, ch. 3, "Freedom" (1945), tr. Colin Smith
+  meaning: |
+    Merleau-Ponty's account of freedom, set out in the final chapter of Phenomenology of Perception, rejects both determinism and Sartre's notion of absolute freedom. Human beings are free, but their
+    freedom is always exercised in a situation that it did not create and cannot simply transcend.
+
+    Merleau-Ponty argued that we are embodied, social and historical beings. Our bodies, habits, language and culture give our lives a "sedimented" structure, which shapes our possibilities. Even
+    before we choose, the world solicits us in certain ways. Freedom is not a power to choose from nowhere, but the capacity to take up and transform the situation in which we find ourselves.
+
+    This view expresses Merleau-Ponty's broader philosophy of ambiguity: human existence is neither pure consciousness nor pure thing, neither pure freedom nor pure necessity. Simone de Beauvoir shared
+    this emphasis, and it shaped Merleau-Ponty's political thought, which sought to understand history as neither fully determined nor arbitrary. Freedom grows out of what we already are. We make ourselves, but not from nothing. That is our condition.
+  interpretations: |
+    Merleau-Ponty's account of situated freedom has been widely regarded as a more realistic and nuanced alternative to Sartre's early theory, and it influenced later existentialist and
+    phenomenological thought. Sartre himself moved toward a more situated view of freedom in his later work, partly in response to Merleau-Ponty.
+
+    Feminist and critical race theorists have drawn on Merleau-Ponty's account to analyse how social structures shape bodily habits and possibilities, while preserving a space for resistance and
+    transformation.
+
+    Some critics argue that Merleau-Ponty's emphasis on sedimentation and habit risks underestimating the possibility of radical change. Philosophers of action and theorists of habit continue to draw on his account to explain how people can change entrenched patterns of behaviour gradually, through practice rather than a single act of will.
+  context: |
+    The chapter "Freedom" closes Phenomenology of Perception (1945) and engages implicitly with Sartre's Being and Nothingness (1943). The two philosophers were close friends and co-editors of Les Temps
+    modernes, but their disagreements, philosophical and political, led to a break in 1953.
+
+    Merleau-Ponty's essay "Sartre and Ultrabolshevism", in Adventures of the Dialectic (1955), criticised Sartre's politics and his philosophy of freedom. Sartre responded with a moving tribute after Merleau-Ponty's death, "Merleau-Ponty vivant" (1961), acknowledging his friend's influence and the pain of their estrangement. It is a moving document.
+  contrast: |
+    Sartre held that consciousness is absolutely free, even in chains, a view Merleau-Ponty criticised as abstract. Beauvoir, in The Ethics of Ambiguity, shared Merleau-Ponty's emphasis on ambiguity and
+    on freedom as situated.
+
+    Spinoza held that freedom consists in understanding the necessity of nature, a determinism Merleau-Ponty rejected while sharing Spinoza's rejection of a disembodied will. Contemporary social theorists, such as Pierre Bourdieu, developed accounts of habitus and embodied dispositions that echo Merleau-Ponty's view of sedimented freedom, in a sociological rather than phenomenological key. The influence was broad.
+  quotes:
+  - text: We are involved in the world and with others in an inextricable tangle.
+    source: Phenomenology of Perception, part 3, ch. 3 (tr. Colin Smith)
+  - text: We are condemned to meaning.
+    source: Phenomenology of Perception, Preface (tr. Colin Smith)

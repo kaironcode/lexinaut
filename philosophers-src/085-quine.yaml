@@ -1,0 +1,313 @@
+id: quine
+name: W. V. O. Quine
+fullName: Willard Van Orman Quine
+born: 1908
+died: 2000
+group: analytic
+wiki: Willard Van Orman Quine
+sep: quine
+tradition: Analytic philosophy; naturalism; holism
+lived: |
+  Born in 1908 in Akron, Ohio, the son of a manufacturer of tire moulds. He studied mathematics at Oberlin College and wrote his doctoral thesis at Harvard under Alfred North Whitehead in two years. A travelling fellowship in 1932–33 took him to Vienna, Prague and Warsaw, where he met the Vienna Circle and Rudolf Carnap, whom he called his greatest teacher, and the Polish logicians. He joined the Harvard faculty in 1936 and remained there for the rest of his career, apart from service as a naval intelligence officer in the Second World War, decoding German submarine messages. He published "Two Dogmas of Empiricism" (1951), Word and Object (1960) and many works on logic. A tireless traveller, he visited over a hundred countries. He died in Boston in 2000.
+giveaways:
+- quine
+- quinean
+- two dogmas
+- word and object
+- gavagai
+- akron
+overview: |
+  Willard Van Orman Quine was an American philosopher and logician, widely regarded as one of the most influential analytic philosophers of the twentieth
+  century. Trained in the tradition of Russell and the Vienna Circle, he turned its tools against some of its central assumptions, and reshaped
+  epistemology, the philosophy of language and metaphysics.
+
+  In "Two Dogmas of Empiricism" (1951), Quine attacked the distinction between analytic truths, true by meaning alone, and synthetic truths, true by
+  experience, which had been fundamental to logical positivism. He also rejected reductionism, the idea that each statement can be confirmed or refuted on
+  its own. Our beliefs, he argued, face the tribunal of experience not individually but as a corporate body: a web of belief, in which any statement can be
+  revised, even logic and mathematics, and any statement can be held true come what may if we make adjustments elsewhere.
+
+  Quine championed naturalism: philosophy is continuous with science, not a foundation for it. Epistemology should become a chapter of psychology,
+  studying how human beings actually get from sensory stimulation to theory. In Word and Object (1960), he argued for the indeterminacy of translation:
+  there is no fact of the matter about what a word means beyond what can be shown in behaviour, illustrated by a field linguist trying to translate the
+  word "gavagai".
+
+  In ontology, Quine held that to be is to be the value of a variable: we are committed to whatever our best theories quantify over. He was a
+  master stylist, known for wit and wordplay.
+quotes:
+- text: To be is to be the value of a variable.
+  source: '"On What There Is" (1948)'
+- text: The totality of our so-called knowledge or beliefs ... is a man-made fabric which impinges on experience only along the edges.
+  source: '"Two Dogmas of Empiricism", §6 (1951)'
+- text: Philosophy of science is philosophy enough.
+  source: '"Mr. Strawson on Logical Theory" (1953)'
+concepts:
+- id: two-dogmas
+  title: No truths true by meaning alone
+  linkName: Two Dogmas of Empiricism
+  wiki: Two Dogmas of Empiricism
+  distractors:
+  - carnap
+  - kant
+  - hume
+  prompt: |
+    Since Kant, philosophers had distinguished two kinds of truth. Some statements are true simply in virtue of the meanings of their words, like "all bachelors are unmarried": these were called
+    analytic. Others are true because of how the world is, like "all bachelors are unhappy", if that were true: these were synthetic. The logical positivists had built their whole philosophy on
+    this distinction.
+
+    In 1951, an American logician published a short paper declaring that the distinction had never been properly drawn. Try to define analyticity, he argued, and you appeal to synonymy; try to
+    define synonymy, and you appeal to necessity or definition; and these lead back to analyticity. The circle never closes on anything solid.
+
+    That there is such a distinction to be drawn at all, he concluded, is an unempirical dogma of empiricists, a metaphysical article of faith.
+  statement:
+    text: |
+      For all its a priori reasonableness, a boundary between analytic and synthetic statements simply has not been drawn. That there is such a distinction to be drawn at all is an unempirical dogma of empiricists, a metaphysical article of faith.
+    source: '"Two Dogmas of Empiricism", §4 (1951)'
+  meaning: |
+    "Two Dogmas of Empiricism" (1951) attacked two assumptions of logical empiricism. The first dogma is the analytic-synthetic distinction: the belief that there is a sharp line between
+    statements true by meaning alone and statements true by fact. The second is reductionism: the belief that each meaningful statement can be translated into, or confirmed by, a specific set of
+    experiences.
+
+    Against the first dogma, Quine argued that every attempt to define analyticity relies on related notions, such as synonymy, definition, semantic rules or necessity, which are themselves no
+    clearer and ultimately presuppose analyticity. He concluded that no non-circular account had been given.
+
+    Against the second, Quine proposed confirmation holism: statements do not face experience one by one, but as a whole. The unit of empirical significance is the whole of science. Without the two
+    dogmas, the line between metaphysics and science blurs, and philosophy becomes continuous with science, a shift toward pragmatism. The paper thus did more than criticise; it proposed a new picture of knowledge, in which science, mathematics and logic form one continuous fabric revisable in the light of experience.
+  interpretations: |
+    "Two Dogmas" is often called the most influential philosophical paper of the twentieth century. It contributed to the decline of logical positivism and helped open the way for the revival of
+    metaphysics, naturalism and pragmatism in analytic philosophy.
+
+    Critics, notably H. P. Grice and P. F. Strawson in "In Defense of a Dogma" (1956), argued that the existence of a widely shared, teachable distinction shows that it is meaningful, even if it is
+    hard to define. Carnap replied that analyticity could be defined relative to an artificial language.
+
+    Recent philosophers have revived forms of the analytic-synthetic distinction, but Quine's critique remains a central reference point in debates about meaning and the a priori. It continues to be read and debated in every generation.
+  context: |
+    Quine first presented "Two Dogmas of Empiricism" at a meeting of the American Philosophical Association in December 1950, and it was published in The Philosophical Review in 1951 and reprinted in
+    From a Logical Point of View (1953).
+
+    It was the culmination of years of friendly disagreement with Carnap, whom Quine had admired since meeting him in Prague in 1933, and with whom he corresponded for decades. The paper was short, and written with Quine's characteristic wit. Its title alone became a byword, and it is still among the most frequently cited articles in the history of analytic philosophy.
+  contrast: |
+    Kant distinguished analytic from synthetic judgements and asked how synthetic a priori knowledge is possible; Quine rejected the analytic-synthetic distinction itself. Carnap held that analytic
+    truths are true by virtue of linguistic conventions, a view Quine targeted.
+
+    Hume distinguished relations of ideas from matters of fact, an earlier version of the analytic-synthetic distinction that empiricists had relied upon. Grice and Strawson, defending the distinction, argued that philosophers and ordinary speakers alike draw it reliably, which shows it to be meaningful even if hard to define. Quine never accepted this reply.
+  quotes:
+  - text: That there is such a distinction to be drawn at all is an unempirical dogma of empiricists, a metaphysical article of faith.
+    source: '"Two Dogmas of Empiricism", §4 (1951)'
+  - text: Our statements about the external world face the tribunal of sense experience not individually but only as a corporate body.
+    source: '"Two Dogmas of Empiricism", §5 (1951)'
+- id: web-of-belief
+  title: The web of belief
+  linkName: Confirmation holism
+  wiki: Confirmation holism
+  distractors:
+  - duhem
+  - popper
+  - neurath
+  prompt: |
+    Suppose a scientific experiment produces a result that contradicts our expectations. Which belief must we give up? A naive view says: the hypothesis being tested. But an American philosopher,
+    following the French physicist Pierre Duhem, pointed out that no hypothesis is ever tested alone. Every prediction depends on many other assumptions: about the instruments, about background
+    theories, about mathematics and logic.
+
+    Our beliefs, he argued, form a web, or a field of force whose boundary conditions are experience. Statements near the edge, about particular observations, are easily revised. Statements near
+    the centre, such as the laws of logic and mathematics, are rarely revised, because changing them would disturb everything. But none is immune.
+
+    Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system. And no statement is immune to revision.
+  statement:
+    text: |
+      The totality of our so-called knowledge or beliefs, from the most casual matters of geography and history to the profoundest laws of atomic physics or even of pure mathematics and logic, is a man-made fabric which impinges on experience only along the edges. ... Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system.
+    source: '"Two Dogmas of Empiricism", §6 (1951)'
+  meaning: |
+    Confirmation holism, or the web of belief, is Quine's view that beliefs are tested against experience not individually but as an interconnected whole. When an observation conflicts with our
+    expectations, logic alone does not tell us which belief to revise; we have a choice, guided by considerations of simplicity, conservatism and coherence.
+
+    Quine pictured our beliefs as a web. At the periphery are observation statements, closely tied to sensory experience. Toward the centre are more general and theoretical beliefs, including the laws
+    of physics, mathematics and logic. A recalcitrant experience at the periphery can be accommodated by adjustments anywhere in the web. We usually prefer to revise peripheral beliefs, to
+    disturb the system as little as possible, but in principle even central beliefs, even the laws of logic, can be revised.
+
+    Quine noted that some had proposed revising the law of the excluded middle to simplify quantum mechanics, and asked what difference there was in principle between such a shift and the shift
+    from Ptolemy to Kepler or Newton to Einstein.
+  interpretations: |
+    Quine's holism became one of the most influential ideas in philosophy of science and epistemology. Combined with Duhem's similar thesis, it is known as the Duhem–Quine thesis, and it has been
+    used to argue that theories are underdetermined by evidence and that crucial experiments cannot decisively refute a single hypothesis.
+
+    The idea influenced Thomas Kuhn's account of scientific change and debates about the rationality of theory choice. It also supported Quine's naturalism, since if no belief is immune to revision,
+    philosophy cannot provide an a priori foundation for science.
+
+    Critics argue that Quine's holism is too extreme, since in practice evidence often bears on specific hypotheses, and that logic cannot coherently be revised by experience. It remains central to philosophy of science.
+  context: |
+    The web of belief is set out in the final section of "Two Dogmas of Empiricism" (1951) and developed in The Web of Belief (1970), an introductory book Quine wrote with Joseph Ullian.
+
+    Quine's view built on Pierre Duhem's The Aim and Structure of Physical Theory (1906), which argued that physical hypotheses are tested only in groups, and on Otto Neurath's image of science as a
+    ship that must be rebuilt at sea. Quine refined the view over the decades, later conceding that sizeable chunks of theory, not the whole of science, typically face experience together.
+  contrast: |
+    Pierre Duhem argued that in physics hypotheses cannot be tested in isolation; Quine extended this to all knowledge, including logic and mathematics. Popper held that theories can be
+    falsified by observations, a view complicated by holism.
+
+    Otto Neurath compared scientists to sailors who must rebuild their ship on the open sea, without ever starting afresh from foundations, an image Quine adopted. Kuhn's account of paradigms, in which scientists protect core theories by adjusting auxiliary assumptions, can be read as a historical illustration of Quine's holism.
+  quotes:
+  - text: Any statement can be held true come what may, if we make drastic enough adjustments elsewhere in the system.
+    source: '"Two Dogmas of Empiricism", §6 (1951)'
+  - text: No statement is immune to revision.
+    source: '"Two Dogmas of Empiricism", §6 (1951)'
+- id: gavagai
+  title: A rabbit, or undetached rabbit parts?
+  linkName: Indeterminacy of translation
+  wiki: Indeterminacy of translation
+  distractors:
+  - davidson
+  - wittgenstein
+  - sapir
+  prompt: |
+    Imagine, an American philosopher suggested, a linguist arriving among a people whose language is completely unknown, with no interpreter and no dictionary. A rabbit scurries by, and a native
+    points and utters a single word. The linguist writes down: the word means "rabbit", or "Lo, a rabbit".
+
+    But how can he be sure? The native might mean "undetached rabbit part", or "temporal stage of a rabbit", or "the fusion of all rabbits", or "rabbithood manifesting itself". Every situation in
+    which a rabbit is present is also a situation in which rabbit parts and rabbit stages are present. Pointing and observing behaviour can never decide between them.
+
+    Different manuals of translation, he argued, could fit all the evidence perfectly, yet disagree with one another. And there would be no fact of the matter about which one was correct.
+  statement:
+    text: |
+      Manuals for translating one language into another can be set up in divergent ways, all compatible with the totality of speech dispositions, yet incompatible with one another.
+    source: Word and Object, ch. 2, §7 (1960)
+  meaning: |
+    The indeterminacy of translation is Quine's thesis that there is no unique correct translation of one language into another. In Word and Object (1960), he imagined "radical translation": a
+    linguist translating a completely unknown language, with no prior knowledge, relying only on the natives' observable behaviour in response to stimuli.
+
+    The linguist can correlate certain sentences, like "Gavagai", with stimulus situations, like the presence of rabbits. But the evidence cannot determine whether "gavagai" refers to rabbits,
+    undetached rabbit parts, rabbit stages, or other alternatives, since these are present in exactly the same situations. Adjustments elsewhere in the translation manual can compensate for any
+    choice. Quine called this the "inscrutability of reference".
+
+    Quine drew a radical conclusion: since all the facts about meaning are facts about behaviour, and behaviour is compatible with incompatible translations, there is no further fact of the matter
+    about what words mean. Meanings, conceived as determinate mental or abstract entities, do not exist. Meaning, for Quine, is behaviour all the way down. Translation is always underdetermined. So, Quine argued, is meaning.
+  interpretations: |
+    The indeterminacy of translation is one of Quine's most famous and controversial theses. Donald Davidson, Quine's student, developed related ideas in his theory of "radical interpretation",
+    emphasising the principle of charity, and influenced debates about meaning, interpretation and other minds.
+
+    Critics, including Noam Chomsky, argued that indeterminacy is merely a special case of the underdetermination of all theories by evidence, and does not show there is no fact of the matter.
+    Others questioned whether Quine's behaviourism about meaning is justified.
+
+    The thesis has been discussed in anthropology, linguistics and translation studies, and the word "gavagai" has become philosophical shorthand for the problem. Developmental psychologists studying how children learn words have also discussed it. Debate over it continues. It is still widely debated.
+  context: |
+    Quine developed the thesis in chapter 2 of Word and Object (1960), his most systematic work, and in "Ontological Relativity" (1968). He had begun formulating it in the 1950s, influenced by
+    behaviourist psychology, especially B. F. Skinner, his colleague at Harvard.
+
+    The example of "gavagai" has become one of the most widely discussed thought experiments in the philosophy of language. Quine insisted that the problem applies at home as well as abroad: even within our own language, there is no fact of the matter about what our neighbours mean by their words beyond their dispositions to behave, a thesis he called ontological relativity.
+  contrast: |
+    Donald Davidson developed radical interpretation, arguing that we must assume speakers are largely rational and right in order to interpret them. Wittgenstein argued that meaning lies in use and
+    in shared forms of life, a view that also rejects private meanings, though without Quine's behaviourism.
+
+    The Sapir–Whorf hypothesis held that languages shape thought, suggesting that translation may be difficult; Quine's thesis is more radical, denying any fact of the matter about correct translation. Chomsky's critique remains influential. The disagreement shaped decades of debate. Neither side fully prevailed.
+  quotes:
+  - text: Manuals for translating one language into another can be set up in divergent ways, all compatible with the totality of speech dispositions,
+      yet incompatible with one another.
+    source: Word and Object, ch. 2, §7 (1960)
+  - text: Who is to say that the objects to which this term applies are not rabbits after all, but mere stages, or brief temporal segments, of
+      rabbits?
+    source: Word and Object, ch. 2, §12 (1960)
+- id: naturalized-epistemology
+  title: Epistemology as a chapter of psychology
+  linkName: Naturalized epistemology
+  wiki: Naturalized epistemology
+  distractors:
+  - descartes
+  - carnap
+  - hume
+  prompt: |
+    For three centuries, since Descartes, philosophers had sought a foundation for knowledge outside science: certain truths from which science could be justified. An American philosopher declared
+    in 1968 that this project had failed, and could not succeed.
+
+    Hume had shown that no general statements could be deduced from experience. Carnap had tried to reconstruct science from sense experience, and had not been able to complete the task. There was no
+    first philosophy, no vantage point outside science from which to justify it.
+
+    Why not simply settle for psychology? he asked. Epistemology should study, scientifically, how human beings actually get from the meagre input of stimulation of their sense organs to the
+    torrential output of their theories of the world. Epistemology, in his famous phrase, should become a chapter of psychology, and hence of natural science.
+  statement:
+    text: |
+      Epistemology, or something like it, simply falls into place as a chapter of psychology and hence of natural science. It studies a natural phenomenon, viz., a physical human subject.
+    source: '"Epistemology Naturalized" (1969)'
+  meaning: |
+    Naturalised epistemology is Quine's proposal that the theory of knowledge should become part of empirical science, especially psychology, rather than a philosophical discipline that seeks to
+    justify science from outside. Traditional epistemology, from Descartes to Carnap, had tried to ground scientific knowledge in something more certain, such as sense experience or logic.
+
+    Quine argued that this "foundationalist" project had failed. Hume showed that general laws cannot be deduced from experience, and Carnap's attempt to translate scientific statements into
+    statements about experience could not be completed. Since there is no "first philosophy" prior to science, epistemology must be pursued within science.
+
+    Naturalised epistemology studies the relation between the "meagre input" of sensory stimulation and the "torrential output" of scientific theory, using the methods of psychology, linguistics and
+    neuroscience. Its questions are about how we in fact come to know, not about how knowledge can be justified from an external standpoint. Quine compared this to Neurath's ship, rebuilt at sea. Philosophy becomes part of science. There is no outside. Science studies itself.
+  interpretations: |
+    Quine's naturalised epistemology was a turning point in analytic philosophy, encouraging philosophers to engage with cognitive science and to treat philosophical questions as continuous with
+    science. It influenced reliabilism, evolutionary epistemology and naturalistic approaches throughout philosophy.
+
+    Critics, such as Jaegwon Kim, argued that naturalised epistemology abandons the normative dimension of epistemology, the question of what we ought to believe, replacing it with mere description.
+    Quine replied that normative epistemology becomes a branch of engineering, the technology of truth-seeking.
+
+    The debate over whether epistemology can or should be naturalised remains central in contemporary philosophy. Experimental philosophy and the cognitive science of knowledge are among its many heirs, studying how people actually form beliefs and make judgements, often using methods borrowed from psychology.
+  context: |
+    Quine presented "Epistemology Naturalized" as a lecture in Vienna in 1968 and published it in Ontological Relativity and Other Essays (1969). It brought together themes from "Two Dogmas" and
+    Word and Object.
+
+    Quine's naturalism was influenced by his study of Carnap's Aufbau, which he admired as a heroic attempt that had failed, and by the behaviourist psychology of his Harvard colleague Skinner. Quine delivered the lecture in Vienna, home of the Vienna Circle, whose foundationalist ambitions he was declaring dead, a fitting setting for a lecture that announced the end of first philosophy.
+  contrast: |
+    Descartes sought certain foundations for knowledge in the thinking self, independent of science; Quine rejected any such first philosophy. Carnap tried to reconstruct scientific concepts from
+    experience in the Aufbau, a project Quine regarded as failed.
+
+    Hume had also sought a science of human nature, explaining belief through psychological mechanisms such as custom, an anticipation of Quine's naturalism. Kim, by contrast, insisted that epistemology is essentially normative, concerned with justification, and that this cannot be reduced to descriptive psychology. The debate remains open. Both views have defenders.
+  quotes:
+  - text: Epistemology, or something like it, simply falls into place as a chapter of psychology and hence of natural science.
+    source: '"Epistemology Naturalized" (1969)'
+  - text: The Humean predicament is the human predicament.
+    source: '"Epistemology Naturalized" (1969)'
+- id: ontological-commitment
+  title: To be is to be the value of a variable
+  linkName: Ontological commitment
+  wiki: Ontological commitment
+  distractors:
+  - carnap
+  - meinong
+  - plato
+  prompt: |
+    A curious thing about the ontological problem, an American logician wrote in 1948, is its simplicity. It can be put in three Anglo-Saxon monosyllables: "What is there?" It can be answered in a
+    word, "Everything", and everyone will accept this answer as true. But there remains room for disagreement over cases.
+
+    Philosophers, he observed, had long been confused about how to settle such disagreements. Some argued that Pegasus must exist in some sense, since otherwise we could not meaningfully say that he
+    does not. The logician called this "Plato's beard", a tangled doctrine that had dulled the edge of Ockham's razor.
+
+    He proposed a clear test. A theory is committed to those entities that must exist for the theory to be true: the entities over which its variables of quantification range. To find out what a
+    theory says exists, translate it into logic and see what it quantifies over.
+  statement:
+    text: |
+      To be assumed as an entity is, purely and simply, to be reckoned as the value of a variable.
+    source: '"On What There Is" (1948)'
+  meaning: |
+    Quine's criterion of ontological commitment holds that a theory is committed to the existence of exactly those entities that must be included in the range of its bound variables for the theory
+    to be true. In his slogan, "to be is to be the value of a variable". To find out what a theory says exists, we regiment it in first-order logic and see what its quantifiers, "there is an x such
+    that", range over.
+
+    Quine used Russell's theory of descriptions to show that we can talk about non-existent things, like Pegasus, without being committed to them. "Pegasus does not exist" can be paraphrased as "nothing
+    pegasizes", which quantifies over no Pegasus. This removes the temptation, which he called "Plato's beard", to posit shadowy non-existent objects.
+
+    The criterion tells us what a theory says exists, not what actually exists. To decide the latter, Quine held, we should adopt the ontology of our best scientific theories. He reluctantly accepted
+    sets, since mathematics, indispensable to science, quantifies over them, an "indispensability argument" for mathematical objects.
+  interpretations: |
+    Quine's criterion of ontological commitment became the standard method for discussing ontology in analytic philosophy for decades, and it helped revive metaphysics after logical positivism.
+    His indispensability argument for the existence of mathematical objects, developed with Hilary Putnam, remains central in philosophy of mathematics.
+
+    Critics have questioned whether first-order logic is the right framework for ontology, and whether paraphrase can always eliminate unwanted commitments. Carnap, and later neo-Carnapians, argued
+    that ontological questions are often merely verbal or pragmatic.
+
+    Debates in "metaontology" about how to settle existence questions still take Quine's criterion as their starting point. It is still taught as the standard method for clarifying what a theory claims exists, and is a starting point for nearly every introductory course in metaphysics.
+  context: |
+    "On What There Is" was published in The Review of Metaphysics in 1948 and reprinted in From a Logical Point of View (1953), a title taken from a calypso song. It is one of the most widely read
+    essays in twentieth-century analytic philosophy.
+
+    The essay featured two imaginary philosophers, McX and Wyman, who held confused views about non-existent objects, satirising philosophers influenced by Meinong. Its witty prose and memorable phrases, such as Plato's beard and the slum of possibles, helped make it a classic. Quine later developed the method in Word and Object.
+  contrast: |
+    Meinong held that every object of thought has some kind of being, even if it does not exist, a view Quine ridiculed as a "slum of possibles". Plato posited abstract Forms as real.
+
+    Carnap held that existence questions are either internal to a linguistic framework or merely practical questions about adopting a framework, rejecting Quine's view that ontology is continuous
+    with science. Contemporary nominalists, such as Hartry Field, try to show that science can be done without quantifying over mathematical objects, challenging Quine's indispensability argument.
+  quotes:
+  - text: To be assumed as an entity is, purely and simply, to be reckoned as the value of a variable.
+    source: '"On What There Is" (1948)'
+  - text: A curious thing about the ontological problem is its simplicity. It can be put in three Anglo-Saxon monosyllables, "What is there?"
+    source: '"On What There Is" (1948)'
