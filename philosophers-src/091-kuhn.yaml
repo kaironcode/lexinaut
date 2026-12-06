@@ -1,0 +1,311 @@
+id: kuhn
+name: Thomas Kuhn
+fullName: Thomas Samuel Kuhn
+born: 1922
+died: 1996
+group: analytic
+wiki: Thomas Kuhn
+sep: thomas-kuhn
+tradition: Philosophy and history of science
+lived: |
+  Born in 1922 in Cincinnati, Ohio, the son of an industrial engineer. He studied physics at Harvard, worked on radar countermeasures during the Second World War, and earned a doctorate in theoretical physics in 1949. While preparing a course on science for humanities students, he read Aristotle's physics and was struck that it seemed not bad Newtonian physics but a coherent alternative way of seeing nature, an experience that turned him to history and philosophy of science. He taught at Harvard, then at the University of California, Berkeley, where he published The Copernican Revolution (1957) and The Structure of Scientific Revolutions (1962). He later taught at Princeton and MIT. The Structure became one of the most cited academic books of the twentieth century. He died in Cambridge, Massachusetts, in 1996.
+giveaways:
+- kuhn
+- kuhnian
+- structure of scientific revolutions
+- cincinnati
+- copernican revolution
+overview: |
+  Thomas Kuhn was an American physicist, historian and philosopher of science whose book The Structure of Scientific Revolutions (1962) transformed how
+  people understand science and introduced the term "paradigm shift" into everyday language.
+
+  Before Kuhn, many philosophers pictured science as a steady accumulation of knowledge, advancing through observation, testing and the gradual replacement of
+  false theories by truer ones. Kuhn, drawing on the history of science, offered a different picture. Most of the time, scientists do "normal science":
+  solving puzzles within an accepted framework, or paradigm, which defines the problems worth solving, the methods to use and the standards of success.
+  Normal science is not an attempt to test or overthrow the paradigm, but to extend and articulate it.
+
+  Over time, anomalies accumulate that the paradigm cannot explain. If they become serious enough, science enters a period of crisis, and eventually a
+  scientific revolution occurs: a new paradigm replaces the old, as when Copernican astronomy replaced Ptolemaic, Newton's physics replaced Aristotle's, and
+  Einstein's replaced Newton's. Kuhn controversially claimed that competing paradigms are "incommensurable": they cannot be fully compared by a neutral
+  standard, since they differ in concepts, problems and even in how scientists see the world.
+
+  Kuhn's ideas influenced not only philosophy and history of science but also sociology, economics, political science and the humanities, and sparked
+  debates about the rationality and objectivity of science.
+quotes:
+- text: Normal science ... is predicated on the assumption that the scientific community knows what the world is like.
+  source: The Structure of Scientific Revolutions, ch. 1 (1962)
+- text: After a revolution scientists are responding to a different world.
+  source: The Structure of Scientific Revolutions, ch. 10 (1962)
+- text: The transfer of allegiance from paradigm to paradigm is a conversion experience that cannot be forced.
+  source: The Structure of Scientific Revolutions, ch. 12 (1962)
+concepts:
+- id: paradigm-shift
+  title: When the framework itself changes
+  linkName: Paradigm shift
+  wiki: Paradigm shift
+  distractors:
+  - popper
+  - lakatos
+  - bachelard
+  prompt: |
+    For centuries, astronomers explained the motions of the planets with an elaborate system of circles within circles, centred on a motionless earth. When observations did not fit, they added
+    more circles. Then, in the sixteenth and seventeenth centuries, the whole framework was abandoned, replaced by a picture with the sun at the centre and, eventually, elliptical orbits.
+
+    An American historian of science argued in 1962 that such changes are not simply the correction of errors or the addition of new facts. They are revolutions, in which the whole framework
+    of a science changes: its basic concepts, its problems, its methods, even what counts as an acceptable explanation. Before and after, scientists see the world differently, as in a gestalt
+    switch, where the same drawing suddenly appears as a duck instead of a rabbit.
+
+    He called the frameworks paradigms, and the revolutions paradigm changes.
+  statement:
+    text: |
+      The successive transition from one paradigm to another via revolution is the usual developmental pattern of mature science.
+    source: The Structure of Scientific Revolutions, ch. 1 (1962)
+  meaning: |
+    A paradigm, in Kuhn's sense, is the framework that guides research in a mature science. It includes accepted theories, exemplary problem solutions, methods, standards, and assumptions about
+    what the world is like. Kuhn later distinguished two senses: the "disciplinary matrix", the whole constellation of shared commitments, and "exemplars", the concrete puzzle solutions that
+    students learn as models.
+
+    A paradigm shift, or scientific revolution, occurs when one paradigm is replaced by another. Examples include the Copernican revolution in astronomy, the replacement of phlogiston theory by
+    Lavoisier's chemistry, and the shift from Newtonian to relativistic physics. Such changes are not cumulative: the new paradigm does not simply add to the old, but reconstructs the field,
+    redefining its concepts and problems.
+
+    Kuhn compared paradigm shifts to gestalt switches and to political revolutions. Scientists who adopt a new paradigm come to see the world differently; Kuhn even said that after a revolution
+    they work "in a different world". Paradigm change is not fully dictated by logic and evidence, but involves persuasion, judgement and generational change.
+  interpretations: |
+    The concept of a paradigm shift became one of the most influential ideas of the twentieth century, spreading far beyond the philosophy of science into business, politics, the arts and popular
+    culture, often in loose senses that Kuhn regretted. The term "paradigm" was so widely used that Kuhn himself acknowledged it had become ambiguous; Margaret Masterman identified twenty-one
+    different senses of it in his book.
+
+    Critics, including Karl Popper and Imre Lakatos, worried that Kuhn's account made science irrational, a matter of "mob psychology". Kuhn replied that theory choice is rational but not
+    algorithmic, guided by shared values such as accuracy, simplicity and fruitfulness.
+
+    Historians of science have debated how well Kuhn's model fits actual episodes in the history of science.
+  context: |
+    The Structure of Scientific Revolutions was published in 1962 as a monograph in the International Encyclopedia of Unified Science, a series founded by the logical positivists, ironically, since it
+    undermined many of their views. A second edition in 1970 added a postscript responding to critics.
+
+    Kuhn's thinking was shaped by his study of the Copernican revolution, by the Polish microbiologist Ludwik Fleck's work on "thought collectives", and by gestalt psychology. The book was short, written in clear prose, and sold over a million copies, becoming one of the most cited academic works of all time.
+  contrast: |
+    Karl Popper described science as a continuous process of conjecture and refutation, in which theories are constantly tested; Kuhn argued that normal science does not test its paradigm.
+    Imre Lakatos sought to reconcile them with his methodology of research programmes.
+
+    Gaston Bachelard had earlier described "epistemological breaks" in the history of science, a related idea of discontinuous change in scientific thought. Kuhn's account differed from all of these in stressing the role of scientific communities, education and textbooks in sustaining paradigms, and in comparing scientific change to political revolution and conversion.
+  quotes:
+  - text: The successive transition from one paradigm to another via revolution is the usual developmental pattern of mature science.
+    source: The Structure of Scientific Revolutions, ch. 1 (1962)
+  - text: What were ducks in the scientist's world before the revolution are rabbits afterwards.
+    source: The Structure of Scientific Revolutions, ch. 10 (1962)
+- id: normal-science
+  title: Puzzle-solving within a framework
+  linkName: Normal science
+  wiki: Normal science
+  distractors:
+  - popper
+  - feyerabend
+  - bacon
+  prompt: |
+    Philosophers often pictured scientists as bold critics, constantly trying to refute their own theories. An American historian of science, who had trained as a physicist, thought this was not
+    what most scientists actually do.
+
+    Most of the time, he observed, scientists work within an accepted framework that they do not question. They solve puzzles: measuring constants more precisely, applying theories to new cases,
+    resolving small discrepancies. Like solving a crossword or a jigsaw, puzzle-solving assumes that a solution exists and that the rules are fixed. A scientist who fails to solve a puzzle blames
+    himself, not the theory.
+
+    This kind of research, he argued, is not a failure of critical spirit. It is enormously productive, and it is precisely what makes revolutions possible, by revealing anomalies that could only be
+    noticed against a background of detailed expectations.
+  statement:
+    text: |
+      "Normal science" means research firmly based upon one or more past scientific achievements, achievements that some particular scientific community acknowledges for a time as supplying the foundation for its further practice.
+    source: The Structure of Scientific Revolutions, ch. 2 (1962)
+  meaning: |
+    Normal science is Kuhn's term for the ordinary, day-to-day work of scientists within an accepted paradigm. It is "puzzle-solving": extending the paradigm to new phenomena, improving the match
+    between theory and observation, measuring constants more precisely, and articulating the theory. Normal science does not aim at novelty in fact or theory, and when successful, finds none.
+
+    Kuhn compared normal science to puzzle-solving because, like a crossword, it assumes that solutions exist and that the rules for finding them are given by the paradigm. Failure to solve a puzzle
+    reflects on the scientist's skill, not on the paradigm. Scientists are trained through textbooks and exemplars that transmit the paradigm, and they acquire a commitment to it that is rarely
+    questioned.
+
+    Kuhn argued that normal science, far from being uncritical drudgery, is essential to scientific progress. Its detailed, focused research allows science to penetrate nature deeply and efficiently.
+    It also reveals anomalies, results that resist explanation within the paradigm, which can eventually lead to crisis and revolution. Its success depends on its focus.
+  interpretations: |
+    Kuhn's account of normal science was one of his most controversial claims. Karl Popper acknowledged that normal science exists but regarded it as a danger to science and civilisation, the
+    product of poor teaching and indoctrination. Paul Feyerabend criticised the idea as describing a dogmatic, uncreative science.
+
+    Sociologists of science, such as those in the "strong programme" at Edinburgh, used Kuhn's account to study science as a social practice. Others have defended Kuhn's description as an accurate
+    portrait of how scientific communities function.
+
+    The concept has been applied to other fields, such as economics and medicine, to describe periods of consensus-based research. Historians of science continue to test it against detailed case studies of laboratory life and scientific practice. Debate continues.
+  context: |
+    Kuhn developed the concept of normal science in The Structure of Scientific Revolutions (1962), drawing on his own training as a physicist and his historical studies of physics and chemistry.
+
+    He presented his ideas at a famous 1965 colloquium in London, published as Criticism and the Growth of Knowledge (1970), where Popper, Lakatos and others debated them. The London debate became legendary. Popper and his followers saw Kuhn's normal scientist as a narrow specialist, while Kuhn insisted that the commitment of normal science is what allows scientists to explore nature in depth rather than constantly debating fundamentals.
+  contrast: |
+    Popper held that science advances through constant criticism and attempted refutation; Kuhn argued that most science is uncritical puzzle-solving within a paradigm. Feyerabend argued that
+    science has no fixed method and that progress requires proliferating alternative theories.
+
+    Francis Bacon described science as the accumulation of observations leading to generalisations, a cumulative picture Kuhn's account challenged. Ludwik Fleck's earlier account of "thought styles" and "thought collectives", which Kuhn acknowledged, also described how scientific communities share assumptions that shape what they can see and investigate. Kuhn read Fleck early.
+  quotes:
+  - text: Normal science does not aim at novelties of fact or theory and, when successful, finds none.
+    source: The Structure of Scientific Revolutions, ch. 6 (1962)
+  - text: Normal science ... is an attempt to force nature into the preformed and relatively inflexible box that the paradigm supplies.
+    source: The Structure of Scientific Revolutions, ch. 3 (1962)
+- id: incommensurability
+  title: No neutral standard between frameworks
+  linkName: Commensurability (philosophy of science)
+  wiki: Commensurability (philosophy of science)
+  distractors:
+  - feyerabend
+  - quine
+  - popper
+  prompt: |
+    When Einstein's physics replaced Newton's, it seemed obvious that the new theory was simply better: more accurate, more general. But an American historian of science pointed out that the
+    word "mass" did not mean the same thing in the two theories. For Newton, mass was conserved; for Einstein, it was convertible with energy. The two theories were not using the same concepts to
+    talk about the same things.
+
+    Proponents of competing paradigms, he argued, often talk past one another. They disagree about which problems matter, what counts as a solution, and even how to describe what they observe. There
+    is no neutral language or standard by which their theories can be fully compared, point by point.
+
+    He borrowed a term from mathematics, where two quantities without a common measure are called incommensurable.
+  statement:
+    text: |
+      The proponents of competing paradigms practice their trades in different worlds. ... Practicing in different worlds, the two groups of scientists see different things when they look from the same point in the same direction.
+    source: The Structure of Scientific Revolutions, ch. 12 (1962)
+  meaning: |
+    Incommensurability is Kuhn's claim that successive paradigms cannot be fully compared by a common, neutral standard. Kuhn identified several dimensions. Paradigms differ in the problems they
+    regard as important and the standards of solution they accept. Key terms change meaning across paradigms, so that "mass" in Newtonian physics differs from "mass" in relativity. And scientists
+    working in different paradigms perceive the world differently.
+
+    As a result, the choice between paradigms cannot be settled by logic and neutral evidence alone. Each side's arguments presuppose its own paradigm. Paradigm change involves persuasion and, Kuhn
+    said, something like a "conversion experience". This does not mean that the choice is irrational, but that it is not dictated by an algorithm.
+
+    In later work, Kuhn refined the concept into "local incommensurability": only some terms of the competing theories fail to translate, and the problem resembles translation between languages
+    with different conceptual structures. Communication across paradigms is difficult but possible. Translation between paradigms is possible but never perfect. Comparison requires judgement, not formulas. Kuhn never fully settled it.
+  interpretations: |
+    Incommensurability was the most controversial of Kuhn's ideas. Critics, such as Israel Scheffler and Donald Davidson, argued that it implied relativism or incoherence: if theories cannot be
+    compared, how can we say one replaced the other, or that science progresses? Davidson argued that the very idea of radically different conceptual schemes is incoherent.
+
+    Kuhn insisted that he was not a relativist, and that later theories are better problem-solvers than earlier ones. Paul Feyerabend, who introduced the term independently at the same time,
+    embraced its more radical implications.
+
+    The concept has influenced debates about scientific realism, the meaning of theoretical terms and cross-cultural understanding. Scientific realists continue to argue that reference can survive theory change even when meaning shifts. Debate continues.
+  context: |
+    Kuhn and Feyerabend introduced the term "incommensurability" independently in 1962. Kuhn developed it in The Structure of Scientific Revolutions and revised it in later essays collected in The
+    Road Since Structure (2000).
+
+    His view drew on gestalt psychology, on the history of science, especially the transition from Aristotelian to Newtonian physics, and on Quine's ideas about translation. Kuhn kept refining the concept for the rest of his life, increasingly treating it as a problem about the structure of scientific vocabularies and the impossibility of perfect translation between lexicons, rather than as a claim about different worlds.
+  contrast: |
+    Feyerabend embraced incommensurability as part of his "epistemological anarchism", rejecting any fixed method of science. Quine's indeterminacy of translation raised related questions about
+    whether languages can be fully translated.
+
+    Popper held that theories can be compared by their verisimilitude and by how well they withstand testing, rejecting incommensurability as a myth of the framework. Davidson argued that the idea of incommensurable conceptual schemes is incoherent, since recognising something as a language requires being able to translate much of it, a challenge Kuhn addressed in his later work.
+  quotes:
+  - text: The proponents of competing paradigms practice their trades in different worlds.
+    source: The Structure of Scientific Revolutions, ch. 12 (1962)
+  - text: The transfer of allegiance from paradigm to paradigm is a conversion experience that cannot be forced.
+    source: The Structure of Scientific Revolutions, ch. 12 (1962)
+- id: anomaly-crisis
+  title: When anomalies accumulate
+  linkName: The Structure of Scientific Revolutions
+  wiki: The Structure of Scientific Revolutions
+  distractors:
+  - popper
+  - lakatos
+  - mach
+  prompt: |
+    In 1781, the astronomer William Herschel saw an object in the sky that did not behave like a star. At least seventeen earlier astronomers had seen it too, between 1690 and 1781, and recorded it as
+    a star. Only when it was recognised as a planet, Uranus, did its strange motion make sense.
+
+    An American historian of science used this and other cases to argue that scientific discovery is not a simple matter of seeing something new. Anomalies, observations that violate expectations,
+    are often ignored or explained away. Only when they accumulate, resisting repeated attempts to resolve them, do scientists begin to doubt their framework. A period of crisis follows, in which the
+    rules loosen, rival theories proliferate, and scientists turn to philosophy.
+
+    Only then, he argued, does the stage set for a revolution.
+  statement:
+    text: |
+      Discovery commences with the awareness of anomaly, i.e., with the recognition that nature has somehow violated the paradigm-induced expectations that govern normal science.
+    source: The Structure of Scientific Revolutions, ch. 6 (1962)
+  meaning: |
+    Kuhn described the path from normal science to revolution through anomaly and crisis. An anomaly is a result that conflicts with the expectations of the paradigm. Normal science, with its precise
+    predictions, is well equipped to detect anomalies, but most are dealt with by minor adjustments, or set aside as puzzles for later.
+
+    Sometimes, however, an anomaly resists all efforts, or several anomalies accumulate, or an anomaly touches the paradigm's fundamentals. Confidence then erodes, and the field enters a crisis. Kuhn
+    described the symptoms: the proliferation of competing versions of the theory, a willingness to try anything, the expression of explicit discontent, recourse to philosophy and debate over
+    fundamentals.
+
+    Crisis ends in one of three ways: normal science resolves the anomaly; the problem is set aside for future generations; or a new paradigm emerges, followed by a struggle over its acceptance. Kuhn
+    emphasised that scientists do not abandon a paradigm until an alternative is available: to reject one paradigm without simultaneously substituting another is to reject science itself. Crisis prepares revolution.
+  interpretations: |
+    Kuhn's account of anomaly and crisis has been influential in the history and sociology of science, and it has been applied to fields such as economics, where some saw the Keynesian revolution or
+    the 2008 financial crisis as Kuhnian crises.
+
+    Critics argue that Kuhn's model is too schematic, and that many revolutions occurred without a preceding crisis, or that crises are identified only in hindsight. Imre Lakatos proposed instead
+    that research programmes degenerate gradually.
+
+    The account influenced studies of scientific discovery, highlighting the role of expectations and prior frameworks in perceiving what is new. It has also influenced theories of change in organisations, where the idea of anomalies accumulating until a framework collapses is used to describe how institutions and businesses respond to disruption, though often more loosely than Kuhn intended.
+  context: |
+    Kuhn discussed anomaly and crisis in chapters 6 to 8 of The Structure of Scientific Revolutions (1962), using examples such as the discovery of oxygen, X-rays and the Leyden jar, and the crisis in
+    astronomy before Copernicus.
+
+    His examples drew on his own historical research and on the work of historians such as Alexandre Koyré, whose studies of the Scientific Revolution he admired. The Uranus example illustrates how expectations shape perception: astronomers had recorded the planet repeatedly without recognising it, because they expected only stars.
+  contrast: |
+    Popper held that a single genuine counterexample can falsify a theory; Kuhn argued that scientists routinely tolerate anomalies and abandon paradigms only when an alternative is available. Lakatos
+    described the gradual degeneration of research programmes rather than sudden crises.
+
+    Ernst Mach emphasised the historical and critical analysis of scientific concepts, an approach that influenced Einstein and anticipated Kuhn's attention to history. Kuhn's emphasis on crisis made the history of science look more dramatic and discontinuous than the cumulative picture of earlier historians and philosophers. It remains influential.
+  quotes:
+  - text: Discovery commences with the awareness of anomaly.
+    source: The Structure of Scientific Revolutions, ch. 6 (1962)
+  - text: To reject one paradigm without simultaneously substituting another is to reject science itself.
+    source: The Structure of Scientific Revolutions, ch. 8 (1962)
+- id: theory-choice
+  title: Values, not algorithms
+  linkName: Objectivity, Value Judgment, and Theory Choice
+  wiki: Thomas Kuhn
+  distractors:
+  - carnap
+  - popper
+  - hempel
+  prompt: |
+    Critics accused an American historian of science of turning science into mob psychology: if scientists choose between paradigms by persuasion and conversion, they asked, what makes science
+    rational? In 1973, he replied in a lecture at Furman University.
+
+    Scientists, he pointed out, do share criteria for evaluating theories: accuracy, consistency, scope, simplicity and fruitfulness. These are the standard reasons for preferring one theory to
+    another. But these criteria are imprecise, and they can conflict. A theory may be more accurate but less simple; one scientist may weigh simplicity more heavily than another. Two equally
+    competent scientists, applying the same values, may reasonably disagree.
+
+    Theory choice, he concluded, is rational, but it is not an algorithm. The criteria function as values that guide judgement, not as rules that determine it.
+  statement:
+    text: |
+      These five characteristics — accuracy, consistency, scope, simplicity, and fruitfulness — are all standard criteria for evaluating the adequacy of a theory. ... They function not as rules, which determine choice, but as values, which influence it.
+    source: '"Objectivity, Value Judgment, and Theory Choice" (1973), in The Essential Tension (1977)'
+  meaning: |
+    In "Objectivity, Value Judgment, and Theory Choice" (1973), Kuhn responded to critics who accused him of irrationalism. He identified five shared values that scientists use to evaluate theories:
+    accuracy (agreement with observations), consistency (internal and with other accepted theories), broad scope, simplicity, and fruitfulness (the capacity to disclose new phenomena).
+
+    These values are shared across paradigms and provide genuine reasons for theory choice. But they do not form an algorithm. Each is imprecise, and they often conflict: a more accurate theory may be
+    less simple, a broader theory less consistent with others. Individual scientists weigh them differently, influenced by their training, experience and even personality.
+
+    Kuhn argued that this variability is not a weakness but a strength of science. If all scientists made the same choices at the same time, no new theory would ever be developed, since new theories
+    begin as minority views. The distribution of judgement across a community allows risks to be spread and promising alternatives to be explored. Disagreement is healthy. Science is a community enterprise.
+  interpretations: |
+    Kuhn's account of theory choice through shared values has been widely accepted as a moderate and plausible view of scientific rationality, and it has influenced discussions of values in science,
+    including debates about the role of social and ethical values in scientific judgement.
+
+    Critics argue that if values can be weighed differently, the choice remains underdetermined, opening the door to non-epistemic influences. Feminist philosophers of science, such as Helen
+    Longino, developed this point, arguing that social values inevitably enter scientific reasoning.
+
+    Others note that Kuhn's view anticipated Bayesian accounts of confirmation, in which different prior probabilities lead to different but rational judgements. It remains a key reference point in debates about whether science can be both objective and shaped by values.
+  context: |
+    Kuhn delivered the lecture as the Machette Lecture at Furman University in 1973, and published it in The Essential Tension: Selected Studies in Scientific Tradition and Change (1977).
+
+    It was part of his response to the controversy that followed The Structure, especially the charge of irrationalism raised at the 1965 London colloquium and in subsequent debates. In The Essential Tension, Kuhn described the tension between tradition and innovation that he saw as necessary for science: scientists must be firmly committed to their paradigm to do normal science, yet open enough to recognise when it fails. The lecture was his clearest reply to the charge of irrationalism.
+  contrast: |
+    Rudolf Carnap and the logical empiricists hoped for a formal inductive logic that would determine which theory is best supported by evidence; Kuhn denied that any such algorithm exists. Popper
+    held that theories should be judged by their falsifiability and survival of tests.
+
+    Carl Hempel developed a logic of confirmation and explanation, but later acknowledged, partly under Kuhn's influence, the role of judgement and values in science. Bayesians later formalised the idea of rational disagreement among scientists with different priors. The debate over values in science continues.
+  quotes:
+  - text: They function not as rules, which determine choice, but as values, which influence it.
+    source: '"Objectivity, Value Judgment, and Theory Choice" (1973)'
+  - text: Accuracy, consistency, scope, simplicity, and fruitfulness.
+    source: '"Objectivity, Value Judgment, and Theory Choice" (1973)'

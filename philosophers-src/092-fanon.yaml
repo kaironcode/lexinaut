@@ -1,0 +1,314 @@
+id: fanon
+name: Frantz Fanon
+fullName: Frantz Omar Fanon
+born: 1925
+died: 1961
+group: continental
+wiki: Frantz Fanon
+sep: frantz-fanon
+tradition: Anti-colonialism; existential phenomenology; psychiatry
+lived: |
+  Born in 1925 in Fort-de-France, Martinique, then a French colony, into a middle-class family of mixed African and European descent. At school he was taught by the poet Aimé Césaire, a founder of the Négritude movement. At eighteen he left to fight with the Free French against Nazi Germany and was wounded and decorated. He studied medicine and psychiatry in Lyon, where he also attended lectures by Merleau-Ponty, and published Black Skin, White Masks (1952). In 1953 he became head of a psychiatric hospital in Blida, Algeria, where he treated both victims and perpetrators of colonial violence. He joined the Algerian National Liberation Front (FLN), resigned his post in 1956, and served as its ambassador to Ghana. Stricken by leukaemia, he dictated The Wretched of the Earth in 1961, with a preface by Sartre. He died in Bethesda, Maryland, in December 1961, aged thirty-six, and was buried in Algeria.
+giveaways:
+- fanon
+- martinique
+- blida
+- fort-de-france
+- black skin
+- wretched of the earth
+- fln
+overview: |
+  Frantz Fanon was a Martinican psychiatrist, philosopher and revolutionary, one of the most influential theorists of colonialism and decolonisation. In a
+  short life, he combined psychiatry, phenomenology, psychoanalysis and Marxism to analyse the psychological and political effects of racism and
+  colonial domination.
+
+  In Black Skin, White Masks (1952), Fanon described the experience of being Black in a white-dominated world. Drawing on his own life in Martinique and
+  France, he showed how colonial racism produces a sense of inferiority in colonised people, who are led to see themselves through the eyes of the
+  colonisers and to wear "white masks". He described the moment of being fixed by the white gaze, when a child cried, "Look, a Negro!", and he experienced
+  his body as an object.
+
+  In The Wretched of the Earth (1961), written during the Algerian War of Independence, Fanon analysed colonialism as a system founded on violence, and argued
+  that decolonisation is always a violent phenomenon, in which the colonised remake themselves as they overthrow colonial rule. He warned against the "pitfalls
+  of national consciousness": a new national bourgeoisie that would simply replace the colonisers and betray the masses. He called for a new humanism that
+  would not imitate Europe.
+
+  Fanon's work inspired anti-colonial movements in Africa, the Black Power movement in the United States, and the fields of postcolonial studies, critical race
+  theory and the philosophy of race.
+quotes:
+- text: O my body, make of me always a man who questions!
+  source: Black Skin, White Masks, conclusion (1952), tr. Charles Lam Markmann
+- text: Each generation must, out of relative obscurity, discover its mission, fulfill it, or betray it.
+  source: The Wretched of the Earth, ch. 4 (1961), tr. Constance Farrington
+- text: For Europe, for ourselves, and for humanity, comrades, we must turn over a new leaf, we must work out new concepts, and try to set afoot
+    a new man.
+  source: The Wretched of the Earth, conclusion (1961), tr. Constance Farrington
+concepts:
+- id: lived-experience-black
+  title: '"Look, a Negro!"'
+  linkName: Black Skin, White Masks
+  wiki: Black Skin, White Masks
+  distractors:
+  - du-bois
+  - sartre
+  - merleau-ponty
+  prompt: |
+    A young doctor from the Caribbean, studying in France after the Second World War, described a moment on a train. A small white child pointed at him and cried to his mother: "Look, a Negro! Mama,
+    see the Negro! I'm frightened!"
+
+    In that instant, he wrote, he was fixed, as a chemical solution is fixed by a dye. He had thought of himself simply as a man among others, moving through the world in his body. Now his body was
+    returned to him, sprawled out, distorted, recoloured, clad in mourning. He discovered his blackness, his ethnic characteristics, and was battered down by tom-toms, cannibalism, intellectual
+    deficiency, fetishism, racial defects.
+
+    The philosophers of the body, he observed, had described how we live in our bodies without noticing them. But for the Black man in a white world, the body is constantly made into an object
+    under the gaze of others.
+  statement:
+    text: |
+      "Look, a Negro!" It was an external stimulus that flicked over me as I passed by. ... I was responsible at the same time for my body, for my race, for my ancestors. I subjected myself to an objective examination.
+    source: Black Skin, White Masks, ch. 5, "The Fact of Blackness" (1952), tr. Charles Lam Markmann
+  meaning: |
+    Chapter 5 of Black Skin, White Masks, translated as "The Fact of Blackness" or "The Lived Experience of the Black Man", is Fanon's phenomenological account of how racism is experienced in the body.
+    Drawing on Merleau-Ponty's phenomenology of the body and Sartre's analysis of the look, Fanon showed how the Black person's bodily existence is disrupted by the white gaze.
+
+    Normally, Fanon observed, we live in our bodies without attending to them, moving through the world with a "corporeal schema". But for the Black man in a white world, this schema crumbles,
+    replaced by a "racial epidermal schema", in which his body is constantly seen as an object, burdened with stereotypes and myths. He becomes, in his own experience, an object among objects.
+
+    Fanon described his attempts to escape this objectification: through reason, which was denied to him; through Négritude, which celebrated Black culture but which Sartre called a mere stage in a
+    dialectic; and finally through a demand for recognition as a human being. He refused to be imprisoned by the past or by race.
+  interpretations: |
+    Fanon's account of the lived experience of race has become a foundational text in the philosophy of race and critical phenomenology. Philosophers such as Lewis Gordon, George Yancy and Linda Martín
+    Alcoff have developed phenomenological approaches to race inspired by Fanon.
+
+    His analysis has been compared with Du Bois's double consciousness, both describing how Black people are forced to see themselves through the eyes of others. Feminist critics have noted
+    Fanon's problematic treatment of women of colour in other chapters of the book.
+
+    The book's examination of the psychological effects of racism has influenced psychology and psychiatry, as well as cultural studies and literature. It remains essential reading. Its account of being fixed by another's gaze is widely cited. It endures.
+  context: |
+    Black Skin, White Masks (Peau noire, masques blancs) was published in 1952, when Fanon was twenty-seven. It grew out of a dissertation in psychiatry that had been rejected by his supervisors in Lyon.
+    The book drew on his experiences in Martinique, as a soldier in the Free French army, and as a student in France.
+
+    Fanon engaged critically with the Négritude movement of his teacher Aimé Césaire and of Léopold Senghor, and with Sartre's essay "Black Orpheus" (1948). The chapter is the heart of the book.
+  contrast: |
+    Du Bois described double consciousness, the sense of always looking at oneself through the eyes of a contemptuous world, a close parallel to Fanon's account. Sartre analysed the look of the other
+    and antisemitism; Fanon applied and criticised his ideas in the context of anti-Black racism.
+
+    Merleau-Ponty described the body schema through which we live in the world; Fanon showed how racism disrupts this schema for Black people. Fanon's account adds to all of these a clinician's attention to the psychological consequences of being constantly seen as an object, and a refusal to be imprisoned by race.
+  quotes:
+  - text: '"Look, a Negro!" It was an external stimulus that flicked over me as I passed by.'
+    source: Black Skin, White Masks, ch. 5 (tr. Charles Lam Markmann)
+  - text: I am not a prisoner of history. I should not seek there for the meaning of my destiny.
+    source: Black Skin, White Masks, conclusion (tr. Charles Lam Markmann)
+- id: white-masks
+  title: Inferiority imposed and internalised
+  linkName: Black Skin, White Masks
+  wiki: Black Skin, White Masks
+  distractors:
+  - freud
+  - adler
+  - du-bois
+  prompt: |
+    Why, a Caribbean-born psychiatrist asked, did so many educated people in the Caribbean speak French with exaggerated precision, avoid their native Creole, seek white partners, and look down on
+    Africans? Why did they, as it were, hide behind masks borrowed from their colonisers?
+
+    The answer, he argued, was not a matter of individual psychology alone. Colonialism had created a society in which whiteness was associated with civilisation, beauty, intelligence and virtue, and
+    blackness with savagery, ugliness and sin. Colonised people absorbed these associations from childhood, through schools, books, films and everyday life. They came to experience their own
+    blackness as a defect, and to seek salvation in becoming white.
+
+    This inferiority complex, he insisted, was the outcome of a double process: primarily economic, and subsequently the internalisation, or epidermalisation, of that inferiority.
+  statement:
+    text: |
+      If there is an inferiority complex, it is the outcome of a double process: primarily, economic; subsequently, the internalization — or, better, the epidermalization — of this inferiority.
+    source: Black Skin, White Masks, Introduction (1952), tr. Charles Lam Markmann
+  meaning: |
+    Black Skin, White Masks analyses the psychological effects of colonialism and racism on colonised people. Fanon argued that colonial society produces in the colonised a sense of inferiority,
+    which leads them to identify with the coloniser and to reject their own culture, language and identity: to wear "white masks".
+
+    Fanon examined language, showing how speaking "proper" French became a way of gaining status and approaching whiteness. He examined relationships between Black and white men and women, the
+    supposed "dependency complex" of colonised people, and the way European culture associates blackness with evil. He drew on psychoanalysis, while criticising it for ignoring the social and
+    colonial context.
+
+    Crucially, Fanon insisted that this inferiority complex was not a natural condition but the product of social and economic structures. Its cure required not only individual therapy but the
+    transformation of society. Fanon's goal was to liberate Black people from the complexes produced by colonialism, so that they could exist as free human beings. Liberation is both social and psychological. Masks can be removed.
+  interpretations: |
+    Black Skin, White Masks has been enormously influential in postcolonial studies, critical race theory and psychology. Homi Bhabha's foreword to the 1986 English edition revived interest in Fanon
+    among literary and cultural theorists, emphasising ambivalence and identity.
+
+    Scholars have debated Fanon's use of psychoanalysis, his relation to Négritude, and his views on gender and sexuality. His concept of internalised oppression has been applied to many contexts,
+    including colourism, linguistic discrimination and the experience of immigrants.
+
+    The book remains a central text in discussions of racial identity, mental health and the legacy of colonialism. Psychologists studying the mental health effects of racism, such as internalised racism and racial trauma, often cite Fanon as a pioneer, and his work is increasingly taught in psychiatry and psychology programmes.
+  context: |
+    Fanon wrote the book while a medical student in Lyon, drawing on his clinical training, his reading of Hegel, Sartre, Merleau-Ponty, Freud, Adler and Jung, and his experiences of racism in
+    Martinique and France. Its original title was "Essay for the Disalienation of Blacks".
+
+    The book was published by Éditions du Seuil in 1952 with an introduction by the philosopher Francis Jeanson, and received little attention at the time. It was later recognised as a classic. Interest grew only after his death. Today it is a classic.
+  contrast: |
+    Freud's psychoanalysis explained neurosis through individual and family dynamics; Fanon argued that colonial society itself produces pathology. Alfred Adler developed the concept of the inferiority
+    complex, which Fanon adapted to the colonial situation.
+
+    Du Bois's analysis of double consciousness anticipated Fanon's account of seeing oneself through the eyes of the dominant group. Fanon's distinctive contribution was to combine clinical psychiatry with phenomenology and an analysis of colonial economics, insisting that the colonised person's suffering could not be understood apart from the colonial system that produced it, and that therapy without social change was incomplete.
+  quotes:
+  - text: If there is an inferiority complex, it is the outcome of a double process.
+    source: Black Skin, White Masks, Introduction (tr. Charles Lam Markmann)
+  - text: The black man wants to be like the white man.
+    source: Black Skin, White Masks, ch. 8 (tr. Charles Lam Markmann)
+- id: decolonisation-violence
+  title: The colonised remake themselves
+  linkName: The Wretched of the Earth
+  wiki: The Wretched of the Earth
+  distractors:
+  - sartre
+  - gandhi
+  - arendt
+  prompt: |
+    In 1961, a psychiatrist dying of leukaemia dictated a book about the struggle for independence in Algeria and across Africa. Its first chapter opened with a stark claim: decolonisation is always a
+    violent phenomenon.
+
+    The colonial world, he argued, is a world cut in two: the settlers' town, well fed, brightly lit, paved; and the native town, hungry, crouching, a place of ill fame. This division is established
+    and maintained by violence, the soldier and the policeman standing between the two. The colonised are kept in their place by force, and colonialism will not give way to reason or appeals.
+
+    In the struggle for liberation, he argued, the colonised not only overthrow their rulers but also remake themselves, freeing themselves from fear and from the inferiority complex that colonialism
+    had instilled.
+  statement:
+    text: |
+      National liberation, national renaissance, the restoration of nationhood to the people, commonwealth: whatever may be the headings used or the new formulas introduced, decolonization is always a violent phenomenon.
+    source: The Wretched of the Earth, ch. 1, "Concerning Violence" (1961), tr. Constance Farrington
+  meaning: |
+    The first chapter of The Wretched of the Earth, "Concerning Violence", analyses colonialism as a system founded on violence and argues that decolonisation necessarily involves violence. The
+    colonial world is a "Manichaean" world, divided into settlers and natives, maintained by the police and the army. The colonised are dehumanised, treated as animals, and denied any share in the
+    colonisers' world.
+
+    Fanon argued that colonialism is "violence in its natural state" and will yield only to greater violence. He described how the violence of the colonised, often first turned against one another in
+    tribal feuds or internalised as mental illness, can be redirected against the coloniser in the struggle for liberation. In this struggle, the colonised regain their self-respect and agency.
+
+    Fanon's analysis was both descriptive and normative. He described the dynamics of colonial wars, such as the Algerian War, and argued that violent struggle has a cleansing, unifying effect,
+    freeing the colonised from despair and inaction. He also documented, in the book's final chapter, the terrible psychological wounds that colonial war inflicted on both colonised and colonisers.
+  interpretations: |
+    The Wretched of the Earth became a manifesto for anti-colonial and revolutionary movements in Africa, Asia, Latin America and among Black radicals in the United States. Sartre's preface, which
+    endorsed violence even more emphatically than Fanon, made the book famous and controversial.
+
+    Hannah Arendt, in On Violence (1970), criticised the glorification of violence she attributed to Fanon and Sartre. Others argue that Fanon's position was more nuanced, and that the book's final
+    chapter on mental disorders produced by colonial war shows his awareness of violence's costs.
+
+    Scholars continue to debate whether Fanon endorsed violence as such or described it as an inevitable feature of colonial liberation. Debate continues. His influence on liberation movements was immense. It remains a contested text.
+  context: |
+    Fanon dictated The Wretched of the Earth (Les Damnés de la terre) in ten weeks in 1961, knowing he was dying of leukaemia. It was published shortly before his death, with a preface by Sartre, and
+    was banned in France for its support of the Algerian independence struggle.
+
+    The book drew on Fanon's work as a psychiatrist in Algeria during the war of independence (1954–62), and his experiences as a representative of the FLN in Africa. Its influence spread rapidly worldwide. It was translated widely.
+  contrast: |
+    Gandhi led India's independence movement through nonviolent resistance, a strategy Fanon rejected as inadequate to the violence of colonialism. Sartre's preface to The Wretched of the Earth went
+    further than Fanon in celebrating violence.
+
+    Hannah Arendt argued that violence can destroy power but cannot create it, criticising Fanon's and Sartre's views. Martin Luther King Jr. defended nonviolence as both principled and effective, while Malcolm X and later Black Power activists were drawn to Fanon. The debate between nonviolent and armed resistance to oppression remains one of the central questions of political ethics.
+  quotes:
+  - text: Decolonization is always a violent phenomenon.
+    source: The Wretched of the Earth, ch. 1 (tr. Constance Farrington)
+  - text: The colonial world is a world cut in two.
+    source: The Wretched of the Earth, ch. 1 (tr. Constance Farrington)
+- id: national-consciousness
+  title: The pitfalls of national consciousness
+  linkName: The Wretched of the Earth
+  wiki: The Wretched of the Earth
+  distractors:
+  - marx
+  - nkrumah
+  - cabral
+  prompt: |
+    In 1961, as country after country in Africa won independence, a Caribbean-born revolutionary issued a warning. Independence, he argued, could easily be betrayed.
+
+    The danger lay in the "national bourgeoisie", the educated, middle-class elite who would take power after the colonisers left. Lacking real economic power, this class would not transform the
+    economy but would simply step into the colonisers' shoes, acting as intermediaries for Western capital. It would become a caste of profiteers, nepotistic and corrupt, protected by a one-party
+    state and a leader who had once embodied the people's aspirations but now concealed their betrayal.
+
+    National consciousness, he warned, instead of being the all-embracing crystallisation of the innermost hopes of the whole people, would become an empty shell.
+  statement:
+    text: |
+      National consciousness, instead of being the all-embracing crystallization of the innermost hopes of the whole people ... will be in any case only an empty shell, a crude and fragile travesty of what it might have been.
+    source: The Wretched of the Earth, ch. 3, "The Pitfalls of National Consciousness" (1961), tr. Constance Farrington
+  meaning: |
+    Chapter 3 of The Wretched of the Earth, "The Pitfalls of National Consciousness", offers a prophetic critique of post-colonial states. Fanon warned that national independence, achieved through
+    struggle, could be hijacked by a "national bourgeoisie" that would replicate colonial structures for its own benefit.
+
+    Fanon argued that the national middle class in colonised countries was weak and unproductive, lacking industrial or financial power. Instead of developing the economy, it would act as an
+    intermediary for foreign capital, enrich itself through trade, tourism and corruption, and imitate the lifestyle of the former colonisers. It would rely on a single party and a charismatic leader to
+    maintain its rule, and would use ethnic and religious divisions to divide the people.
+
+    Fanon proposed an alternative: political education of the masses, decentralisation, rural development, and a national consciousness that would be social and international, not narrowly
+    chauvinistic. He insisted that the party and the government should serve the people, especially the peasantry, rather than a privileged elite. Independence must serve the many, not the few.
+  interpretations: |
+    Fanon's chapter has been widely regarded as a prescient analysis of the failures of many post-colonial states in Africa and elsewhere, which experienced corruption, one-party rule, coups and
+    neocolonial economic dependence. Writers such as Ngũgĩ wa Thiong'o and Chinua Achebe explored similar themes in fiction.
+
+    Some scholars have criticised Fanon's idealisation of the peasantry as a revolutionary class, and his limited attention to the complexities of building states. Others see his critique of national
+    elites as relevant to contemporary debates about development, governance and globalisation.
+
+    The chapter is often read alongside Amílcar Cabral's writings on class suicide and national liberation. It remains widely read across Africa and the Global South. Many readers see it as prophetic. It endures. It is still taught.
+  context: |
+    Fanon wrote the chapter in 1961, when seventeen African countries had gained independence in 1960 alone, and others, including Algeria, were still fighting. He had travelled widely in Africa as an
+    FLN representative and observed the new governments of countries such as Ghana and Guinea.
+
+    His analysis drew on Marxist theory, especially on class analysis, while adapting it to colonial societies where the industrial working class was small. He saw these dangers first-hand. His warnings proved accurate in many places. He wrote with urgency. Few listened.
+  contrast: |
+    Marx expected socialist revolution to be led by the industrial proletariat; Fanon looked to the peasantry and the urban poor in colonised countries. Kwame Nkrumah, Ghana's first president, coined the
+    term "neo-colonialism" for continued economic domination after independence.
+
+    Amílcar Cabral, leader of the liberation struggle in Guinea-Bissau, argued that the petty bourgeoisie must commit "class suicide" to serve the revolution, an idea close to Fanon's. Fanon's critique remains one of the sharpest analyses of how liberation movements can betray themselves. Its warnings still resonate. It is widely read.
+  quotes:
+  - text: National consciousness ... will be in any case only an empty shell.
+    source: The Wretched of the Earth, ch. 3 (tr. Constance Farrington)
+  - text: The national bourgeoisie ... will be quite content with the role of the Western bourgeoisie's business agent.
+    source: The Wretched of the Earth, ch. 3 (tr. Constance Farrington)
+- id: colonial-psychiatry
+  title: Colonial war and mental disorders
+  linkName: Frantz Fanon
+  wiki: Frantz Fanon
+  distractors:
+  - freud
+  - laing
+  - foucault
+  prompt: |
+    In the 1950s, French psychiatrists in North Africa taught that the "native" Algerian was by nature impulsive, violent and childlike, with a brain that resembled a lobotomised European's. These
+    theories were taught in medical schools and used to explain crime and mental illness among the colonised.
+
+    A young psychiatrist from the Caribbean, appointed to run a hospital in Algeria, rejected these theories as racist pseudo-science. He introduced reforms: social therapy, workshops, a café, newspapers,
+    respect for patients' cultures and languages. He saw that many of his patients' disorders were not caused by their nature, but by the colonial situation itself: humiliation, poverty, torture and war.
+
+    As the war of independence intensified, he treated both tortured Algerians and French policemen who tortured them and could not sleep. He concluded that colonialism itself was a factory of mental
+    illness.
+  statement:
+    text: |
+      Because it is a systematic negation of the other person and a furious determination to deny the other person all attributes of humanity, colonialism forces the people it dominates to ask themselves the question constantly: "In reality, who am I?"
+    source: The Wretched of the Earth, ch. 5, "Colonial War and Mental Disorders" (1961), tr. Constance Farrington
+  meaning: |
+    Fanon's work as a psychiatrist was central to his political thought. At the Blida-Joinville Psychiatric Hospital in Algeria, from 1953 to 1956, he challenged the "Algiers School" of colonial
+    psychiatry, led by Antoine Porot, which claimed that North Africans were biologically predisposed to violence and primitive mental functioning.
+
+    Fanon introduced "social therapy", inspired by his teacher François Tosquelles in France, transforming the hospital into a community with activities, meetings and cultural events. He learned that
+    therapies designed for Europeans failed with Muslim Algerian patients because they ignored their culture and social context.
+
+    In the final chapter of The Wretched of the Earth, "Colonial War and Mental Disorders", Fanon presented case studies of patients traumatised by the Algerian War: survivors of torture, children who
+    had killed, and French officers who tortured prisoners and then tortured their own families. He argued that colonialism, as the systematic negation of the humanity of the colonised, produces
+    mental illness, and that liberation is also a form of healing. Psychiatry, for Fanon, could not be politically neutral.
+  interpretations: |
+    Fanon's psychiatric work has been recognised as pioneering in social psychiatry, transcultural psychiatry and the critique of racism in medicine. He is regarded as a forerunner of critical psychiatry
+    and of studies of trauma in war and political violence.
+
+    Scholars have studied his clinical writings, published in full only in 2015 in French and 2018 in English as Alienation and Freedom, which reveal the depth of his psychiatric practice. His critique of
+    colonial psychiatry has been compared with Foucault's history of madness and with the anti-psychiatry movement of R. D. Laing.
+
+    His case studies of torturers and the tortured have been cited in discussions of the psychological effects of torture in later conflicts. Its relevance endures. It is still studied.
+  context: |
+    Fanon was appointed head of a ward at the Blida-Joinville hospital in 1953. He resigned in 1956 with a famous letter to the resident minister, declaring that psychiatry aimed to help people no longer
+    be strangers to their environment, and that the Arab was a permanent alien in his own country, in a state of absolute depersonalisation.
+
+    He then moved to Tunis, where he worked at a hospital and for the FLN newspaper El Moudjahid. He was expelled from Algeria soon after. He continued his work in Tunis.
+  contrast: |
+    Freud's psychoanalysis focused on individual and family history; Fanon emphasised the social and political roots of mental illness. R. D. Laing and the anti-psychiatry movement criticised psychiatry
+    as a form of social control, a theme shared with Fanon.
+
+    Michel Foucault's History of Madness traced how modern societies confined and defined the mad, a historical analysis that parallels Fanon's critique of colonial psychiatry. Fanon, unlike Laing or Foucault, was a practising clinician in a war, treating victims and perpetrators alike. His experience shaped his views. Few combined both roles.
+  quotes:
+  - text: Colonialism forces the people it dominates to ask themselves the question constantly, "In reality, who am I?"
+    source: The Wretched of the Earth, ch. 5 (tr. Constance Farrington)
+  - text: The Arab, permanently an alien in his own country, lives in a state of absolute depersonalization.
+    source: Letter of resignation to the Resident Minister (1956)
