@@ -1,0 +1,320 @@
+id: frege
+name: Gottlob Frege
+fullName: Friedrich Ludwig Gottlob Frege
+born: 1848
+died: 1925
+group: analytic
+wiki: Gottlob Frege
+sep: frege
+tradition: Analytic philosophy; logicism; philosophy of language
+lived: |
+  Born in 1848 in Wismar, on the Baltic coast of Mecklenburg, where his father ran a girls' school. He studied mathematics, physics, chemistry and philosophy at Jena and Göttingen, earning a doctorate in geometry in 1873. He taught mathematics at the University of Jena for over forty years, mostly without a full professorship. His Begriffsschrift (1879) introduced modern logic, but was poorly received. He published The Foundations of Arithmetic (1884) and the two volumes of Basic Laws of Arithmetic (1893, 1903). In 1902, as the second volume was going to press, Bertrand Russell wrote to him showing that his system contained a contradiction. Frege's wife Margarete died in 1904, and they had adopted a son, Alfred. In his last years he turned bitter and wrote antisemitic, nationalist diary entries. He retired in 1918 and died in Bad Kleinen in 1925, little known outside a small circle.
+giveaways:
+- frege
+- fregean
+- begriffsschrift
+- jena
+- wismar
+overview: |
+  Gottlob Frege was a German mathematician, logician and philosopher, regarded as the founder of modern logic and one of the founders of analytic
+  philosophy. Little recognised during his lifetime, he transformed logic, the philosophy of mathematics and the philosophy of language.
+
+  In his Begriffsschrift ("concept-script", 1879), Frege invented a formal language capable of expressing mathematical reasoning with complete rigour. He
+  introduced quantifiers and variables, allowing logic to handle statements like "every number has a successor" that Aristotle's syllogistic could not
+  express. This was the greatest advance in logic since antiquity, and it laid the groundwork for modern predicate logic, computer science and formal
+  semantics.
+
+  Frege's aim was logicism: to show that arithmetic is part of logic, that numbers and their properties can be defined in purely logical terms and
+  arithmetic truths derived from logical laws. In The Foundations of Arithmetic he criticised psychologism and empiricism about numbers and defined
+  numbers as extensions of concepts. His project collapsed when Russell discovered a contradiction in one of his axioms, though his ideas lived on.
+
+  In the philosophy of language, Frege distinguished the sense (Sinn) of an expression, its mode of presentation, from its reference (Bedeutung), the
+  object it stands for, explaining how "the morning star is the evening star" can be informative. He also insisted on the context principle and on the
+  objectivity of thoughts, which are neither physical nor mental.
+quotes:
+- text: Never ask for the meaning of a word in isolation, but only in the context of a proposition.
+  source: The Foundations of Arithmetic, Introduction (1884)
+- text: Hardly anything more unfortunate can befall a scientific writer than to have one of the foundations of his edifice shaken after the work
+    is finished.
+  source: Basic Laws of Arithmetic, vol. 2, Appendix (1903)
+- text: The thought is not something subjective, is not the product of any kind of mental activity.
+  source: 'The Thought: A Logical Inquiry (1918)'
+concepts:
+- id: sense-reference
+  title: The morning star and the evening star
+  linkName: Sense and reference
+  wiki: Sense and reference
+  distractors:
+  - russell
+  - mill
+  - kripke
+  prompt: |
+    The ancient Babylonians named a bright star that appears in the evening sky, and another that appears before dawn. Much later, astronomers discovered that they were one and the same
+    object: the planet Venus. A German logician in 1892 asked what this discovery tells us about language.
+
+    "The morning star is the morning star" is trivially true; anyone can know it without looking at the sky. But "the morning star is the evening star" was a genuine astronomical
+    discovery. Yet both names refer to the same object. If the meaning of a name were simply the object it names, the two sentences would mean the same thing. They clearly do not.
+
+    His solution was to distinguish two aspects of a name's meaning: the object it stands for, and the way in which that object is presented to us, its mode of presentation.
+  statement:
+    text: |
+      It is natural, now, to think of there being connected with a sign (name, combination of words, letter), besides that to which the sign refers, which may be called the reference of the sign, also what I should like to call the sense of the sign, wherein the mode of presentation is contained.
+    source: On Sense and Reference (Über Sinn und Bedeutung, 1892), tr. Max Black
+  meaning: |
+    Frege's distinction between sense (Sinn) and reference (Bedeutung) is one of the most important ideas in the philosophy of language. The reference of an expression is the object it
+    stands for; its sense is the way that object is presented, the "mode of presentation" through which we think of it. "The morning star" and "the evening star" have the same
+    reference, Venus, but different senses.
+
+    The distinction explains the informativeness of identity statements: "a = b" can tell us something new because "a" and "b" have different senses, even though they have the same
+    reference. It also explains why substituting co-referring expressions can change the truth of sentences about beliefs: someone may believe that the morning star is bright without
+    believing that the evening star is bright.
+
+    Frege extended the distinction beyond names. The sense of a sentence is the thought it expresses; its reference is its truth value, the True or the False. Expressions can have sense
+    without reference, as "the least rapidly convergent series" or "Odysseus" do. It remains his most cited idea.
+  interpretations: |
+    Frege's distinction became foundational for analytic philosophy of language. Russell rejected it, proposing instead his theory of descriptions to handle the same puzzles. Rudolf
+    Carnap developed it into the distinction between intension and extension, which underlies modern formal semantics and possible-worlds semantics.
+
+    In the 1970s, Saul Kripke and others challenged Fregean views of proper names, arguing that names refer directly, without a descriptive sense. Neo-Fregeans, such as Gareth Evans
+    and John McDowell, defended non-descriptive versions of sense.
+
+    The distinction remains central to debates about meaning, reference, belief and the content of thought. It also shapes work in cognitive science on how people represent objects, where the idea of a mode of presentation helps explain why someone can have two distinct concepts of a single thing. Philosophers of mind use Fregean senses to explain the content of beliefs.
+  context: |
+    "On Sense and Reference" was published in 1892 in the Zeitschrift für Philosophie und philosophische Kritik. It refined ideas Frege had used in his Begriffsschrift, where he had
+    treated identity as a relation between names rather than objects.
+
+    The translation of Bedeutung is disputed: it has been rendered as "reference", "nominatum", "denotation" and "meaning", reflecting the difficulty of capturing Frege's technical use
+    of an ordinary German word. Frege's examples, the morning and evening star, are among the most famous in philosophy, and the essay remains a staple of introductory courses on the philosophy of language.
+  contrast: |
+    John Stuart Mill held that proper names denote objects without connoting any properties, a view close to the direct reference theory Frege rejected. Russell proposed that ordinary
+    names are disguised definite descriptions, avoiding the need for senses.
+
+    Saul Kripke argued in Naming and Necessity that names are rigid designators, referring to the same object in every possible world, and that their reference is fixed by a causal
+    chain rather than by a descriptive sense. Gareth Evans and others later defended modified Fregean views against Kripke.
+  quotes:
+  - text: The reference of "evening star" would be the same as that of "morning star", but not the sense.
+    source: On Sense and Reference (1892), tr. Max Black
+  - text: A difference can arise only if the difference between the signs corresponds to a difference in the mode of presentation of that which
+      is designated.
+    source: On Sense and Reference (1892), tr. Max Black
+- id: quantification
+  title: A script for pure thought
+  linkName: Begriffsschrift
+  wiki: Begriffsschrift
+  distractors:
+  - aristotle
+  - boole
+  - leibniz
+  prompt: |
+    For more than two thousand years, logic had been dominated by Aristotle's syllogisms: all men are mortal, Socrates is a man, therefore Socrates is mortal. Kant had even declared that
+    logic was complete. But mathematicians reasoned in ways that syllogisms could not capture, with statements like "for every number there is a larger number".
+
+    A young German mathematician set out to build a formal language in which every step of a proof could be written down explicitly, leaving nothing to intuition. He modelled it on the
+    language of arithmetic and called it a "concept-script", a formula language of pure thought.
+
+    His key innovation was to analyse sentences not into subject and predicate but into function and argument, and to introduce symbols for "every" and "some" that could bind
+    variables. For the first time, logic could express statements involving multiple generality.
+  statement:
+    text: |
+      If it is one of the tasks of philosophy to break the domination of the word over the human spirit by laying bare the misconceptions that through the use of language often almost unavoidably arise ... then my ideography, further developed for these purposes, can become a useful tool for the philosopher.
+    source: Begriffsschrift, Preface (1879), tr. Stefan Bauer-Mengelberg
+  meaning: |
+    Frege's Begriffsschrift (1879) introduced modern predicate logic. Its central innovations were the analysis of propositions in terms of function and argument, rather than subject and
+    predicate, and the quantifier, a device for expressing generality ("for all x" and, derivatively, "there exists an x") that binds variables.
+
+    These innovations allowed logic to represent statements with multiple quantifiers, such as "every person loves someone", which differ in meaning depending on the order of the
+    quantifiers. Aristotelian logic could not handle such statements, nor the relational reasoning essential to mathematics.
+
+    Frege also gave the first axiomatic system of propositional and predicate logic, with explicit rules of inference, so that every step in a proof could be checked mechanically. His
+    notation was two-dimensional and difficult, and was later replaced by the linear notation of Peano and Russell, but the underlying logic is essentially that taught today. The result was a logic of unprecedented power. Frege could now define mathematical notions such as the ancestral of a relation, which captures what it means for one number to follow another in a sequence, using logic alone, and prove general theorems about them.
+  interpretations: |
+    The Begriffsschrift is widely regarded as the most important work in logic since Aristotle. Its methods underlie modern mathematical logic, the foundations of mathematics, formal
+    semantics, and computer science, including programming languages and automated theorem proving.
+
+    At first, however, the work was largely ignored or misunderstood. Reviewers found the notation forbidding and compared it unfavourably with George Boole's algebraic logic, missing
+    its originality. Its importance was recognised only after Russell, Peano and others developed similar ideas.
+
+    Historians note that Charles Sanders Peirce independently developed quantification theory in the 1880s, showing that the idea was in the air. Today it is studied as the beginning of a revolution. Every modern logic textbook, every proof assistant and every database query language owes something to the quantifier that Frege introduced in his short, difficult book.
+  context: |
+    Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens ("Concept-script, a formula language of pure thought modelled on that of arithmetic") was
+    published in 1879, when Frege was thirty. He developed it as a tool for his project of deriving arithmetic from logic.
+
+    The name and the ideal of a universal formal language echo Leibniz's dream of a characteristica universalis, a language in which all reasoning could be reduced to calculation. Frege's notation was so unusual that typesetters struggled with it, and readers were deterred by its branching diagrams.
+  contrast: |
+    Aristotle's syllogistic analysed propositions into subject and predicate and could not handle relations or multiple generality; Frege's function-argument analysis overcame these
+    limits. George Boole had developed an algebra of logic, treating logic as part of mathematics; Frege aimed rather to found mathematics on logic.
+
+    Leibniz had dreamt of a universal calculus of reasoning; Frege realised much of this dream for the domain of mathematics, though not for all thought. Peano and Russell later supplied the notation that won, but the logic underneath it was Frege's.
+  quotes:
+  - text: My ideography ... can become a useful tool for the philosopher.
+    source: Begriffsschrift, Preface (1879)
+  - text: I believe that the replacement of the concepts subject and predicate by argument and function, respectively, will stand the test of
+      time.
+    source: Begriffsschrift, Preface (1879)
+- id: logicism
+  title: Arithmetic as part of logic
+  linkName: Logicism
+  wiki: Logicism
+  distractors:
+  - mill
+  - kant
+  - russell
+  prompt: |
+    What are numbers? Kant had argued that arithmetic depends on our intuition of time. John Stuart Mill had argued that arithmetic truths are generalisations from experience, like
+    the observation that two pebbles and three pebbles make five pebbles. A German logician thought both views absurd.
+
+    If arithmetic were based on experience, he asked, how could we be certain that 2 + 3 = 5 holds everywhere, even for things we have never observed? And if it rested on intuition, why
+    can we count things that cannot be intuited at all, like thoughts, concepts or possible worlds? Numbers apply to everything thinkable. Their laws must therefore be the laws of
+    thought itself: the laws of logic.
+
+    He set out to prove it, by defining every number and every arithmetic operation in purely logical terms and deriving all of arithmetic from a handful of logical laws.
+  statement:
+    text: |
+      The laws of arithmetic govern all that is numerable. This is the widest domain of all; for to it belongs not only the actual, not only the intuitable, but everything thinkable. Should not the laws of number, then, be connected very intimately with the laws of thought?
+    source: The Foundations of Arithmetic, §14 (1884), tr. J. L. Austin
+  meaning: |
+    Logicism is the thesis that mathematics, or at least arithmetic, is reducible to logic: that all arithmetical concepts can be defined using only logical concepts, and all
+    arithmetical truths derived from logical laws. If logicism were true, arithmetic would be analytic, true in virtue of logic alone, and known a priori, contrary to both Kant and Mill.
+
+    In The Foundations of Arithmetic (1884), Frege criticised previous accounts of number. Numbers are not physical things, nor mental images, nor collections of units. A statement of
+    number, he argued, is an assertion about a concept: "Jupiter has four moons" says that the concept "moon of Jupiter" has four instances. He defined the number belonging to a
+    concept F as the extension of the concept "equinumerous with F".
+
+    In the Basic Laws of Arithmetic (1893, 1903), Frege attempted to carry out the derivation in his formal system. But one of his axioms, Basic Law V, which governs extensions of
+    concepts, turned out to lead to contradiction. The collapse came just as the work was finished.
+  interpretations: |
+    Frege's logicism, though it failed in its original form, was enormously influential. Russell and Whitehead attempted to rescue it in Principia Mathematica (1910–13), using a theory
+    of types to avoid paradox, though they needed axioms whose logical status was doubtful.
+
+    Gödel's incompleteness theorems (1931) showed that no consistent formal system can prove all arithmetical truths, a further blow to the project in its strongest form.
+
+    In recent decades, "neo-logicists" such as Crispin Wright and Bob Hale have revived a version of Frege's programme, showing that arithmetic can be derived from "Hume's Principle"
+    in second-order logic, a result known as Frege's theorem. George Boolos showed that the derivation of arithmetic from Hume's Principle succeeds, renewing interest in Frege's mathematics. The programme thus lives on.
+  context: |
+    The Foundations of Arithmetic (1884) was written in prose, without formal notation, after the poor reception of the Begriffsschrift. It contains a famous critique of psychologism,
+    the view that logic and mathematics describe mental processes, and the "context principle": never ask for the meaning of a word in isolation.
+
+    The Basic Laws of Arithmetic was published at Frege's own expense in two volumes, the second appearing in 1903 with an appendix responding to Russell's paradox. Both books were largely ignored. Recognition came only after Russell.
+  contrast: |
+    Kant held that arithmetic is synthetic a priori, grounded in the intuition of time; Frege argued that it is analytic, grounded in logic. Mill held that arithmetic truths are
+    empirical generalisations; Frege mocked this view, asking what observation underlies the number zero or a number too large to observe.
+
+    Russell, inspired by Frege, pursued logicism with Whitehead in Principia Mathematica, while intuitionists such as Brouwer rejected logicism, holding that mathematics is a mental
+    construction. Hilbert's formalism offered yet another response to the foundational questions Frege raised.
+  quotes:
+  - text: The laws of arithmetic govern all that is numerable.
+    source: The Foundations of Arithmetic, §14 (1884), tr. J. L. Austin
+  - text: The content of a statement of number is an assertion about a concept.
+    source: The Foundations of Arithmetic, §46 (1884), tr. J. L. Austin
+- id: russell-paradox
+  title: The letter that toppled a system
+  linkName: Russell's paradox
+  wiki: Russell's paradox
+  distractors:
+  - russell
+  - cantor
+  - godel
+  prompt: |
+    In June 1902, a German logician was seeing the second volume of his life's work through the press. It was meant to complete the derivation of arithmetic from pure logic. Then a
+    letter arrived from a young English philosopher who admired his work.
+
+    The letter raised a simple question. Some classes are members of themselves: the class of all classes is itself a class. Most are not: the class of teacups is not a teacup.
+    Consider the class of all classes that are not members of themselves. Is it a member of itself? If it is, then it is not; if it is not, then it is. Contradiction.
+
+    The logician's system allowed exactly such a class to be formed. His reply came within days. Arithmetic, he wrote, totters. Yet he praised the discovery, and added an appendix
+    to his book acknowledging the problem.
+  statement:
+    text: |
+      Hardly anything more unfortunate can befall a scientific writer than to have one of the foundations of his edifice shaken after the work is finished. This was the position I was placed in by a letter of Mr. Bertrand Russell, just when the printing of this volume was nearing its completion.
+    source: Basic Laws of Arithmetic, vol. 2, Appendix (1903)
+  meaning: |
+    Russell's paradox showed that Frege's logical system was inconsistent. Frege's Basic Law V stated that the extensions of two concepts are identical if and only if the concepts apply
+    to exactly the same objects. It implied that every concept has an extension, a class of the things falling under it.
+
+    Russell considered the concept "class that is not a member of itself". Its extension would be the class of all classes that are not members of themselves. Asking whether that class
+    is a member of itself leads to contradiction either way. Since a contradiction implies everything in classical logic, the whole system collapsed.
+
+    Frege responded immediately and graciously, calling the discovery "very remarkable" and saying it might lead to a great advance in logic. He proposed a modification of Basic Law V
+    in an appendix, but it was later shown to be inadequate. Frege eventually abandoned logicism, concluding late in life that arithmetic might be based on geometry instead. His life's main project was never completed. He spent years searching for alternatives.
+  interpretations: |
+    The exchange between Russell and Frege is one of the most famous episodes in the history of logic, often cited as a model of intellectual integrity. Russell later wrote that he knew
+    of nothing equal to Frege's dedication to truth, and his response to the paradox, putting truth above personal disappointment.
+
+    The paradox triggered the "foundational crisis" of mathematics, leading to axiomatic set theories, such as Zermelo-Fraenkel set theory, that restrict which classes can be formed,
+    and to Russell's theory of types.
+
+    Some historians have suggested that Frege's reaction was more despairing than the public record shows, and that the discovery effectively ended his creative work in the
+    foundations of mathematics. His late notes suggest he never fully recovered from the blow, though he continued to write on logic and the philosophy of language.
+  context: |
+    Russell discovered the paradox in 1901 while studying Cantor's set theory and wrote to Frege on 16 June 1902. Frege replied on 22 June. Ernst Zermelo had discovered the same paradox
+    independently, slightly earlier, but did not publish it.
+
+    The second volume of the Basic Laws of Arithmetic appeared in 1903 with Frege's appendix. Russell discussed the paradox in his Principles of Mathematics the same year. The letters between Frege and Russell survive and have been published, along with the rest of Frege's scientific correspondence, much of which was lost when the archive in Münster was destroyed in an Allied bombing raid in 1945.
+  contrast: |
+    Russell, who discovered the paradox, responded with the theory of types, a hierarchy that forbids classes from containing themselves. Cantor had found related paradoxes in set theory,
+    such as the paradox of the largest cardinal.
+
+    Gödel later showed that any consistent formal system rich enough for arithmetic contains true statements it cannot prove, a deeper limitation on the logicist ambition of deriving all
+    of mathematics from a formal system. Zermelo, who found the paradox independently, responded by axiomatising set theory so that only well-behaved classes could be formed.
+  quotes:
+  - text: Hardly anything more unfortunate can befall a scientific writer than to have one of the foundations of his edifice shaken after the
+      work is finished.
+    source: Basic Laws of Arithmetic, vol. 2, Appendix (1903)
+  - text: Your discovery of the contradiction has surprised me beyond words and, I should almost like to say, left me thunderstruck.
+    source: Letter to Russell, 22 June 1902
+- id: third-realm
+  title: Thoughts belong to a third realm
+  linkName: Thought (Frege)
+  wiki: Platonism
+  distractors:
+  - plato
+  - husserl
+  - berkeley
+  prompt: |
+    In the late nineteenth century, many philosophers held that logic describes how the mind actually works, that the laws of logic are psychological laws of thinking. A German
+    logician thought this a disastrous confusion.
+
+    When I think that the Pythagorean theorem is true, he argued, there is my act of thinking, which is mental and belongs to me alone. But what I think, the thought itself, is not mine.
+    You can think the very same thought. It was true before anyone thought it, and would remain true if no one ever thought it again. It is not a physical thing either: it cannot be
+    seen, touched or weighed.
+
+    Thoughts, he concluded, must belong to a third realm, distinct from both the outer world of physical objects and the inner world of ideas and sensations. We do not create them; we
+    grasp them.
+  statement:
+    text: |
+      A third realm must be recognized. What belongs to this corresponds with ideas, in that it cannot be perceived by the senses, but with things, in that it needs no bearer to the contents of whose consciousness to belong.
+    source: 'The Thought: A Logical Inquiry (1918), tr. A. M. and Marcelle Quinton'
+  meaning: |
+    Frege held that thoughts, the senses of sentences, are objective entities belonging to a "third realm", neither physical nor mental. Physical objects exist in space and time and
+    can be perceived. Ideas (Vorstellungen) are mental: images, sensations and feelings belonging to a particular consciousness. Thoughts are like ideas in being imperceptible, but like
+    physical objects in being independent of any mind.
+
+    This view underlies Frege's anti-psychologism. Logic is not the study of how people actually think, which is a matter for psychology, but of the laws of truth, which hold
+    objectively. If thoughts were mental, each person would have his own, and there could be no shared science, no genuine disagreement, and no communication.
+
+    We do not create thoughts but "grasp" them, as we discover rather than invent the truths of mathematics. Frege compared the thinker to an explorer who finds an island, rather than
+    to someone who builds it. How minds can grasp entities in a third realm was a question he acknowledged but did not fully answer. Grasping remains the mystery.
+  interpretations: |
+    Frege's anti-psychologism was a turning point in the history of philosophy. Together with Husserl's critique of psychologism, it helped separate logic from psychology and shaped
+    both analytic philosophy and phenomenology. Michael Dummett argued that Frege's emphasis on language and thought marked the "linguistic turn".
+
+    Frege's third realm has been read as a form of Platonism about meaning, and criticised as metaphysically extravagant. Wittgenstein's later philosophy, which located meaning in use
+    and social practice, was in part a reaction against it.
+
+    Contemporary debates about the nature of propositions, the objects of belief and the shareability of content continue to engage with Frege's arguments. Some, such as Tyler Burge, defend a sophisticated Fregean realism about thought content. The debate over abstract objects continues.
+  context: |
+    "The Thought: A Logical Inquiry" (Der Gedanke) was published in 1918, near the end of Frege's career, as the first of a series of "Logical Investigations". Frege had criticised
+    psychologism since The Foundations of Arithmetic (1884) and in his review of Husserl's Philosophy of Arithmetic (1894).
+
+    His view of thoughts drew on the tradition of Bernard Bolzano, who had argued for "propositions in themselves", and on Lotze's theory of validity. Frege's late essays were published in a philosophical journal of German idealism and attracted almost no attention at the time.
+  contrast: |
+    Plato placed the Forms in an intelligible realm beyond the senses; Frege placed thoughts in a similar realm, but as contents of possible judgements rather than ideal patterns of
+    things. Berkeley held that ideas exist only in minds, a view Frege rejected for thoughts.
+
+    Husserl, after reading Frege's critical review, also rejected psychologism, distinguishing the ideal content of meaning from the mental acts that grasp it, developing this into
+    phenomenology. Wittgenstein, who visited Frege, later located meaning in shared practices rather than a third realm.
+  quotes:
+  - text: A third realm must be recognized.
+    source: 'The Thought: A Logical Inquiry (1918)'
+  - text: The thought is not something subjective, is not the product of any kind of mental activity.
+    source: 'The Thought: A Logical Inquiry (1918)'

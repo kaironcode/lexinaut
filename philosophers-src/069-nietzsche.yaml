@@ -1,0 +1,320 @@
+id: nietzsche
+name: Friedrich Nietzsche
+fullName: Friedrich Wilhelm Nietzsche
+born: 1844
+died: 1900
+group: existential
+wiki: Friedrich Nietzsche
+sep: nietzsche
+tradition: Existentialism (precursor); genealogy; perspectivism
+lived: |
+  Born in 1844 in Röcken, Prussian Saxony, the son of a Lutheran pastor who died when he was four. He was raised in Naumburg in a household of women and educated at the elite school of Schulpforta. He studied classical philology at Bonn and Leipzig, where he discovered Schopenhauer, and at twenty-four was appointed professor at the University of Basel. He befriended Richard Wagner, then broke with him. Chronic illness, including migraines and failing eyesight, forced him to resign in 1879. For the next decade he lived as a wanderer in Swiss and Italian boarding houses, writing The Gay Science, Thus Spoke Zarathustra, Beyond Good and Evil, On the Genealogy of Morality and more, read by few. In January 1889 he collapsed in Turin and never recovered his sanity. Cared for by his mother and then his sister Elisabeth, who later distorted his work, he died in Weimar in 1900.
+giveaways:
+- nietzsche
+- nietzschean
+- zarathustra
+- röcken
+- basel
+- turin
+- naumburg
+overview: |
+  Friedrich Nietzsche was a German philosopher, philologist and cultural critic whose work has had a profound influence on modern thought. Writing in
+  aphorisms, polemics and poetic prose, he challenged the foundations of Western morality, religion and philosophy, and asked how human beings could find
+  meaning after the collapse of traditional beliefs.
+
+  Nietzsche's famous declaration that "God is dead" diagnosed the decline of Christian faith in modern Europe and warned that its consequences, the loss of
+  the values that had rested on it, had not yet been understood. He feared the spread of nihilism, the sense that nothing has value. In On the Genealogy of
+  Morality he traced the origins of Christian morality to a "slave revolt" in which the weak, out of resentment, redefined the virtues of the strong as evil
+  and their own weakness as good.
+
+  Against life-denying values, Nietzsche sought an affirmation of life. He proposed the thought of eternal recurrence as a test: could one will to live one's
+  life again, infinitely, exactly as it was? He described the "will to power" as the basic drive of living things, and imagined the Übermensch, the
+  overhuman, as a goal for humanity to create new values. He held that there are no facts, only interpretations, a view known as perspectivism.
+
+  After his death, his sister edited his notes into a book and promoted his association with German nationalism and later Nazism, an association scholars
+  have since largely dismantled. He influenced existentialism, psychoanalysis, postmodernism and literature.
+quotes:
+- text: He who has a why to live for can bear almost any how.
+  source: Twilight of the Idols, "Maxims and Arrows", 12 (1889)
+- text: Without music, life would be a mistake.
+  source: Twilight of the Idols, "Maxims and Arrows", 33 (1889)
+- text: Whoever fights monsters should see to it that in the process he does not become a monster.
+  source: Beyond Good and Evil, §146 (1886)
+concepts:
+- id: death-of-god
+  title: The madman in the marketplace
+  linkName: God is dead
+  wiki: God is dead
+  distractors:
+  - feuerbach
+  - kierkegaard
+  - sartre
+  prompt: |
+    Have you not heard of that madman, a German philosopher wrote in 1882, who lit a lantern in the bright morning hours, ran to the marketplace and cried incessantly, "I seek God!"?
+    Many of those standing around did not believe in God, and he provoked much laughter. Has he got lost? they asked. Did he lose his way like a child? Is he hiding?
+
+    The madman jumped into their midst. "Whither is God?" he cried. "I will tell you. We have killed him, you and I. All of us are his murderers. How could we drink up the sea? Who
+    gave us the sponge to wipe away the entire horizon? What were we doing when we unchained this earth from its sun?"
+
+    His listeners fell silent and stared at him. At last he threw his lantern on the ground. "I have come too early," he said. "This tremendous event is still on its way."
+  statement:
+    text: |
+      God is dead. God remains dead. And we have killed him. How shall we comfort ourselves, the murderers of all murderers? ... Is not the greatness of this deed too great for us? Must we ourselves not become gods simply to appear worthy of it?
+    source: The Gay Science, §125 (tr. Walter Kaufmann)
+  meaning: |
+    "God is dead" is Nietzsche's diagnosis of a cultural event: the decline of belief in the Christian God in modern Europe, brought about by science, historical criticism and the
+    very commitment to truthfulness that Christianity itself had cultivated. It is not a metaphysical argument that God does not exist, but an observation about what Europeans can
+    still sincerely believe.
+
+    The madman's point is that people have not grasped the consequences. Christian belief had supported the whole edifice of European morality, meaning and values. If God is dead, then
+    so are the foundations of morality, the idea of a true world beyond this one, and the meaning of history. Those who cheerfully reject God while keeping Christian morality, such as
+    English utilitarians, do not understand what they have lost.
+
+    Nietzsche saw this as both a danger and an opportunity. The danger is nihilism: the devaluation of the highest values, the feeling that nothing matters. The opportunity is that
+    human beings might create new values, affirming life on earth rather than a beyond.
+  interpretations: |
+    "God is dead" became one of the most famous phrases in modern philosophy. Existentialists, especially Sartre, took it as the starting point for a philosophy of human freedom in a
+    world without given values. Theologians of the 1960s "death of God" movement, such as Thomas Altizer, tried to incorporate it into Christian theology.
+
+    Heidegger read the phrase as the culmination of Western metaphysics and the beginning of nihilism. Others read Nietzsche as a prophet of the secularisation and moral uncertainty
+    of the twentieth century.
+
+    Nietzsche is often misread as celebrating God's death; the madman's anguish shows that he saw it as a catastrophe whose meaning had yet to be faced. Charles Taylor's A Secular Age offers a later, more historical account of the same transformation.
+  context: |
+    The parable of the madman appears in section 125 of The Gay Science (1882), and the phrase recurs in Thus Spoke Zarathustra (1883–85). Nietzsche wrote in a Europe where science,
+    Darwinism and biblical criticism, such as David Friedrich Strauss's Life of Jesus, had undermined traditional faith among educated people.
+
+    The phrase "God is dead" had appeared earlier, in Hegel and in a Lutheran hymn, but Nietzsche gave it its modern cultural meaning. Nietzsche himself grew up in a pastor's household and had been expected to follow his father into the ministry, which gives his diagnosis of Christianity's decline a personal edge.
+  contrast: |
+    Feuerbach argued that God is a projection of human nature, and that theology should be reduced to anthropology; Nietzsche went further, examining what values collapse when this is
+    recognised. Kierkegaard criticised the hollow Christianity of Christendom but called for a deeper faith, not its abandonment.
+
+    Sartre built on Nietzsche, holding that if God does not exist, there is no human nature and no given values, so that human beings are condemned to be free and must create
+    their own meaning. Camus asked how to live in such a world.
+  quotes:
+  - text: God is dead. God remains dead. And we have killed him.
+    source: The Gay Science, §125 (tr. Walter Kaufmann)
+  - text: I have come too early, my time is not yet.
+    source: The Gay Science, §125 (tr. Walter Kaufmann)
+- id: eternal-recurrence
+  title: Would you live it all again?
+  linkName: Eternal return
+  wiki: Eternal return
+  distractors:
+  - heraclitus
+  - schopenhauer
+  - camus
+  prompt: |
+    What if, a German philosopher asked, some day or night a demon were to steal after you into your loneliest loneliness and say to you: "This life as you now live it and have lived
+    it, you will have to live once more and innumerable times more; and there will be nothing new in it, but every pain and every joy and every thought and sigh and everything
+    unutterably small or great in your life will have to return to you, all in the same succession and sequence."
+
+    Would you not throw yourself down, gnash your teeth and curse the demon who spoke thus? Or have you once experienced a tremendous moment when you would have answered him:
+    "You are a god, and never have I heard anything more divine"?
+
+    The question in each and every thing, he wrote, would lie upon your actions as the greatest weight.
+  statement:
+    text: |
+      The question in each and every thing, "Do you desire this once more and innumerable times more?" would lie upon your actions as the greatest weight. Or how well disposed would you have to become to yourself and to life to crave nothing more fervently than this ultimate eternal confirmation and seal?
+    source: The Gay Science, §341 (tr. Walter Kaufmann)
+  meaning: |
+    Eternal recurrence (die ewige Wiederkunft) is the thought that everything that happens will recur infinitely, in exactly the same sequence. Nietzsche presented it first in The Gay
+    Science (1882) as a hypothetical, a demon's challenge, and made it the central teaching of Zarathustra.
+
+    Its main role in Nietzsche's published work is as an existential test. If you were told that your life would recur eternally, how would you react? Despair would reveal that you
+    do not truly affirm your life; joy would show the highest possible affirmation. The thought thus serves as the "greatest weight", making each moment and action infinitely
+    significant.
+
+    The ideal attitude is amor fati, love of fate: wanting nothing to be different, not forward, not backward, not in all eternity. To affirm eternal recurrence is to say yes to life
+    as a whole, including its suffering, rather than wishing for another world or a life without pain. Nietzsche also explored, in notes, whether eternal recurrence might be a
+    cosmological truth, given finite matter and infinite time.
+  interpretations: |
+    Scholars disagree about whether Nietzsche held eternal recurrence to be a literal cosmological doctrine, a thought experiment, or a practical ideal. Most now emphasise its
+    ethical and psychological function as a test of life-affirmation, though Heidegger treated it as Nietzsche's fundamental metaphysical teaching.
+
+    Milan Kundera's novel The Unbearable Lightness of Being opens with a meditation on eternal recurrence, contrasting the weight it would give to life with the lightness of a life
+    lived only once. Camus's image of Sisyphus happily pushing his rock has also been compared with Nietzsche's ideal.
+
+    Critics have asked whether one can coherently desire the recurrence of horrors such as cruelty or genocide. Some scholars also read it as a response to Schopenhauer's pessimism, turning his question about the value of existence into a test of the reader's own attitude to life.
+  context: |
+    Nietzsche reported that the thought came to him in August 1881 while walking beside Lake Silvaplana in the Swiss Engadine, near a pyramidal rock, "6,000 feet beyond man and time".
+    He introduced it at the end of book 4 of The Gay Science, whose final section began Thus Spoke Zarathustra.
+
+    Ideas of cyclical time appear in ancient thought, among the Pythagoreans and Stoics, and in Indian philosophy; Nietzsche, a classical philologist, knew these traditions. He called it the fundamental conception of Zarathustra and the highest formula of affirmation that is at all attainable, writing about it in Ecce Homo.
+  contrast: |
+    The Stoics taught that the cosmos is periodically consumed by fire and recurs identically, a cosmological doctrine Nietzsche knew. Heraclitus spoke of the cosmos as an
+    ever-living fire, kindling and going out in measures.
+
+    Schopenhauer taught that life is suffering and that the wise should deny the will to live; Nietzsche's eternal recurrence is the opposite ideal, the affirmation of life even with
+    all its suffering. Camus's absurd hero similarly embraces his fate without hope of escape. Kundera, by contrast, doubted that it could be borne.
+  quotes:
+  - text: Do you desire this once more and innumerable times more?
+    source: The Gay Science, §341 (tr. Walter Kaufmann)
+  - text: My formula for greatness in a human being is amor fati.
+    source: Ecce Homo, "Why I Am So Clever", 10 (tr. Walter Kaufmann)
+- id: master-slave-morality
+  title: The slave revolt in morality
+  linkName: Master–slave morality
+  wiki: Master–slave morality
+  distractors:
+  - hegel
+  - hobbes
+  - thrasymachus
+  prompt: |
+    Where do our moral values come from? A German philologist turned philosopher argued in 1887 that they have a history, and not a pretty one.
+
+    In ancient aristocratic societies, he claimed, the powerful called themselves "good", meaning noble, strong, healthy, proud. "Bad" simply meant common, low, plebeian, an
+    afterthought. But the oppressed, unable to strike back, took revenge in imagination. Out of resentment, they reversed the valuation. The powerful became "evil"; meekness,
+    humility, patience and pity, the qualities forced on the weak, became "good". The last shall be first.
+
+    This slave revolt in morality, he wrote, has a two-thousand-year history behind it and has now been so successful that we no longer see it. We think our morality is simply
+    morality itself.
+  statement:
+    text: |
+      The slave revolt in morality begins when ressentiment itself becomes creative and gives birth to values: the ressentiment of natures that are denied the true reaction, that of deeds, and compensate themselves with an imaginary revenge.
+    source: On the Genealogy of Morality, First Essay, §10 (tr. Walter Kaufmann)
+  meaning: |
+    In On the Genealogy of Morality (1887), Nietzsche offers a historical and psychological account of the origins of moral values. He distinguishes two basic types of morality.
+    Master morality arises from the self-affirmation of the noble: they call themselves good and their qualities, strength, pride, health and generosity, good, while regarding the
+    low merely as "bad", unfortunate and contemptible.
+
+    Slave morality arises from ressentiment, the impotent resentment of the weak toward the strong. Unable to act, the weak create values in which their oppressors are "evil" and
+    their own condition, humility, obedience, patience and suffering, is "good". Its basic gesture is a negation, a "no" to what is outside and other. Nietzsche associated slave
+    morality especially with Judaism and Christianity, and saw modern democratic and egalitarian values as its descendants.
+
+    Nietzsche's purpose was not simply to reverse the revolt but to question the value of our values: to ask whether the morality we take for granted promotes or hinders human
+    flourishing and the emergence of higher types of human being.
+  interpretations: |
+    Nietzsche's genealogy of morality has been read as a pioneering critique of the hidden motives behind moral values, comparable to Marx's analysis of ideology and Freud's
+    psychology of repression. Paul Ricoeur called the three thinkers the "masters of suspicion".
+
+    Michel Foucault developed Nietzsche's genealogical method to trace the histories of punishment, sexuality and madness. Max Scheler, by contrast, argued that ressentiment
+    explains modern humanitarianism but not genuine Christian love.
+
+    Critics argue that Nietzsche's history is speculative and that his account can encourage contempt for the weak. Scholars debate how far he endorsed master morality, and the
+    extent to which his remarks about Jews were critical of antisemitism, which he despised. Its psychological insight remains widely admired. It is still widely debated.
+  context: |
+    On the Genealogy of Morality (1887) consists of three essays: on "good and evil" versus "good and bad", on guilt and bad conscience, and on the meaning of ascetic ideals. It was
+    written as a supplement and clarification of Beyond Good and Evil (1886).
+
+    Nietzsche drew on his training in philology, using etymology to trace the original meanings of moral terms in Greek, Latin and German, and engaged critically with English
+    moral psychologists, such as Paul Rée, whom he thought naive. It is his most systematic book.
+  contrast: |
+    Hegel's master–slave dialectic described the struggle for recognition, in which the slave's labour leads to freedom; Nietzsche's account focuses instead on how the slave's
+    resentment creates new values. Thrasymachus, in Plato's Republic, held that justice is the advantage of the stronger.
+
+    Hobbes saw morality as a rational agreement among equals to escape the war of all against all, while Nietzsche saw it as the product of power struggles and psychological
+    revenge between unequal types of human beings. Contemporary moral philosophers such as Bernard Williams took Nietzsche's challenge seriously, asking what remains of morality once its origins are understood.
+  quotes:
+  - text: The slave revolt in morality begins when ressentiment itself becomes creative and gives birth to values.
+    source: On the Genealogy of Morality, First Essay, §10 (tr. Walter Kaufmann)
+  - text: We need a critique of moral values, the value of these values themselves must first be called in question.
+    source: On the Genealogy of Morality, Preface, §6 (tr. Walter Kaufmann)
+- id: will-to-power
+  title: Life wills to grow
+  linkName: Will to power
+  wiki: Will to power
+  distractors:
+  - schopenhauer
+  - darwin
+  - hobbes
+  prompt: |
+    Schopenhauer had held that the essence of all things is a will to live, a blind striving for existence. A German philosopher who began as his disciple came to think this was
+    wrong. Living things, he observed, do not merely seek to survive. They risk their lives, expand, overcome resistance, assimilate, grow, dominate.
+
+    Physiologists, he wrote, should think again before putting down the instinct of self-preservation as the cardinal instinct. A living thing seeks above all to discharge its
+    strength. Life itself is will to power; self-preservation is only one of its indirect and most frequent results.
+
+    He found this drive everywhere: in nature, in the scholar's desire to master a field, in the artist's drive to create, in the ascetic's mastery of his own body, even in the
+    philosopher's urge to impose order on the world through concepts.
+  statement:
+    text: |
+      A living thing seeks above all to discharge its strength — life itself is will to power; self-preservation is only one of the indirect and most frequent results.
+    source: Beyond Good and Evil, §13 (tr. Walter Kaufmann)
+  meaning: |
+    The will to power (der Wille zur Macht) is Nietzsche's name for the basic drive he saw in living things: a striving not merely to survive but to grow, expand, overcome resistance
+    and express strength. He contrasted it with Schopenhauer's "will to live" and with Darwinian accounts that emphasised self-preservation and adaptation.
+
+    Power, for Nietzsche, does not mean only political domination or force over others. It includes self-overcoming, creativity, mastery of oneself and one's drives, and the
+    interpretation and shaping of the world. The ascetic priest, the artist and the philosopher all express the will to power, in different and sometimes self-defeating forms.
+
+    In his notebooks, Nietzsche explored the idea that the world itself is will to power "and nothing besides", a dynamic play of forces each striving to extend itself. In his
+    published works, the concept is used mainly as a psychological and interpretive principle for understanding human behaviour, values and culture. Healthy forms of the will to power affirm and create; sick forms, like ressentiment, turn it against life itself. Nietzsche's critique of morality is thus also a diagnosis of how power can be expressed in self-defeating ways.
+  interpretations: |
+    The will to power is one of Nietzsche's most controversial ideas. After his death, his sister Elisabeth compiled his notes into a book titled The Will to Power (1901), presenting
+    it as his main work; scholars now treat this compilation with great caution, since Nietzsche abandoned the project.
+
+    The Nazis appropriated the concept as a justification of domination, a reading most scholars reject as a distortion. Walter Kaufmann's influential interpretation emphasised
+    self-overcoming and sublimation. Heidegger saw the will to power as the culmination of Western metaphysics, while Deleuze read it as an affirmative, creative principle.
+
+    The idea also influenced Alfred Adler's psychology of striving for superiority. Recent scholars read it mainly as a psychological hypothesis. Others read it as a metaphysics.
+  context: |
+    The concept first appears in Thus Spoke Zarathustra (1883–85), in the section "On Self-Overcoming", and is developed in Beyond Good and Evil (1886) and On the Genealogy of
+    Morality (1887). Nietzsche planned a major work called The Will to Power in the late 1880s but abandoned it in 1888.
+
+    He developed the idea in critical dialogue with Schopenhauer's metaphysics and with Darwinian biology, which he read through secondary sources. Scholars use the critical edition by Colli and Montinari, which publishes the notebooks in their original order, rather than his sister's arrangement, to see how the idea actually developed.
+  contrast: |
+    Schopenhauer held that the will to live is the essence of reality and the source of suffering, to be denied; Nietzsche replaced it with the will to power, to be affirmed. Darwin
+    emphasised the struggle for existence and natural selection; Nietzsche argued that life seeks not mere survival but expansion and enhancement.
+
+    Hobbes described a "perpetual and restless desire of power after power" in human beings, but as a means to secure future goods, whereas Nietzsche saw power as an end in itself. The contrast is fundamental.
+  quotes:
+  - text: Life itself is will to power; self-preservation is only one of the indirect and most frequent results.
+    source: Beyond Good and Evil, §13 (tr. Walter Kaufmann)
+  - text: Where I found the living, there I found will to power.
+    source: Thus Spoke Zarathustra, part 2, "On Self-Overcoming" (tr. Walter Kaufmann)
+- id: perspectivism
+  title: No facts, only interpretations
+  linkName: Perspectivism
+  wiki: Perspectivism
+  distractors:
+  - kant
+  - protagoras
+  - james
+  prompt: |
+    Positivists of the nineteenth century, a German philosopher complained, stopped at phenomena and said: there are only facts. He replied: no, facts are precisely what there is not,
+    only interpretations. We cannot establish any fact in itself; perhaps it is folly to want to do such a thing.
+
+    There is only a perspective seeing, he argued, only a perspective knowing. The more affects we allow to speak about one thing, the more eyes, different eyes, we can use to observe
+    one thing, the more complete will our concept of this thing, our objectivity, be. But to eliminate the will altogether, to suspend each and every affect, supposing we were capable
+    of this, would be to castrate the intellect.
+
+    The demand for a view from nowhere, a pure, will-less, painless, timeless knowing subject, was, he suggested, a contradiction in terms.
+  statement:
+    text: |
+      There is only a perspective seeing, only a perspective "knowing"; and the more affects we allow to speak about one thing, the more eyes, different eyes, we can use to observe one thing, the more complete will our "concept" of this thing, our "objectivity", be.
+    source: On the Genealogy of Morality, Third Essay, §12 (tr. Walter Kaufmann)
+  meaning: |
+    Perspectivism is Nietzsche's view that all knowledge is from a perspective, shaped by the needs, drives, values and situation of the knower. There is no "view from nowhere", no
+    pure, disinterested knowledge of things as they are in themselves. Every interpretation reflects a particular standpoint.
+
+    Nietzsche rejected the idea of a "true world" behind appearances, whether Plato's Forms, the Christian heaven or Kant's thing in itself. In Twilight of the Idols he traced "how the
+    'true world' finally became a fable", concluding that with the true world we have also abolished the apparent one.
+
+    Perspectivism does not mean that all perspectives are equally good. Nietzsche held that some interpretations are richer, more honest and more life-enhancing than others, and that
+    objectivity is achieved not by eliminating perspectives but by multiplying them, seeing a thing through many eyes. He also turned perspectivism on morality, arguing that moral
+    values are interpretations serving particular types of life. His own writing, full of masks, voices and experiments, enacts this view, inviting readers to try out perspectives rather than to accept doctrines on authority.
+  interpretations: |
+    Nietzsche's perspectivism has been interpreted in many ways. Some read it as a radical relativism or scepticism that undermines all claims to truth, including Nietzsche's own,
+    raising the problem of self-reference. Others, such as Maudemarie Clark and Brian Leiter, read it as a moderate epistemology compatible with naturalism and science, rejecting only
+    the idea of a perspective-free knowledge.
+
+    Postmodern thinkers, including Foucault, Derrida and Deleuze, drew on perspectivism in their critiques of objectivity, truth and grand narratives. Pragmatists have noted
+    affinities with James's view of truth.
+
+    The phrase "there are no facts, only interpretations" comes from an unpublished note, which has made its interpretation especially contested. Debate continues over whether perspectivism is self-refuting or a sophisticated naturalism. It remains hotly debated.
+  context: |
+    Nietzsche developed his perspectivism in The Gay Science, Beyond Good and Evil and On the Genealogy of Morality, and in notes from the 1880s. His early essay "On Truth and Lies in a
+    Nonmoral Sense" (1873) had already described truth as "a mobile army of metaphors, metonyms, and anthropomorphisms".
+
+    He drew on Kant's view that knowledge is shaped by the mind, on the Neo-Kantian Friedrich Albert Lange, and on contemporary physiology and psychology. The aphoristic form suited the view. Short sections let him shift viewpoints quickly.
+  contrast: |
+    Kant held that knowledge is shaped by universal forms of intuition and categories common to all rational beings; Nietzsche held that it is shaped by individual and collective
+    drives and values. Protagoras taught that man is the measure of all things, an ancient form of relativism.
+
+    William James's pragmatism also linked truth to human interests and purposes, though without Nietzsche's emphasis on power and the critique of morality. Thomas Nagel's The View from Nowhere later defended the ideal of objectivity that Nietzsche rejected, while acknowledging that it can never be completely achieved.
+  quotes:
+  - text: There is only a perspective seeing, only a perspective "knowing".
+    source: On the Genealogy of Morality, Third Essay, §12 (tr. Walter Kaufmann)
+  - text: Truths are illusions which we have forgotten are illusions.
+    source: On Truth and Lies in a Nonmoral Sense (1873)
