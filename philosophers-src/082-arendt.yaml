@@ -1,0 +1,314 @@
+id: arendt
+name: Hannah Arendt
+fullName: Johanna "Hannah" Arendt
+born: 1906
+died: 1975
+group: political
+wiki: Hannah Arendt
+sep: arendt
+tradition: Political theory; phenomenology
+lived: |
+  Born in 1906 in Linden, near Hanover, and raised in Königsberg in a secular Jewish family; her father died when she was seven. She studied philosophy at Marburg with Martin Heidegger, with whom she had a secret love affair, and at Heidelberg with Karl Jaspers, who supervised her dissertation on Augustine's concept of love. After the Nazis came to power in 1933, she was briefly arrested by the Gestapo for researching antisemitic propaganda, and fled to Paris, where she worked for Zionist organisations helping Jewish refugees. Interned in the camp at Gurs in 1940, she escaped, and reached New York in 1941 with her husband Heinrich Blücher. Stateless until 1951, she published The Origins of Totalitarianism that year. She taught at Chicago, the New School and elsewhere. Her reports on the Eichmann trial caused a storm. She died in New York in 1975.
+giveaways:
+- arendt
+- banality of evil
+- eichmann
+- origins of totalitarianism
+- human condition
+- königsberg
+- blücher
+overview: |
+  Hannah Arendt was a German-American political theorist, one of the most original and influential political thinkers of the twentieth century. She
+  rejected the label "philosopher", preferring to think about politics as it is experienced by human beings who act together in the world.
+
+  The Origins of Totalitarianism (1951) traced the roots of Nazism and Stalinism to antisemitism, imperialism and the breakdown of the nation-state, and
+  analysed totalitarianism as a new form of government, based on ideology and terror, that sought to make human beings superfluous. She drew attention to
+  the plight of refugees and stateless people, who had lost "the right to have rights".
+
+  In The Human Condition (1958), Arendt distinguished three fundamental human activities: labour, which sustains biological life; work, which builds a
+  durable world of things; and action, through which human beings disclose who they are and begin something new in the presence of others. She feared that
+  modern society had elevated labour and consumption while neglecting the public realm of action and speech. Natality, the capacity to begin anew that comes
+  with every birth, was central to her hope for politics.
+
+  Arendt's report on the trial of the Nazi bureaucrat Adolf Eichmann, Eichmann in Jerusalem (1963), introduced the controversial phrase "the banality of
+  evil", suggesting that great evil can be committed by ordinary people who fail to think. Her work on revolution, judgement, thinking and freedom remains
+  widely read.
+quotes:
+- text: The sad truth is that most evil is done by people who never make up their minds to be good or evil.
+  source: The Life of the Mind, vol. 1 (1978)
+- text: Power springs up between men when they act together and vanishes the moment they disperse.
+  source: The Human Condition, ch. 28 (1958)
+- text: The aim of totalitarian education has never been to instill convictions but to destroy the capacity to form any.
+  source: The Origins of Totalitarianism, ch. 13 (1958 edition)
+concepts:
+- id: banality-of-evil
+  title: Evil without depth
+  linkName: Banality of evil
+  wiki: Eichmann in Jerusalem
+  distractors:
+  - kant
+  - augustine
+  - milgram
+  prompt: |
+    In 1961, a German-born political theorist went to Jerusalem to report for The New Yorker on the trial of a man who had organised the deportation of millions of Jews to the death camps. She
+    expected to see a monster. Instead she saw a bureaucrat: an unremarkable man who spoke in clichés and official jargon, proud of his efficiency, eager for promotion, apparently incapable of
+    seeing things from another person's point of view.
+
+    He was not stupid, she observed, nor fanatical, nor sadistic. What struck her was his sheer thoughtlessness: his inability to think, to stop and consider what he was doing. The deeds were
+    monstrous, but the doer was quite ordinary, commonplace.
+
+    She ended her report with a phrase about the terrible ordinariness of such wickedness, and it provoked one of the fiercest intellectual controversies of the twentieth century.
+  statement:
+    text: |
+      It was as though in those last minutes he was summing up the lesson that this long course in human wickedness had taught us — the lesson of the fearsome, word-and-thought-defying banality of evil.
+    source: Eichmann in Jerusalem, ch. 15 (1963)
+  meaning: |
+    "The banality of evil" is Arendt's phrase for her observation that great evils, such as the Holocaust, can be carried out by ordinary people who are neither fanatics nor sadists, but simply
+    fail to think about what they are doing. Adolf Eichmann, she argued, was not a demonic figure but a careerist bureaucrat who followed orders, spoke in clichés and never reflected on the
+    meaning of his actions.
+
+    By "banality" Arendt did not mean that the crimes were trivial, or that Eichmann was innocent. She supported his conviction and execution. She meant that the evil did not spring from deep,
+    diabolical motives, but from shallowness, conformity and an absence of thought. Evil, she later wrote, can spread like a fungus over the surface, precisely because it has no depth.
+
+    The concept led Arendt to ask whether the activity of thinking, examining and reflecting, could itself help prevent people from doing evil, a question she pursued in her late work The Life of
+    the Mind. It remains a provocative idea. Thinking matters.
+  interpretations: |
+    "The banality of evil" became one of the most famous and controversial phrases of the twentieth century. Many critics, including Gershom Scholem, accused Arendt of trivialising the
+    Holocaust and of misreading Eichmann, and her criticism of the role of Jewish councils in the deportations caused particular outrage.
+
+    Later historical research, especially Bettina Stangneth's Eichmann Before Jerusalem (2011), showed that Eichmann was a committed antisemite and Nazi ideologue who performed the role of a
+    mere functionary at his trial. Defenders reply that Arendt's broader insight about thoughtlessness and bureaucratic evil remains valid.
+
+    The concept has been linked with Stanley Milgram's obedience experiments and is widely used to analyse bureaucratic and institutional wrongdoing. The debate over Eichmann's true character continues. It remains hotly disputed.
+  context: |
+    Arendt attended the trial of Adolf Eichmann in Jerusalem in 1961 as a correspondent for The New Yorker. Her articles were published in 1963 and as a book, Eichmann in Jerusalem: A Report on the
+    Banality of Evil, the same year.
+
+    The controversy cost Arendt many friendships and led to a campaign against her in parts of the Jewish community in America and Israel. Arendt defended her book in essays and letters, insisting that she had been misread, and she maintained to the end of her life that thoughtlessness, not monstrous motive, explained much of the evil she had observed in modern bureaucratic societies.
+  contrast: |
+    Kant had spoken of "radical evil", a propensity in human nature to subordinate the moral law to self-love; Arendt had used the phrase in The Origins of Totalitarianism, but later moved toward
+    the idea that evil is never radical, only extreme. Augustine described evil as a privation of good, an absence rather than a positive force.
+
+    Stanley Milgram's experiments, begun in 1961, showed that ordinary people would administer apparently dangerous shocks when instructed by authority, supporting aspects of Arendt's view. Arendt's view remains contested. The debate goes on.
+  quotes:
+  - text: The lesson of the fearsome, word-and-thought-defying banality of evil.
+    source: Eichmann in Jerusalem, ch. 15 (1963)
+  - text: Evil ... can overgrow and lay waste the whole world precisely because it spreads like a fungus on the surface.
+    source: Letter to Gershom Scholem, 24 July 1963
+- id: labour-work-action
+  title: Labour, work and action
+  linkName: The Human Condition
+  wiki: The Human Condition (Arendt book)
+  distractors:
+  - marx
+  - aristotle
+  - locke
+  prompt: |
+    In 1957, the Soviet Union launched the first artificial satellite into orbit. A political theorist in New York noted that people greeted it with relief, as a first step toward escaping
+    humanity's imprisonment on earth. What, she asked, are we doing when we act at all?
+
+    She distinguished three fundamental activities. Labour sustains biological life: eating, cleaning, growing food, endlessly repeated and consumed, leaving nothing lasting behind. Work builds a
+    durable, artificial world of objects, tools, buildings and works of art, which outlasts the individuals who make it. Action, the third, happens between people: speaking and acting together
+    in public, in which each person reveals who they are and begins something new.
+
+    Modern society, she warned, was turning everything into labour and consumption, a society of jobholders that had forgotten what it means to act.
+  statement:
+    text: |
+      With the term vita activa, I propose to designate three fundamental human activities: labor, work, and action. ... Action, the only activity that goes on directly between men without the intermediary of things or matter, corresponds to the human condition of plurality.
+    source: The Human Condition, ch. 1 (1958)
+  meaning: |
+    In The Human Condition (1958), Arendt distinguished three activities that make up the vita activa, the active life. Labour corresponds to the biological process of the human body: it
+    produces things that are consumed almost as soon as they are made, in an endless cycle of necessity. Work corresponds to the unnaturalness of human existence: it fabricates durable objects
+    that form a stable world, a human artifice that outlasts its makers. Action corresponds to plurality, the fact that men, not Man, live on the earth: it is the activity of speaking and acting
+    together, through which individuals disclose their unique identities and begin new things.
+
+    Arendt drew on the ancient Greek polis, where the public realm of action and speech was the sphere of freedom, distinct from the private household, the realm of necessity and labour.
+    Modern society, she argued, had blurred this distinction, turning public life into the administration of economic needs and transforming citizens into labourers and consumers.
+
+    Action is unpredictable and irreversible, but its remedies are the human capacities to forgive and to make promises.
+  interpretations: |
+    The Human Condition has been enormously influential in political theory, philosophy and the social sciences. Its distinction between labour, work and action has been used to analyse modern
+    work, consumer society, technology and the decline of public life. It shaped theories of participatory and deliberative democracy and civic republicanism.
+
+    Critics have found Arendt's admiration for the Greek polis nostalgic, ignoring its exclusion of women and slaves from public life, and have questioned her sharp separation of the political from
+    the social and economic. Feminist critics noted that her devaluation of labour seems to devalue the work traditionally done by women.
+
+    Others praise her insistence on plurality and on politics as a space of freedom rather than mere administration. It remains essential reading.
+  context: |
+    The Human Condition grew out of Arendt's Walgreen Lectures at the University of Chicago in 1956 and was published in 1958. It began as a study of Marx, whose emphasis on labour as the essence of
+    humanity she wanted to criticise.
+
+    Its prologue refers to the launch of Sputnik in October 1957 and to the prospect of human beings escaping the earth, as an image of modern alienation from the world. Arendt had intended to call it Amor Mundi, love of the world. The title changed before publication.
+  contrast: |
+    Marx defined human beings as labouring animals and saw labour as the essence of humanity; Arendt distinguished labour from work and action and argued that Marx's glorification of labour
+    reflected modern society's loss of the public realm. Aristotle distinguished the household from the polis and praised the political life of free citizens.
+
+    Locke grounded property in labour, mixing one's labour with nature, a view Arendt discussed as part of the modern rise of labour to prominence. Arendt drew on all three, but rejected Marx's reduction of humanity to labour.
+  quotes:
+  - text: Action ... corresponds to the human condition of plurality, to the fact that men, not Man, live on the earth and inhabit the world.
+    source: The Human Condition, ch. 1 (1958)
+  - text: What we are doing.
+    source: The Human Condition, Prologue (1958), stating the book's theme
+- id: natality
+  title: The miracle of new beginnings
+  linkName: Natality
+  wiki: Natality
+  distractors:
+  - augustine
+  - heidegger
+  - sartre
+  prompt: |
+    Heidegger, her former teacher, had made mortality, being-toward-death, the key to understanding human existence. A political theorist who had fled Nazi Germany proposed a different starting
+    point: not that we die, but that we are born.
+
+    With each birth, she wrote, something uniquely new comes into the world. Every newcomer is a beginning, a person who has never existed before and can initiate things that no one could have
+    predicted. This capacity to begin, to act, to start something new, is the root of human freedom and the source of all politics.
+
+    The miracle that saves the world, she wrote, the realm of human affairs, from its normal, natural ruin is ultimately the fact of natality. She often quoted Augustine: that a beginning be
+    made, man was created.
+  statement:
+    text: |
+      The miracle that saves the world, the realm of human affairs, from its normal, "natural" ruin is ultimately the fact of natality, in which the faculty of action is ontologically rooted.
+    source: The Human Condition, ch. 34 (1958)
+  meaning: |
+    Natality is Arendt's term for the human condition of being born, and for the capacity to begin something new that comes with every birth. She contrasted it with mortality, which much of the
+    philosophical tradition, especially Heidegger, had taken as the defining feature of human existence.
+
+    For Arendt, natality is the root of action. Because each human being is a new beginning, unique and unprecedented, human beings can initiate new processes in the world, start projects, found
+    institutions and break with what has come before. Action is the actualisation of the human condition of natality; it is the second birth through which we insert ourselves into the world.
+
+    Natality is also the source of hope. In dark times, the capacity to begin anew means that the future is never entirely determined by the past. Arendt drew on Augustine's saying,
+    "Initium ut esset homo creatus est" ("that a beginning be made, man was created"), which she quoted repeatedly, including at the end of The Origins of Totalitarianism. Every birth renews the world.
+  interpretations: |
+    Natality has been taken up by scholars in political theory, education and feminist philosophy. It has been praised as a hopeful alternative to Heidegger's focus on death and as a way of
+    understanding freedom, revolution and the founding of new political communities.
+
+    Educational theorists have used Arendt's essay "The Crisis in Education" (1958), which links natality to the responsibility of adults to introduce children into the world while leaving
+    them free to renew it.
+
+    Feminist theorists have discussed natality in relation to birth and motherhood, though Arendt herself treated it primarily as a political, rather than biological, concept. The concept has also inspired reflection on hope, renewal and political founding, from revolutions to civil rights movements, and is increasingly discussed in environmental ethics and in theories of intergenerational responsibility.
+  context: |
+    The concept developed from Arendt's dissertation on Augustine, Love and Saint Augustine (1929), and appears throughout her work, especially in The Human Condition (1958), The Origins of
+    Totalitarianism and On Revolution (1963).
+
+    Arendt developed it partly in response to Heidegger's Being and Time, which made being-toward-death central, and partly in response to totalitarianism, which she saw as an attempt to eliminate
+    spontaneity and new beginnings. Arendt returned to Augustine in her last years, and the theme of beginnings runs through her account of the American Revolution in On Revolution, which she saw as a rare successful founding of a new political order.
+  contrast: |
+    Augustine wrote that man was created so that there might be a beginning, the source of Arendt's concept. Heidegger made being-toward-death the key to authentic existence; Arendt turned instead
+    to birth and beginning.
+
+    Sartre emphasised the freedom of the individual to choose, but Arendt located freedom in action among others in a shared public world, not in individual choice alone. Arendt's emphasis on birth thus offered a deliberately hopeful counterpoint to the existentialist focus on death and anxiety, and grounded freedom in the plurality of human beings.
+  quotes:
+  - text: The miracle that saves the world ... is ultimately the fact of natality.
+    source: The Human Condition, ch. 34 (1958)
+  - text: Beginning, before it becomes a historical event, is the supreme capacity of man.
+    source: The Origins of Totalitarianism, final chapter (1958 edition)
+- id: right-to-have-rights
+  title: The right to have rights
+  linkName: Right to have rights
+  wiki: Right to have rights
+  distractors:
+  - locke
+  - kant
+  - bentham
+  prompt: |
+    In the 1930s and 1940s, millions of people in Europe were stripped of their citizenship and became stateless: Russian émigrés, Armenians, Jews expelled by Nazi Germany. A political theorist who
+    had herself been stateless for eighteen years noticed a cruel paradox.
+
+    The Declaration of the Rights of Man had proclaimed rights that belonged to every human being simply as human. Yet the moment people lost their citizenship and became nothing but human, they
+    found that no one would protect those rights. No government guaranteed them; no country would take them; they were pushed from border to border and confined in camps. Their humanity, far from
+    securing their rights, left them with nothing.
+
+    What they had lost, she concluded, was something more fundamental than any particular right: the right to belong to a political community, the right to have rights.
+  statement:
+    text: |
+      We became aware of the existence of a right to have rights (and that means to live in a framework where one is judged by one's actions and opinions) and a right to belong to some kind of organized community, only when millions of people emerged who had lost and could not regain these rights.
+    source: The Origins of Totalitarianism, ch. 9 (1951)
+  meaning: |
+    The "right to have rights" is Arendt's phrase for the most basic right of all: the right to belong to a political community that will recognise and protect one's other rights. She developed it
+    in her analysis of the "decline of the nation-state and the end of the rights of man" in The Origins of Totalitarianism.
+
+    Arendt observed that the Rights of Man, proclaimed as natural and inalienable, turned out to be unenforceable for those who most needed them: stateless people and refugees who had lost the
+    protection of any government. Deprived of citizenship, they were not oppressed so much as rendered superfluous, without a place in the world. Their loss of rights preceded and prepared their
+    loss of life in the camps.
+
+    Arendt concluded that rights are not natural possessions of individuals but are guaranteed by membership in a political community. The fundamental deprivation is the loss of a place in the world
+    that makes opinions significant and actions effective. Humanity itself must guarantee the right to have rights, but she doubted whether this was possible.
+  interpretations: |
+    Arendt's analysis of statelessness and "the right to have rights" has been enormously influential in debates about human rights, refugees, citizenship and migration. Scholars such as Seyla
+    Benhabib and Giorgio Agamben have developed her ideas, and her essay "We Refugees" (1943) is widely read.
+
+    Critics have questioned whether her scepticism about natural human rights is justified, and whether her account of political community is too tied to the nation-state. Others see it as a
+    prescient warning about the vulnerability of people outside the protection of states.
+
+    The phrase has been cited by courts, including the US Supreme Court in a 1958 dissent by Chief Justice Earl Warren on citizenship stripping. It is now widely cited in refugee studies. It is also cited in law.
+  context: |
+    The phrase appears in chapter 9 of The Origins of Totalitarianism (1951), "The Decline of the Nation-State and the End of the Rights of Man". Arendt herself was stateless from 1937, when the
+    Nazi regime stripped her of German citizenship, until 1951, when she became an American citizen.
+
+    She wrote from experience of refugee camps, border crossings and bureaucratic indifference in France and elsewhere in the 1930s and early 1940s. Her own experience of statelessness and internment at Gurs gave the argument a personal urgency.
+  contrast: |
+    Locke grounded rights in natural law, holding that individuals possess rights to life, liberty and property independently of any government; Arendt argued that rights depend on membership in
+    a political community. Kant proposed a cosmopolitan right of hospitality for strangers.
+
+    Bentham dismissed natural rights as "nonsense upon stilts", holding that rights are created by law; Arendt agreed that rights depend on political institutions but drew humanitarian conclusions. The Universal Declaration of Human Rights (1948), adopted as Arendt was writing, proclaimed a right to a nationality, an attempt to address the problem she described.
+  quotes:
+  - text: We became aware of the existence of a right to have rights ... only when millions of people emerged who had lost and could not regain
+      these rights.
+    source: The Origins of Totalitarianism, ch. 9 (1951)
+  - text: The world found nothing sacred in the abstract nakedness of being human.
+    source: The Origins of Totalitarianism, ch. 9 (1951)
+- id: totalitarianism
+  title: Ideology and terror
+  linkName: The Origins of Totalitarianism
+  wiki: The Origins of Totalitarianism
+  distractors:
+  - popper
+  - orwell
+  - friedrich
+  prompt: |
+    After the Second World War, a German-Jewish émigré in New York set out to understand how Nazism and Stalinism had been possible. These regimes, she argued, were not simply tyrannies or
+    dictatorships of the old kind. They were something unprecedented.
+
+    Old tyrannies sought power and obedience. The new regimes sought total domination: the transformation of human nature itself. They rested on ideologies that claimed to know the laws of
+    history or nature, the law of race, the law of class struggle, and on terror that executed those laws, eliminating whole categories of people declared objectively guilty. Their goal was to
+    make human beings superfluous, to destroy spontaneity, individuality and plurality.
+
+    The concentration camps, she wrote, were the laboratories in which this experiment in total domination was carried out.
+  statement:
+    text: |
+      Totalitarian government is unprecedented because it defies comparison. ... The ideal subject of totalitarian rule is not the convinced Nazi or the convinced Communist, but people for whom the distinction between fact and fiction ... and the distinction between true and false ... no longer exist.
+    source: The Origins of Totalitarianism, ch. 13 (1958 edition)
+  meaning: |
+    The Origins of Totalitarianism (1951) is Arendt's analysis of the elements that crystallised into Nazism and Stalinism, and of totalitarianism as a new form of government. The first two parts
+    trace antisemitism and imperialism, including racism and bureaucracy in the colonies, which prepared the ground. The third analyses totalitarian movements and regimes.
+
+    Arendt argued that totalitarianism differs from tyranny and dictatorship. It is based on mass movements of atomised, lonely individuals, uprooted from social classes and communities. It rules
+    through ideology, a logic that claims to explain everything from a single premise, and through terror, which enacts the supposed laws of nature or history by eliminating "objective
+    enemies". The concentration camps were its central institution.
+
+    Totalitarianism aims at total domination, the destruction of human spontaneity, individuality and plurality. It thrives on the collapse of a shared, factual world, producing people who can no
+    longer distinguish truth from falsehood. Loneliness, Arendt argued, was the common ground of terror. Totalitarian movements recruited people who had lost their place in the world, offering them a fictional consistency in place of an incomprehensible reality.
+  interpretations: |
+    The Origins of Totalitarianism became a classic of political thought and a foundational text in the study of totalitarianism, influencing Cold War political science and later studies of
+    dictatorship, genocide and propaganda.
+
+    Critics questioned Arendt's comparison of Nazism and Stalinism, her use of historical evidence, and her account of antisemitism. Others found her treatment of imperialism and racism
+    pioneering, anticipating later scholarship on the connections between colonial violence and genocide.
+
+    Her analysis of loneliness, ideology and the breakdown of factual truth has gained renewed attention in debates about disinformation and populism in the twenty-first century. Sales of the book rose sharply in 2017, as readers turned to it to understand contemporary politics, propaganda and the erosion of shared facts. It is a classic.
+  context: |
+    Arendt began writing the book in the mid-1940s, as news of the death camps emerged, and published it in 1951. She added a chapter, "Ideology and Terror", in the second edition of 1958, and
+    later an epilogue on the Hungarian Revolution of 1956.
+
+    The book drew on her own experience as a refugee and on extensive research into the history of antisemitism, European imperialism and the Nazi and Soviet regimes. It established her reputation. It remains in print and is widely translated, and Arendt continued to revise it in later editions as new evidence about the Soviet Union became available.
+  contrast: |
+    Karl Popper's The Open Society and Its Enemies traced totalitarianism to philosophical ideas in Plato, Hegel and Marx; Arendt traced it to historical developments such as antisemitism,
+    imperialism and mass society. George Orwell's Nineteen Eighty-Four depicted a totalitarian world of surveillance and propaganda.
+
+    Carl Friedrich and Zbigniew Brzezinski offered a political science model of totalitarianism based on a set of defining features, a more static approach than Arendt's. Arendt's historical approach emphasised contingency. She saw totalitarianism as an event that could have been otherwise, not a destiny.
+  quotes:
+  - text: The ideal subject of totalitarian rule is ... people for whom the distinction between fact and fiction ... no longer exist[s].
+    source: The Origins of Totalitarianism, ch. 13 (1958 edition)
+  - text: Terror is the essence of totalitarian domination.
+    source: The Origins of Totalitarianism, ch. 13 (1958 edition)

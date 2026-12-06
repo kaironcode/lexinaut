@@ -1,0 +1,308 @@
+id: sartre
+name: Jean-Paul Sartre
+fullName: Jean-Paul Charles Aymard Sartre
+born: 1905
+died: 1980
+group: existential
+wiki: Jean-Paul Sartre
+sep: sartre
+tradition: Existentialism; phenomenology; Marxism
+lived: |
+  Born in 1905 in Paris; his father, a naval officer, died when he was fifteen months old, and he was raised partly in the household of his grandfather Charles Schweitzer, a teacher of German. He studied at the École Normale Supérieure, where in 1929 he met Simone de Beauvoir, his lifelong companion and intellectual partner. He taught philosophy at lycées in Le Havre and elsewhere, studied Husserl in Berlin in 1933–34, and published the novel Nausea (1938). Drafted in 1939, he was captured in 1940 and spent nine months in a German prisoner-of-war camp. In occupied Paris he wrote Being and Nothingness (1943) and the play No Exit. After the war he founded the journal Les Temps modernes and became the most famous intellectual in the world, politically engaged on the left. In 1964 he declined the Nobel Prize in Literature. When he died in Paris in 1980, around fifty thousand people followed his funeral procession.
+giveaways:
+- sartre
+- sartrean
+- being and nothingness
+- nausea
+- no exit
+- les temps modernes
+- le havre
+overview: |
+  Jean-Paul Sartre was a French philosopher, novelist, playwright and political activist, the leading figure of existentialism and one of the most
+  influential intellectuals of the twentieth century. His philosophy centred on human freedom: the radical, inescapable freedom of each person to choose
+  and to define themselves, and the responsibility that comes with it.
+
+  In Being and Nothingness (1943), Sartre distinguished two kinds of being. Being-in-itself is the being of things: solid, complete, simply what it is.
+  Being-for-itself is the being of consciousness: never coinciding with itself, always projecting beyond the present toward possibilities, defined by
+  "nothingness", the capacity to negate and to imagine what is not. Human beings, Sartre argued, have no fixed nature or essence given in advance. As he put
+  it in a famous lecture, "existence precedes essence": we first exist, and then define ourselves through our choices.
+
+  This freedom is a source of anguish, and we often flee from it in "bad faith", pretending that we are determined by our nature, our roles or circumstances.
+  Sartre also analysed our relations with others, especially "the look", through which we experience ourselves as objects for another consciousness. In No
+  Exit, a character concludes that "hell is other people".
+
+  After the war, Sartre increasingly turned to politics, seeking to reconcile existentialism with Marxism in the Critique of Dialectical Reason (1960). He
+  supported anti-colonial struggles, especially in Algeria, and championed committed literature. His work influenced philosophy, literature, theatre and
+  politics worldwide.
+quotes:
+- text: Man is condemned to be free; because once thrown into the world, he is responsible for everything he does.
+  source: Existentialism Is a Humanism (1946)
+- text: Hell is other people.
+  source: No Exit (Huis clos), scene 5 (1944)
+- text: Freedom is what you do with what's been done to you.
+  source: Saint Genet (1952), paraphrase
+concepts:
+- id: existence-precedes-essence
+  title: Existence precedes essence
+  linkName: Existence precedes essence
+  wiki: Existence precedes essence
+  distractors:
+  - aristotle
+  - kierkegaard
+  - heidegger
+  prompt: |
+    Consider a paper-knife, a French philosopher told a packed lecture hall in Paris in October 1945. The craftsman who made it had a concept of it in mind before making it: what it is for,
+    how it should be produced. Its essence, the sum of its purposes and qualities, preceded its existence.
+
+    If God created human beings, he continued, then human nature would be like that: God would have a concept of man in mind, as the craftsman has a concept of the knife. But if there is no
+    God, then there is at least one being whose existence comes before its essence, a being that exists before it can be defined by any concept. That being is man.
+
+    Man first of all exists, encounters himself, surges up in the world, and defines himself afterwards. He is nothing else but what he makes of himself.
+  statement:
+    text: |
+      What do we mean by saying that existence precedes essence? We mean that man first of all exists, encounters himself, surges up in the world — and defines himself afterwards. ... Man is nothing else but what he makes of himself.
+    source: Existentialism Is a Humanism (1946), tr. Philip Mairet
+  meaning: |
+    "Existence precedes essence" is the central formula of Sartre's existentialism. It means that human beings have no predetermined nature or essence that defines what they are or should be.
+    Unlike manufactured objects, whose purpose is fixed before they are made, human beings first exist and then create their own essence through their choices and actions.
+
+    Sartre linked this to atheism. If there were a God who created humanity, there would be a human nature, a divine plan for what humans should be. Without God, there is no such plan.
+    Human beings are thrown into the world without any given purpose and must invent their own values.
+
+    This radical freedom brings radical responsibility. We cannot blame our nature, our upbringing or our circumstances for what we become. Moreover, Sartre argued, in choosing for ourselves we
+    choose for all humanity, since every choice expresses an image of what a human being should be. This is the source of anguish, abandonment and despair, three key existentialist moods. Even refusing to choose is a choice.
+  interpretations: |
+    Existentialism Is a Humanism became the most widely read introduction to existentialism, and "existence precedes essence" its slogan. It shaped postwar culture, literature, theatre and
+    psychology, and gave the movement its popular image.
+
+    Sartre himself later regretted the lecture, considering it oversimplified. Heidegger rejected the label "existentialist" and, in his Letter on Humanism, criticised Sartre's formula as merely
+    reversing a metaphysical statement while remaining within metaphysics.
+
+    Critics argue that Sartre underestimated the constraints of biology, society and history on human choice. Simone de Beauvoir and later Sartre himself developed a more situated view of
+    freedom, acknowledging how oppression limits possibilities. Sartre's illustration of a student torn between joining the Free French and caring for his mother, which no ethical theory could decide for him, became one of the most discussed examples in the lecture.
+  context: |
+    Sartre delivered the lecture "Existentialism Is a Humanism" at the Club Maintenant in Paris on 29 October 1945. The hall was so crowded that people fainted. It was published in 1946.
+
+    Sartre gave the lecture to defend existentialism against critics, both Catholic and Communist, who accused it of pessimism, quietism and individualism, in the months after the liberation
+    of France, when the philosophy had become a fashion. The lecture made existentialism a household word, though Sartre complained that it was widely misunderstood as a philosophy of despair rather than of freedom and responsibility.
+  contrast: |
+    Aristotle held that human beings have a nature and function, rational activity, whose fulfilment constitutes the good life; Sartre denied any such given nature. Kierkegaard emphasised
+    individual choice and commitment, but before God, within a religious framework.
+
+    Heidegger analysed human existence as being-in-the-world, thrown into possibilities, but rejected Sartre's humanism and his emphasis on the individual subject. Beauvoir, Sartre's companion, applied the idea to gender, arguing that one is not born but becomes a woman, a direct extension of the claim that human beings have no fixed essence.
+  quotes:
+  - text: Man is nothing else but what he makes of himself.
+    source: Existentialism Is a Humanism (1946), tr. Philip Mairet
+  - text: Man is condemned to be free.
+    source: Existentialism Is a Humanism (1946), tr. Philip Mairet
+- id: bad-faith
+  title: The waiter who plays at being a waiter
+  linkName: Bad faith (existentialism)
+  wiki: Bad faith (existentialism)
+  distractors:
+  - heidegger
+  - freud
+  - kierkegaard
+  prompt: |
+    Let us consider this waiter in the café, a French philosopher wrote. His movement is quick and forward, a little too precise, a little too rapid. He comes toward the patrons with a step a
+    little too quick. He bends forward a little too eagerly; his voice, his eyes express an interest a little too solicitous for the order of the customer.
+
+    He is playing, the philosopher observed. He is playing at being a waiter in a café. He is trying to make himself into a waiter the way an inkwell is an inkwell, as if being a waiter were
+    his fixed nature rather than a role he chooses, moment by moment, to play. He could quit, refuse, do something else entirely. But he pretends not to know this.
+
+    This flight from freedom, this lie to oneself about one's own freedom, the philosopher called bad faith.
+  statement:
+    text: |
+      Let us consider this waiter in the café. His movement is quick and forward, a little too precise, a little too rapid. ... He is playing, he is amusing himself. But what is he playing? We need not watch long before we can explain it: he is playing at being a waiter in a café.
+    source: Being and Nothingness, part 1, ch. 2 (1943), tr. Hazel Barnes
+  meaning: |
+    Bad faith (mauvaise foi) is Sartre's term for self-deception about one's own freedom. Human beings are radically free, but this freedom is a source of anguish, and so we often flee from it.
+    In bad faith, we pretend to ourselves that we are fixed, determined things, like objects, rather than free consciousnesses responsible for our choices.
+
+    Sartre's examples include the café waiter who plays at being a waiter as if it were his essence, and a woman on a date who lets a man take her hand while pretending not to notice, treating
+    her hand as a mere thing. In both cases, people exploit the ambiguity of human existence, which is both "facticity" (the given facts of our situation, body and past) and "transcendence"
+    (our freedom to go beyond them), denying one side in favour of the other.
+
+    Bad faith is paradoxical, since it involves lying to oneself: the deceiver and the deceived are the same person. Sartre rejected the Freudian explanation of self-deception through an
+    unconscious, arguing that consciousness is always at some level aware of what it is doing.
+  interpretations: |
+    Bad faith is one of Sartre's most influential concepts, widely used in philosophy, psychology and literature to analyse self-deception, conformity and the evasion of responsibility. It
+    has been compared with Heidegger's inauthenticity and Kierkegaard's despair.
+
+    Feminist critics have pointed to Sartre's examples, especially the woman on the date, as revealing gendered assumptions. Simone de Beauvoir developed the concept in analysing how women are
+    encouraged into bad faith by social conditions.
+
+    Philosophers have debated whether Sartre's account of self-deception without an unconscious is coherent, and contemporary analytic work on self-deception often engages with his paradox. The concept is also used in organisational ethics and sociology to describe how people hide behind roles and rules to avoid responsibility, as when officials say they were just doing their job.
+  context: |
+    Sartre's analysis of bad faith appears in Being and Nothingness (1943), written during the German occupation of France. The book was influenced by Husserl, whom Sartre had studied in
+    Berlin, and by Heidegger's Being and Time.
+
+    The concept had political resonance in occupied France, where many people excused collaboration or passivity by claiming they had no choice. Sartre also described the opposite failing, a sincerity that tries to make oneself into a fixed thing by confessing one's nature, which he argued is itself a form of bad faith, since it denies the freedom to change. The examples are drawn from everyday Parisian life.
+  contrast: |
+    Heidegger described inauthenticity as losing oneself in "the they", the anonymous public; Sartre's bad faith is a more active self-deception about one's own freedom. Freud explained
+    self-deception through repression into the unconscious, an explanation Sartre rejected.
+
+    Kierkegaard analysed despair as a failure to be oneself, including the despair that is unaware of being despair, which anticipates Sartre's account. Contemporary philosophers of self-deception, such as Alfred Mele, offer more deflationary accounts based on motivated reasoning and biased evidence-gathering, without Sartre's paradox. The paradox remains debated. Sartre's version is far more radical.
+  quotes:
+  - text: He is playing at being a waiter in a café.
+    source: Being and Nothingness, part 1, ch. 2 (tr. Hazel Barnes)
+  - text: Bad faith is a lie to oneself.
+    source: Being and Nothingness, part 1, ch. 2 (tr. Hazel Barnes)
+- id: the-look
+  title: Caught at the keyhole
+  linkName: The Look (Sartre)
+  wiki: Being and Nothingness
+  distractors:
+  - hegel
+  - husserl
+  - levinas
+  prompt: |
+    Imagine, a French philosopher wrote, that moved by jealousy, curiosity or vice, I have just glued my ear to a door and am looking through a keyhole. I am alone, absorbed in what I see. I
+    am not conscious of myself; I simply am my acts, my jealousy, the spectacle beyond the door.
+
+    But all of a sudden I hear footsteps in the hall. Someone is looking at me. At once I am aware of myself, not as a free consciousness, but as an object: a person crouching at a keyhole,
+    a voyeur. I feel shame. Through the other's look, I become something, fixed and judged, and I cannot control what I am for them.
+
+    The other, he concluded, is the one who reveals me to myself as an object. My original fall is the existence of the other.
+  statement:
+    text: |
+      All of a sudden I hear footsteps in the hall. Someone is looking at me! ... I now exist as myself for my unreflective consciousness. ... I am ashamed of myself as I appear to the Other.
+    source: Being and Nothingness, part 3, ch. 1 (1943), tr. Hazel Barnes
+  meaning: |
+    "The look" (le regard) is Sartre's analysis of our fundamental relation to other people. When another person looks at me, I experience myself as an object in their world. My freedom, my
+    transcendence, is suddenly limited: I become a thing with an "outside", a nature that I cannot control, as the other sees and judges me.
+
+    The keyhole example shows how shame reveals the other's existence. I do not infer that other minds exist; I experience them directly, in the shame, pride or fear that their look provokes.
+    The other's look gives me a "being-for-others" that escapes me: I am a voyeur, a coward, an attractive person, in their eyes, whether I like it or not.
+
+    Sartre concluded that relations between people are fundamentally conflictual. Each consciousness tries to avoid being objectified by the other, either by objectifying the other in turn or
+    by trying to capture the other's freedom, as in love. These projects are bound to fail, which is the meaning of the famous line from No Exit: "Hell is other people."
+  interpretations: |
+    Sartre's analysis of the look has been influential in philosophy, psychology, film theory and feminist theory. Laura Mulvey's theory of the "male gaze" in cinema and Frantz Fanon's analysis
+    of being seen as Black both drew on, or paralleled, Sartre's account.
+
+    Critics have found Sartre's view of human relations too bleak, neglecting love, friendship and solidarity. Simone de Beauvoir and Merleau-Ponty developed more reciprocal accounts, and
+    Levinas argued that the face of the other calls me to responsibility rather than threatening my freedom.
+
+    Sartre himself modified his view in later works, recognising the possibility of shared freedom and collective action. It is still widely taught and discussed. Philosophers of shame and social cognition still cite it. Debate continues today.
+  context: |
+    The analysis of the look appears in part 3 of Being and Nothingness, "Being-for-Others", which deals with the existence of others, the body and concrete relations such as love, desire, hate
+    and sadism. Sartre drew on Hegel's master–slave dialectic and Husserl's account of intersubjectivity.
+
+    The play No Exit (Huis clos), first performed in Paris in May 1944, dramatised these ideas, with three characters trapped together in a room in hell, condemned to judge one another forever. It is among the book's most famous passages. It is often anthologised.
+  contrast: |
+    Hegel's master–slave dialectic described a struggle for recognition between two self-consciousnesses, ending potentially in mutual recognition; Sartre saw conflict as permanent. Husserl
+    described empathy and the constitution of others through pairing, a less conflictual account.
+
+    Levinas argued that the face of the other is not a threat to my freedom but an ethical command that calls me to responsibility, reversing Sartre's emphasis. Merleau-Ponty argued that the look can also be a form of mutual recognition, not only objectification. Their disagreement remains instructive. Each saw the other differently.
+  quotes:
+  - text: Hell is other people.
+    source: No Exit (Huis clos), scene 5 (1944)
+  - text: My original fall is the existence of the Other.
+    source: Being and Nothingness, part 3, ch. 1 (tr. Hazel Barnes)
+- id: nothingness
+  title: Pierre is not in the café
+  linkName: Being and Nothingness
+  wiki: Being and Nothingness
+  distractors:
+  - heidegger
+  - parmenides
+  - hegel
+  prompt: |
+    I have an appointment with Pierre at four o'clock, a French philosopher wrote. I arrive at the café a quarter of an hour late. Pierre is always punctual. Will he have waited for me? I look
+    at the room, the patrons, and I say, "He is not here."
+
+    What do I perceive? The café is full: tables, mirrors, light, smoke, voices. Yet what stands out is an absence. Pierre's absence haunts the café; everything fades into the background as I look
+    for him. This nothingness is not a mere judgement I add afterward; it is a real feature of my experience. Being is full and solid. Nothingness comes into the world only through
+    consciousness, which can question, expect, negate and imagine what is not.
+
+    Consciousness itself, he concluded, is a kind of nothingness: never simply what it is, always beyond itself.
+  statement:
+    text: |
+      Nothingness lies coiled in the heart of being — like a worm.
+    source: Being and Nothingness, part 1, ch. 1 (1943), tr. Hazel Barnes
+  meaning: |
+    In Being and Nothingness, Sartre distinguished two fundamental kinds of being. Being-in-itself (être-en-soi) is the being of things: complete, solid, self-identical, simply what it is.
+    Being-for-itself (être-pour-soi) is the being of consciousness: it is never fully what it is, always projecting beyond itself, and defined by its capacity for negation.
+
+    Sartre argued that nothingness enters the world through consciousness. In questioning, expecting, imagining and judging, consciousness introduces negation: Pierre is not here; the
+    bridge may collapse; I could act differently. Things in themselves are full of being and contain no lack. Only a being that is not what it is, and is what it is not, can bring
+    nothingness into the world.
+
+    This nothingness at the heart of consciousness is the foundation of freedom. Because consciousness is never identical with its past or its situation, it is always able to choose, to
+    negate what is given and project toward what is not yet. Human beings are a "useless passion", striving to become both in-itself and for-itself, which is impossible. Freedom is born in negation.
+  interpretations: |
+    Sartre's ontology of being-in-itself and being-for-itself became the theoretical foundation of French existentialism. It influenced philosophy, psychology and literature, and the
+    café example became one of the most famous illustrations in twentieth-century philosophy.
+
+    Critics found the book's language obscure and its dualism too sharp, opposing consciousness to the world in a way reminiscent of Descartes. Merleau-Ponty, in particular, criticised
+    Sartre's account for neglecting the body and the ambiguity of perception.
+
+    Analytic philosophers often dismissed the talk of nothingness, echoing Carnap's critique of Heidegger, though some have since reconstructed Sartre's views in terms of intentionality and
+    negative perception. Philosophers of perception now discuss whether we can literally perceive absences, as Sartre claimed, and cite his café example. It remains a landmark.
+  context: |
+    Being and Nothingness: An Essay on Phenomenological Ontology was published in 1943, during the German occupation of Paris. Sartre had developed many of its ideas while a prisoner of war
+    in 1940–41, reading Heidegger.
+
+    The book's title echoes Heidegger's Being and Time, and Sartre engaged critically with Heidegger's analysis of nothingness in "What Is Metaphysics?" as well as with Hegel's logic. The book runs to over six hundred pages and was little noticed at first, but after the liberation it became one of the most discussed philosophical works in France, and a symbol of the new existentialist movement.
+  contrast: |
+    Heidegger held that nothingness is revealed in the mood of anxiety, which discloses beings as a whole; Sartre located nothingness in the negating activity of consciousness. Parmenides
+    had argued that what is not cannot be thought, banishing nothingness from philosophy.
+
+    Hegel's logic begins with pure being, which passes into nothing and then becomes becoming, a dialectical treatment of nothingness that Sartre criticised as too abstract. Sartre's dualism of in-itself and for-itself was criticised by Merleau-Ponty, who emphasised the ambiguous, embodied nature of consciousness. The debate shaped French phenomenology.
+  quotes:
+  - text: Nothingness lies coiled in the heart of being — like a worm.
+    source: Being and Nothingness, part 1, ch. 1 (tr. Hazel Barnes)
+  - text: Man is a useless passion.
+    source: Being and Nothingness, part 4, ch. 2 (tr. Hazel Barnes)
+- id: engagement
+  title: Committed literature
+  linkName: What Is Literature?
+  wiki: What Is Literature?
+  distractors:
+  - camus
+  - adorno
+  - brecht
+  prompt: |
+    After the Second World War, a French writer and philosopher asked what writing is for. Poetry and painting, he argued, can treat words and colours as things in themselves. But prose is
+    different. The prose writer uses words to name, to reveal, to point at the world. And to reveal the world is already to change it.
+
+    The writer, he insisted, cannot stay neutral. To speak is to act. If you name a man's behaviour, you show it to him, and he can no longer act as if he did not know. Silence, too, is a choice.
+    The writer is engaged whether he likes it or not, and must therefore take responsibility for his engagement, writing for the freedom of his readers.
+
+    He applied this to himself. He would no longer be a detached observer, but a committed intellectual, taking sides in the political struggles of his time.
+  statement:
+    text: |
+      The writer has chosen to reveal the world and particularly to reveal man to other men so that the latter may assume full responsibility before the object which has been thus laid bare.
+    source: What Is Literature?, ch. 1 (1947–48), tr. Bernard Frechtman
+  meaning: |
+    Engagement, or commitment (engagement), is Sartre's doctrine that writers and intellectuals have a responsibility to take part in the social and political struggles of their time. In What Is
+    Literature? (1947–48), he argued that prose is a form of action: by naming and revealing the world, the writer makes it impossible for readers to remain innocent or indifferent.
+
+    Sartre distinguished poetry, which treats words as things, from prose, which uses words as signs to reveal reality. The prose writer is always engaged, since even neutrality is a choice.
+    Writing is an appeal to the reader's freedom: the writer invites the reader to recreate the work and to recognise their own responsibility for the world it reveals.
+
+    Sartre practised what he preached. He founded the journal Les Temps modernes in 1945, took positions on the Cold War, colonialism, the Algerian War and Vietnam, supported dissidents and
+    revolutionaries, and was arrested at demonstrations. He came to see the intellectual as someone who intervenes in matters that do not officially concern him. Silence, too, is a stance.
+  interpretations: |
+    Sartre's ideal of the committed intellectual shaped postwar French and European intellectual life, and the image of the engaged writer influenced authors and activists around the world.
+
+    Critics, including Theodor Adorno in his essay "Commitment" (1962), argued that committed art risks becoming propaganda and that autonomous art, resisting direct political use, can be more
+    genuinely critical. Albert Camus broke with Sartre in 1952 over Sartre's support for the Soviet Union.
+
+    Sartre's own political judgements, including his long sympathy for Soviet communism and Maoism, have been criticised, raising questions about the responsibilities of committed intellectuals. Michel Foucault later contrasted Sartre's "universal intellectual", who speaks for humanity, with the "specific intellectual", who intervenes in particular fields, a contrast that reshaped debates about the public role of thinkers.
+  context: |
+    What Is Literature? was first published as a series of essays in Les Temps modernes in 1947 and as a book in 1948. It responded to the experience of the war and the Resistance, which
+    convinced Sartre that writers could not stand apart from history.
+
+    The book also responded to critics of existentialism and to debates about the role of literature in postwar France, including the question of collaboration by writers during the occupation. It became a manifesto for postwar writers. It was widely translated and debated.
+  contrast: |
+    Camus also believed in political commitment, but rejected revolutionary violence and broke with Sartre over communism. Adorno defended the autonomy of art, arguing that its critical power
+    lies in its form rather than in explicit political messages.
+
+    Bertolt Brecht developed a political theatre designed to provoke critical reflection in its audience, a parallel to Sartre's committed literature. The debate between Sartre and Adorno over committed and autonomous art remains a classic of twentieth-century aesthetics and politics, and continues to frame discussions of art and activism.
+  quotes:
+  - text: The writer has chosen to reveal the world.
+    source: What Is Literature?, ch. 1 (tr. Bernard Frechtman)
+  - text: The "engaged" writer knows that words are action.
+    source: What Is Literature?, ch. 1 (tr. Bernard Frechtman)
