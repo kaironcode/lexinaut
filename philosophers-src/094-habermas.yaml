@@ -1,0 +1,318 @@
+id: habermas
+name: Jürgen Habermas
+fullName: Jürgen Habermas
+born: 1929
+died: 2026
+group: continental
+wiki: Jürgen Habermas
+sep: habermas
+tradition: Critical theory; Frankfurt School; discourse ethics
+lived: |
+  Born in 1929 in Düsseldorf and raised in Gummersbach, where his father headed the local chamber of commerce. Born with a cleft palate, he had operations as a child and later reflected that the experience of being difficult to understand shaped his interest in communication. He was a member of the Hitler Youth as a teenager; learning the truth about the Nazi regime after 1945 marked him deeply. He studied philosophy in Göttingen, Zürich and Bonn, and became an assistant to Theodor Adorno at the Institute for Social Research in Frankfurt. His habilitation, The Structural Transformation of the Public Sphere (1962), became a classic. He taught at Heidelberg and Frankfurt, directed a Max Planck Institute in Starnberg, and published The Theory of Communicative Action (1981). A prominent public intellectual in Germany, he intervened in debates about the Nazi past, European integration and democracy for six decades. He died in Starnberg in March 2026, aged ninety-six.
+giveaways:
+- habermas
+- frankfurt school
+- düsseldorf
+- gummersbach
+- starnberg
+- theory of communicative action
+overview: |
+  Jürgen Habermas was a German philosopher and social theorist, the leading figure of the second generation of the Frankfurt School and one of the most
+  influential thinkers of the late twentieth and early twenty-first centuries. His work seeks to defend the project of modernity, reason and democracy,
+  while criticising the ways in which they have been distorted.
+
+  In The Structural Transformation of the Public Sphere (1962), Habermas traced the rise of a "bourgeois public sphere" in eighteenth-century coffee houses,
+  salons and newspapers, where private individuals came together to debate matters of common concern, and its decline under mass media and consumer culture.
+
+  Habermas's central contribution is the theory of communicative action. Besides "strategic action", aimed at success through influencing others, human
+  beings engage in "communicative action", aimed at reaching understanding through the exchange of reasons. Every act of speech, he argued, implicitly raises
+  claims to truth, rightness and sincerity that can be challenged and defended. Communicative rationality, rooted in the "lifeworld" of shared meanings, is
+  threatened by the "colonisation" of the lifeworld by the systems of money and bureaucratic power.
+
+  From this, Habermas developed discourse ethics, holding that valid norms are those that could be agreed upon by all affected in rational discourse, and a
+  theory of deliberative democracy, in Between Facts and Norms (1992). He engaged in famous debates with Gadamer, Foucault, Rawls, Derrida and Ratzinger.
+quotes:
+- text: The unforced force of the better argument.
+  source: Between Facts and Norms, ch. 7 (1992), formula used throughout his work
+- text: Only those norms can claim to be valid that meet (or could meet) with the approval of all affected in their capacity as participants in
+    a practical discourse.
+  source: Moral Consciousness and Communicative Action (1983), principle (D)
+- text: Modernity — an unfinished project.
+  source: Title of his Adorno Prize lecture (1980)
+concepts:
+- id: public-sphere
+  title: Coffee houses, salons and the reasoning public
+  linkName: Public sphere
+  wiki: The Structural Transformation of the Public Sphere
+  distractors:
+  - arendt
+  - kant
+  - tocqueville
+  prompt: |
+    In the coffee houses of eighteenth-century London, the salons of Paris and the reading societies of German towns, something new emerged. Private individuals, merchants, lawyers, writers, met to
+    discuss the news, literature and politics. In principle, rank did not matter in these discussions; what counted was the force of the argument. Newspapers and journals spread these debates to a
+    wider reading public.
+
+    A young German sociologist, in a book published in 1962, called this the bourgeois public sphere: a space between the state and private life where citizens could reason together about matters of
+    common concern, and hold power to account through public opinion.
+
+    But he also told a story of decline. With mass media, advertising, public relations and the welfare state, the reasoning public turned into a consuming public, and public opinion became something
+    to be manufactured.
+  statement:
+    text: |
+      The bourgeois public sphere may be conceived above all as the sphere of private people come together as a public; they soon claimed the public sphere regulated from above against the public authorities themselves, to engage them in a debate over the general rules governing relations.
+    source: The Structural Transformation of the Public Sphere, §2 (1962), tr. Thomas Burger
+  meaning: |
+    The Structural Transformation of the Public Sphere (1962) is Habermas's historical and sociological study of the "public sphere" (Öffentlichkeit): the domain of social life in which private
+    individuals come together to discuss matters of general interest and form public opinion, independent of the state.
+
+    Habermas traced the emergence of the bourgeois public sphere in eighteenth-century Britain, France and Germany, in coffee houses, salons, literary societies and the press. Its ideals included
+    inclusiveness, the disregard of status, and the critical use of reason in public debate, ideals articulated by Kant's notion of the public use of reason. The public sphere mediated between
+    society and the state, subjecting political power to rational criticism.
+
+    Habermas then described the public sphere's "structural transformation" in the nineteenth and twentieth centuries. Commercial mass media, advertising, public relations and party politics turned
+    citizens from a "culture-debating" into a "culture-consuming" public. Public opinion became the object of manipulation rather than the product of rational debate. Habermas's later work sought to
+    identify the conditions under which a critical public sphere could be renewed.
+  interpretations: |
+    The book became a classic of social and political theory and media studies, especially after its English translation in 1989. The concept of the public sphere has been applied to the study of
+    journalism, the internet, social movements and civil society.
+
+    Critics, notably Nancy Fraser, argued that the bourgeois public sphere excluded women, workers and minorities, and that "counterpublics" have always existed alongside it. Historians questioned
+    Habermas's idealisation of the eighteenth century. Habermas accepted many of these criticisms in later reflections.
+
+    Debates about social media and the fragmentation of public discourse have renewed interest in the book, and Habermas published a new study of the digital public sphere in 2022. It remains essential reading in media studies. Debate continues. It endures.
+  context: |
+    The book was Habermas's habilitation thesis, submitted at Marburg under Wolfgang Abendroth after Max Horkheimer, at Frankfurt, had found it too radical. It was published in 1962 and quickly
+    became influential in the German student movement.
+
+    Habermas drew on Kant, Hegel and Marx, and on the Frankfurt School's critique of the culture industry, while finding in the Enlightenment public sphere a normative ideal worth defending. The book's influence grew enormously after the English translation of 1989, which coincided with the fall of the Berlin Wall and renewed interest in civil society in Eastern Europe.
+  contrast: |
+    Hannah Arendt described the public realm of action and speech, drawing on the Greek polis; Habermas located the public sphere in modern civil society and the press. Kant called for the free public
+    use of reason as the essence of enlightenment, an ideal Habermas traced historically.
+
+    Tocqueville analysed associations and the press in American democracy, and warned of the tyranny of public opinion, an ambivalence Habermas shared. Fraser's idea of multiple publics challenged Habermas's emphasis on a single public. Habermas accepted the point. It refined his theory.
+  quotes:
+  - text: The sphere of private people come together as a public.
+    source: The Structural Transformation of the Public Sphere, §2 (tr. Thomas Burger)
+  - text: The culture-debating public was transformed into a culture-consuming public.
+    source: The Structural Transformation of the Public Sphere, §18 (tr. Thomas Burger), paraphrase
+- id: communicative-action
+  title: Reaching understanding through reasons
+  linkName: Communicative action
+  wiki: The Theory of Communicative Action
+  distractors:
+  - weber
+  - austin
+  - adorno
+  prompt: |
+    Max Weber had described modernity as a process of rationalisation: the spread of calculation, efficiency and bureaucratic control, leading to an "iron cage". The first generation of the Frankfurt
+    School, Adorno and Horkheimer, had concluded that reason itself had become an instrument of domination. A German philosopher of the next generation thought they had overlooked something.
+
+    Reason, he argued, is not only instrumental, a matter of finding means to ends. There is another kind of rationality built into everyday language. When we speak to someone seriously, we implicitly
+    claim that what we say is true, that it is right, and that we mean it sincerely. If challenged, we must be prepared to give reasons. Communication oriented to understanding carries within it the
+    possibility of agreement based on reasons alone.
+
+    This communicative rationality, he argued, provides a standard by which distorted communication and domination can be criticised.
+  statement:
+    text: |
+      I shall speak of communicative action whenever the actions of the agents involved are coordinated not through egocentric calculations of success but through acts of reaching understanding.
+    source: The Theory of Communicative Action, vol. 1, ch. 3 (1981), tr. Thomas McCarthy
+  meaning: |
+    The Theory of Communicative Action (1981) is Habermas's magnum opus. It distinguishes two basic types of social action. Strategic action is oriented to success: agents try to influence others to
+    achieve their own goals, through threats, incentives or manipulation. Communicative action is oriented to reaching understanding: agents coordinate their actions by agreeing on how to interpret
+    their situation, through the exchange of reasons.
+
+    Habermas argued that communicative action rests on "validity claims" implicit in every speech act. When we speak, we claim that what we say is true (about the objective world), right (according
+    to shared norms), and sincere (expressing our real intentions). These claims can be challenged and must be redeemed by reasons in discourse. Communicative rationality is the capacity to reach
+    agreement on these claims through argument, without coercion.
+
+    This theory allowed Habermas to reformulate critical theory. Against Adorno and Horkheimer's pessimism, he argued that reason is not merely instrumental: communicative reason, embedded in
+    everyday language, provides a normative basis for criticising domination and distorted communication. Language carries reason.
+  interpretations: |
+    The Theory of Communicative Action has been enormously influential in sociology, philosophy, political theory and communication studies. It provided the foundation for discourse ethics and
+    deliberative democracy, and influenced theories of education, law and public health.
+
+    Critics have argued that Habermas's distinction between strategic and communicative action is too sharp, that his idealisation of rational consensus neglects conflict, power and difference, and
+    that his theory is Eurocentric. Postmodern critics, such as Lyotard, rejected the search for consensus as oppressive.
+
+    Defenders argue that Habermas's ideal of communication free from domination remains a powerful critical standard. Its influence extends to theories of organisational communication, medical ethics, environmental governance and the design of participatory planning processes, where facilitators try to approximate conditions of undistorted communication.
+  context: |
+    The two volumes of The Theory of Communicative Action were published in 1981, after years of work at the Max Planck Institute in Starnberg. They drew on Weber, Durkheim, George Herbert Mead,
+    Talcott Parsons, speech act theory, and the Frankfurt School.
+
+    Habermas developed his theory partly in response to the student movement of the 1960s, which he supported and criticised, and to the pessimism of his teachers Adorno and Horkheimer. It runs to over a thousand pages. It is demanding but rewarding reading. It changed social theory.
+  contrast: |
+    Max Weber described modern rationalisation as the spread of instrumental reason, leading to an iron cage of bureaucracy; Habermas identified communicative rationality as an alternative. J. L.
+    Austin's speech act theory showed that language is a form of action, which Habermas developed into his account of validity claims.
+
+    Adorno and Horkheimer, in Dialectic of Enlightenment, argued that reason had become domination; Habermas sought to rescue reason through communication. Habermas thus gave critical theory a new foundation. He kept the Frankfurt School's critical aims while abandoning its despair about reason.
+  quotes:
+  - text: I shall speak of communicative action whenever the actions of the agents involved are coordinated not through egocentric calculations
+      of success but through acts of reaching understanding.
+    source: The Theory of Communicative Action, vol. 1, ch. 3 (tr. Thomas McCarthy)
+  - text: Reaching understanding is the inherent telos of human speech.
+    source: The Theory of Communicative Action, vol. 1, ch. 3 (tr. Thomas McCarthy)
+- id: discourse-ethics
+  title: Norms all affected could agree to
+  linkName: Discourse ethics
+  wiki: Discourse ethics
+  distractors:
+  - kant
+  - apel
+  - rawls
+  prompt: |
+    Kant had proposed that a moral rule is valid if I could will it to be a universal law. A German philosopher of the twentieth century thought this test, carried out by a single person reasoning
+    alone, was too solitary. How can I be sure that what I can will as universal is something others could accept?
+
+    He proposed to move the test from the individual mind to a real or imagined dialogue. A norm is valid, he argued, only if all those affected by it could agree to it as participants in a rational
+    discourse, a conversation in which everyone can speak, no one is excluded, all arguments can be raised, and the only force is the force of the better argument.
+
+    Morality, on this view, is not discovered by individual reflection, but tested in the exchange of reasons among equals.
+  statement:
+    text: |
+      Only those norms can claim to be valid that meet (or could meet) with the approval of all affected in their capacity as participants in a practical discourse.
+    source: '"Discourse Ethics: Notes on a Program of Philosophical Justification", in Moral Consciousness and Communicative Action (1983), tr.
+      Christian Lenhardt and Shierry Weber Nicholsen'
+  meaning: |
+    Discourse ethics, developed by Habermas and Karl-Otto Apel, is a reformulation of Kantian ethics in terms of communication. Its central principle (D) states that only those norms are valid that
+    could meet with the agreement of all affected as participants in a practical discourse. A principle of universalisation (U) specifies that a norm is valid if the consequences of its general
+    observance for everyone's interests can be accepted by all.
+
+    Habermas argued that these principles are implicit in the very practice of argumentation. Anyone who seriously argues presupposes certain rules: that all competent speakers may participate, that
+    anyone may question any assertion and introduce any assertion, that everyone may express their attitudes and needs, and that no one may be prevented by coercion from exercising these rights.
+    Denying these rules involves a "performative contradiction".
+
+    Discourse ethics shifts moral justification from a solitary thinker to an intersubjective process. It is procedural: it does not specify the content of morality in advance, but a procedure for
+    testing norms. Habermas distinguished moral questions of justice, which can be universally decided, from ethical questions of the good life, which depend on particular identities.
+  interpretations: |
+    Discourse ethics has been influential in moral and political philosophy, applied ethics, bioethics and law. It informed theories of deliberative democracy and practices such as citizen panels
+    and ethics committees.
+
+    Critics argue that discourse ethics is too idealised, since real discourses are never free of power and inequality, and that it cannot account for those who cannot participate, such as future
+    generations, animals and young children. Feminist critics, such as Seyla Benhabib, developed it while questioning its separation of justice from the good life.
+
+    Others question whether consensus is a sufficient criterion of moral validity, or whether discourse ethics presupposes the moral content it claims to derive. It remains a central approach in moral theory. Debate over its idealisations continues.
+  context: |
+    Habermas set out discourse ethics in Moral Consciousness and Communicative Action (1983) and Justification and Application (1991). He developed it in close dialogue with Karl-Otto Apel, who sought
+    a "transcendental-pragmatic" grounding of ethics in the presuppositions of argumentation.
+
+    Discourse ethics was also shaped by Lawrence Kohlberg's theory of moral development, which Habermas drew upon to argue that moral reasoning can reach a universal, post-conventional stage. Habermas later emphasised that discourse ethics concerns justice and rightness, not the good life, and acknowledged that real discourses can only approximate its ideal conditions.
+  contrast: |
+    Kant's categorical imperative asks what a single rational will could universalise; Habermas asked what all affected could agree to in discourse. Karl-Otto Apel developed discourse ethics with a
+    stronger claim to transcendental foundations.
+
+    Rawls used a hypothetical original position to derive principles of justice; Habermas criticised this as a monological device, preferring actual or idealised discourse among all affected. Habermas and Rawls debated their approaches in the Journal of Philosophy in 1995, a celebrated exchange. They agreed on more than they disagreed. The exchange is still taught.
+  quotes:
+  - text: Only those norms can claim to be valid that meet (or could meet) with the approval of all affected in their capacity as participants
+      in a practical discourse.
+    source: Moral Consciousness and Communicative Action (1983)
+  - text: The unforced force of the better argument.
+    source: formula used throughout Habermas's work
+- id: colonisation-lifeworld
+  title: Money and power invade everyday life
+  linkName: Lifeworld
+  wiki: Lifeworld
+  distractors:
+  - husserl
+  - marx
+  - weber
+  prompt: |
+    Modern societies, a German social theorist observed, are held together in two different ways. In families, friendships, neighbourhoods and public debate, people coordinate their actions through
+    shared meanings, mutual understanding and reasons. In markets and bureaucracies, by contrast, actions are coordinated by money and administrative power, steering mechanisms that work
+    automatically, behind people's backs, without anyone needing to agree.
+
+    Both, he argued, are necessary. Complex societies could not function without markets and states. But a danger arises when the logic of money and power penetrates areas of life that depend on
+    understanding: when education becomes a matter of measurable outputs, when care is turned into commodified services, when citizens become mere clients of the state.
+
+    He called this the colonisation of the lifeworld.
+  statement:
+    text: |
+      The thesis of internal colonization states that the subsystems of the economy and state become more and more complex as a consequence of capitalist growth, and penetrate ever deeper into the symbolic reproduction of the lifeworld.
+    source: The Theory of Communicative Action, vol. 2, ch. 8 (1981), tr. Thomas McCarthy
+  meaning: |
+    In The Theory of Communicative Action, Habermas distinguished two dimensions of society. The "lifeworld" (Lebenswelt) is the background of shared meanings, cultural traditions, social norms and
+    personal identities, reproduced through communicative action. The "system" consists of the economy and the state, which coordinate action through the "steering media" of money and power,
+    independently of mutual understanding.
+
+    Habermas argued that the differentiation of system from lifeworld is a feature of modernisation, allowing complex societies to coordinate vast numbers of actions efficiently. But it also brings a
+    danger: the "colonisation of the lifeworld", in which the imperatives of the system intrude into areas of life that depend on communicative action, such as family, education, culture and political
+    participation.
+
+    Colonisation leads to pathologies: loss of meaning, alienation, erosion of solidarity, and the reduction of citizens to consumers and clients. Habermas saw new social movements, such as
+    environmentalism, feminism and the peace movement, as responses to colonisation, defending the lifeworld against system imperatives. The task is to protect the lifeworld. Solidarity depends on it.
+  interpretations: |
+    The colonisation thesis has been influential in sociology, education, social work, health policy and organisational studies, where it has been used to analyse the effects of marketisation,
+    managerialism and bureaucratisation on professional practice and everyday life.
+
+    Critics argue that the system-lifeworld distinction is too sharp, that markets and bureaucracies also involve communication, and that the lifeworld itself contains power and domination. Nancy Fraser
+    criticised Habermas for ignoring the gendered division between system and lifeworld.
+
+    The thesis remains a widely used framework for criticising the economisation of social life. Recent critics of datafication and platform capitalism have revived it, arguing that algorithms and digital platforms introduce new forms of systemic steering into everyday communication, friendship and political debate. It remains widely used.
+  context: |
+    The concept of colonisation appears in the second volume of The Theory of Communicative Action (1981). Habermas took the concept of the lifeworld from Husserl and Alfred Schutz, and the concept of
+    system from Niklas Luhmann and Talcott Parsons.
+
+    He was responding to the crisis of the welfare state in the 1970s and to the rise of new social movements in West Germany. The second volume also contains Habermas's reinterpretation of Weber, Mead, Durkheim and Parsons. It is the most systematic part of the work, and its most quoted.
+  contrast: |
+    Husserl introduced the concept of the lifeworld as the pre-scientific world of lived experience; Habermas gave it a sociological meaning. Marx analysed how capitalism turns social relations into
+    commodity relations; Habermas generalised this to both money and bureaucratic power.
+
+    Weber described the iron cage of rationalisation; Habermas located its pathologies specifically in the colonisation of the lifeworld by system imperatives. Habermas's analysis combined these sources into a distinctive diagnosis of modern society's discontents. It remains a powerful critique of modern life, widely applied. Its relevance endures.
+  quotes:
+  - text: The subsystems of the economy and state ... penetrate ever deeper into the symbolic reproduction of the lifeworld.
+    source: The Theory of Communicative Action, vol. 2, ch. 8 (tr. Thomas McCarthy)
+  - text: The lifeworld is, so to speak, the transcendental site where speaker and hearer meet.
+    source: The Theory of Communicative Action, vol. 2, ch. 6 (tr. Thomas McCarthy)
+- id: deliberative-democracy
+  title: Legitimacy through public deliberation
+  linkName: Deliberative democracy
+  wiki: Deliberative democracy
+  distractors:
+  - rawls
+  - rousseau
+  - schmitt
+  prompt: |
+    What makes laws legitimate in a democracy? Some say the will of the majority, expressed in elections. Others say the protection of individual rights. A German philosopher argued in 1992 that
+    both answers were incomplete.
+
+    Laws, he argued, are legitimate when they could be agreed to by all citizens in a process of rational deliberation. Democracy is not merely counting votes; it is a process in which citizens and
+    their representatives exchange reasons, in parliaments, courts, media and civil society, and in which public opinion, formed through open debate, influences political decisions.
+
+    Rights and democracy, he insisted, are not opposed but co-original. Private freedoms are needed for citizens to participate in public debate; and public deliberation is needed to determine
+    what rights citizens should have.
+  statement:
+    text: |
+      Just those action norms are valid to which all possibly affected persons could agree as participants in rational discourses. ... The democratic principle states that only those statutes may claim legitimacy that can meet with the assent of all citizens in a discursive process of legislation.
+    source: Between Facts and Norms, ch. 3 (1992), tr. William Rehg
+  meaning: |
+    In Between Facts and Norms (1992), Habermas developed a discourse theory of law and democracy, one of the foundational works of deliberative democratic theory. He argued that the legitimacy of law
+    in modern societies depends on a democratic procedure in which laws are justified through public deliberation among free and equal citizens.
+
+    Habermas proposed that private autonomy (individual rights) and public autonomy (democratic self-government) are "co-original" and mutually presuppose each other. Citizens need individual rights
+    to participate as free and equal in democratic discourse; and the content of those rights must be determined by democratic deliberation.
+
+    Habermas described a "two-track" model of deliberation. Informal public spheres, in civil society, media and social movements, identify problems and generate public opinion. Formal institutions,
+    such as parliaments and courts, transform this "communicative power" into binding decisions. Legitimacy depends on the flow of reasons from the public sphere into law. Democracy, in this model, is not only a procedure for aggregating preferences, but a process of opinion- and will-formation in which citizens learn from one another and change their minds in response to good reasons.
+  interpretations: |
+    Between Facts and Norms has been central to the development of deliberative democracy, alongside the work of Rawls, Joshua Cohen and James Fishkin. It has influenced constitutional theory,
+    European Union studies, and experiments in citizen deliberation, such as deliberative polls and citizens' assemblies.
+
+    Critics, such as Chantal Mouffe, argued that deliberative democracy neglects the conflictual, agonistic nature of politics and the role of passion and identity. Others question its feasibility in
+    large, unequal societies dominated by commercial media.
+
+    Habermas's 1995 debate with Rawls compared their approaches to political liberalism and deliberation. Recent experiments with citizens' assemblies on climate change and constitutional questions in Ireland, France and elsewhere are often seen as attempts to realise its ideals. It remains highly influential.
+  context: |
+    Between Facts and Norms: Contributions to a Discourse Theory of Law and Democracy (Faktizität und Geltung) was published in 1992, after German reunification. It drew on Habermas's earlier work on
+    communicative action and discourse ethics, and on legal theory, including Dworkin and Kelsen.
+
+    Habermas applied his ideas in public debates, such as the "historians' dispute" of the 1980s about the Nazi past, and in arguments for a democratic European constitution. It is his major work in legal and political philosophy. It is widely studied by lawyers.
+  contrast: |
+    Rawls derived principles of justice from a hypothetical original position, and later developed political liberalism with public reason; Habermas grounded legitimacy in actual discursive processes.
+    Rousseau grounded legitimacy in the general will of the people, an idea Habermas reinterpreted procedurally.
+
+    Carl Schmitt, a critic of liberal parliamentarism, saw politics as the distinction between friend and enemy, a view Habermas opposed throughout his career. Chantal Mouffe's agonistic democracy criticised Habermas for neglecting conflict. Their disagreement continues to shape democratic theory. Both views have defenders. Debate continues.
+  quotes:
+  - text: Only those statutes may claim legitimacy that can meet with the assent of all citizens in a discursive process of legislation.
+    source: Between Facts and Norms, ch. 3 (tr. William Rehg)
+  - text: Private and public autonomy mutually presuppose each other.
+    source: Between Facts and Norms, ch. 3 (tr. William Rehg), paraphrase

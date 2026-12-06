@@ -1,0 +1,308 @@
+id: foucault
+name: Michel Foucault
+fullName: Paul-Michel Foucault
+born: 1926
+died: 1984
+group: continental
+wiki: Michel Foucault
+sep: foucault
+tradition: Post-structuralism; history of ideas; critical theory
+lived: |
+  Born in 1926 in Poitiers, France, the son of a prominent surgeon who hoped he would follow him into medicine. He studied philosophy and psychology at the École Normale Supérieure, where he suffered depression and attempted suicide. He worked in psychiatric hospitals, and taught in Sweden, Poland, Germany and Tunisia, as well as at universities in France. History of Madness (1961) and The Order of Things (1966), a surprise bestseller, made his reputation. In 1970 he was elected to the Collège de France, to a chair he named "History of Systems of Thought". He was active in politics, founding the Prison Information Group in 1971. He published Discipline and Punish (1975) and the first volume of The History of Sexuality (1976). He taught often at Berkeley, and died in Paris in 1984 of AIDS-related illness, one of the first prominent figures in France to die of the disease.
+giveaways:
+- foucault
+- foucauldian
+- poitiers
+- discipline and punish
+- history of sexuality
+- history of madness
+- order of things
+overview: |
+  Michel Foucault was a French philosopher and historian of ideas, one of the most influential and widely cited thinkers of the late twentieth century. He
+  studied how knowledge and power are intertwined, and how institutions, practices and forms of expertise shape what counts as true, normal and human.
+
+  Foucault's early works examined the history of madness, medicine and the human sciences. In History of Madness (1961) he traced how the Age of Reason
+  confined the mad alongside the poor and criminal. In The Order of Things (1966), he described the changing "epistemes", the deep frameworks of knowledge in
+  different periods, and famously predicted that "man", as an object of knowledge, might be erased like a face drawn in sand at the edge of the sea.
+
+  In Discipline and Punish (1975), Foucault traced the shift from public torture to the prison, and argued that modern societies are governed by
+  "disciplinary power", which works through surveillance, normalisation and examination. Using Bentham's Panopticon as an emblem, he showed how power produces
+  self-monitoring, "docile" subjects. In The History of Sexuality, he challenged the "repressive hypothesis" and analysed how discourses about sex create
+  identities, and developed the concept of "biopower", power over the life of populations.
+
+  Foucault's genealogical method, his concept of power/knowledge, and his late studies of ancient ethics as "care of the self" influenced history, sociology,
+  gender studies, criminology, literary theory and much else.
+quotes:
+- text: Where there is power, there is resistance.
+  source: The History of Sexuality, vol. 1, part 4, ch. 2 (1976)
+- text: Man is an invention of recent date. And one perhaps nearing its end.
+  source: The Order of Things, ch. 10 (1966)
+- text: Do not ask who I am and do not ask me to remain the same.
+  source: The Archaeology of Knowledge, Introduction (1969)
+concepts:
+- id: disciplinary-power
+  title: From the scaffold to the prison
+  linkName: Discipline and Punish
+  wiki: Discipline and Punish
+  distractors:
+  - bentham
+  - beccaria
+  - weber
+  prompt: |
+    On 2 March 1757, a man named Damiens, who had tried to assassinate King Louis XV of France, was publicly tortured and executed in Paris: his flesh torn with red-hot pincers, molten lead poured
+    into the wounds, his body pulled apart by horses before a crowd. Some eighty years later, a timetable was drawn up for a house of young prisoners in Paris: rise at six, prayer, work, meals,
+    school, all regulated to the minute.
+
+    A French philosopher opened a book in 1975 by setting these two scenes side by side. In less than a century, he observed, punishment had changed from a spectacle inflicted on the body to a quiet
+    regime aimed at the soul. Most historians called this humane progress. He saw something else: the birth of a new kind of power.
+
+    This power, he argued, did not crush; it trained. It worked through surveillance, timetables, examinations and norms, in prisons, but also in schools, barracks, factories and hospitals.
+  statement:
+    text: |
+      Discipline "makes" individuals; it is the specific technique of a power that regards individuals both as objects and as instruments of its exercise.
+    source: Discipline and Punish, part 3, ch. 2 (1975), tr. Alan Sheridan
+  meaning: |
+    Discipline and Punish: The Birth of the Prison (1975) traces the transformation of punishment in Western societies from the public execution and torture of the body, characteristic of monarchical
+    power, to the prison and its regime of surveillance and correction. Foucault argued that this change was not simply a humanitarian reform, but the emergence of a new form of power: disciplinary
+    power.
+
+    Disciplinary power operates through three main techniques. Hierarchical observation places individuals under constant surveillance. Normalising judgement measures them against norms,
+    rewarding and punishing deviations. The examination combines both, turning individuals into cases to be documented, compared and corrected. Disciplinary power does not merely repress; it
+    produces useful, "docile bodies", trained to be efficient and obedient.
+
+    Foucault argued that disciplinary techniques spread from prisons to schools, armies, factories and hospitals, forming a "carceral archipelago". Modern society, he suggested, is a disciplinary
+    society, in which power is exercised not by a sovereign from above, but through networks of surveillance and normalisation that shape individuals from within. We are watched, and we learn to watch ourselves.
+  interpretations: |
+    Discipline and Punish has been enormously influential in criminology, sociology, history, education, organisational studies and surveillance studies. Its analysis of the Panopticon has been
+    applied to modern surveillance technologies, from CCTV to digital data collection.
+
+    Historians have criticised Foucault's use of evidence and his neglect of reformers' genuine humanitarian motives. Jürgen Habermas and others criticised his account of power as so pervasive that it
+    leaves no room for normative criticism or resistance, though Foucault insisted that resistance is always present.
+
+    Gilles Deleuze later argued that disciplinary societies were giving way to "societies of control", based on continuous monitoring rather than confinement. Scholars of education, medicine and the workplace still use its concepts to analyse grading, performance reviews and monitoring. It remains a classic.
+  context: |
+    Foucault wrote Discipline and Punish after founding the Prison Information Group (Groupe d'information sur les prisons) in 1971, which gave a voice to prisoners during a wave of prison revolts in
+    France. The book was published in 1975.
+
+    It drew on extensive archival research, on Bentham's Panopticon, and on Nietzsche's genealogical method, which Foucault adopted to trace the history of present institutions. The book's opening description of Damiens's execution, drawn from eighteenth-century accounts, is one of the most famous openings in modern scholarship, deliberately shocking readers before turning to the quiet routines of the modern prison.
+  contrast: |
+    Bentham designed the Panopticon as a humane, efficient prison; Foucault saw it as the diagram of disciplinary power. Cesare Beccaria's Enlightenment reforms sought proportionate, rational
+    punishment; Foucault argued that such reforms extended power rather than limiting it.
+
+    Max Weber analysed bureaucracy and rationalisation as defining features of modernity, an analysis close to Foucault's account of discipline. Contemporary scholars of surveillance capitalism, such as Shoshana Zuboff, update Foucault's analysis for an age of data, where monitoring is often voluntary, commercial and largely invisible. His analysis endures.
+  quotes:
+  - text: Discipline "makes" individuals.
+    source: Discipline and Punish, part 3, ch. 2 (tr. Alan Sheridan)
+  - text: Visibility is a trap.
+    source: Discipline and Punish, part 3, ch. 3 (tr. Alan Sheridan)
+- id: power-knowledge
+  title: Power and knowledge imply one another
+  linkName: Power-knowledge
+  wiki: Power-knowledge
+  distractors:
+  - bacon
+  - nietzsche
+  - marx
+  prompt: |
+    Francis Bacon wrote that knowledge is power, meaning that knowledge gives us power over nature. A French philosopher of the twentieth century suggested something more unsettling.
+
+    Power and knowledge, he argued, are not separate things, one of which can be used for the other. They are bound together. Every exercise of power creates new objects of knowledge: the prison
+    created criminology, the asylum created psychiatry, the school created pedagogy. And every form of knowledge creates new possibilities of power: to classify, to examine, to diagnose, to correct.
+
+    The psychiatrist who declares someone mad, the doctor who labels a body diseased, the expert who defines a sexual deviation: each exercises a power that rests on knowledge, and each knowledge is
+    shaped by the power relations in which it arose.
+  statement:
+    text: |
+      We should admit rather that power produces knowledge ... that power and knowledge directly imply one another; that there is no power relation without the correlative constitution of a field of knowledge, nor any knowledge that does not presuppose and constitute at the same time power relations.
+    source: Discipline and Punish, part 1, ch. 1 (1975), tr. Alan Sheridan
+  meaning: |
+    Power-knowledge (pouvoir-savoir) is Foucault's term for the inseparable relation between power and knowledge. Against the traditional view that knowledge is neutral and objective, and that power
+    only distorts or uses it, Foucault argued that power and knowledge are mutually constitutive.
+
+    Power produces knowledge: institutions such as prisons, hospitals, asylums and schools create opportunities to observe, measure and classify people, giving rise to sciences such as
+    criminology, psychiatry and statistics. Knowledge, in turn, enables power: it defines norms, identifies deviations, and justifies interventions. The two are woven together in "regimes of truth".
+
+    Foucault's conception of power was distinctive. Power is not a possession held by a ruling class or the state, but a network of relations that runs through society. It is not only repressive but
+    productive: it produces identities, desires, and forms of knowledge. Where there is power, there is resistance, which is also part of the network. Foucault's aim was not to denounce knowledge as a mere mask for power, but to show how particular forms of knowledge and particular forms of power have developed together historically, so that we can see the present as contingent and changeable.
+  interpretations: |
+    Foucault's concept of power-knowledge has been highly influential in the humanities and social sciences, inspiring critical studies of medicine, psychiatry, education, sexuality, colonialism and
+    science. Edward Said's Orientalism drew on Foucault to analyse Western knowledge of the "Orient" as a form of power.
+
+    Critics argue that if all knowledge is bound up with power, Foucault's own claims lose their authority, and that he cannot distinguish legitimate from illegitimate power. Habermas accused him of
+    "cryptonormativity", relying on values he could not justify.
+
+    Defenders reply that Foucault did not deny truth but analysed the historical conditions under which things count as true, and that his work aimed to open possibilities for freedom. It remains one of his most cited ideas. Debate continues.
+  context: |
+    Foucault developed the concept in the 1970s, in Discipline and Punish (1975), The History of Sexuality (1976), and lectures at the Collège de France, such as Society Must Be Defended (1976). An
+    interview collection, Power/Knowledge (1980), edited by Colin Gordon, popularised the term in English.
+
+    The concept drew on Nietzsche's view that knowledge is shaped by the will to power, and on Foucault's earlier archaeological studies of the human sciences. The lectures at the Collège de France, published posthumously, reveal the development of his thinking year by year.
+  contrast: |
+    Francis Bacon declared that knowledge is power, meaning control over nature; Foucault argued that knowledge and power are intertwined in the government of human beings. Nietzsche held that truth
+    serves the will to power, a key source for Foucault.
+
+    Marx analysed ideology as false consciousness serving class interests; Foucault rejected the idea of ideology, which presupposes a true knowledge outside power. Habermas defended the possibility of rational criticism grounded in communication, arguing that Foucault's analysis left him unable to justify his own critical stance, a debate that defined late twentieth-century theory.
+  quotes:
+  - text: Power and knowledge directly imply one another.
+    source: Discipline and Punish, part 1, ch. 1 (tr. Alan Sheridan)
+  - text: Truth is a thing of this world.
+    source: '"Truth and Power" (1977), in Power/Knowledge (1980)'
+- id: repressive-hypothesis
+  title: Did the Victorians really silence sex?
+  linkName: The History of Sexuality
+  wiki: The History of Sexuality
+  distractors:
+  - freud
+  - marcuse
+  - reich
+  prompt: |
+    Everyone knows the story, a French philosopher wrote in 1976. Until the seventeenth century, sex was spoken of with a certain frankness. Then came the Victorian bourgeoisie, which confined sexuality
+    to the parents' bedroom, imposed silence, and repressed every other form of desire. Today, we are told, we are finally liberating ourselves, speaking openly at last.
+
+    He called this the "repressive hypothesis" and questioned it. Since the eighteenth century, he observed, there had not been a silencing of sex, but an explosion of discourse about it: in confession,
+    medicine, psychiatry, pedagogy, demography, law. Experts catalogued perversions, studied children's sexuality, counted births, and urged people to confess their desires.
+
+    Power, he argued, did not simply repress sexuality. It produced it, made it an object of knowledge, and through it created new identities, such as "the homosexual", as a type of person.
+  statement:
+    text: |
+      The question I would like to pose is not, Why are we repressed? but rather, Why do we say, with so much passion and so much resentment against our most recent past, against our present, and against ourselves, that we are repressed?
+    source: The History of Sexuality, vol. 1, part 1 (1976), tr. Robert Hurley
+  meaning: |
+    In the first volume of The History of Sexuality, titled The Will to Knowledge (1976), Foucault challenged the "repressive hypothesis", the widely held belief that modern Western societies, especially
+    the Victorian era, repressed sexuality, and that liberation consists in speaking freely about sex.
+
+    Foucault argued that, on the contrary, the modern period saw a proliferation of discourses about sex. The Christian confession, then medicine, psychiatry, education and demography, incited people to
+    speak about sex, to examine and classify their desires. Sex became a matter of truth, a key to the individual's identity. This "scientia sexualis" produced new categories, such as the homosexual,
+    the hysterical woman and the masturbating child, as objects of knowledge and intervention.
+
+    Foucault introduced the concept of "biopower", the power over life, which operates through the disciplining of individual bodies and the regulation of populations, through statistics on birth,
+    death, health and reproduction. Sexuality lies at the intersection of these two forms of power. Liberation through sexual confession, Foucault suggested, may be another effect of the same power.
+  interpretations: |
+    The History of Sexuality has been foundational for queer theory, gender studies and the history of sexuality. Judith Butler, Eve Kosofsky Sedgwick and David Halperin built on Foucault's
+    argument that sexual identities are historically constructed.
+
+    Historians have debated Foucault's chronology, especially his claim that "the homosexual" as a type of person emerged in the nineteenth century. Feminists have criticised his neglect of gender.
+    Others question whether his analysis leaves room for sexual liberation movements.
+
+    The concept of biopower has been widely used in political theory, notably by Giorgio Agamben, and in studies of public health, population policy and medicine. Its influence on queer theory is hard to overstate, and it remains a standard text in courses on gender and sexuality.
+  context: |
+    The first volume of The History of Sexuality was published in 1976. Foucault planned five further volumes, but changed his project; volumes 2 and 3, The Use of Pleasure and The Care of the Self,
+    appeared in 1984, just before his death, and volume 4, Confessions of the Flesh, was published in 2018.
+
+    The book responded to the sexual liberation movements of the 1960s and 1970s and to Freudo-Marxist thinkers who saw sexual repression as a tool of capitalism. It was a short and provocative book.
+  contrast: |
+    Freud saw civilisation as founded on the repression of sexual drives, and psychoanalysis as a way of bringing repressed desire to speech; Foucault saw psychoanalysis as part of the modern incitement
+    to discourse about sex. Herbert Marcuse and Wilhelm Reich argued that capitalism represses sexuality and that liberation requires overcoming this repression.
+
+    Foucault rejected these views, arguing that power produces sexuality rather than merely repressing it. Foucault's genealogical approach thus overturned a widely shared story about liberation, showing that the very act of speaking about sex is shaped by power.
+  quotes:
+  - text: Why do we say ... that we are repressed?
+    source: The History of Sexuality, vol. 1, part 1 (tr. Robert Hurley)
+  - text: The sodomite had been a temporary aberration; the homosexual was now a species.
+    source: The History of Sexuality, vol. 1, part 2 (tr. Robert Hurley)
+- id: episteme
+  title: A face drawn in sand
+  linkName: The Order of Things
+  wiki: The Order of Things
+  distractors:
+  - kuhn
+  - kant
+  - levi-strauss
+  prompt: |
+    A French philosopher said his book arose from a passage in a story by Jorge Luis Borges, which quoted "a certain Chinese encyclopaedia" in which animals are divided into: those belonging to the
+    Emperor, embalmed ones, tame ones, suckling pigs, sirens, fabulous ones, stray dogs, those included in the present classification, those that tremble as if mad, innumerable ones, those drawn with a
+    very fine camelhair brush, and others. He laughed for a long time, he wrote, and the laughter shattered all the familiar landmarks of his thought.
+
+    What makes such a classification impossible for us to think? Each period, he argued, has its own deep framework, an "episteme", that determines what can be known and said. The Renaissance thought in
+    terms of resemblance; the classical age in terms of representation and order; the modern age invented "man" as both subject and object of knowledge.
+
+    And "man", he concluded, might be erased, like a face drawn in sand at the edge of the sea.
+  statement:
+    text: |
+      As the archaeology of our thought easily shows, man is an invention of recent date. And one perhaps nearing its end. ... One can certainly wager that man would be erased, like a face drawn in sand at the edge of the sea.
+    source: The Order of Things, ch. 10 (1966)
+  meaning: |
+    The Order of Things (Les Mots et les choses, 1966) is Foucault's "archaeology of the human sciences". It argued that each historical period has an underlying "episteme", a set of unconscious rules
+    that determines what counts as knowledge, how things are ordered, and what questions can be asked. Epistemes change abruptly, not through gradual progress.
+
+    Foucault distinguished three epistemes. In the Renaissance, knowledge was organised by resemblance: things were linked by sympathies, analogies and signatures. In the classical age (seventeenth and
+    eighteenth centuries), knowledge was organised by representation and order: natural history, general grammar and the analysis of wealth classified things in tables. In the modern age, from about
+    1800, knowledge turned to depth, history and life, giving rise to biology, philology and economics.
+
+    The modern episteme also invented "man" as a unique object of knowledge, both the subject who knows and the object known, in the human sciences. Foucault argued that this figure is a recent
+    historical invention, and predicted that it might disappear with a new shift in the episteme.
+  interpretations: |
+    The Order of Things was an unexpected bestseller in France and made Foucault famous. It was associated with structuralism, though Foucault rejected the label, and its announcement of the "death of
+    man" provoked fierce debate with humanists, including Sartre.
+
+    Critics questioned the historical accuracy of Foucault's epistemes and the abruptness of the transitions he described. Some compared the concept to Kuhn's paradigms, though Foucault's epistemes
+    are broader and more unconscious.
+
+    The book influenced the history of science, literary theory and the study of classification, and its opening discussion of Borges's encyclopaedia has become famous. Its opening pages, on Velázquez's painting Las Meninas, are equally famous, and are often taught on their own as an example of Foucault's method of reading images as evidence of a whole system of representation.
+  context: |
+    The Order of Things was published in 1966 and sold out within weeks, despite its difficulty. Foucault followed it with The Archaeology of Knowledge (1969), which reflected on his method.
+
+    The book appeared at the height of structuralism in France, alongside works by Claude Lévi-Strauss, Jacques Lacan and Roland Barthes, which also questioned the centrality of the human subject. Its success surprised everyone, including Foucault. The book was translated into English in 1970 and became an influential text for historians of ideas and literary theorists, despite its notorious difficulty and the scepticism of many historians.
+  contrast: |
+    Kuhn's paradigms describe frameworks within particular sciences; Foucault's epistemes underlie all knowledge in a period. Kant asked "What is man?" as the culminating question of philosophy, which
+    Foucault saw as characteristic of the modern episteme.
+
+    Claude Lévi-Strauss analysed the unconscious structures of myth and kinship, a structuralist approach that influenced Foucault's search for deep structures of knowledge. Unlike Kuhn's paradigms, Foucault's epistemes are not consciously held by scientists, but are the unconscious conditions of possibility for knowledge. They are broader and deeper than any scientific framework.
+  quotes:
+  - text: Man is an invention of recent date. And one perhaps nearing its end.
+    source: The Order of Things, ch. 10 (1966)
+  - text: Man would be erased, like a face drawn in sand at the edge of the sea.
+    source: The Order of Things, ch. 10 (1966)
+- id: care-of-self
+  title: Ethics as an aesthetics of existence
+  linkName: Care of the self
+  wiki: The Care of the Self
+  distractors:
+  - hadot
+  - epictetus
+  - nietzsche
+  prompt: |
+    In his last years, a French philosopher famous for analysing how power shapes individuals turned to a surprising subject: the ethics of ancient Greece and Rome. He studied how free men in
+    antiquity governed their pleasures, their diets, their households and themselves.
+
+    The ancient injunction "Know thyself", he observed, had been accompanied by another, older one: "Take care of yourself". For the Greeks and Romans, ethics was not mainly a matter of obeying
+    universal rules, but of shaping one's own life, through exercises of self-examination, writing, meditation and self-mastery. One made oneself, as an artist makes a work.
+
+    Could this idea, he wondered, offer a way of resisting the disciplinary and normalising powers of modern society? Couldn't everyone's life become a work of art?
+  statement:
+    text: |
+      What strikes me is the fact that in our society, art has become something which is related only to objects and not to individuals, or to life. ... But couldn't everyone's life become a work of art?
+    source: '"On the Genealogy of Ethics: An Overview of Work in Progress" (1983), interview'
+  meaning: |
+    In his late work, Foucault turned from the analysis of power to the history of ethics and the formation of the self. In The Use of Pleasure and The Care of the Self (both 1984), and in lectures
+    such as The Hermeneutics of the Subject (1981–82), he studied how ancient Greeks and Romans understood ethics as "care of the self" (epimeleia heautou).
+
+    Foucault distinguished morality as a code of rules from ethics as the relation one has to oneself. In antiquity, ethics was primarily a matter of self-formation: through "technologies of the
+    self", such as diet, self-examination, letter-writing, meditation and training, individuals shaped their desires and conduct to achieve self-mastery and a beautiful life. This "aesthetics of
+    existence" was not imposed by universal law, but chosen by free individuals.
+
+    Foucault contrasted this with Christianity, which emphasised confession and self-renunciation, and with modern normalising power. He did not propose a return to antiquity, but suggested that the
+    idea of creating oneself as a work of art might help us think about freedom and resistance today.
+  interpretations: |
+    Foucault's late work has been read as a significant turn, showing a greater interest in subjectivity, freedom and ethics than his earlier analyses of power suggested. It influenced philosophers
+    interested in virtue ethics, self-formation and the philosophy of education.
+
+    The classicist Pierre Hadot, whose work on ancient philosophy as a way of life influenced Foucault, criticised his emphasis on aesthetics and self-cultivation, arguing that ancient ethics aimed at
+    universal reason, not individual self-fashioning.
+
+    Some critics see Foucault's late ethics as elitist or individualistic, while others find it a valuable resource for thinking about freedom beyond rules. It has also influenced contemporary discussions of self-care, wellness and the ethics of self-formation, though often in ways far removed from Foucault's historical and philosophical concerns.
+  context: |
+    Foucault developed these ideas in lectures at the Collège de France from 1980 to 1984, and in volumes 2 and 3 of The History of Sexuality, published in June 1984, weeks before his death. He spent
+    much time in Berkeley in these years, where he discussed his work with students and colleagues.
+
+    His late interest in ancient ethics was influenced by Pierre Hadot's studies of ancient philosophy as spiritual exercises. These lectures have been published in English and are widely read. They are rich and accessible.
+  contrast: |
+    Pierre Hadot interpreted ancient philosophy as a way of life aimed at universal wisdom, criticising Foucault's aesthetic reading. Epictetus taught Stoic exercises of self-examination and attention
+    to what is within our control, practices Foucault studied.
+
+    Nietzsche called for giving style to one's character, creating oneself as an artist, an idea close to Foucault's aesthetics of existence. Foucault's late work thus connects his critique of normalising power with an ancient tradition of philosophy as a way of life, inviting readers to ask how they might shape themselves differently.
+  quotes:
+  - text: Couldn't everyone's life become a work of art?
+    source: '"On the Genealogy of Ethics" (1983)'
+  - text: Do not ask who I am and do not ask me to remain the same.
+    source: The Archaeology of Knowledge, Introduction (1969)
