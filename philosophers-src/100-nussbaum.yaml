@@ -1,0 +1,313 @@
+id: nussbaum
+name: Martha Nussbaum
+fullName: Martha Craven Nussbaum
+born: 1947
+died: null
+group: political
+wiki: Martha Nussbaum
+sep: ''
+tradition: Capabilities approach; virtue ethics; political liberalism; philosophy of emotions
+lived: |
+  Born in 1947 in New York City and raised in Bryn Mawr, Pennsylvania, in an affluent Episcopalian family. She left Wellesley College to act in repertory theatre, then studied classics and theatre at New York University and earned her doctorate in classical philology at Harvard. She converted to Judaism on marrying Alan Nussbaum. She was one of the first women to hold a Junior Fellowship at Harvard, and faced discrimination there. She taught at Harvard and Brown, worked at the United Nations University's World Institute for Development Economics Research with Amartya Sen, and in 1995 joined the University of Chicago, where she is Ernst Freund Distinguished Service Professor of Law and Ethics. She won the Kyoto Prize (2016), the Holberg Prize (2021), the Balzan Prize (2022) and the Library of Congress's Kluge Prize (2026). A singer with a love of opera, she published The Republic of Love in 2026.
+giveaways:
+- nussbaum
+- fragility of goodness
+- capabilities approach
+- bryn mawr
+- wellesley
+overview: |
+  Martha Nussbaum is an American philosopher, one of the most prolific and influential living thinkers, whose work ranges across ancient philosophy, ethics,
+  political theory, law, literature and the emotions. She combines rigorous argument with a deep engagement with literature and the arts, and with practical
+  concern for justice.
+
+  In The Fragility of Goodness (1986), Nussbaum explored how Greek tragedy and philosophy grappled with the role of luck in human life. Against the Platonic
+  ideal of a self-sufficient, invulnerable life, she argued, with Aristotle and the tragic poets, that the most valuable human goods, such as love,
+  friendship and political engagement, make us vulnerable to fortune.
+
+  With the economist Amartya Sen, Nussbaum developed the capabilities approach to human development and justice. Instead of measuring well-being by income or
+  satisfaction, it asks what people are actually able to do and to be. Nussbaum proposed a list of ten central capabilities, including life, health, bodily
+  integrity, emotions, practical reason, affiliation and play, which every just society should guarantee to all citizens at a threshold level.
+
+  Nussbaum has also developed a cognitive theory of the emotions, holding that emotions are judgements of value, and has written on feminism, the education of
+  citizens, religious tolerance, disgust and shame in law, anger and forgiveness, and justice for animals. Her work has influenced development policy, including
+  the United Nations Human Development Index.
+quotes:
+- text: To be a good human being is to have a kind of openness to the world, an ability to trust uncertain things beyond your own control.
+  source: Interview with Bill Moyers, A World of Ideas (1988)
+- text: Emotions are not just the fuel that powers the psychological mechanism of a reasoning creature; they are parts, highly complex and messy
+    parts, of this creature's reasoning itself.
+  source: Upheavals of Thought, Introduction (2001)
+- text: Democracies have great rational and imaginative powers. They also are prone to some serious flaws in reasoning, to parochialism, haste,
+    sloppiness, selfishness, narrowness of the spirit.
+  source: Not for Profit, ch. 1 (2010)
+concepts:
+- id: capabilities-approach
+  title: What people are able to do and to be
+  linkName: Capability approach
+  wiki: Capability approach
+  distractors:
+  - sen
+  - rawls
+  - aristotle
+  prompt: |
+    How should we measure whether a country is doing well? Economists traditionally looked at gross national product per person. But a country could be rich on average while many of its people were
+    malnourished, illiterate, or denied basic freedoms, and women in particular could be excluded from opportunities. An American philosopher, working with an Indian economist in the 1980s, proposed
+    a different question.
+
+    The right question, she argued, is not how much people have, or how satisfied they feel, but what they are actually able to do and to be. Can they live a life of normal length? Are they healthy,
+    able to move freely, safe from violence? Can they use their senses, imagination and reason? Can they form relationships, play, take part in political life?
+
+    She drew up a list of ten such central capabilities, and argued that a just society must secure each of them for every citizen, up to a threshold.
+  statement:
+    text: |
+      The Capabilities Approach can be provisionally defined as an approach to comparative quality-of-life assessment and to theorizing about basic social justice. It holds that the key question to ask, when comparing societies and assessing them for their basic decency or justice, is, "What is each person able to do and to be?"
+    source: Creating Capabilities, ch. 1 (2011)
+  meaning: |
+    The capabilities approach, developed by Amartya Sen and Martha Nussbaum, is a framework for evaluating individual well-being and social justice. It focuses on "capabilities": the real opportunities
+    people have to achieve valuable "functionings", such as being healthy, being educated, participating in political life, or having affiliations with others.
+
+    Nussbaum's version differs from Sen's in proposing a specific list of ten central human capabilities: life; bodily health; bodily integrity; senses, imagination and thought; emotions; practical reason;
+    affiliation; other species; play; and control over one's environment. She argued that these capabilities are each necessary for a life worthy of human dignity, that they cannot be traded off against
+    one another, and that a just society must guarantee all of them to every citizen at least up to a threshold.
+
+    The approach rejects measures of well-being based solely on income or wealth, which ignore distribution and what people can do with resources, and on subjective satisfaction, which can be distorted
+    by "adaptive preferences", as when oppressed people learn to want less. It treats each person as an end, focusing on individual capabilities rather than averages.
+  interpretations: |
+    The capabilities approach has been enormously influential in development economics, public policy and political philosophy. Sen's work shaped the United Nations Development Programme's Human
+    Development Index (1990), which measures life expectancy, education and income, and the approach has informed policies on poverty, gender, disability and education.
+
+    Critics question Nussbaum's list, arguing that it reflects particular cultural values and is too paternalistic, while Sen deliberately avoided a fixed list, preferring public deliberation. Others ask how
+    capabilities can be measured and compared.
+
+    The approach has been extended to disability, animals, the environment and global justice, including in Nussbaum's own later work. Nussbaum's version has been especially influential in feminist development ethics and in debates about disability, where it is used to argue for social arrangements that enable all people to function.
+  context: |
+    Nussbaum began working on the capabilities approach in the 1980s at the World Institute for Development Economics Research in Helsinki, where she collaborated with Sen on a project on quality of life.
+    She set out her version in Women and Human Development (1999) and Creating Capabilities (2011).
+
+    Her version draws on Aristotle's idea of human flourishing and Marx's idea of truly human functioning, while defending a liberal, pluralist framework. Her fieldwork with women's development projects in India, described in Women and Human Development, informed her account.
+  contrast: |
+    Amartya Sen, co-founder of the capabilities approach, declined to specify a list of capabilities, emphasising public reasoning and freedom of choice. Rawls's theory of justice measured advantage by
+    "primary goods", such as income and liberties, which capabilities theorists argue overlook differences in people's ability to convert resources into functioning.
+
+    Aristotle described human flourishing as the realisation of distinctively human capacities, the ancestor of Nussbaum's approach. The disagreement between Nussbaum and Sen over the list remains one of the main debates within the approach. Both views have defenders.
+  quotes:
+  - text: What is each person able to do and to be?
+    source: Creating Capabilities, ch. 1 (2011)
+  - text: The capabilities approach ... takes each person as an end.
+    source: Creating Capabilities, ch. 2 (2011), paraphrase
+- id: fragility-of-goodness
+  title: The vulnerability of a good life
+  linkName: The Fragility of Goodness
+  wiki: The Fragility of Goodness
+  distractors:
+  - plato
+  - aristotle
+  - williams
+  prompt: |
+    Can a good person be made unhappy by bad luck? Plato, an American classicist and philosopher observed, wanted to make the good life invulnerable: to locate value in things, such as knowledge of the
+    Forms, that fortune cannot touch. The Stoics later held that virtue alone is sufficient for happiness, so that a good person can be happy even on the rack.
+
+    But the Greek tragic poets told a different story. In their plays, good people are destroyed by circumstances they did not choose: Agamemnon forced to sacrifice his daughter, Hecuba driven to
+    revenge by the murder of her child. Their goodness itself, their love and loyalty, makes them vulnerable.
+
+    She argued that the tragedians, and Aristotle, saw something Plato missed. The most valuable human goods, love, friendship, political community, are inseparable from vulnerability. A life closed to
+    luck would be a poorer life, not a better one.
+  statement:
+    text: |
+      I shall argue that ... the excellence of the good person is like a young plant: something growing in the world, slender, fragile, in constant need of food from without.
+    source: The Fragility of Goodness, ch. 1 (1986), paraphrasing Pindar
+  meaning: |
+    The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy (1986) examines how ancient Greek thinkers dealt with the role of luck (tuchē) in human life. Nussbaum asked how far a good
+    human life can be secured against fortune, and whether it should be.
+
+    She showed that the tragic poets, especially Aeschylus, Sophocles and Euripides, depicted good people whose lives are damaged or destroyed by events beyond their control, and who face genuine moral
+    dilemmas in which every choice involves wrongdoing. Plato, by contrast, sought to make the good life self-sufficient, immune to luck, by grounding value in eternal, unchanging objects of knowledge.
+
+    Nussbaum argued that Aristotle restored a more balanced view. He recognised that external goods, friends, health, political community, are part of human flourishing, and that the best human life
+    includes goods that make us vulnerable. She also argued that literature, especially tragedy, offers ethical understanding that abstract philosophy cannot capture, through its attention to
+    particularity and emotion. Vulnerability is the price of the best things in life.
+  interpretations: |
+    The Fragility of Goodness established Nussbaum's reputation and became a classic of ancient philosophy and ethics. It contributed to the revival of interest in moral luck, explored by Bernard Williams
+    and Thomas Nagel, and to the turn toward literature in moral philosophy.
+
+    The book's argument that literature can convey ethical knowledge influenced the field of "philosophy and literature", which Nussbaum developed further in Love's Knowledge (1990).
+
+    Classicists have debated aspects of her readings of Plato and the tragedians, while many praised the book's combination of scholarship and philosophical depth. It has been praised for showing how literary texts can serve as works of moral philosophy, and has influenced classicists, literary scholars and ethicists alike. Its readings of Antigone, Agamemnon and Hecuba are widely taught, and the book remains a standard work on ancient ethics.
+  context: |
+    The Fragility of Goodness was published in 1986, when Nussbaum was teaching at Brown University. It drew on her training in classics and philosophy at Harvard, where she studied with G. E. L. Owen
+    and Bernard Williams.
+
+    The book appeared during a revival of interest in virtue ethics and Aristotle, and in the role of emotions and particularity in moral life. Nussbaum combined close readings of Greek texts with philosophical argument, a combination that became characteristic of her work. It was her first major book.
+  contrast: |
+    Plato sought a good life invulnerable to luck through knowledge of eternal Forms; Nussbaum argued this sacrificed genuine human goods. Aristotle recognised the importance of external goods and luck for
+    flourishing, a view Nussbaum defended.
+
+    Bernard Williams developed the concept of "moral luck", arguing that our moral standing can depend on factors beyond our control, a theme closely related to Nussbaum's. Nussbaum's account sided with Aristotle and the tragedians against Plato and the Stoics on the place of luck in a good life. It is a vivid defence.
+  quotes:
+  - text: The excellence of the good person is like a young plant ... slender, fragile, in constant need of food from without.
+    source: The Fragility of Goodness, ch. 1 (1986), paraphrasing Pindar
+  - text: To be a good human being is to have a kind of openness to the world.
+    source: Interview with Bill Moyers (1988)
+- id: emotions-as-judgements
+  title: Emotions as judgements of value
+  linkName: Upheavals of Thought
+  wiki: Upheavals of Thought
+  distractors:
+  - chrysippus
+  - hume
+  - james
+  prompt: |
+    When her mother died, an American philosopher later recalled, she was flying across the Atlantic to see her, and arrived too late. In the grief that followed, she began to think about what such an
+    emotion really is.
+
+    Grief, she argued, is not a mindless feeling, like a stomachache, nor merely a surge of bodily sensations. It contains a thought: that someone I loved, someone of great importance in my life, is gone.
+    The pain is the pain of acknowledging this loss. Emotions, in general, are judgements of value, ways of seeing the world as containing things that matter to us but that we do not fully control.
+
+    The ancient Stoics had held a similar view, and concluded that we should get rid of emotions. She drew the opposite conclusion: emotions are intelligent responses that belong at the heart of ethical
+    life.
+  statement:
+    text: |
+      Emotions ... involve judgments about important things, judgments in which, appraising an external object as salient for our own well-being, we acknowledge our own neediness and incompleteness before parts of the world that we do not fully control.
+    source: Upheavals of Thought, Introduction (2001)
+  meaning: |
+    In Upheavals of Thought: The Intelligence of Emotions (2001), Nussbaum developed a "neo-Stoic" cognitive theory of emotions. Emotions, she argued, are not irrational forces or mere bodily feelings, but
+    evaluative judgements: appraisals of objects as important for our own flourishing. Fear judges that something threatens what we value; grief, that something valuable has been lost; love, that a person
+    is of great importance to us.
+
+    Nussbaum drew this view from the ancient Stoics, especially Chrysippus, who held that emotions are judgements. But whereas the Stoics concluded that emotions are mistaken, since they attach value to
+    external things beyond our control, Nussbaum argued that such attachments are appropriate. Emotions express our vulnerability and our recognition of the importance of things and people we do not
+    control.
+
+    Nussbaum extended the theory to animals and infants, acknowledging that emotions need not involve linguistic judgements, and explored compassion and love in detail. She argued that emotions are
+    indispensable to ethical reasoning and to political life, since a just society needs citizens capable of compassion.
+  interpretations: |
+    Upheavals of Thought has been influential in the philosophy of emotions, contributing to the "cognitive" or "evaluative" theories that dominated the field in the late twentieth century. It
+    influenced psychology, law, literary studies and political theory.
+
+    Critics, such as Jesse Prinz and defenders of "perceptual" or "embodied" theories, argued that cognitive theories neglect the bodily, physiological side of emotion, and cannot explain emotions that
+    conflict with our considered judgements, such as fear of flying when one believes it safe.
+
+    Nussbaum's work on emotions led to later books on political emotions, disgust, shame, anger and forgiveness. It is a modern classic in its field, often taught alongside the work of Robert Solomon and Ronald de Sousa. Its influence remains wide. It endures.
+  context: |
+    Upheavals of Thought was published in 2001, based on Nussbaum's Gifford Lectures delivered at the University of Edinburgh in 1993. It begins with her account of grief at her mother's death, which
+    occurred while she was travelling to deliver a lecture.
+
+    The book drew on her long study of Stoicism, set out in The Therapy of Desire (1994), and on psychology, psychoanalysis, music and literature. It runs to over seven hundred pages and is one of her most ambitious works. It is rich and moving.
+  contrast: |
+    Chrysippus, the Stoic, held that emotions are false judgements that should be eliminated; Nussbaum accepted that emotions are judgements but denied that they are false. Hume treated passions as
+    impressions, distinct from reason, which is their slave.
+
+    William James held that emotions are perceptions of bodily changes, a view opposed to Nussbaum's cognitive theory. Contemporary perceptual theorists, such as Jesse Prinz, argue instead that emotions are perceptions of bodily changes that represent concerns, combining James's view with an account of their meaning, while Nussbaum maintains that emotions are evaluative judgements.
+  quotes:
+  - text: Emotions ... involve judgments about important things.
+    source: Upheavals of Thought, Introduction (2001)
+  - text: Emotions are not just the fuel that powers the psychological mechanism of a reasoning creature.
+    source: Upheavals of Thought, Introduction (2001)
+- id: cultivating-humanity
+  title: Education for world citizenship
+  linkName: Cultivating Humanity
+  wiki: Martha Nussbaum
+  distractors:
+  - socrates
+  - diogenes
+  - dewey
+  prompt: |
+    Asked where he came from, the ancient philosopher Diogenes the Cynic is said to have replied: "I am a citizen of the world." An American philosopher, writing in the 1990s amid debates about
+    multiculturalism and patriotism, took up this ancient ideal.
+
+    Higher education in a democracy, she argued, should cultivate three capacities. First, the Socratic capacity for critical self-examination, questioning one's own traditions. Second, the ability to see
+    oneself as a citizen of the world, bound to all human beings by ties of recognition and concern. Third, the "narrative imagination": the ability to think what it might be like to be in the shoes of a
+    person different from oneself.
+
+    The humanities and arts, she warned, were being cut back in favour of education for profit. But democracy, she insisted, needs them.
+  statement:
+    text: |
+      Three capacities, above all, are essential to the cultivation of humanity in today's world. First is the capacity for critical examination of oneself and one's traditions. ... Citizens who cultivate their humanity need, further, an ability to see themselves ... as human beings bound to all other human beings by ties of recognition and concern. ... The third ability ... we can call the narrative imagination.
+    source: Cultivating Humanity, ch. 1 (1997)
+  meaning: |
+    In Cultivating Humanity: A Classical Defense of Reform in Liberal Education (1997) and Not for Profit: Why Democracy Needs the Humanities (2010), Nussbaum defended a liberal education aimed at
+    producing thoughtful, compassionate democratic citizens.
+
+    She identified three capacities that such an education should cultivate. The first is Socratic self-examination: the ability to question one's own beliefs and traditions and to reason
+    logically. The second is world citizenship: seeing oneself as a member of a global community, bound to all humans, drawing on the Stoic ideal of the kosmopolitēs. The third is the narrative
+    imagination: the ability to imagine the lives of others, cultivated especially by literature and the arts.
+
+    Nussbaum argued that these capacities are essential for democracy in a diverse, interconnected world. She criticised trends toward education focused on economic growth and technical skills, warning
+    that cutting the humanities would produce "useful machines" rather than complete citizens. Nussbaum argued that literature, in particular, teaches students to see the world from the standpoint of others, including people of different classes, races, genders and cultures, and so prepares them to take part in public deliberation.
+  interpretations: |
+    Nussbaum's defence of the humanities has been widely cited in debates about the purpose of higher education, the value of the liberal arts, and the role of universities in democracy. Not for Profit
+    was translated into many languages and influenced education debates worldwide.
+
+    Her cosmopolitanism, set out in the essay "Patriotism and Cosmopolitanism" (1994), provoked debate with critics who defended patriotism and national identity. Nussbaum later moderated her view,
+    acknowledging a role for a "purified" patriotism in Political Emotions (2013).
+
+    Critics have questioned whether the humanities actually produce better citizens, and whether her account is too idealised. It remains a central text in defences of the humanities, cited by educators worldwide. Debate over its claims continues. It remains widely read.
+  context: |
+    Cultivating Humanity was published in 1997, during the "culture wars" in American universities over multiculturalism and the canon. It drew on Nussbaum's visits to many American colleges and
+    universities. Not for Profit (2010) responded to cuts in humanities programmes in the United States, Europe and India.
+
+    Her essay "Patriotism and Cosmopolitanism" was published in the Boston Review in 1994 with responses from many intellectuals. She has continued to write on education throughout her career. Her concern with education runs through many of her later books.
+  contrast: |
+    Socrates practised the examined life through questioning, the model for Nussbaum's first capacity. Diogenes the Cynic declared himself a citizen of the world, an ideal developed by the Stoics and
+    revived by Nussbaum.
+
+    John Dewey argued for education as preparation for democratic citizenship, emphasising experience and inquiry, a tradition Nussbaum draws upon. Nussbaum combined these sources with a strong emphasis on literature and the arts as means of cultivating imaginative sympathy, and on the Stoic idea of concentric circles of concern, from oneself to the whole of humanity.
+  quotes:
+  - text: The capacity for critical examination of oneself and one's traditions.
+    source: Cultivating Humanity, ch. 1 (1997)
+  - text: Democracies have great rational and imaginative powers.
+    source: Not for Profit, ch. 1 (2010)
+- id: justice-for-animals
+  title: Every animal's capabilities matter
+  linkName: Justice for Animals
+  wiki: Martha Nussbaum
+  distractors:
+  - singer
+  - regan
+  - bentham
+  prompt: |
+    Philosophers who defend animals, an American philosopher observed, have usually relied on one of two approaches. Utilitarians count animal pleasure and pain in the sum of welfare. Kantians struggle to
+    extend dignity to beings that lack reason. Neither, she argued, did justice to the variety of animal lives.
+
+    She proposed applying her theory of capabilities to animals. Each kind of animal, she argued, has its own form of life: its own characteristic ways of moving, playing, feeding, socialising and
+    sensing the world. A whale, a dog, a crow and an elephant flourish in different ways. Justice requires that each animal have the opportunity to live the kind of life characteristic of its species,
+    not merely that its pain be minimised.
+
+    This, she argued, has radical implications: for factory farming, for zoos, for wild habitats, and for how the law treats animals.
+  statement:
+    text: |
+      Animals are agents seeking a flourishing life; and that very fact, I believe, is the key to the sense of wonder that we feel when we see them. ... Each animal's capabilities matter.
+    source: Justice for Animals, Introduction (2022), paraphrase
+  meaning: |
+    In Frontiers of Justice (2006) and Justice for Animals: Our Collective Responsibility (2022), Nussbaum extended the capabilities approach to nonhuman animals. She argued that animals are subjects of
+    justice, not merely objects of compassion, and that they are entitled to opportunities to flourish according to their own form of life.
+
+    Nussbaum criticised other theories of animal ethics. Utilitarianism, she argued, focuses on pleasure and pain alone, ignoring other dimensions of animal flourishing, such as movement, social
+    relationships and play, and aggregates welfare across individuals. Kantian approaches tend to exclude animals because they lack rational agency. Her approach, by contrast, attends to the
+    characteristic capabilities of each species and to each individual animal.
+
+    Nussbaum argued that justice for animals requires ending factory farming and cruel practices, protecting habitats, rethinking zoos, and legal reforms recognising animals' entitlements. She
+    acknowledged difficult questions, such as how to treat predation in the wild, and argued for a gradual, legal approach. Each species, and each animal, has its own way of flourishing. Justice must honour that variety.
+  interpretations: |
+    Nussbaum's capabilities approach to animals has been influential in animal ethics and animal law, offering an alternative to Singer's utilitarianism and Regan's rights theory. Justice for Animals
+    reached a wide public audience and was praised for its engagement with recent research on animal cognition and behaviour.
+
+    Critics have asked how species norms can be specified, whether the approach is too focused on species rather than individuals, and how to resolve conflicts between the capabilities of different
+    animals, such as predators and prey.
+
+    Her work has contributed to the growing field of animal law and to debates about the legal personhood of animals. It is now widely read. Its influence on animal law is growing. It has been widely reviewed. It matters.
+  context: |
+    Nussbaum first applied the capabilities approach to animals in Frontiers of Justice: Disability, Nationality, Species Membership (2006), which addressed three problems she thought social contract
+    theories such as Rawls's could not solve. Justice for Animals (2022) developed the view at book length.
+
+    The book was dedicated to the memory of her daughter Rachel Nussbaum Wichert, an animal rights lawyer, who died in 2019. It draws extensively on recent research in animal behaviour and cognition, including work on whales, elephants, birds and fish. It is accessible and passionate.
+  contrast: |
+    Peter Singer's utilitarian approach focuses on equal consideration of suffering; Nussbaum argued it neglects the full range of animal capabilities. Tom Regan grounded animal rights in the inherent value
+    of subjects-of-a-life.
+
+    Bentham asked whether animals can suffer, the question that launched utilitarian animal ethics, which Nussbaum sought to broaden. Nussbaum's approach shares Singer's concern for animal suffering and Regan's insistence on the individual, but adds attention to the positive opportunities each kind of animal needs to flourish, such as movement, social life and play, which neither of the older theories emphasised.
+  quotes:
+  - text: Each animal's capabilities matter.
+    source: Justice for Animals (2022), paraphrase
+  - text: No sentient animal should be cut off from the chance for a flourishing life.
+    source: Frontiers of Justice, ch. 6 (2006)

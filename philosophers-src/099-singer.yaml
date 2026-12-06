@@ -1,0 +1,313 @@
+id: singer
+name: Peter Singer
+fullName: Peter Albert David Singer
+born: 1946
+died: null
+group: political
+wiki: Peter Singer
+sep: ''
+tradition: Utilitarianism; applied ethics; animal ethics; effective altruism
+lived: |
+  Born in 1946 in Melbourne, Australia, to Jewish parents who had fled Vienna after the Nazi annexation of Austria in 1938; three of his grandparents were murdered in the Holocaust. He studied law, history and philosophy at the University of Melbourne and then at Oxford, where conversations with a vegetarian fellow student led him to think seriously about the treatment of animals. Animal Liberation (1975) became a founding text of the animal rights movement. He taught at Oxford, New York University, La Trobe and Monash, where he helped found one of the first centres for bioethics. In 1999 he became Ira W. DeCamp Professor of Bioethics at Princeton University, a controversial appointment that provoked protests from disability rights activists. He retired from Princeton in 2024 and is professor emeritus. He co-founded The Life You Can Save, which promotes effective giving to the global poor.
+giveaways:
+- peter singer
+- singer
+- animal liberation
+- the life you can save
+- melbourne
+- princeton
+overview: |
+  Peter Singer is an Australian moral philosopher, one of the most influential and controversial living philosophers. A utilitarian, he has applied rigorous
+  moral reasoning to practical questions, challenging widely held assumptions about our obligations to animals, to the global poor and to one another.
+
+  In Animal Liberation (1975), Singer argued that the interests of all sentient beings deserve equal consideration, regardless of species. Discriminating
+  against animals simply because they are not human is "speciesism", a prejudice comparable to racism and sexism. He documented the suffering of animals in
+  factory farming and experimentation, and called for vegetarianism and radical reform. The book helped launch the modern animal rights movement.
+
+  In "Famine, Affluence, and Morality" (1972), Singer argued that if we can prevent something very bad from happening without sacrificing anything of
+  comparable moral importance, we ought to do it. Using the example of a child drowning in a shallow pond, he concluded that affluent people have strong
+  obligations to give much of their wealth to relieve poverty abroad. This argument later inspired the effective altruism movement, which Singer has championed.
+
+  Singer has also written controversially on bioethics, including euthanasia, abortion and the treatment of severely disabled infants, arguing for a
+  "quality of life" ethic over the traditional "sanctity of life" ethic. His views have provoked protests and fierce criticism, especially from disability
+  rights advocates, as well as wide admiration for his consistency and influence.
+quotes:
+- text: If it is in our power to prevent something bad from happening, without thereby sacrificing anything of comparable moral importance, we
+    ought, morally, to do it.
+  source: '"Famine, Affluence, and Morality" (1972)'
+- text: The capacity for suffering and enjoyment is a prerequisite for having interests at all.
+  source: Animal Liberation, ch. 1 (1975)
+- text: All the arguments to prove man's superiority cannot shatter this hard fact, in suffering the animals are our equals.
+  source: Animal Liberation, ch. 6 (1975)
+concepts:
+- id: drowning-child
+  title: The child in the pond
+  linkName: Famine, Affluence, and Morality
+  wiki: Famine, Affluence, and Morality
+  distractors:
+  - mill
+  - bentham
+  - kant
+  prompt: |
+    In 1971, as millions of refugees fled war and famine in East Bengal, a young Australian philosopher at Oxford wrote an essay asking what people in rich countries owed them. He began with a simple
+    case.
+
+    If I am walking past a shallow pond and see a child drowning in it, he wrote, I ought to wade in and pull the child out. This will mean getting my clothes muddy, but this is insignificant, while the
+    death of the child would presumably be a very bad thing. Almost everyone agrees.
+
+    But then, he argued, the same principle applies to people dying of hunger and disease thousands of miles away. Distance makes no moral difference; nor does the fact that many others could also help.
+    If we can prevent something very bad without sacrificing anything of comparable importance, we ought to do it. For affluent people, he concluded, giving to famine relief is not charity, a generous
+    extra, but a duty.
+  statement:
+    text: |
+      If I am walking past a shallow pond and see a child drowning in it, I ought to wade in and pull the child out. This will mean getting my clothes muddy, but this is insignificant, while the death of the child would presumably be a very bad thing.
+    source: '"Famine, Affluence, and Morality", Philosophy & Public Affairs 1 (1972)'
+  meaning: |
+    "Famine, Affluence, and Morality" (1972) is one of the most widely read essays in moral philosophy. Singer argued that affluent people have strong moral obligations to help those in extreme poverty,
+    and that our ordinary ways of thinking about charity are deeply mistaken.
+
+    His argument rests on a principle: if it is in our power to prevent something bad from happening, without thereby sacrificing anything of comparable moral importance, we ought to do it. He also
+    offered a weaker version: if we can prevent something very bad without sacrificing anything morally significant, we ought to do it. The drowning child example shows that most people accept such
+    principles.
+
+    Singer then argued that neither distance nor the number of other potential helpers makes a moral difference. A child dying of hunger far away has as much claim on us as a child drowning nearby. It
+    follows that affluent people should give much more than they do, perhaps to the point of marginal utility, where giving more would cause as much suffering to oneself as it relieves. The traditional
+    distinction between duty and charity, he concluded, cannot be drawn where we usually draw it.
+  interpretations: |
+    The drowning child argument has become one of the most famous in applied ethics and a staple of introductory philosophy courses. It inspired the effective altruism movement, which seeks to use
+    evidence and reason to do the most good, and organisations such as Giving What We Can and Singer's own The Life You Can Save.
+
+    Critics have challenged the argument from many directions. Some argue that distance, or special relationships, do make a moral difference; others that the demand is too extreme, leaving no room for
+    personal projects; others that individual charity can undermine political solutions to poverty. Peter Unger and others defended and extended Singer's argument.
+
+    Singer himself has acknowledged that his principle is demanding, and has suggested more modest giving standards to encourage people to give.
+  context: |
+    Singer wrote the essay in 1971, during the humanitarian crisis in East Bengal (now Bangladesh), when about nine million refugees fled to India and many faced starvation. It was published in the first
+    volume of Philosophy & Public Affairs in 1972.
+
+    Singer later developed the argument in Practical Ethics (1979), The Life You Can Save (2009) and The Most Good You Can Do (2015), and in 2009 founded the organisation The Life You Can Save. The essay was written when Singer was in his mid-twenties, and it has been reprinted in countless anthologies.
+  contrast: |
+    Mill and Bentham held that we should maximise overall happiness, the utilitarian basis of Singer's argument, though Singer's principle can also be accepted by non-utilitarians. Kant distinguished
+    perfect duties, which must always be fulfilled, from imperfect duties of beneficence, which allow latitude, a distinction Singer challenged.
+
+    Bernard Williams criticised utilitarianism for demanding that agents abandon their personal projects, a criticism often directed at Singer's demanding view. Peter Unger's Living High and Letting Die (1996) extended Singer's argument with further thought experiments, concluding that our ordinary intuitions about helping strangers are distorted by psychological factors.
+  quotes:
+  - text: If I am walking past a shallow pond and see a child drowning in it, I ought to wade in and pull the child out.
+    source: '"Famine, Affluence, and Morality" (1972)'
+  - text: It makes no moral difference whether the person I can help is a neighbor's child ten yards from me or a Bengali whose name I shall never
+      know, ten thousand miles away.
+    source: '"Famine, Affluence, and Morality" (1972)'
+- id: speciesism
+  title: Equal consideration across species
+  linkName: Speciesism
+  wiki: Speciesism
+  distractors:
+  - bentham
+  - regan
+  - descartes
+  prompt: |
+    Racists, an Australian philosopher wrote in 1975, violate the principle of equality by giving greater weight to the interests of members of their own race. Sexists violate it by favouring the
+    interests of their own sex. Similarly, he argued, people who favour the interests of their own species over the greater interests of members of other species commit a comparable prejudice.
+
+    The question, he insisted, following Jeremy Bentham, is not whether animals can reason or talk, but whether they can suffer. If a being suffers, there can be no moral justification for refusing to
+    take that suffering into consideration. The pain of a pig or a chicken matters just as much as similar pain in a human being.
+
+    He borrowed a word coined a few years earlier by a British psychologist to name this prejudice.
+  statement:
+    text: |
+      The racist violates the principle of equality by giving greater weight to the interests of members of his own race ... Similarly the speciesist allows the interests of his own species to override the greater interests of members of other species. The pattern is identical in each case.
+    source: Animal Liberation, ch. 1 (1975)
+  meaning: |
+    Speciesism, a term coined by the psychologist Richard Ryder in 1970 and popularised by Singer, refers to giving lesser moral consideration to beings simply because they belong to a different species.
+    Singer argued that speciesism is a prejudice analogous to racism and sexism, since it discriminates on the basis of a morally irrelevant characteristic.
+
+    Singer's argument rests on the principle of equal consideration of interests: the interests of every being affected by an action should be given the same weight as the like interests of any
+    other being. Since the capacity to suffer is the prerequisite for having interests at all, all sentient beings, human and animal, have interests that count. A pig's pain counts as much as a human's
+    similar pain.
+
+    Equal consideration does not mean equal treatment. Beings with different capacities have different interests: a pig has no interest in voting, and humans may have interests that animals lack, such as
+    plans for the future. But where interests are similar, such as the interest in not suffering, they must be weighed equally. This implies that much of our treatment of animals, especially in factory
+    farming and experimentation, is unjustifiable.
+  interpretations: |
+    Animal Liberation is often described as the founding text of the modern animal rights movement, though Singer, as a utilitarian, does not ground his view in rights. It influenced activists, the
+    growth of vegetarianism and veganism, and reforms of animal welfare laws worldwide.
+
+    Philosophers such as Tom Regan argued instead for animal rights based on the inherent value of "subjects-of-a-life". Critics, such as Carl Cohen and Roger Scruton, defended the moral significance of
+    human capacities such as rationality and moral agency. Others objected to Singer's comparison of speciesism with racism.
+
+    The concept of speciesism has also been discussed in debates about wild animal suffering, insects and artificial minds. It remains one of the most influential books of applied philosophy. It endures.
+  context: |
+    Animal Liberation was published in 1975, based on an essay Singer published in The New York Review of Books in 1973. It contained detailed descriptions of factory farming and animal experimentation.
+    A revised edition, Animal Liberation Now, was published in 2023.
+
+    Singer's interest in animal ethics began at Oxford in 1970, when he met Richard Keshen, a Canadian graduate student who was a vegetarian, and became part of a group of Oxford animal activists. Singer himself became a vegetarian and later largely vegan. He has said so often.
+  contrast: |
+    Bentham asked whether animals can suffer, rather than whether they can reason, a question Singer took as his starting point. Tom Regan argued that animals have rights grounded in their inherent value,
+    rejecting Singer's utilitarian approach.
+
+    Descartes held that animals are machines without feelings, a view Singer cited as an example of how philosophy had justified cruelty. Singer's utilitarian case and Regan's rights-based case remain the two classic philosophical foundations for the modern animal protection movement, and their disagreement still structures debates about how far human uses of animals can be justified.
+  quotes:
+  - text: The speciesist allows the interests of his own species to override the greater interests of members of other species.
+    source: Animal Liberation, ch. 1 (1975)
+  - text: The capacity for suffering and enjoyment is a prerequisite for having interests at all.
+    source: Animal Liberation, ch. 1 (1975)
+- id: expanding-circle
+  title: The expanding circle of moral concern
+  linkName: The Expanding Circle
+  wiki: The Expanding Circle
+  distractors:
+  - lecky
+  - darwin
+  - hume
+  prompt: |
+    In the nineteenth century, the Irish historian W. E. H. Lecky observed that moral concern had grown over time. It began with the family, then extended to the class, the nation, the alliance of
+    nations, all humanity, and finally, he predicted, to the animal world. An Australian philosopher took up this image in 1981.
+
+    Altruism, he argued, began in our evolutionary past as concern for kin and for those who could reciprocate. But human beings are reasoning creatures. Once we start to reason about ethics, we find
+    it hard to justify limiting concern to our own group. Reasoning pushes us to take an impartial standpoint, from which my interests count no more than anyone else's.
+
+    History, he suggested, shows the circle of moral concern expanding, from tribe to nation to race to all of humanity. The next step, he argued, is to include all beings capable of suffering.
+  statement:
+    text: |
+      The circle of altruism has broadened from the family and tribe to the nation and race, and we are beginning to recognize that our obligations extend to all human beings. ... The process should not stop there.
+    source: The Expanding Circle, ch. 4 (1981)
+  meaning: |
+    In The Expanding Circle: Ethics and Sociobiology (1981), Singer offered an account of the origins and development of ethics, combining evolutionary biology with moral philosophy. He argued that
+    human altruism has biological roots in kin selection and reciprocal altruism, which favour concern for relatives and cooperators.
+
+    But Singer resisted the view that biology determines ethics. Human beings are capable of reasoning, and reason has its own logic. Once people begin to justify their actions to others, they must
+    appeal to impartial standards that others can accept. This drive toward impartiality leads, step by step, to an ever-wider circle of moral concern.
+
+    Singer traced this expansion through history: from the family and tribe to the nation, to all races, and to all humans. He argued that the circle should be expanded further, to include all sentient
+    beings, and that moral progress consists in this expansion. The book linked his views on animals and global poverty to a broader account of ethics and human nature. Progress means widening the circle. Reason drives it.
+  interpretations: |
+    The Expanding Circle influenced discussions of moral progress, evolutionary ethics and the psychology of altruism. Steven Pinker drew on Singer's image in The Better Angels of Our Nature (2011),
+    arguing that violence has declined as moral concern has expanded.
+
+    Critics question whether moral history really shows a steady expansion, pointing to atrocities of the twentieth century, and whether reason alone can drive moral progress. Others debate whether
+    evolutionary explanations of morality undermine or support moral objectivity.
+
+    The concept of an expanding moral circle has become influential in effective altruism and in debates about the moral status of animals and future generations. Recent psychological research on moral circles, studying how far people extend concern to animals, foreigners and future generations, has drawn on Singer's framework.
+  context: |
+    The Expanding Circle was published in 1981, during debates about sociobiology sparked by E. O. Wilson's Sociobiology (1975), which proposed that ethics could be explained by biology. Singer engaged
+    with Wilson's claims, accepting some and rejecting the conclusion that ethics could be reduced to biology.
+
+    The title phrase comes from W. E. H. Lecky's History of European Morals (1869). Singer argued that evolutionary theory explains the origins of altruism but does not dictate what we ought to do, which depends on reason. The book was reissued in 2011 with a new afterword, in which Singer reflected on later research in evolutionary psychology and on Pinker's work.
+  contrast: |
+    W. E. H. Lecky described the expansion of moral concern in the history of European morals, the source of Singer's image. Darwin suggested in The Descent of Man that sympathy would extend to all
+    nations and races and eventually to all sentient beings.
+
+    Hume grounded morality in sentiment and sympathy, which naturally weaken with distance, a view Singer's appeal to impartial reason sought to overcome. Singer's account combined these sources with an emphasis on impartial reason. He saw reason as the engine of moral progress.
+  quotes:
+  - text: The circle of altruism has broadened from the family and tribe to the nation and race.
+    source: The Expanding Circle, ch. 4 (1981)
+  - text: Reasoning is inherently expansionist. It seeks universal application.
+    source: The Expanding Circle, ch. 4 (1981)
+- id: effective-altruism
+  title: Doing the most good you can
+  linkName: Effective altruism
+  wiki: Effective altruism
+  distractors:
+  - macaskill
+  - parfit
+  - mill
+  prompt: |
+    Should you give money to a local art museum or to a charity that distributes bednets against malaria? Should you become a doctor, or work in finance and give away much of your salary? A movement that
+    emerged in the early twenty-first century argued that such questions could and should be answered with evidence and reason.
+
+    An Australian philosopher whose essays had inspired the movement became one of its leading advocates. Giving, he argued, should not be guided only by emotional appeal or personal connection. Some
+    charities do vastly more good than others with the same amount of money, sometimes a hundred times more. We should seek out the most effective, and give generously, perhaps a significant percentage
+    of our income.
+
+    Living a minimally acceptable ethical life, he wrote, involves using a substantial part of our spare resources to make the world a better place. Living a fully ethical life involves doing the most good
+    we can.
+  statement:
+    text: |
+      Effective altruism is based on a very simple idea: we should do the most good we can. Obeying the usual rules about not stealing, cheating, hurting, and killing is not enough, or at least not enough for those of us who have the great good fortune to live in material comfort.
+    source: The Most Good You Can Do, Preface (2015)
+  meaning: |
+    Effective altruism is a philosophy and social movement that applies evidence and reasoning to determine the most effective ways to benefit others, and encourages people to act on the results. Singer's
+    essay "Famine, Affluence, and Morality" is often cited as its intellectual origin, and Singer became one of its most prominent advocates.
+
+    Effective altruists emphasise several ideas. Some interventions are far more cost-effective than others, so careful evaluation matters, as done by charity evaluators such as GiveWell. People in rich
+    countries can do enormous good by giving to effective charities fighting extreme poverty and disease. Moral concern should be impartial, extending to distant strangers, animals and future generations.
+    Career choice can be a way to do good, for example by "earning to give".
+
+    In The Life You Can Save (2009) and The Most Good You Can Do (2015), Singer argued for a culture of effective giving, proposing a scale of giving according to income, and describing people who devoted
+    substantial portions of their resources to effective causes. Evidence should guide generosity.
+  interpretations: |
+    Effective altruism grew rapidly in the 2010s, influencing philanthropy, development policy and the careers of many young people. It inspired organisations such as GiveWell, Giving What We Can,
+    80,000 Hours and Open Philanthropy, and directed billions of dollars to global health, animal welfare and long-term risks.
+
+    Critics have argued that the movement neglects systemic and political change, overemphasises quantification, and can lead to troubling conclusions. The collapse of the cryptocurrency exchange FTX in
+    2022, whose founder had been a prominent effective altruist donor, prompted intense scrutiny and criticism.
+
+    Singer has defended the core idea of doing the most good, while sometimes criticising the movement's turn toward speculative long-term causes. It remains influential and debated. Its future remains debated. It continues.
+  context: |
+    The term "effective altruism" was adopted around 2011 by groups associated with Oxford philosophers Toby Ord and William MacAskill, who founded Giving What We Can in 2009. Singer's essays and his
+    book The Life You Can Save, published the same year, were key influences.
+
+    Singer delivered a popular TED talk on effective altruism in 2013 and has promoted the movement through his writing and the organisation The Life You Can Save. The movement has since grown into a global network of groups, foundations and research organisations.
+  contrast: |
+    William MacAskill, a co-founder of the movement, developed its philosophy in Doing Good Better (2015) and later championed longtermism. Derek Parfit's work on future generations influenced the
+    movement's concern with the long-term future.
+
+    Mill's utilitarianism, aiming at the greatest happiness, provides one philosophical basis for effective altruism, though many effective altruists are not strict utilitarians. Critics on the left, such as Amia Srinivasan, argued that effective altruism neglects the political and structural causes of poverty, while others defended it as a practical response to urgent needs.
+  quotes:
+  - text: Effective altruism is based on a very simple idea, we should do the most good we can.
+    source: The Most Good You Can Do, Preface (2015)
+  - text: Living a minimally acceptable ethical life involves using a substantial part of our spare resources to make the world a better place.
+    source: The Most Good You Can Do, Preface (2015)
+- id: practical-ethics
+  title: Rethinking the sanctity of life
+  linkName: Practical Ethics
+  wiki: Practical Ethics
+  distractors:
+  - kant
+  - aquinas
+  - mill
+  prompt: |
+    Traditional Western ethics, an Australian philosopher argued, holds that all human life is sacred: it is always wrong to take an innocent human life, whatever its quality. Yet in practice,
+    doctors already make quality-of-life judgements every day, withdrawing treatment from some patients and letting them die. The traditional ethic, he argued, was collapsing under the weight of modern
+    medicine.
+
+    He proposed replacing it with an ethic based on the interests and capacities of individual beings. What makes killing wrong, he argued, is mainly that it deprives a being of a future it values, or
+    frustrates its preferences. A being with no awareness of itself as existing over time lacks such preferences.
+
+    His conclusions were deeply controversial: he defended voluntary euthanasia, and argued that in some cases of severely disabled newborns, parents and doctors should be permitted to end their lives.
+  statement:
+    text: |
+      After ruling our thoughts and our decisions about life and death for nearly two thousand years, the traditional Western ethic has collapsed.
+    source: Rethinking Life and Death, ch. 1 (1994)
+  meaning: |
+    Singer's work in bioethics, especially Practical Ethics (1979) and Rethinking Life and Death (1994), challenges the "sanctity of life" ethic, which holds that all human life has equal and absolute
+    value, and that it is always wrong to intentionally take innocent human life. Singer argued that this ethic rests on religious foundations and is inconsistent with modern medical practice.
+
+    He proposed instead a "quality of life" ethic based on the interests of individuals. Drawing on his utilitarianism, Singer argued that the wrongness of killing depends largely on the capacities of
+    the being killed: whether it is a "person", self-aware, with preferences about its own future. Killing a person frustrates those preferences; beings without such capacities, whether human or
+    animal, are wronged differently.
+
+    This led Singer to defend voluntary euthanasia, abortion, and, most controversially, the permissibility in some circumstances of ending the lives of severely disabled newborn infants, with parental
+    consent. He also argued that some nonhuman animals, such as great apes, are persons whose lives deserve strong protection. His arguments remain contested.
+  interpretations: |
+    Singer's bioethical views have been among the most controversial positions in contemporary philosophy. Disability rights activists, such as Harriet McBryde Johnson, who debated Singer, argued that
+    his views devalue the lives of disabled people. His lectures in Germany and Austria in the late 1980s and 1990s were disrupted by protests, and his appointment at Princeton provoked demonstrations.
+
+    Defenders argue that Singer's positions follow from consistent principles and that he raises questions medicine must confront. Critics from religious and secular perspectives defend the equal dignity
+    of all human life.
+
+    Singer's work helped establish bioethics as a field and influenced debates about euthanasia laws, which have since been liberalised in several countries. The debate about his views remains heated. It shows no sign of ending.
+  context: |
+    Practical Ethics was first published in 1979, with revised editions in 1993 and 2011. It became one of the most widely used textbooks in applied ethics. Rethinking Life and Death appeared in 1994.
+
+    Singer co-founded the Centre for Human Bioethics at Monash University in 1980, one of the first bioethics centres, and the journal Bioethics. In the late 1980s and 1990s, Singer's lectures in Germany and Austria were cancelled or disrupted by protesters who compared his views on disabled infants to Nazi euthanasia programmes, a comparison Singer, whose grandparents died in the Holocaust, rejected.
+  contrast: |
+    Kant grounded the dignity of persons in rational nature, a view that also excludes some humans from personhood in strict terms, though Kantians generally defend broader protections. Aquinas held that
+    intentionally killing an innocent human being is always wrong, the core of the sanctity of life ethic.
+
+    Mill's harm principle supports allowing competent adults to choose euthanasia, a view Singer shares. Singer's position thus rejects both the religious sanctity-of-life ethic and some secular defences of human dignity. It is a demanding and unsettling view. Many reject it.
+  quotes:
+  - text: After ruling our thoughts and our decisions about life and death for nearly two thousand years, the traditional Western ethic has collapsed.
+    source: Rethinking Life and Death, ch. 1 (1994)
+  - text: Ethics is not an ideal system that is all very noble in theory but no good in practice.
+    source: Practical Ethics, ch. 1 (1979)
