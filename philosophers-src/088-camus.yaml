@@ -1,0 +1,309 @@
+id: camus
+name: Albert Camus
+fullName: Albert Camus
+born: 1913
+died: 1960
+group: existential
+wiki: Albert Camus
+sep: camus
+tradition: Absurdism; existentialism (associated)
+lived: |
+  Born in 1913 in Mondovi (now Dréan), in French Algeria, to a poor family of European settlers; his father was killed in the First World War when Albert was less than a year old, and he grew up in a working-class district of Algiers with his partially deaf, illiterate mother. A teacher, Louis Germain, helped him win a scholarship. He played goalkeeper for a university football team until tuberculosis ended his playing. He studied philosophy at the University of Algiers, worked as a journalist, and moved to Paris in 1940. During the occupation he edited the Resistance newspaper Combat. He published The Stranger and The Myth of Sisyphus in 1942, The Plague in 1947 and The Rebel in 1951, which led to a bitter break with Sartre. He won the Nobel Prize in Literature in 1957, aged forty-four. He died in a car accident near Villeblevin in 1960, an unused train ticket in his pocket.
+giveaways:
+- camus
+- the stranger
+- the outsider
+- the plague
+- sisyphus
+- algiers
+- combat
+- mondovi
+overview: |
+  Albert Camus was a French-Algerian philosopher, novelist, playwright and journalist, one of the most widely read writers of the twentieth century. Though
+  often grouped with the existentialists, he rejected the label, and is best known for his philosophy of the absurd and of revolt.
+
+  Camus defined the absurd as the confrontation between the human longing for meaning, clarity and unity and the silent, indifferent universe that offers
+  none. In The Myth of Sisyphus (1942), he asked whether the absurd justifies suicide, which he called the one truly serious philosophical problem, and
+  answered no. Neither suicide nor the "leap" into religious hope is honest. Instead, we must live with the absurd, in revolt, freedom and passion, like
+  Sisyphus, condemned eternally to push his rock up a mountain: "One must imagine Sisyphus happy."
+
+  His novels dramatised these ideas. The Stranger (1942) portrays Meursault, a man who refuses to pretend to feelings he does not have. The Plague (1947),
+  about an epidemic in the Algerian city of Oran, explores solidarity and decency in the face of suffering, and was read as an allegory of the Nazi occupation.
+
+  In The Rebel (1951), Camus moved from the absurd to revolt: "I rebel, therefore we exist". He distinguished rebellion, which affirms limits and human
+  dignity, from revolution, which in the name of history justifies murder. His criticism of revolutionary violence and Soviet communism led to a famous
+  quarrel with Sartre. He opposed the death penalty and sought a peaceful solution in Algeria.
+quotes:
+- text: There is but one truly serious philosophical problem, and that is suicide.
+  source: The Myth of Sisyphus, "An Absurd Reasoning" (1942), tr. Justin O'Brien
+- text: In the midst of winter, I found there was, within me, an invincible summer.
+  source: '"Return to Tipasa" (1952), paraphrase of a common translation'
+- text: One must imagine Sisyphus happy.
+  source: The Myth of Sisyphus, "The Myth of Sisyphus" (1942), tr. Justin O'Brien
+concepts:
+- id: absurd
+  title: The silence of the world
+  linkName: Absurdism
+  wiki: Absurdism
+  distractors:
+  - kierkegaard
+  - sartre
+  - nietzsche
+  prompt: |
+    It happens, a young writer in North Africa observed, that the stage sets collapse. Rising, streetcar, four hours in the office or the factory, meal, streetcar, four hours of work, meal, sleep, and
+    Monday Tuesday Wednesday Thursday Friday and Saturday according to the same rhythm. This path is easily followed most of the time. But one day the "why" arises, and everything begins in that
+    weariness tinged with amazement.
+
+    The human mind, he argued, longs for clarity, unity, meaning. It wants the world to make sense, to answer its questions. But the world is silent. It is not absurd in itself, nor is the human
+    longing for reason. What is absurd is the confrontation between them: the human need and the unreasonable silence of the world.
+
+    The question was not whether life has meaning, but whether one can live without appeal, knowing that it does not.
+  statement:
+    text: |
+      The absurd is born of this confrontation between the human need and the unreasonable silence of the world.
+    source: The Myth of Sisyphus, "Absurd Walls" (1942), tr. Justin O'Brien
+  meaning: |
+    The absurd, for Camus, is not a property of the world or of human beings alone, but of the relation between them. Human beings long for meaning, order and clarity; they seek to understand the
+    world and to find a purpose in their lives. The universe, however, offers no answer. It is indifferent and silent. The absurd is the divorce between the mind that desires and the world that
+    disappoints.
+
+    Camus described how the feeling of the absurd can arise in everyday life: in the weariness of routine, in the sudden strangeness of the world, in the face of death, in the realisation that other
+    people are strangers. He argued that reason, pushed to its limits, cannot explain the world as a whole.
+
+    The absurd, once recognised, cannot be honestly escaped. Camus rejected attempts to deny it, whether by suicide, which abolishes one term of the confrontation, or by "philosophical suicide", the leap
+    into religious faith or metaphysical systems that claim to supply a meaning. The task is to live with the absurd, keeping it alive through lucid revolt.
+  interpretations: |
+    Camus's concept of the absurd profoundly influenced postwar literature, theatre and popular culture. The "Theatre of the Absurd", including Samuel Beckett and Eugène Ionesco, was named after
+    it, though the playwrights had their own sources.
+
+    Philosophers have debated whether Camus's position is coherent: if life has no meaning, why should lucidity, revolt or happiness matter? Thomas Nagel, in "The Absurd" (1971), offered an analytic
+    reconstruction, locating the absurd in the clash between our seriousness and our ability to see ourselves from outside.
+
+    Camus's distinction from existentialism remains discussed: unlike Sartre, he did not think human beings create meaning by choice, but that they must live without ultimate meaning. The concept remains central in discussions of the meaning of life. Debate continues.
+  context: |
+    The Myth of Sisyphus (Le Mythe de Sisyphe) was published in 1942, during the German occupation, the same year as The Stranger and the play Caligula, which together formed Camus's "cycle of the
+    absurd". He had begun writing it in the late 1930s in Algeria.
+
+    The book engaged with existentialist philosophers, Kierkegaard, Jaspers, Chestov and Husserl, criticising them for escaping the absurd through a leap. Camus insisted that he was not a philosopher in the academic sense, and that the book described a sensibility widespread in his time rather than a system, though it has been read as philosophy ever since.
+  contrast: |
+    Kierkegaard recognised the absurdity of faith but embraced it through a leap, which Camus called philosophical suicide. Sartre held that human beings create meaning through free choice; Camus
+    insisted on living without meaning, in revolt.
+
+    Nietzsche diagnosed nihilism and sought to overcome it through the affirmation of life, a project close to Camus's embrace of life despite the absurd. Thomas Nagel later argued that the absurd arises from within us, from the clash between seriousness and detachment, rather than from the world's silence. The views differ subtly.
+  quotes:
+  - text: The absurd is born of this confrontation between the human need and the unreasonable silence of the world.
+    source: The Myth of Sisyphus, "Absurd Walls" (tr. Justin O'Brien)
+  - text: At any streetcorner the feeling of absurdity can strike any man in the face.
+    source: The Myth of Sisyphus, "Absurd Walls" (tr. Justin O'Brien)
+- id: sisyphus
+  title: One must imagine him happy
+  linkName: The Myth of Sisyphus
+  wiki: The Myth of Sisyphus
+  distractors:
+  - homer
+  - nietzsche
+  - schopenhauer
+  prompt: |
+    The gods, according to Greek myth, condemned a king of Corinth to roll a great rock to the top of a mountain, from which it would fall back of its own weight, over and over, forever. They
+    had thought with some reason that there is no more dreadful punishment than futile and hopeless labour.
+
+    A twentieth-century writer turned to this myth at the end of an essay about the meaning of life. He was interested, he said, in the moment when the condemned man walks back down the mountain,
+    toward the rock he will have to push again. That hour, like a breathing space, is the hour of consciousness. At each of those moments, as he leaves the heights, he is superior to his fate. He is
+    stronger than his rock.
+
+    There is no fate that cannot be surmounted by scorn, he wrote. The struggle itself toward the heights is enough to fill a man's heart.
+  statement:
+    text: |
+      The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy.
+    source: The Myth of Sisyphus, "The Myth of Sisyphus" (1942), tr. Justin O'Brien
+  meaning: |
+    The final chapter of The Myth of Sisyphus presents the mythical king Sisyphus as the "absurd hero". Condemned by the gods to push a boulder up a hill for eternity, only to see it roll back down,
+    he embodies the human condition: endless effort without ultimate purpose.
+
+    Camus focuses on Sisyphus's return down the mountain, when he becomes conscious of his fate. This consciousness, which might seem to deepen his torment, is also his victory. Sisyphus knows his
+    situation fully, without illusion or hope, and yet he continues. In accepting his fate and making it his own, he becomes "superior to his fate". "His fate belongs to him. His rock is his thing."
+
+    Camus concluded that Sisyphus can be happy. Happiness and the absurd are two sons of the same earth. Without hope of escape or reward, Sisyphus finds meaning in the struggle itself, in the
+    lucidity, freedom and passion with which he lives. This is Camus's answer to the question of suicide: life can be lived, and even loved, without appeal to any higher meaning.
+  interpretations: |
+    The image of Sisyphus happy has become one of the most famous in modern philosophy and literature, often quoted as an emblem of resilience and of finding meaning in work, struggle or ordinary
+    life. It has been widely adopted in psychology, self-help and popular culture.
+
+    Philosophers have questioned whether Camus's conclusion follows: why should Sisyphus be happy rather than merely defiant? Some read it as a description of a possible attitude, not a necessary
+    one; others as an expression of Camus's Mediterranean love of life.
+
+    Richard Taylor, in "The Meaning of Life", used Sisyphus to argue that meaning can come from the will to do what one does, even if it is futile. It remains Camus's most quoted idea. It endures.
+  context: |
+    The essay "The Myth of Sisyphus" closes the book of the same name, published in 1942. In Greek mythology, Sisyphus was punished for his trickery, including chaining Death and escaping from the
+    underworld, as told in Homer's Odyssey and later sources.
+
+    Camus wrote the essay in the late 1930s and early 1940s, in Algeria and Paris, during illness, unemployment and the outbreak of war. He was often in poor health during these years, which gave the question of whether life is worth living a personal urgency.
+  contrast: |
+    Homer recounted Sisyphus's punishment in the Odyssey, where Odysseus sees him straining at his rock in the underworld. Nietzsche's amor fati, love of fate, and his test of eternal recurrence
+    anticipated Camus's embrace of an endlessly repeated fate.
+
+    Schopenhauer saw life as a pendulum between suffering and boredom, from which only renunciation offers escape; Camus rejected renunciation in favour of lucid, passionate life. Camus's Sisyphus thus finds joy not in escape or reward but in the lucid, defiant acceptance of a task that has no end.
+  quotes:
+  - text: One must imagine Sisyphus happy.
+    source: The Myth of Sisyphus (tr. Justin O'Brien)
+  - text: There is no fate that cannot be surmounted by scorn.
+    source: The Myth of Sisyphus (tr. Justin O'Brien)
+- id: rebel
+  title: I rebel, therefore we exist
+  linkName: The Rebel (book)
+  wiki: The Rebel (book)
+  distractors:
+  - marx
+  - sartre
+  - nietzsche
+  prompt: |
+    What is a rebel? A French writer answered in 1951: a man who says no. But if he refuses, he does not renounce: he is also a man who says yes, from the moment he makes his first gesture of
+    rebellion. A slave who has taken orders all his life suddenly decides that he cannot obey some new command. In saying "No, this far and no further," he affirms that there is a limit, something
+    in himself that is worth defending.
+
+    In that moment, the writer argued, the rebel discovers that the value he defends is not his alone. It belongs to all human beings. Rebellion lifts the individual out of solitude: in the
+    experience of the absurd, suffering is individual; in rebellion, it becomes collective.
+
+    I rebel, he concluded, therefore we exist. But rebellion that forgets its limits, and justifies murder in the name of history, betrays itself.
+  statement:
+    text: |
+      What is a rebel? A man who says no, but whose refusal does not imply a renunciation. He is also a man who says yes, from the moment he makes his first gesture of rebellion. ... I rebel — therefore we exist.
+    source: The Rebel, part 1 (1951), tr. Anthony Bower
+  meaning: |
+    The Rebel (L'Homme révolté, 1951) is Camus's analysis of rebellion and revolution. It moves from the solitary confrontation with the absurd to the collective experience of revolt. When a slave
+    refuses an order, he says no to oppression, but also yes to a value: there is a limit beyond which he will not be pushed, a dignity that must be respected. This value is shared by all, so
+    rebellion establishes solidarity: "I rebel, therefore we exist."
+
+    Camus then traced the history of "metaphysical rebellion", against God and the human condition, from the Marquis de Sade and Dostoevsky's Ivan Karamazov to Nietzsche, and "historical
+    rebellion", from the French Revolution to Russian terrorists, fascism and Soviet communism. He argued that modern revolutions, in the name of history and absolute justice, had betrayed the
+    original spirit of rebellion, leading to state terror and murder.
+
+    Against revolutionary absolutism, Camus proposed "Mediterranean thought" or "thought at the meridian": a rebellion that respects limits, measure and moderation, refusing to justify murder. Measure is the rebel's virtue.
+  interpretations: |
+    The Rebel provoked one of the most famous intellectual quarrels of the twentieth century. Francis Jeanson's hostile review in Les Temps modernes, and Sartre's reply to Camus's response, accused
+    Camus of political naivety and of serving the bourgeoisie, ending their friendship in 1952.
+
+    After the revelations about Stalinism and the collapse of the Soviet Union, many came to see Camus's critique of revolutionary violence as prescient. Others continue to find his politics vague
+    or overly moralistic.
+
+    The Rebel influenced anti-totalitarian thought, nonviolent movements and debates about the ethics of political violence. Recent biographies and studies, such as those by Olivier Todd and Ronald Aronson, have examined the quarrel in detail, and the book remains essential reading on the ethics of revolution, terrorism and political violence.
+  context: |
+    The Rebel was published in 1951, during the Cold War, when many French intellectuals, including Sartre, were sympathetic to the Soviet Union and the French Communist Party. Camus had already
+    criticised political violence in his essays "Neither Victims nor Executioners" (1946) and his play The Just Assassins (1949).
+
+    The book drew on his Resistance experience and his opposition to the death penalty, which he expressed in "Reflections on the Guillotine" (1957). It was the book he worked on longest. He laboured over it for years.
+  contrast: |
+    Marx and his followers justified revolutionary violence as a means to a classless society; Camus argued that ends do not justify murder. Sartre defended revolutionary commitment and the Soviet
+    Union during the Cold War, breaking with Camus over The Rebel.
+
+    Nietzsche diagnosed nihilism and the death of God; Camus examined how the attempt to replace God with history led to new forms of tyranny. Camus's ideal of measure, drawn from Greek thought, set him apart from both revolutionary and conservative absolutisms. He called this thought at the meridian.
+  quotes:
+  - text: I rebel — therefore we exist.
+    source: The Rebel, part 1 (tr. Anthony Bower)
+  - text: What is a rebel? A man who says no.
+    source: The Rebel, part 1 (tr. Anthony Bower)
+- id: stranger
+  title: The man who would not pretend
+  linkName: The Stranger (Camus novel)
+  wiki: The Stranger (Camus novel)
+  distractors:
+  - kafka
+  - sartre
+  - dostoevsky
+  prompt: |
+    "Mother died today. Or maybe yesterday; I can't be sure." So begins a short novel published in Paris in 1942 by a young French-Algerian writer. Its narrator, a clerk in a North African port city, attends his
+    mother's funeral without weeping, goes swimming and to the cinema with a girlfriend the next day, and some weeks later, dazzled by the sun on a beach, shoots an Arab man.
+
+    At his trial, the prosecution seems less interested in the killing than in his behaviour at the funeral. He did not cry; he smoked; he drank coffee. The jury condemns him to death, as much for
+    his refusal to show conventional emotion as for the crime.
+
+    The author later summarised the book: in our society, any man who does not weep at his mother's funeral runs the risk of being sentenced to death. The hero is condemned because he does not
+    play the game. He refuses to lie.
+  statement:
+    text: |
+      In our society any man who does not weep at his mother's funeral runs the risk of being sentenced to death. I only meant that the hero of my book is condemned because he does not play the game.
+    source: Preface to the American university edition of The Stranger (1955)
+  meaning: |
+    The Stranger (L'Étranger, 1942), translated also as The Outsider, is Camus's first novel and a central work of his "cycle of the absurd". Its narrator, Meursault, lives in the present, attentive to
+    physical sensations, indifferent to social conventions and to the meanings others attach to events. He does not pretend to feelings he does not have.
+
+    The novel's first part narrates Meursault's daily life, his mother's funeral, his relationship with Marie, and the killing of an Arab man on a beach, which seems to happen almost by accident,
+    under the overwhelming sun. The second part depicts his trial, in which society constructs a story about him as a monster, focusing on his lack of grief.
+
+    Awaiting execution, Meursault rejects the chaplain's offer of religious consolation and, in a final outburst, opens himself to "the gentle indifference of the world". He realises that he has been
+    happy and is happy still. Camus described him as "the only Christ we deserve", a man who dies for the truth, refusing to lie. Truth matters more than comfort.
+  interpretations: |
+    The Stranger is one of the most widely read French novels of the twentieth century, and it has been interpreted in many ways: as an illustration of the absurd, as a critique of social hypocrisy,
+    as an existentialist novel, and as a study of alienation. Sartre's "Explication of The Stranger" (1943) related it to The Myth of Sisyphus.
+
+    Postcolonial critics, including Conor Cruise O'Brien and Edward Said, criticised the novel for its anonymous, voiceless Arab victim, reflecting colonial attitudes. Kamel Daoud's novel The
+    Meursault Investigation (2013) retold the story from the perspective of the victim's brother, giving him a name.
+
+    The novel's style, influenced by American fiction, with short, flat sentences, has been widely studied. It remains widely taught. It endures.
+  context: |
+    The Stranger was published by Gallimard in 1942, during the German occupation, along with The Myth of Sisyphus. Camus had been working on it since the late 1930s in Algeria, and drew on his
+    experiences of Algiers and its beaches.
+
+    The novel reflects Camus's French-Algerian upbringing, with its intense sunlight, sea and physical life, and the colonial society in which European and Arab communities lived largely apart. It made Camus famous almost overnight. It has been translated into dozens of languages and adapted for film.
+  contrast: |
+    Kafka's The Trial depicted a man condemned by an incomprehensible legal system for an unknown crime, a forerunner of Camus's absurd trial. Sartre's Nausea portrayed a character overwhelmed by the
+    brute existence of things.
+
+    Dostoevsky's Crime and Punishment explored the psychology of a murderer tormented by guilt; Camus's Meursault feels no such guilt, reflecting a radically different moral universe. Camus's narrator is guilty of a killing, yet condemned for something else: his refusal to perform the feelings society expects. The contrast is stark. It unsettles readers still.
+  quotes:
+  - text: Mother died today. Or maybe yesterday; I can't be sure.
+    source: The Stranger, part 1, ch. 1 (tr. Matthew Ward)
+  - text: I opened myself to the gentle indifference of the world.
+    source: The Stranger, part 2, ch. 5 (tr. Matthew Ward)
+- id: plague
+  title: Solidarity against an epidemic
+  linkName: The Plague (novel)
+  wiki: The Plague (novel)
+  distractors:
+  - defoe
+  - sartre
+  - boccaccio
+  prompt: |
+    In an Algerian port city in the 1940s, rats begin to die in the streets. Then people fall ill with fever and swelling. The authorities hesitate, reluctant to name the disease. When they finally do,
+    the city is sealed off. Families are separated; trains stop; the dead are buried in mass graves.
+
+    A doctor works day and night, knowing that he cannot win, but refusing to give up. A journalist trapped in the city tries to escape to rejoin his lover, then decides to stay and help. A
+    civil servant, with no special talent, volunteers to keep the statistics. A priest preaches that the epidemic is God's punishment, until he watches a child die.
+
+    The doctor does not think of himself as a hero. What matters, he says, is not heroism, but decency: doing one's job.
+  statement:
+    text: |
+      There's no question of heroism in all this. It's a matter of common decency. That's an idea which may make some people smile, but the only means of fighting a plague is — common decency.
+    source: The Plague, part 2 (1947), tr. Stuart Gilbert
+  meaning: |
+    The Plague (La Peste, 1947) is Camus's novel about an epidemic in the Algerian city of Oran. It explores how people respond to collective suffering and death: with denial, profiteering, despair,
+    faith, or solidarity. Its central figure, Dr. Bernard Rieux, fights the plague with no hope of final victory, out of a sense of human solidarity and professional duty.
+
+    The novel marks a shift in Camus's thought from the solitary confrontation with the absurd to collective revolt and solidarity. The plague represents the absurd and the evil that strikes human
+    beings without reason. The characters who resist it, Rieux, Tarrou, Grand and Rambert, show that meaning can be found in common struggle against suffering, even when it cannot be defeated.
+
+    The novel ends with a warning: the plague bacillus never dies or disappears for good; it can lie dormant for decades, and the day may come when it rouses its rats again and sends them forth to
+    die in a happy city. Vigilance is never finished. The fight must be renewed.
+  interpretations: |
+    The Plague was widely read as an allegory of the Nazi occupation of France and the Resistance, with the plague representing fascism and the resisters representing those who chose to fight. Camus
+    himself encouraged this reading, though the novel also addresses evil and suffering in general.
+
+    Roland Barthes criticised the allegory for representing a human, political evil as a natural disaster, removing responsibility. Others have praised its moral seriousness and its portrayal of
+    ordinary heroism.
+
+    The novel experienced a surge of popularity during the COVID-19 pandemic in 2020, when readers found in it striking parallels to their own experience of lockdown, denial and solidarity. Its sales rose sharply around the world. It remains a widely read classic. Its relevance endures.
+  context: |
+    The Plague was published in 1947 and won the Prix des Critiques. Camus had begun working on it during the war, partly while recovering from tuberculosis in the French mountains, cut off from his
+    wife in Algeria, an experience of separation reflected in the novel.
+
+    Oran had suffered epidemics of cholera in the nineteenth century, and Camus researched historical plagues, including the Black Death and the plague of Marseille in 1720. It was an immediate success with readers and critics alike. Critics praised its restraint.
+  contrast: |
+    Daniel Defoe's A Journal of the Plague Year (1722) chronicled the London plague of 1665 in documentary style. Boccaccio's Decameron framed its stories with the Black Death in Florence, with
+    characters escaping the city.
+
+    Sartre emphasised political commitment and revolutionary action; Camus's novel emphasised modest, unheroic solidarity and decency as responses to evil. Camus's doctor is no saint and no revolutionary; he simply does what can be done, and refuses to accept the suffering of the innocent, a modest ethic that has inspired many readers in times of crisis.
+  quotes:
+  - text: The only means of fighting a plague is — common decency.
+    source: The Plague, part 2 (tr. Stuart Gilbert)
+  - text: There are more things to admire in men than to despise.
+    source: The Plague, part 5 (tr. Stuart Gilbert)

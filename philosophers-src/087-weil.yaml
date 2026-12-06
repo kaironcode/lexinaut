@@ -1,0 +1,308 @@
+id: weil
+name: Simone Weil
+fullName: Simone Adolphine Weil
+born: 1909
+died: 1943
+group: continental
+wiki: Simone Weil
+sep: weil
+tradition: Christian mysticism; Platonism; political philosophy
+lived: |
+  Born in 1909 in Paris into a prosperous, secular Jewish family; her brother André became one of the great mathematicians of the century. She studied with the philosopher Alain and entered the École Normale Supérieure in 1928, where she was nicknamed "the Red Virgin". Teaching philosophy at girls' lycées, she joined workers' protests and in 1934–35 took leave to work on factory assembly lines at Alsthom and Renault, an experience of exhausting labour that marked her deeply. She joined an anarchist unit in the Spanish Civil War, until an accident with boiling oil sent her home. Mystical experiences from 1937 drew her toward Christianity, though she refused baptism. Fleeing the Nazis, she went with her parents to New York, then to London to work for the Free French. Refusing to eat more than the rations of people in occupied France, she died of heart failure, weakened by tuberculosis and starvation, in a sanatorium in Ashford, Kent, in 1943, aged thirty-four.
+giveaways:
+- simone weil
+- weil
+- red virgin
+- alain
+- gravity and grace
+- the need for roots
+- ashford
+overview: |
+  Simone Weil was a French philosopher, mystic and political activist whose short, intense life and fragmentary writings have exercised an extraordinary
+  influence. Albert Camus called her "the only great spirit of our time". Most of her work was published after her death, edited from notebooks, letters and
+  essays.
+
+  Weil combined rigorous Platonist philosophy with radical political commitment and, in her last years, a profound Christian mysticism. She worked in
+  factories to understand the condition of workers, and analysed the "affliction" (malheur) of those crushed by physical suffering, social degradation and
+  humiliation. She wrote that force, which turns a person into a thing, is the true subject of the Iliad.
+
+  At the heart of her spirituality is attention: a patient, receptive waiting, emptied of self, which she saw as the essence of prayer, study and love of
+  neighbour. She described "decreation", the undoing of the self to let God's love pass through, and saw the world as governed by "gravity", the
+  natural downward pull of the soul, which only "grace" can overcome.
+
+  In The Need for Roots (1949), written for the Free French in London, she argued that obligations come before rights, and that human beings have needs of
+  the soul, such as order, liberty, equality, truth and rootedness in a community, which a just society must meet. Her thought has influenced philosophers,
+  theologians, poets and political thinkers, from Iris Murdoch to T. S. Eliot.
+quotes:
+- text: Attention is the rarest and purest form of generosity.
+  source: Letter to Joë Bousquet, 13 April 1942
+- text: To be rooted is perhaps the most important and least recognized need of the human soul.
+  source: The Need for Roots, part 2 (1949)
+- text: The love of our neighbour in all its fullness simply means being able to say to him, "What are you going through?"
+  source: '"Reflections on the Right Use of School Studies with a View to the Love of God" (1942)'
+concepts:
+- id: attention
+  title: Attention as generosity
+  linkName: Attention (Weil)
+  wiki: Simone Weil
+  distractors:
+  - murdoch
+  - augustine
+  - eckhart
+  prompt: |
+    Why should students study geometry, a French philosopher asked in an essay written for a young friend, if they have no gift for it and will never use it? Her answer was surprising. Even if a
+    student fails to solve the problem, the effort of attention has not been wasted. Something has been gained in another dimension.
+
+    True attention, she argued, is not muscular effort, not frowning and clenching the jaw. It is a kind of waiting: suspending one's thought, leaving it detached, empty and ready to be penetrated
+    by its object. It is the same capacity that prayer requires, and the same capacity that love of others requires.
+
+    Those who are unhappy, she wrote, have no need for anything in this world but people capable of giving them their attention. The capacity to give one's attention to a sufferer is a very rare
+    and difficult thing; it is almost a miracle; it is a miracle.
+  statement:
+    text: |
+      Attention consists of suspending our thought, leaving it detached, empty, and ready to be penetrated by the object. ... Above all our thought should be empty, waiting, not seeking anything, but ready to receive in its naked truth the object that is to penetrate it.
+    source: '"Reflections on the Right Use of School Studies with a View to the Love of God" (1942), tr. Emma Craufurd'
+  meaning: |
+    Attention is the central concept of Weil's spirituality and ethics. She distinguished true attention from willpower or concentration in the ordinary sense. Attention is not straining or
+    grasping, but a receptive waiting, a suspension of one's own thoughts and desires so that reality, another person, a problem, or God, can reveal itself.
+
+    Weil argued that school studies, even when unsuccessful, train this capacity. Struggling with a geometry problem, without seeking a reward, develops the attention that prayer requires. Prayer,
+    for Weil, consists of attention: the orientation of all the attention of which the soul is capable toward God.
+
+    Attention is also the essence of love of neighbour. To truly see another person, especially one who suffers, requires setting aside one's own concerns and projections, recognising them as a
+    human being exactly like oneself. Weil called attention "the rarest and purest form of generosity", and saw its absence as the root of injustice. Attention, in this sense, is less an achievement of the will than a discipline of patience and humility, which can be learned slowly through practice and which transforms the person who exercises it.
+  interpretations: |
+    Weil's concept of attention has been deeply influential in ethics, theology and education. Iris Murdoch adopted it in The Sovereignty of Good (1970), describing moral life as the effort to see
+    reality justly and lovingly, against the distortions of the ego. Murdoch's work brought Weil's idea into Anglo-American moral philosophy.
+
+    Educators have drawn on Weil's essay on school studies to argue for the value of learning as formation, not only as acquisition of skills. In recent years, the concept has been invoked in
+    discussions of the "attention economy" and the fragmentation of attention by digital technology.
+
+    Theologians have connected Weil's attention with contemplative traditions, such as the Christian practice of contemplative prayer. Mary Oliver's line that attention is the beginning of devotion echoes it.
+  context: |
+    Weil wrote "Reflections on the Right Use of School Studies with a View to the Love of God" in 1942 in Marseille, for her friend Father Joseph-Marie Perrin, a Dominican priest, to share with Catholic
+    students. It was published posthumously in Waiting for God (1950).
+
+    The essay reflects Weil's own experience as a student and teacher, and her mystical experiences of the late 1930s, which convinced her that God comes to those who wait with attention. Perrin later edited Waiting for God, which includes the letters she wrote him.
+  contrast: |
+    Iris Murdoch developed Weil's concept into a moral philosophy of "unselfing", in which seeing others justly is the heart of goodness. Augustine described the restless heart turning toward God
+    in prayer, a more active seeking than Weil's waiting.
+
+    Meister Eckhart taught detachment, the emptying of the self to receive God, a mystical parallel to Weil's attention and decreation. Contemporary philosophers of attention, such as Sebastian Watzl, study attention as a psychological capacity, while Weil gave it a moral and spiritual meaning that has influenced virtue ethics and the philosophy of education.
+  quotes:
+  - text: Attention is the rarest and purest form of generosity.
+    source: Letter to Joë Bousquet, 13 April 1942
+  - text: Prayer consists of attention.
+    source: '"Reflections on the Right Use of School Studies" (1942)'
+- id: affliction
+  title: Affliction beyond suffering
+  linkName: Affliction (Weil)
+  wiki: Simone Weil
+  distractors:
+  - schopenhauer
+  - job
+  - marx
+  prompt: |
+    Suffering, a French philosopher wrote, is not the same as affliction. A toothache is suffering; when it is over, nothing remains. But affliction is something else. It is an uprooting of life,
+    a more or less attenuated equivalent of death, made irresistibly present to the soul by the attack or immediate apprehension of physical pain.
+
+    Affliction, she argued, has three dimensions: physical pain or the threat of it, social degradation, and psychological distress. It marks the soul like a slave's brand. Those who are truly
+    afflicted feel contempt and even disgust for themselves, as if they were guilty, and others instinctively turn away from them.
+
+    She had felt it herself, working on a factory assembly line, where she said she received the mark of a slave forever.
+  statement:
+    text: |
+      In the realm of suffering, affliction is something apart, specific, and irreducible. It is quite a different thing from simple suffering. It takes possession of the soul and marks it through and through with its own particular mark, the mark of slavery.
+    source: '"The Love of God and Affliction" (1942), tr. Emma Craufurd'
+  meaning: |
+    Affliction (malheur) is Weil's term for a form of suffering that goes beyond pain. It combines physical suffering, or the fear of it, with social degradation and a crushing of the soul. The
+    afflicted person is reduced to a thing, deprived of dignity and personality, and often feels shame, as if the affliction were deserved.
+
+    Weil argued that affliction is anonymous and blind: it strikes without regard to merit, like a nail driven into the soul. It makes people incapable of thinking about their own condition, and
+    provokes contempt and avoidance in others, who instinctively turn away. It is a kind of social and spiritual death.
+
+    Yet Weil also saw in affliction a mysterious spiritual possibility. Christ's cry on the cross, "My God, why have you forsaken me?", expressed the depth of affliction, the infinite distance
+    between God and God. For the person who continues to love even in affliction, without consolation, affliction can become a way to God, the point where the soul is nailed to the centre of the cross.
+  interpretations: |
+    Weil's analysis of affliction has been praised as one of the most penetrating accounts of extreme suffering and social degradation, and it influenced theologians, philosophers and writers
+    concerned with poverty, oppression and illness.
+
+    Some critics worry that Weil's spiritualisation of affliction risks glorifying suffering or encouraging passivity in the face of injustice. Defenders note that Weil devoted her life to fighting
+    oppression and that she insisted affliction must never be sought or inflicted.
+
+    Her account has been applied in medical ethics and in studies of trauma, homelessness and the experience of humiliation, where its emphasis on social degradation remains illuminating. It also informed later work on the ethics of care and on the experience of chronic illness and disability, where the social dimension of suffering is central.
+  context: |
+    Weil wrote "The Love of God and Affliction" in 1942, in Marseille and then New York, drawing on her experience of factory work in 1934–35, which she described in her "Factory Journal", and
+    on her mystical experiences.
+
+    The essay was published posthumously in Waiting for God (1950) and in a fuller version in later collections. Weil's factory diaries record exhaustion, fear of the foreman and a growing sense of humiliation, which she said taught her that she belonged to the class of slaves. She worked as a power-press operator and packer, often unable to meet the piece-rates, and was dismissed from at least one job.
+  contrast: |
+    Schopenhauer held that all life is suffering, a metaphysical pessimism that differs from Weil's focus on the specific degradation of affliction. The Book of Job explored undeserved suffering and
+    the silence of God, a text Weil read closely.
+
+    Marx analysed the alienation and exploitation of workers in economic terms; Weil, who had experienced factory labour, added a spiritual analysis of the degradation it inflicted. Weil insisted that affliction cannot be understood from outside, only by those who have experienced it. That conviction shaped her life.
+  quotes:
+  - text: It takes possession of the soul and marks it through and through with its own particular mark, the mark of slavery.
+    source: '"The Love of God and Affliction" (1942)'
+  - text: Affliction is anonymous before all things; it deprives its victims of their personality and makes them into things.
+    source: '"The Love of God and Affliction" (1942)'
+- id: iliad-force
+  title: The poem of force
+  linkName: The Iliad, or the Poem of Force
+  wiki: The Iliad, or the Poem of Force
+  distractors:
+  - homer
+  - thucydides
+  - tolstoy
+  prompt: |
+    In 1940, as German armies swept across France, a French philosopher published an essay on Homer's Iliad. The true hero, the true subject, the centre of the Iliad, she wrote, is force: force
+    that is used by man, force that enslaves man, force before which man's flesh shrinks away.
+
+    Force, she argued, turns anybody who is subjected to it into a thing. In its most literal sense, it makes a corpse out of a living man. But it also petrifies those who are not killed: the
+    captive, the suppliant, the slave, whose soul is crushed while their body lives. And it intoxicates those who wield it, who believe they possess it, until it turns against them in turn.
+
+    No one in the Iliad is spared. Victor and vanquished are equally subject to force. The poem's bitterness, she wrote, is the only justifiable bitterness, for it springs from the subjection of
+    the human spirit to force.
+  statement:
+    text: |
+      The true hero, the true subject, the center of the Iliad is force. Force employed by man, force that enslaves man, force before which man's flesh shrinks away. ... To define force — it is that x that turns anybody who is subjected to it into a thing.
+    source: '"The Iliad, or the Poem of Force" (1940), tr. Mary McCarthy'
+  meaning: |
+    "The Iliad, or the Poem of Force" is Weil's celebrated essay on Homer, written in 1939–40 at the start of the Second World War. She argued that the Iliad's true subject is force: the power
+    that reduces human beings to things, whether by killing them, enslaving them or crushing their souls.
+
+    Weil described how force operates on both its victims and its users. The vanquished become things: corpses, captives, suppliants whose will is annihilated. But those who wield force are also
+    deformed by it. Intoxicated by power, they forget the limits of their strength and the fragility of fortune, and are destroyed in turn. No one possesses force; it passes from one to another.
+
+    Weil admired the Iliad for its impartiality. Homer depicts the suffering of Greeks and Trojans alike, without contempt for the defeated or glorification of the victors. This "equity" and
+    compassion, she argued, were rarely matched in Western literature, and were lost in later epics that celebrated conquest. Only the Gospels, she suggested, shared the Iliad's spirit.
+  interpretations: |
+    The essay has been widely admired as a profound meditation on violence and war, and as a work of literary criticism. It influenced readings of the Iliad by classicists and poets, and was
+    translated into English by Mary McCarthy in 1945, gaining a wide audience after the war.
+
+    Some classicists have argued that Weil projected her own moral concerns onto Homer, downplaying the poem's celebration of martial glory. Others see her reading as illuminating a genuine dimension
+    of the poem, its pity for the victims of war.
+
+    The essay has been read in light of the Second World War and the Holocaust, and remains a touchstone in discussions of violence, power and dehumanisation. It is still widely taught and anthologised.
+  context: |
+    Weil wrote the essay in 1939–40 and published it under the anagrammatic pseudonym Émile Novis in the Marseille journal Les Cahiers du Sud in 1940–41, since the Vichy regime barred Jews from
+    publishing under their own names.
+
+    She wrote it as France was defeated and occupied, after her own experience in the Spanish Civil War, where she had seen the brutality of violence on both sides. The essay was soon read in England and America; Mary McCarthy's translation appeared in the journal Politics in 1945, and it has since been reprinted many times, often alongside Rachel Bespaloff's essay on the Iliad, written in the same period.
+  contrast: |
+    Homer composed the Iliad as an epic of heroes, war and glory, but Weil read it as a poem of pity for all those destroyed by force. Thucydides analysed the logic of power in the Peloponnesian War,
+    including the Melian dialogue, where the strong do what they can.
+
+    Tolstoy's War and Peace shared Weil's sense of the impersonal power of history and violence, and the illusion of those who think they command it. Rachel Bespaloff, writing at the same time, offered a contrasting reading. Both essays remain classics.
+  quotes:
+  - text: The true hero, the true subject, the center of the Iliad is force.
+    source: '"The Iliad, or the Poem of Force" (1940), tr. Mary McCarthy'
+  - text: Force ... turns anybody who is subjected to it into a thing.
+    source: '"The Iliad, or the Poem of Force" (1940), tr. Mary McCarthy'
+- id: need-for-roots
+  title: Obligations before rights
+  linkName: The Need for Roots
+  wiki: The Need for Roots
+  distractors:
+  - burke
+  - arendt
+  - rousseau
+  prompt: |
+    In 1943, the Free French government in exile in London asked a young philosopher working for it to write a report on how France might be rebuilt after liberation. Instead of a policy paper, she
+    wrote a book on the needs of the human soul.
+
+    The notion of obligations, she argued, comes before that of rights. A right is not effective by itself, but only in relation to the obligation to which it corresponds. A man alone in the universe
+    would have no rights, but he would have obligations. And the first obligation is to respect the needs of every human being.
+
+    Among those needs, she wrote, rootedness is perhaps the most important and the least recognised: the need to participate in a community that preserves treasures of the past and expectations for
+    the future. Modern life, through conquest, money and industrialisation, had uprooted millions.
+  statement:
+    text: |
+      The notion of obligations comes before that of rights, which is subordinate and relative to the former. ... To be rooted is perhaps the most important and least recognized need of the human soul.
+    source: The Need for Roots, part 1 and part 2 (1949), tr. Arthur Wills
+  meaning: |
+    The Need for Roots (L'Enracinement), written in London in 1943 and published posthumously in 1949, is Weil's major work of political philosophy. It argues that a just society must be founded on
+    obligations, not rights, and on meeting the "needs of the soul".
+
+    Weil held that obligations are prior to rights. Rights are claims that depend on others' recognition and can be refused; obligations are eternal and unconditional, binding us toward every human
+    being. She listed needs of the soul that a society must satisfy, often in pairs: order and liberty, obedience and responsibility, equality and hierarchy, honour and punishment, security and
+    risk, private and collective property, freedom of opinion and truth.
+
+    The deepest need is rootedness (enracinement): participation in a living community that connects people with the past and the future, through work, place, culture and tradition. Weil diagnosed
+    modern societies as suffering from "uprootedness", caused by conquest, colonialism, industrial labour, money and the centralised state, and proposed reforms of work, education and politics
+    to restore roots. Roots must be restored.
+  interpretations: |
+    The Need for Roots has been read by thinkers across the political spectrum. T. S. Eliot, who wrote a preface to the English translation, admired its critique of modern society, and Albert Camus
+    championed its publication. It has influenced communitarian, conservative, Christian and ecological thought.
+
+    Critics have found its proposals, which include strict control of the press and punishment for lies, authoritarian in places, and its nationalism ambiguous. Others praise its critique of
+    colonialism, which Weil condemned as the most extreme form of uprooting.
+
+    The book's distinction between rights and obligations has been discussed in human rights theory and in debates about the limits of rights-based liberalism. Its emphasis on duties and needs remains provocative. It is still widely debated.
+  context: |
+    Weil wrote The Need for Roots in early 1943 in London, working for the Free French in the commissariat of the interior. She was asked to consider the regeneration of France after the war, and
+    wrote at extraordinary speed in her last months, while refusing to eat more than the rations available in occupied France.
+
+    The book was edited by Albert Camus and published by Gallimard in 1949 in his series "Espoir". It was her last major work, written in the months before her death.
+  contrast: |
+    Burke emphasised inherited institutions and attachment to the "little platoon", ideas that resonate with Weil's rootedness. Hannah Arendt analysed the uprooting of refugees and the loss of the
+    "right to have rights", a related diagnosis of modern statelessness.
+
+    Rousseau grounded political society in the general will and the rights of citizens, while Weil subordinated rights to obligations and spiritual needs. Contemporary communitarians share Weil's concern with belonging, while liberal theorists have questioned the priority she gave to obligations over rights and the risk of illiberal consequences.
+  quotes:
+  - text: To be rooted is perhaps the most important and least recognized need of the human soul.
+    source: The Need for Roots, part 2 (tr. Arthur Wills)
+  - text: The notion of obligations comes before that of rights.
+    source: The Need for Roots, part 1 (tr. Arthur Wills)
+- id: gravity-grace
+  title: The weight of the soul
+  linkName: Gravity and Grace
+  wiki: Gravity and Grace
+  distractors:
+  - pascal
+  - eckhart
+  - augustine
+  prompt: |
+    All the natural movements of the soul, a French philosopher wrote in her notebooks, are controlled by laws analogous to those of physical gravity. Grace is the only exception.
+
+    Just as stones fall downward, she argued, the soul tends naturally toward what lowers it: toward self-interest, the desire for power and revenge, the need to compensate for every loss, the
+    tendency to fill every void with imagination. We fill the void left by an injury with fantasies of vengeance; we fill the void of loss with consolations. This is gravity.
+
+    Grace, she wrote, comes from above, but it can only enter where there is a void to receive it. We must therefore learn not to fill the void, to accept emptiness, to wait, and to love without
+    seeking compensation. Only then can grace descend.
+  statement:
+    text: |
+      All the natural movements of the soul are controlled by laws analogous to those of physical gravity. Grace is the only exception. ... Grace fills empty spaces, but it can only enter where there is a void to receive it.
+    source: Gravity and Grace (1947), tr. Emma Crawford and Mario von der Ruhr
+  meaning: |
+    Gravity and Grace (La Pesanteur et la grâce), published in 1947, is a selection from Weil's notebooks edited by Gustave Thibon. Its title expresses one of her central images: the soul is subject
+    to a moral "gravity", a natural downward tendency, which only supernatural "grace" can overcome.
+
+    Gravity includes self-interest, the will to power, the search for compensation and consolation, and the imagination's tendency to fill every void with illusions. Weil observed that people
+    instinctively seek to balance every loss with some gain, to avenge every injury, to fill every gap. This mechanism governs human behaviour as gravity governs falling bodies.
+
+    Grace, by contrast, comes from God, and can only enter a soul that has created a void, that has renounced compensation and accepted emptiness. Weil connected this with "decreation": the voluntary
+    undoing of the self, by which we consent to God's withdrawal in creation and let divine love pass through us. Detachment, attention and the acceptance of affliction prepare the way for grace. Only then can grace descend. Waiting is everything.
+  interpretations: |
+    Gravity and Grace became Weil's best-known book and has been read as a modern classic of Christian mysticism, comparable to Pascal's Pensées. Its aphoristic form and paradoxical insights
+    attracted writers, theologians and philosophers, including Albert Camus, Czesław Miłosz and Susan Sontag.
+
+    Critics have questioned Thibon's editorial choices, which shaped the book's religious emphasis, and later complete editions of the notebooks offered a fuller picture. Some find Weil's emphasis
+    on self-emptying and renunciation psychologically troubling, especially given her death from self-starvation.
+
+    Others see in it a profound analysis of human psychology and the dynamics of power, revenge and desire. It has also influenced poets and novelists, including Anne Carson and Flannery O'Connor, who admired her intensity. Many readers find it haunting.
+  context: |
+    Weil gave her notebooks to the Catholic farmer-philosopher Gustave Thibon in 1942, before leaving France, when she had worked on his farm in the Ardèche as an agricultural labourer. After her
+    death, Thibon arranged selected passages by theme and published them as Gravity and Grace in 1947.
+
+    The complete notebooks were later published in several volumes, revealing the breadth of Weil's interests, including Greek science, Hindu scripture, mathematics and folklore. Thibon's edition was hugely successful and made her name widely known. It remains her best-known book.
+  contrast: |
+    Pascal's Pensées also presented fragmentary reflections on the misery and grandeur of human beings, and the need for grace. Meister Eckhart taught detachment and the birth of God in the empty soul,
+    a mystical theme close to Weil's void.
+
+    Augustine held that the soul is drawn by its love, as by a weight: "my love is my weight", an image Weil transformed into her opposition of gravity and grace. Weil drew on all three, but gave the idea a stark new form. Her voice is unmistakable.
+  quotes:
+  - text: All the natural movements of the soul are controlled by laws analogous to those of physical gravity. Grace is the only exception.
+    source: Gravity and Grace (1947)
+  - text: Grace fills empty spaces, but it can only enter where there is a void to receive it.
+    source: Gravity and Grace (1947)
