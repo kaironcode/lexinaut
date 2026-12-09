@@ -1,0 +1,230 @@
+{
+ "alacritous": {
+  "gloss": "Brisk and eager; quick and cheerfully ready"
+ },
+ "ataraxy": {
+  "gloss": "Freedom from mental disturbance; serene imperturbability"
+ },
+ "boulevardier": {
+  "gloss": "A man about town who frequents fashionable city avenues and cafés; a bon vivant"
+ },
+ "cadaverous": {
+  "gloss": "Corpselike; gaunt and deathly pale"
+ },
+ "cosmopolite": {
+  "gloss": "One who is at home in every place; a citizen of the world"
+ },
+ "cozenage": {
+  "gloss": "Cheating, trickery, deception"
+ },
+ "gardyloo": {
+  "pos": "noun",
+  "gloss": "Old Edinburgh warning cry shouted before throwing slops from a window into the street"
+ },
+ "glister": {
+  "gloss": "To gleam, glitter or sparkle"
+ },
+ "gnosis": {
+  "gloss": "Mystical, intuitive knowledge of spiritual truths"
+ },
+ "gongoozler": {
+  "gloss": "An idle spectator who enjoys watching boats on canals, or watching others work without joining in"
+ },
+ "hodiernal": {
+  "gloss": "Of or pertaining to the present day; of today"
+ },
+ "kakistocrat": {
+  "gloss": "A very ill-qualified ruler; a member of government by the worst"
+ },
+ "Elysian": {
+  "match": "Blissful",
+  "gloss": "Blissful, heavenly, as in the paradise of the blessed dead"
+ },
+ "loquacity": {
+  "gloss": "Talkativeness; a fondness for chatting"
+ },
+ "opaline": {
+  "gloss": "Milky white with a shimmering play of colours, like the gem"
+ },
+ "pavonine": {
+  "gloss": "Resembling a peacock or the iridescent colours of its tail"
+ },
+ "penumbral": {
+  "gloss": "Of or like the partial shadow around a full shadow; half-shadowed, dim"
+ },
+ "phantasm": {
+  "gloss": "Something seen but having no physical reality; an apparition or illusion"
+ },
+ "picaroon": {
+  "gloss": "A pirate, rogue or adventurer"
+ },
+ "prestidigitator": {
+  "gloss": "A sleight-of-hand artist; a conjurer"
+ },
+ "quietus": {
+  "match": "Death",
+  "gloss": "Death, seen as a release from life; a final settling or discharge"
+ },
+ "scintillant": {
+  "gloss": "Sparkling; giving off flashes of light"
+ },
+ "wastrel": {
+  "gloss": "One who is profligate, squandering time or money"
+ },
+ "debouch": {
+  "pos": "verb",
+  "match": "pour forth"
+ },
+ "coxcomb": {
+  "match": "conceited",
+  "gloss": "A foolish, conceited person; a vain dandy"
+ },
+ "gamboge": {
+  "match": "deep yellow colour"
+ },
+ "mugwump": {
+  "match": "aloof from party politics",
+  "gloss": "A person who stays aloof from party politics; an independent who won't commit"
+ },
+ "murmuration": {
+  "match": "starlings"
+ },
+ "hagiography": {
+  "match": "uncritically supportive"
+ },
+ "Kraken": {
+  "pos": "noun",
+  "gloss": "Colossal sea monster of Norse legend that drags ships down, often pictured as a giant squid",
+  "level": "sophisticated"
+ },
+ "collywobbles": {
+  "pos": "noun",
+  "gloss": "An upset stomach, or nervous butterflies; anxiety"
+ },
+ "facetiae": {
+  "pos": "noun",
+  "gloss": "Witty or amusing writings or remarks"
+ },
+ "tacenda": {
+  "pos": "noun",
+  "gloss": "Things that are best left unsaid; matters not to be spoken of"
+ },
+ "persnickety": {
+  "pos": "adj",
+  "gloss": "Fussy; paying undue attention to small details; fastidious"
+ },
+ "truckle": {
+  "pos": "verb",
+  "match": "submissive"
+ },
+ "smaragdine": {
+  "pos": "adj",
+  "match": "colour of emeralds"
+ },
+ "wamble": {
+  "pos": "verb",
+  "match": "walk with an unsteady"
+ },
+ "macaronic": {
+  "match": "mixed language",
+  "gloss": "Written in a jumble of languages, especially vernacular words with Latin endings"
+ },
+ "tatterdemalion": {
+  "pos": "noun"
+ },
+ "heliotrope": {
+  "match": "follow the sun"
+ },
+ "synchronicity": {
+  "gloss": "Meaningful coincidence of events that seem related but have no causal link (Jung's term)"
+ },
+ "nyctophilia": {
+  "gloss": "Love of the night or of darkness"
+ },
+ "argent": {
+  "pos": "adj",
+  "gloss": "Silvery; shining like silver"
+ },
+ "liminal": {
+  "gloss": "On a threshold; in a transitional, in-between state"
+ },
+ "epiphany": {
+  "gloss": "A sudden illuminating realization that brings a feeling of awe or wonder"
+ },
+ "nepenthes": {
+  "gloss": "A drug in Homer's Odyssey that banished grief; anything that brings blissful forgetfulness"
+ },
+ "Eudaimonia": {
+  "gloss": "In Aristotle's ethics, human flourishing: the happiness of a life lived with virtue"
+ },
+ "Gemütlichkeit": {
+  "gloss": "Warm, cosy friendliness and good cheer; snug hospitality"
+ },
+ "beldame": {
+  "gloss": "An old woman, especially an ugly or malicious one; a hag"
+ },
+ "quockerwodger": {
+  "gloss": "A wooden puppet jerked by strings; hence, a politician controlled by someone else"
+ },
+ "preantepenultimate": {
+  "pos": "adj",
+  "gloss": "Fourth from last"
+ },
+ "roborant": {
+  "gloss": "Strengthening, restorative"
+ },
+ "rumbustious": {
+  "gloss": "Boisterous and unruly; rambunctious"
+ },
+ "marplot": {
+  "gloss": "A meddler whose interference spoils a plan or someone's fun"
+ },
+ "mumchance": {
+  "gloss": "Silent and tongue-tied; struck dumb"
+ },
+ "pother": {
+  "gloss": "A fuss, commotion or flurry of worry"
+ },
+ "xenodochial": {
+  "gloss": "Friendly to strangers"
+ },
+ "scrying": {
+  "gloss": "Foretelling the future by gazing into a crystal ball, mirror or water"
+ },
+ "lethe": {
+  "gloss": "Forgetfulness of the past; oblivion (from the mythical river of forgetting)"
+ },
+ "fey": {
+  "gloss": "Otherworldly and whimsical, as if enchanted; or, fated to die soon"
+ },
+ "juggernaut": {
+  "gloss": "An unstoppable, overwhelming force that crushes all in its path"
+ },
+ "troglodyte": {
+  "gloss": "A cave dweller; hence, a person who is deliberately ignorant or old-fashioned"
+ },
+ "sillage": {
+  "match": "perfume"
+ },
+ "hubristic": {
+  "gloss": "Overweeningly arrogant or proud, in a way that invites a fall"
+ },
+ "pusillanimity": {
+  "gloss": "Timid cowardice; a contemptible lack of courage or resolve"
+ },
+ "w:oracular:adj": {
+  "gloss": "Cryptic and portentous, like the pronouncements of a seer"
+ },
+ "w:serpentine:adj": {
+  "gloss": "Winding and twisting like a snake; sinuous"
+ },
+ "w:yesteryear:noun": {
+  "gloss": "Last year or the years before it; times past, recalled with nostalgia"
+ },
+ "w:elfin:adj:2": {
+  "gloss": "Small, delicate and mischievously enchanting, like a sprite"
+ },
+ "apricity": {
+  "gloss": "The warmth of the sun on a cold winter's day"
+ }
+}
