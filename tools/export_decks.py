@@ -16,7 +16,7 @@ POS = {'noun': 'noun', 'verb': 'verb', 'adj': 'adjective', 'adv': 'adverb'}
 # ---------- Word Lexicon ----------
 wl = OUT / 'Word Lexicon'
 (wl / 'Levels').mkdir(parents=True)
-counts = {}
+counts, inrun = {}, {}
 for i, lvl in enumerate(LEVELS, 1):
     d = json.load(open(SITE / f'pack/level-{lvl}.json'))
     rows = []
@@ -28,12 +28,14 @@ for i, lvl in enumerate(LEVELS, 1):
         gloss = s[1]
         ex = s[4][0][0] if s[4] else ''
         syn = ', '.join(x[0] for x in s[5][:5])
-        rows.append((lemma, POS.get(pos, pos), gloss, syn, ex))
+        in_run = 'yes' if (len(w) < 15 or w[14] is not False) else 'no'
+        rows.append((lemma, POS.get(pos, pos), gloss, syn, ex, in_run))
     rows.sort(key=lambda r: (r[0].lower(), r[1]))
     counts[lvl] = len(rows)
+    inrun[lvl] = sum(r[5] == 'yes' for r in rows)
     with open(wl / 'Levels' / f'{i} {lvl.capitalize()}.csv', 'w', newline='', encoding='utf-8') as f:
         cw = csv.writer(f)
-        cw.writerow(['Word', 'Part of speech', 'Definition', 'Synonyms', 'Example'])
+        cw.writerow(['Word', 'Part of speech', 'Definition', 'Synonyms', 'Example', 'In runs'])
         cw.writerows(rows)
 
 coll = json.load(open(SITE / 'pack/collections.json'))['collections']
@@ -46,12 +48,12 @@ with open(wl / 'Collections.csv', 'w', newline='', encoding='utf-8') as f:
 
 total = sum(counts.values())
 lines = [f'# Word Lexicon', '', f'{total:,} words in five levels, plus {len(coll):,} themed collections. Exported {today}.', '',
-         '| # | Level | Words | File |', '|---|---|---|---|']
+         '| # | Level | Words | In runs | File |', '|---|---|---|---|---|']
 for i, lvl in enumerate(LEVELS, 1):
     fn = f'{i} {lvl.capitalize()}.csv'
-    lines.append(f'| {i} | {lvl.capitalize()} | {counts[lvl]:,} | [Levels/{fn}](<Levels/{fn}>) |')
+    lines.append(f'| {i} | {lvl.capitalize()} | {counts[lvl]:,} | {inrun[lvl]:,} | [Levels/{fn}](<Levels/{fn}>) |')
 lines += ['', f'- [Collections.csv](Collections.csv): themed word collections ({len(coll):,}).', '',
-          'Each level file lists, A to Z: the word, its part of speech, the definition the game asks, up to five synonyms and an example sentence. Open them in Numbers or Excel.']
+          'Each level file lists, A to Z: the word, its part of speech, the definition the game asks, up to five synonyms, an example sentence, and whether the word is used in runs ("no" = Library only: its definition does not pin the word down well enough to play). Open them in Numbers or Excel.']
 (wl / 'INDEX.md').write_text('\n'.join(lines) + '\n')
 
 # ---------- Philosophy Lexicon ----------
